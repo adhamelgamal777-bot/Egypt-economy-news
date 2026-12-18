@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:05:24.959539+00:00",
+ "updated": "2026-12-18T21:42:33.068147+00:00",
  "net": -19,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 18,
+   "stories": 20,
    "evidence": [
     {
      "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
@@ -18,14 +18,14 @@
      "source": "Wall Street Journal",
      "lang": "en",
      "published": "2026-12-18T14:40:28+00:00",
-     "signal": "neutral"
+     "signal": "bad"
     },
     {
-     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-18T13:51:03+00:00",
+     "title": "رئيس بنك الاحتياطي الفيدرالي في نيويورك: يتعين أن تتحرك أسعار الفائدة على الأرجح نحو الارتفاع",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEJVTl9Pa3lDMEk5VFNNQWxDcWlEc1RVRjNlYmJYSUN6T2piS1cxU195VUU4VTBTYS1kcGpuNlFiT0RqN19SNV9Ha1lNWjRVYXBJeXhmblVpamYzWWhndGU5OTFyMHpGd2Z4Sk5hMU1fak5rdEhfVnlxaVkxNjl3YTZ0M0tWOElGODBrNUhBRmpJVl9ldlpiNkxkYjZtdlZabEszLWJkYw?oc=5",
+     "source": "الشروق",
+     "lang": "ar",
+     "published": "2026-12-18T21:24:42+00:00",
      "signal": "neutral"
     },
     {
@@ -37,12 +37,12 @@
      "signal": "bad"
     },
     {
-     "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-     "source": "Reuters",
+     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5",
+     "source": "CNBC",
      "lang": "en",
-     "published": "2026-12-18T19:21:40+00:00",
-     "signal": "bad"
+     "published": "2026-12-18T13:51:03+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -177,14 +177,6 @@
      "signal": "neutral"
     },
     {
-     "title": "النفط يسجل مكاسب أسبوعية إثر مهاجمة ناقلات بالشرق الأوسط",
-     "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxNb05GbkJNQ0tQUlhIYkRqTTRWbTFxME9sVTIyNnBfVXNhRFh1dGpXaDdCZk1MTXFUZXNzdTUwVzR0Ql9JNjdZSU1xaDlIY3dfTkpjVF9oUVFHZm1WX2FITVpEaFM3SC1qMkwyNjg2YWUxbjRUeG9FUEp4cUkxd0dFVU1LczJEckpqQ0xjRm8yX2ktSVJ5d1d1czFVWDFYYkRlTzFjWEVjSkJmVnBBOU5zLTBMQTViWlRjQmN0S3U3UlN2WGFKUWwyRkZNWTY2R2p1MkMyZnlvQWlFaEZja3N3RWN6akg4VXlNSUVzLVo2SUtTaTNjR1F6LVZIR1lWMmZyRFpXeTMwVlVFV0U1Wml0SGpySllMczRPV0tyRzdtdHRpdW1rWEgtN1Jfckx6eWVnamdZcVJOVWstdW0zMmlNU0QzMDUwNlJWWHh4MDMtc1dhclZIeV9KYUk1LXpGdTNhTmRUYjBXQXNzaHRtbjZMWFhyaUgwQWE0V01nejE2U0NieEdiNHU2RGpjRkd0VGRqdnRQNmdidnowck4zcmc?oc=5",
-     "source": "CNBC عربية",
-     "lang": "ar",
-     "published": "2026-12-18T19:49:20+00:00",
-     "signal": "neutral"
-    },
-    {
      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts By Reuters",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkktc1g1bkt3djd1WGs2Z2VicTM4V19aQ3Z0ZXNDTy1QYTRwQmFmY2lEZFU5WVZ5b1cwWU9sckdMeXQ3VkpDdlJGTkFra3ZtakZ4cEEzei13Q3l2Y3RFblZpal83ZFlxbnpzeEpUV2p1THpvVVBEa3VWd01ySHM1RjRwdUNreTBjWU1NcFJTV1kzNFA5aTk0VlZEWEhZd0JwZTdic2dKcXBabzR2S0kySTVTZzUtdy1oTU9UNnMyNVVUcE9LUW1GNDZPemV6WXBBWFNSWg?oc=5",
      "source": "Investing.com",
@@ -198,6 +190,14 @@
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-18T09:54:53+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "انخفاض النفط لكنه يتجه لتحقيق مكاسب أسبوعية تتجاوز 5%",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CWDk5TUpyNllvNHhOU1ZvTU5fMklqQVB2akZoVDRWcUdBRWRSZUVZR282ajlGLTROQTZDX3pWYVlEUU9SY1QxVlEwcS1VdUNKajdmR2ZESS00aDhwU1R2UDlXdHhsY214ekE?oc=5",
+     "source": "أرقام",
+     "lang": "ar",
+     "published": "2026-12-18T06:25:00+00:00",
      "signal": "neutral"
     }
    ]

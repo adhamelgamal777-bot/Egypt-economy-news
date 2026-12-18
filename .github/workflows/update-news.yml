@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Collect and rank news
@@ -32,6 +32,6 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update news $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git pull --rebase --autostash
+            git pull --rebase -X theirs --autostash || (git rebase --skip; true)
             git push
           fi

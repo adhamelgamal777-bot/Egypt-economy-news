@@ -67,6 +67,9 @@ def match_source(url: str):
                 best = (key, name, tier)
     if best and best[2] > 0:
         return best
+    for key, (name, tier) in config.RUMOR_SOURCES.items():
+        if host == key or host.endswith("." + key):
+            return (key, name, tier, "rumor_only")
     return None
 
 
@@ -107,6 +110,7 @@ def parse_rss(raw: bytes, lang_hint: str, fixed_source: str | None = None):
             src = match_source(src_url or "")
         if not src or not title or not link:
             continue
+        rumor_only = len(src) > 3
         # Google News titles end with " - Source Name"; strip it.
         if src_el is not None and src_el.text and title.endswith(" - " + src_el.text.strip()):
             title = title[: -len(src_el.text.strip()) - 3].strip()
@@ -120,6 +124,7 @@ def parse_rss(raw: bytes, lang_hint: str, fixed_source: str | None = None):
             "tier": src[2],
             "lang": "ar" if AR_CHARS.search(title) else "en",
             "published": published.isoformat(),
+            "rumor_only": rumor_only,
         })
     return out
 
@@ -235,6 +240,8 @@ def analyse(item):
     item["rumor"] = rumor_kind(text)
     if item.get("social") and item["rumor"] != "Denied by officials":
         item["rumor"] = "Social media post"
+    if item.get("rumor_only") and not item["rumor"]:
+        return None  # wider media: only their unconfirmed reports are used
     penalty = sum(v for k, v in NORM_ROUTINE.items() if contains(text, k))
     if DATED_TICKER.search(item["title"]):  # "... اليوم 18 ديسمبر 2026" style daily price posts
         penalty += 6

@@ -75,8 +75,6 @@ SOURCES = {
     # Fact-checkers (track rumors that spread on social media)
     "matsda2sh.com": ("متصدقش (fact-check)", 1.10),
     "fatabyyano.net": ("فتبينوا (fact-check)", 1.10),
-    # Social media (low trust on their own; used only on the Rumors page)
-    "reddit.com": ("Reddit (social)", 0.60),
 }
 
 # ---------------------------------------------------------------------------
@@ -353,9 +351,31 @@ ANALYST_NAMES = [
 SOCIAL_TERMS = ["dollar", "pound", "bank", "inflation", "IMF", "economy", "interest rate", "devaluation",
                 "الدولار", "الجنيه", "البنك", "الاقتصاد"]
 SOCIAL_FEEDS = [
-    "https://www.reddit.com/r/Egypt/search.rss?q={q}&restrict_sr=1&sort=new&t=week",
-    "https://www.reddit.com/r/Cairo/search.rss?q={q}&restrict_sr=1&sort=new&t=week",
+    # Reddit blocks GitHub's servers (tested Dec 2026), so it is off. Add Atom/RSS search feeds here if one works.
 ]
+
+# Wider Egyptian media used ONLY for the Rumors page (they often report what is trending on social media).
+# Lower trust than the main whitelist; their confirmed news is ignored.
+RUMOR_SOURCES = {
+    "elbalad.news": ("صدى البلد", 0.85),
+    "parlmany.com": ("برلماني", 0.85),
+    "cairo24.com": ("القاهرة 24", 0.80),
+    "vetogate.com": ("فيتو", 0.80),
+    "dostor.org": ("الدستور", 0.85),
+    "alwafd.news": ("الوفد", 0.85),
+    "elfagr.org": ("الفجر", 0.75),
+    "rosaelyoussef.com": ("روز اليوسف", 0.85),
+    "elaosboa.com": ("الأسبوع", 0.80),
+    "mobtada.com": ("مبتدا", 0.75),
+    "almalnews.com": ("المال", 1.15),
+    "investing.com": ("Investing.com", 0.90),
+    "aljazeera.net": ("الجزيرة نت", 0.90),
+    "aljazeera.com": ("Al Jazeera", 0.90),
+    "theguardian.com": ("The Guardian", 1.05),
+    "forbesmiddleeast.com": ("Forbes Middle East", 0.95),
+    "sadaelarab.com": ("صدى العرب", 0.70),
+    "elmogaz.com": ("الموجز", 0.70),
+}
 
 MAX_AGE_HOURS = 48       # drop anything published earlier than this when collected
 RUMOR_DAYS = 3           # rumors page keeps only the last few days

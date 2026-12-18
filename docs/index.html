@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Egypt Economy &amp; Banking News Monitor</title>
+<meta name="claude:search" content="A news dashboard that ranks the most important Egyptian economy and banking headlines in Arabic and English from reliable outlets. Readers filter by period, language, topic and importance score, and browse a daily archive. Green and gold banking-style design, like a financial news monitor or market briefing board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#003d2b; --green-800:#00553b; --green-700:#006a4a; --green-600:#0b7a57;
+    --green-100:#e3f1eb; --green-50:#f2f8f5;
+    --gold:#c9a24b; --gold-dark:#9c7a2e; --gold-50:#faf4e6;
+    --ink:#14231d; --ink-2:#4a5a53; --ink-3:#7c8a84; --line:#e2e8e5; --bg:#f5f7f6; --card:#fff;
+    --radius:10px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Cairo,system-ui,sans-serif;font-size:14px;line-height:1.45}
+  a{color:inherit}
+  header{background:linear-gradient(120deg,var(--green-900),var(--green-700));color:#fff;border-bottom:4px solid var(--gold)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+  .brand{display:flex;align-items:center;gap:14px}
+  .mark{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-weight:700;color:var(--gold);font-size:18px}
+  .brand h1{margin:0;font-size:20px;font-weight:700;letter-spacing:.2px}
+  .brand .ar{font-family:Cairo,sans-serif;font-size:14px;color:#d9e9e1}
+  .updated{font-size:12.5px;color:#d9e9e1;text-align:right}
+  .updated b{color:#fff}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-1px 0 0;padding:18px 0 22px}
+  .kpi{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:12px 16px}
+  .kpi .l{font-size:12px;color:#cfe3d9;text-transform:uppercase;letter-spacing:.6px}
+  .kpi .v{font-size:26px;font-weight:700;margin-top:2px}
+  .kpi .v.small{font-size:17px;padding-top:6px}
+  .tabs{display:flex;gap:4px;margin-top:-6px}
+  .tabs a{color:#d9e9e1;text-decoration:none;padding:10px 16px;border-radius:8px 8px 0 0;font-weight:600}
+  .tabs a.on{background:var(--bg);color:var(--green-800)}
+  .tabs a:not(.on):hover{background:rgba(255,255,255,.1)}
+  .status{border-radius:20px;padding:1px 9px;font-size:11.5px;font-weight:600}
+  .st-likely{background:var(--green-700);color:#fff}.st-possible{background:var(--gold-50);color:var(--gold-dark);border:1px solid #efe2c2}
+  .st-doubtful{background:#eef1f0;color:var(--ink-2)}.st-denied{background:#fbe9e9;color:#9b1c1c;border:1px solid #f3c9c9}
+  .why ul{margin:6px 0 0;padding-left:18px;color:var(--ink-2)}
+  .disclaimer{background:var(--gold-50);border:1px solid #efe2c2;color:#5d4a1c;border-radius:var(--radius);padding:10px 14px;margin-bottom:12px;font-size:13px}
+  .filters{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 1px 6px rgba(0,0,0,.04)}
+  .frow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 0}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .seg button{border:0;background:#fff;padding:7px 12px;font:inherit;color:var(--ink-2);cursor:pointer}
+  .seg button+button{border-left:1px solid var(--line)}
+  .seg button.on{background:var(--green-700);color:#fff}
+  select,input[type=search]{font:inherit;border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;color:var(--ink)}
+  input[type=search]{min-width:220px;flex:1}
+  main{display:grid;grid-template-columns:1fr 320px;gap:22px;padding:22px 0 60px}
+  h2{font-size:15px;margin:0 0 12px;color:var(--green-800);display:flex;align-items:center;gap:8px}
+  h2:before{content:"";width:4px;height:16px;background:var(--gold);border-radius:2px}
+  .story{display:grid;grid-template-columns:44px 1fr 64px;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-bottom:10px;transition:border-color .15s}
+  .story:hover{border-color:var(--green-600)}
+  .story.top3{border-left:4px solid var(--gold)}
+  .rank{font-size:20px;font-weight:700;color:var(--ink-3);text-align:center;padding-top:2px}
+  .story.top3 .rank{color:var(--gold-dark)}
+  .title{font-size:15.5px;font-weight:600;text-decoration:none;color:var(--ink);display:block}
+  .title:hover{color:var(--green-700);text-decoration:underline}
+  .title[dir=rtl]{font-family:Cairo,sans-serif;font-size:16px}
+  .meta{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--ink-3);font-size:12.5px}
+  .src{color:var(--green-800);font-weight:600}
+  .chip{background:var(--green-50);color:var(--green-800);border:1px solid var(--green-100);border-radius:20px;padding:1px 9px;font-size:11.5px;cursor:pointer}
+  .chip.lang{background:var(--gold-50);color:var(--gold-dark);border-color:#efe2c2}
+  .also{margin-top:6px;font-size:12.5px;color:var(--ink-2)}
+  .also summary{cursor:pointer;color:var(--ink-2)}
+  .also a{color:var(--green-700);margin-right:10px}
+  .score{text-align:center}
+  .score .n{font-size:20px;font-weight:700}
+  .score .lbl{font-size:10.5px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.5px}
+  .meter{height:5px;border-radius:3px;background:var(--line);margin-top:5px;overflow:hidden}
+  .meter i{display:block;height:100%;border-radius:3px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px}
+  .bar{display:grid;grid-template-columns:120px 1fr 28px;align-items:center;gap:8px;font-size:12.5px;padding:3px 0;cursor:pointer;border-radius:4px}
+  .bar:hover{background:var(--green-50)}
+  .bar .t{height:10px;background:var(--green-100);border-radius:0 4px 4px 0}
+  .bar .t i{display:block;height:100%;background:var(--green-700);border-radius:0 4px 4px 0}
+  .bar .c{text-align:right;color:var(--ink-2);font-variant-numeric:tabular-nums}
+  .srcs{display:flex;flex-wrap:wrap;gap:6px}
+  .srcs span{font-size:11.5px;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--ink-2)}
+  .note{font-size:12px;color:var(--ink-3)}
+  .empty{padding:40px;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+  .more{display:block;margin:10px auto;border:1px solid var(--green-700);background:#fff;color:var(--green-700);border-radius:8px;padding:8px 18px;font:inherit;cursor:pointer}
+  footer{border-top:1px solid var(--line);padding:16px 0;color:var(--ink-3);font-size:12px;background:#fff}
+  @media (max-width:900px){main{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.top{flex-direction:column;align-items:flex-start}.updated{text-align:left}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <div class="mark">E£</div>
+        <div>
+          <h1>Egypt Economy &amp; Banking News Monitor</h1>
+          <div class="ar" dir="rtl">رصد أخبار الاقتصاد المصري والقطاع المصرفي</div>
+        </div>
+      </div>
+      <div class="updated">Last update (Cairo): <b id="updated">…</b><br><span id="nextup">Updates automatically every hour</span></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><div class="l" id="k1l">Stories in view</div><div class="v" id="k1">–</div></div>
+      <div class="kpi"><div class="l" id="k2l">High importance (70+)</div><div class="v" id="k2">–</div></div>
+      <div class="kpi"><div class="l">Sources reporting</div><div class="v" id="k3">–</div></div>
+      <div class="kpi"><div class="l">Top topic</div><div class="v small" id="k4">–</div></div>
+    </div>
+    <nav class="tabs"><a href="#news" id="tabNews" class="on">Top news</a><a href="#rumors" id="tabRumors">Rumors &amp; expectations <span dir="rtl">· الشائعات والتوقعات</span></a></nav>
+  </div>
+</header>
+
+<div class="filters">
+  <div class="wrap frow">
+    <div class="seg" id="period">
+      <button data-v="now" class="on">Most important now</button>
+      <button data-v="today">Today</button>
+      <button data-v="7d">Last 7 days</button>
+    </div>
+    <select id="day" title="Archive"><option value="">Archive: pick a day…</option></select>
+    <div class="seg" id="lang">
+      <button data-v="all" class="on">All</button>
+      <button data-v="en">English</button>
+      <button data-v="ar">عربي</button>
+    </div>
+    <select id="topic"><option value="">All topics</option></select>
+    <select id="min">
+      <option value="0">Any importance</option>
+      <option value="40">40+</option>
+      <option value="55">55+</option>
+      <option value="70">70+ (high)</option>
+    </select>
+    <input type="search" id="q" placeholder="Search headlines / ابحث…">
+  </div>
+</div>
+
+<div class="wrap">
+  <main>
+    <section>
+      <h2 id="listTitle">Ranked by importance</h2>
+      <div class="disclaimer" id="disc" hidden>These reports are <b>not confirmed</b>: leaks from unnamed sources, analyst forecasts, plans under study, and rumors (including ones officials denied). Each gets a <b>plausibility score</b> showing how likely it is to be right, based on the type of report, how trusted the outlet is, how many outlets report it, and whether a named bank or institution is behind it.</div>
+      <div id="list"></div>
+      <button class="more" id="more" hidden>Show more</button>
+    </section>
+    <aside>
+      <div class="panel">
+        <h2>Topics in view</h2>
+        <div id="topics"></div>
+        <p class="note">Click a topic to filter.</p>
+      </div>
+      <div class="panel" id="howR" hidden>
+        <h2>How plausibility works</h2>
+        <p class="note">Start point by type: insider leak 55, analyst forecast 50, plan under study 45, unverified rumor 25. Then: up to +30 for a trusted outlet (Reuters, Bloomberg, official bodies score highest), +8 for each extra outlet reporting it (max +24), +10 when a named bank, rating agency or the IMF is behind a forecast. Officially denied reports are capped at 15. Labels: Likely 60+, Possible 40–59, Doubtful under 40.</p>
+      </div>
+      <div class="panel" id="howN">
+        <h2>How ranking works</h2>
+        <p class="note">Each story gets an importance score from 0 to 100 based on: the topic (interest rates, the pound, IMF and debt weigh most), big-event words (cut, hike, record, downgrade…), how many reliable outlets report it, and how trusted the source is (official bodies and top wires score higher). "Most important now" also favours fresh news.</p>
+      </div>
+      <div class="panel">
+        <h2>Reliable sources monitored</h2>
+        <div class="srcs" id="srcs"></div>
+      </div>
+    </aside>
+  </main>
+</div>
+<footer><div class="wrap">Headlines link to the original publishers. Independent monitor; not affiliated with any bank. Data refreshes automatically.</div></footer>
+
+<script>
+const S = {mode: "news", news: [], rumors: [], all: [], period: "now", lang: "all", topic: "", min: 0, q: "", day: "", shown: 30, archive: null};
+const $ = id => document.getElementById(id);
+const cairo = d => new Date(d).toLocaleString("en-GB", {timeZone: "Africa/Cairo", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"});
+const cairoDay = d => new Date(d).toLocaleDateString("en-CA", {timeZone: "Africa/Cairo"});
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function ago(d){
+  const m = Math.round((Date.now() - new Date(d)) / 60000);
+  if (m < 60) return m + " min ago";
+  const h = Math.round(m / 60);
+  if (h < 24) return h + " h ago";
+  return Math.round(h / 24) + " d ago";
+}
+// sequential green for magnitude, gold reserved for the top band
+function scoreColor(n){ return n >= 70 ? "var(--gold-dark)" : n >= 55 ? "var(--green-700)" : n >= 40 ? "var(--green-600)" : "var(--ink-3)"; }
+
+async function load(){
+  const d = await (await fetch("data/news.json?ts=" + Date.now())).json();
+  S.news = d.stories || [];
+  try { S.rumors = (await (await fetch("data/rumors.json?ts=" + Date.now())).json()).stories || []; } catch(e){ S.rumors = []; }
+  S.all = S.mode === "rumors" ? S.rumors : S.news;
+  $("updated").textContent = d.updated ? cairo(d.updated) : "—";
+  $("srcs").innerHTML = (d.sources || []).map(s => `<span>${esc(s)}</span>`).join("");
+  const topics = [...new Set([...S.news, ...S.rumors].flatMap(s => s.topics))].sort();
+  $("topic").innerHTML = `<option value="">All topics</option>` + topics.map(t => `<option>${esc(t)}</option>`).join("");
+  try {
+    const a = await (await fetch("data/archive/index.json?ts=" + Date.now())).json();
+    $("day").innerHTML = `<option value="">Archive: pick a day…</option>` + a.days.map(x => `<option>${x}</option>`).join("");
+  } catch(e){}
+  render();
+}
+
+async function loadDay(day){
+  S.archive = null;
+  if (day){
+    try { S.archive = (await (await fetch(`data/archive/${day}.json`)).json()).stories; } catch(e){ S.archive = []; }
+  }
+  render();
+}
+
+function view(){
+  let list;
+  const today = cairoDay(Date.now());
+  if (S.day && S.archive){ list = [...S.archive]; }
+  else if (S.period === "today"){ list = S.all.filter(s => cairoDay(s.published) === today); }
+  else if (S.period === "7d"){ list = S.all.filter(s => Date.now() - new Date(s.published) < 7*864e5); }
+  else { list = S.all.filter(s => Date.now() - new Date(s.published) < 48*36e5); }
+  const val = s => S.mode === "rumors" ? s.plausibility : s.importance;
+  const base = list.filter(s => (S.lang === "all" || s.lang === S.lang) && val(s) >= S.min &&
+    (!S.q || (s.title + " " + s.sources.join(" ")).toLowerCase().includes(S.q.toLowerCase())));
+  const filtered = base.filter(s => !S.topic || s.topics.includes(S.topic));
+  if (S.mode === "rumors") filtered.sort((a,b) => b.plausibility - a.plausibility || b.importance - a.importance);
+  else if (S.period === "now" && !S.day) filtered.sort((a,b) => b.rank - a.rank);
+  else filtered.sort((a,b) => b.importance - a.importance || new Date(b.published) - new Date(a.published));
+  return {base, filtered};
+}
+
+function label(p, kind){
+  if (kind === "Denied by officials") return ["Denied", "st-denied"];
+  return p >= 60 ? ["Likely", "st-likely"] : p >= 40 ? ["Possible", "st-possible"] : ["Doubtful", "st-doubtful"];
+}
+
+function render(){
+  const R = S.mode === "rumors";
+  S.all = R ? S.rumors : S.news;
+  $("tabNews").classList.toggle("on", !R); $("tabRumors").classList.toggle("on", R);
+  $("disc").hidden = !R; $("howR").hidden = !R; $("howN").hidden = R; $("day").hidden = R;
+  $("k1l").textContent = R ? "Reports in view" : "Stories in view";
+  $("k2l").textContent = R ? "Likely (60+)" : "High importance (70+)";
+  if (R && S.day){ S.day = ""; S.archive = null; $("day").value = ""; }
+  const {base, filtered} = view();
+  $("listTitle").textContent = R ? "Unconfirmed reports, ranked by plausibility" : S.day ? `Top stories of ${S.day}` :
+    S.period === "now" ? "Most important right now (last 48 hours)" : S.period === "today" ? "Today's stories, ranked by importance" : "Last 7 days, ranked by importance";
+  $("k1").textContent = filtered.length;
+  $("k2").textContent = filtered.filter(s => (R ? s.plausibility >= 60 && s.rumor !== "Denied by officials" : s.importance >= 70)).length;
+  $("k3").textContent = new Set(filtered.flatMap(s => s.sources)).size;
+  const tc = {};
+  base.forEach(s => s.topics.forEach(t => tc[t] = (tc[t] || 0) + 1));
+  const tops = Object.entries(tc).sort((a,b) => b[1] - a[1]);
+  $("k4").textContent = tops[0] ? tops[0][0] : "–";
+  const max = tops[0] ? tops[0][1] : 1;
+  $("topics").innerHTML = tops.map(([t,c]) => `<div class="bar" data-t="${esc(t)}" title="${esc(t)}: ${c} stories"><span style="${S.topic===t?'font-weight:700;color:var(--green-800)':''}">${esc(t)}</span><span class="t"><i style="width:${Math.max(4, c/max*100)}%"></i></span><span class="c">${c}</span></div>`).join("") || `<p class="note">No data.</p>`;
+  document.querySelectorAll("#topics .bar").forEach(b => b.onclick = () => { S.topic = S.topic === b.dataset.t ? "" : b.dataset.t; $("topic").value = S.topic; render(); });
+
+  if (!filtered.length){ $("list").innerHTML = `<div class="empty">${R ? "No unconfirmed reports match these filters yet. New ones appear as they are published." : "No stories match these filters yet."}</div>`; $("more").hidden = true; return; }
+  $("list").innerHTML = filtered.slice(0, S.shown).map((s, i) => {
+    const rtl = s.lang === "ar" ? 'dir="rtl"' : 'dir="ltr"';
+    const others = s.also && s.also.length ? `<details class="also"><summary>Also reported by ${s.sources.length - 1} other source${s.sources.length > 2 ? "s" : ""}</summary>${s.also.map(a => `<a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.source)}</a>`).join("")}</details>` :
+      s.sources.length > 1 ? `<div class="also">Also reported by: ${esc(s.sources.filter(x => x !== s.source).join(", "))}</div>` : "";
+    return `<article class="story ${i < 3 ? "top3" : ""}">
+      <div class="rank">${i + 1}</div>
+      <div>
+        <a class="title" ${rtl} href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+        <div class="meta"><span class="src">${esc(s.source)}</span><span title="${cairo(s.published)} Cairo">${ago(s.published)}</span>
+          ${R ? `<span class="status ${label(s.plausibility, s.rumor)[1]}">${label(s.plausibility, s.rumor)[0]}</span><span class="chip lang">${esc(s.rumor)}</span>` : ""}
+          <span class="chip lang">${s.lang === "ar" ? "عربي" : "EN"}</span>
+          ${s.topics.map(t => `<span class="chip" data-t="${esc(t)}">${esc(t)}</span>`).join("")}</div>
+        ${others}
+        ${R && s.why ? `<details class="also why"><summary>Why this score</summary><ul>${s.why.map(w => `<li>${esc(w)}</li>`).join("")}</ul></details>` : ""}
+      </div>
+      ${R ? rumorScore(s) : `<div class="score" title="Importance score (0-100)"><div class="n" style="color:${scoreColor(s.importance)}">${s.importance}</div><div class="lbl">Importance</div><div class="meter"><i style="width:${s.importance}%;background:${scoreColor(s.importance)}"></i></div></div>`}
+    </article>`;
+  }).join("");
+  document.querySelectorAll(".meta .chip[data-t]").forEach(c => c.onclick = () => { S.topic = c.dataset.t; $("topic").value = S.topic; render(); });
+  $("more").hidden = filtered.length <= S.shown;
+}
+
+function rumorScore(s){
+  const [, cls] = label(s.plausibility, s.rumor);
+  const col = cls === "st-denied" ? "#9b1c1c" : scoreColor(s.plausibility + 10);
+  return `<div class="score" title="Plausibility (0-100)"><div class="n" style="color:${col}">${s.plausibility}</div><div class="lbl">Plausibility</div><div class="meter"><i style="width:${s.plausibility}%;background:${col}"></i></div></div>`;
+}
+
+function route(){ S.mode = location.hash === "#rumors" ? "rumors" : "news"; S.shown = 30; render(); }
+addEventListener("hashchange", route);
+
+function seg(id, key){
+  document.querySelectorAll(`#${id} button`).forEach(b => b.onclick = () => {
+    document.querySelectorAll(`#${id} button`).forEach(x => x.classList.toggle("on", x === b));
+    S[key] = b.dataset.v; S.shown = 30;
+    if (id === "period"){ S.day = ""; S.archive = null; $("day").value = ""; }
+    render();
+  });
+}
+seg("period", "period"); seg("lang", "lang");
+$("topic").onchange = e => { S.topic = e.target.value; render(); };
+$("min").onchange = e => { S.min = +e.target.value; render(); };
+$("q").oninput = e => { S.q = e.target.value.trim(); render(); };
+$("day").onchange = e => { S.day = e.target.value; document.querySelectorAll("#period button").forEach(x => x.classList.toggle("on", !S.day && x.dataset.v === S.period)); loadDay(S.day); };
+$("more").onclick = () => { S.shown += 30; render(); };
+S.mode = location.hash === "#rumors" ? "rumors" : "news";
+load();
+setInterval(load, 10 * 60 * 1000); // pick up new data without reloading the page
+</script>
+</body>
+</html>

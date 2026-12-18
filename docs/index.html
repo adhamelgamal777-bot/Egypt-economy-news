@@ -299,7 +299,7 @@ function render(){
 }
 
 const DAYS = n => Array.from({length: n}, (_, i) => cairoDay(Date.now() - (n - 1 - i) * 864e5));
-const short = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", {day: "numeric", month: "short"});
+const short = d => { const [, m, day] = d.split("-"); return `${+day}/${+m}`; };
 const heatColor = t => t <= 0 ? "var(--bg)" : `color-mix(in srgb, var(--green-700) ${Math.round(12 + t * 88)}%, white)`;
 
 function scoped(){
@@ -343,7 +343,7 @@ function charts(){
     const cell = (t, d) => list.filter(s => cairoDay(s.published) === d && s.topics.includes(t)).length;
     const grid = tops.map(t => d7.map(d => cell(t, d)));
     const hmax = Math.max(1, ...grid.flat());
-    $("v2").innerHTML = tops.length ? `<div class="heat" style="grid-template-columns:minmax(0,1.6fr) repeat(7,minmax(0,1fr))"><span></span>${d7.map(d => `<span class="h">${short(d)}</span>`).join("")}
+    $("v2").innerHTML = tops.length ? `<div class="heat" style="grid-template-columns:minmax(0,2.6fr) repeat(7,minmax(0,1fr))"><span></span>${d7.map(d => `<span class="h">${short(d)}</span>`).join("")}
       ${tops.map((t, i) => `<span class="r" title="${esc(t)}">${esc(t)}</span>${grid[i].map((v, j) => `<span class="c" data-tip="${esc(t)}, ${short(d7[j])}: ${v} stories" style="background:${heatColor(v / hmax)};color:${v / hmax > .55 ? "#fff" : "var(--ink-2)"}">${v || ""}</span>`).join("")}`).join("")}</div>
       <div class="legend"><span>Fewer</span><span style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,${heatColor(.05)},${heatColor(1)})"></span><span>More stories</span></div>` : `<p class="note">No data yet.</p>`;
     $("v3t").textContent = "Top sources";

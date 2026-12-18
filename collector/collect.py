@@ -386,7 +386,7 @@ def score_clusters(clusters, now):
 
 def to_score(raw: float) -> int:
     # Map raw points to 0..100 with a soft ceiling.
-    return int(round(100 * (1 - math.exp(-raw / 28))))
+    return int(round(100 * (1 - math.exp(-raw / 22))))
 
 
 # ---------------------------------------------------------------- storage

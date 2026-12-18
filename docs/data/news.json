@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:34:59.978810+00:00",
+ "updated": "2026-12-18T20:39:17.373353+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -30,7 +30,6 @@
   "Mada Masr",
   "Ministry of Finance",
   "Moody's",
-  "Reddit (social)",
   "Reuters",
   "S&P Global",
   "Semafor",
@@ -61,7 +60,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 96,
+ "count": 99,
  "stories": [
   {
    "id": "53ef949a9152",
@@ -94,7 +93,7 @@
    "base": 31.83,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 68,
-   "rank": 27.08
+   "rank": 27.05
   },
   {
    "id": "dd6686887b78",
@@ -116,7 +115,29 @@
    "base": 26.05,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 61,
-   "rank": 24.47
+   "rank": 24.44
+  },
+  {
+   "id": "b9a0c7eab7c3",
+   "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
+   "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQa1NTQnZ0MEhKaFJKQW41QmJJd2lnS19ncGoyM19JT0JQak03UmYyV0RrM2xQTmtlTHNDRGFpM2s2WXRLZ3lHVzBfak1TUmJoeGhJakJQTV9NYzV6LW1IaWp5TENpX2owYWU2STBkc3hobWlWMnZ6U2hyRVRpVHh4cS1oUFp6Mk9ua1R0NUdUYjBiMWJteE1nS1JmVXhnWDIwcEVfbEkwa1o2VFFzRFpSQVhSLThqV1QxMENPU0JtVkRXeUN2RE05RENTUThHRmUyQWt6eDZ0bjRCNW1LVW9lMXV4Ylc0VmRib3ZVdlNyZGQ5MjduQThSMHJpZGZ5UkZBdFBkakJBaW0yWXFBQ04wOWlVMUpxbXFyeWRCd0k2eXFlVFB0V0p2NEVuQTVtTF9NWVllbF9MdW1CUFFoUk1iY3RlYTNuNThYRFh2UGNKRkMzM1RjVE9hVW1UUFpnMkhZbGZQeHYwdUo2Z200MEVLenU3U0dZdDBxclFXam43ZWg0aDJMSFphc1pYdWU5M3h0Uk9ROEEzRmQyTXhrSks2d3hob2JUVGNpd0hMaXlhc1l4MWhEc0IxT25zeGlQbXJBenhmMkFLT0V1UzlnQVlKN3EtMElzb3drVEhPcGNIako3eFlFNHNHWlRWLXo3WGRLb08yUE5tSWZvSHNJckFYeldXOExSUUVvVjlrb0lrMVJKRVcwYUJz?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Inflation"
+   ],
+   "published": "2026-12-18T17:36:56+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 24.35,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 58,
+   "rank": 24.35
   },
   {
    "id": "aca9692709bf",
@@ -141,28 +162,6 @@
    "rank": 22.45
   },
   {
-   "id": "b9a0c7eab7c3",
-   "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
-   "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQa1NTQnZ0MEhKaFJKQW41QmJJd2lnS19ncGoyM19JT0JQak03UmYyV0RrM2xQTmtlTHNDRGFpM2s2WXRLZ3lHVzBfak1TUmJoeGhJakJQTV9NYzV6LW1IaWp5TENpX2owYWU2STBkc3hobWlWMnZ6U2hyRVRpVHh4cS1oUFp6Mk9ua1R0NUdUYjBiMWJteE1nS1JmVXhnWDIwcEVfbEkwa1o2VFFzRFpSQVhSLThqV1QxMENPU0JtVkRXeUN2RE05RENTUThHRmUyQWt6eDZ0bjRCNW1LVW9lMXV4Ylc0VmRib3ZVdlNyZGQ5MjduQThSMHJpZGZ5UkZBdFBkakJBaW0yWXFBQ04wOWlVMUpxbXFyeWRCd0k2eXFlVFB0V0p2NEVuQTVtTF9NWVllbF9MdW1CUFFoUk1iY3RlYTNuNThYRFh2UGNKRkMzM1RjVE9hVW1UUFpnMkhZbGZQeHYwdUo2Z200MEVLenU3U0dZdDBxclFXam43ZWg0aDJMSFphc1pYdWU5M3h0Uk9ROEEzRmQyTXhrSks2d3hob2JUVGNpd0hMaXlhc1l4MWhEc0IxT25zeGlQbXJBenhmMkFLT0V1UzlnQVlKN3EtMElzb3drVEhPcGNIako3eFlFNHNHWlRWLXo3WGRLb08yUE5tSWZvSHNJckFYeldXOExSUUVvVjlrb0lrMVJKRVcwYUJz?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Inflation"
-   ],
-   "published": "2026-12-18T18:06:36+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 21.85,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 54,
-   "rank": 21.85
-  },
-  {
    "id": "204e2182dcb0",
    "title": "«المركزى» يُثبِّت أسعار الفائدة فى آخر اجتماعات ٢٠٢٦",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12dk9Fb19BZlJIT3E0MXY5clo3QzJYNDg4RWl4LTZKU3dPenV6cVhmM241Y29GZk5iYkhWMG1EYk5IcTJQTkNvbnNIN3B1MXpwSEs0SnhrUmgyVFNSTEtR?oc=5",
@@ -181,7 +180,7 @@
    "base": 22.65,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 55,
-   "rank": 21.09
+   "rank": 21.07
   },
   {
    "id": "06482c53bcbd",
@@ -213,7 +212,7 @@
    "base": 25.61,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 60,
-   "rank": 21.07
+   "rank": 21.05
   },
   {
    "id": "d27d98d09b22",
@@ -311,7 +310,7 @@
    "base": 23.72,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 57,
-   "rank": 20.29
+   "rank": 20.26
   },
   {
    "id": "fd053ddffffa",
@@ -333,7 +332,7 @@
    "base": 21.2,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 53,
-   "rank": 19.91
+   "rank": 19.89
   },
   {
    "id": "d4cc716dd18e",
@@ -400,7 +399,7 @@
    "base": 22.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 56,
-   "rank": 18.89
+   "rank": 18.87
   },
   {
    "id": "2a29f1960884",
@@ -528,7 +527,7 @@
    "base": 19.6,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 50,
-   "rank": 16.36
+   "rank": 16.34
   },
   {
    "id": "61f14f7d6452",
@@ -572,7 +571,7 @@
    "base": 18.5,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 48,
-   "rank": 15.87
+   "rank": 15.85
   },
   {
    "id": "de243981164b",
@@ -594,7 +593,7 @@
    "base": 18.46,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 48,
-   "rank": 15.79
+   "rank": 15.78
   },
   {
    "id": "3a5377407560",
@@ -616,7 +615,28 @@
    "base": 18.46,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 48,
-   "rank": 15.79
+   "rank": 15.78
+  },
+  {
+   "id": "2b5096cace3f",
+   "title": "هل تنجح «التدابير المشتركة» بين القاهرة وأبوظبي في احتواء أزمة «بنك مصر؟»",
+   "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPUU9ELTNKREJ0dlVQcVVzaW55N1VXaUdsVWlzVExYb2xPVTFPb1NkZzAwM3VmejZfUVo3RURYczZKVzNlNkpNYWNFbWp1cTlJUEVobk5KZWRqQ0FTWEtWRExfdlZ6M1pmTEVUSjhTR0EyMWN1b21nWmxpMUEtMVZtMzBJc1A3Z2ZicVdJWXN4MmJDNGVJOU5CbHJUNlJjOHgzM1FQV3Bka3dXaVdsd1o3di0zMUxOcnoycWZTUXVsSTBLdUIyOHJvUXhtNjFFMktVNVFqNldJMTBkcmE5dFQtYVVYdXM1enQyNHo5UVlqa3htNGFyc0toNnpoN1RlZVNaQVpqNnFReXJTcldreHNkWUhVUGFsYTRtVndpNU1ScDNFV1dMbUhNNGR1TkZYQzhfX20yWlViV2JSUmtUUGswekhsYW5qSFZ6aVlCa2lRQnBHN2dMbGFxZG9FSmVUT0VrUHFEMm41QVBVak5fNGJmSHJKakwwUDNSdzV4VFdrc1lGTEpuSzJrcWxac1NHbGZnVDlfX1otRHluM2YyY0R5QjBNQ25tenAweGcyUHVzRlRyTjhLWlN6YnNIU3pwbF9tcUl1TXBWVENfOEttNDdlOC1mc0ZxMEE4dWZtMkQxYXlaR3pvUm1tMjMxNWdXSE1NM0N3UWkyM2QxVjgtbGdDRTZ5Vnh1WHgyUUNPOGctYzRnRm1pd21nQXlGWGFJVkRCQXIyaERuWFFfQUtPVnFFTThBS0NIMHY1ZGp5d0JnRk5TdW9qdWl6OEJId2FqNGZaajlnUHFqWjlOcDF3MHRiUXFhU05uZ3Nxd3ViaUpRQjJTUFFzSGJuVUp0dktfVmYySnc?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-18T11:54:42+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-18T20:39:17.373353+00:00",
+   "importance": 43,
+   "rank": 15.55
   },
   {
    "id": "eceb9abe20dc",
@@ -660,7 +680,7 @@
    "base": 18.46,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 48,
-   "rank": 15.32
+   "rank": 15.3
   },
   {
    "id": "2975ab5e9c7b",
@@ -682,7 +702,7 @@
    "base": 17.2,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 46,
-   "rank": 14.89
+   "rank": 14.88
   },
   {
    "id": "25320c4520d2",
@@ -730,7 +750,7 @@
    "base": 16.6,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 45,
-   "rank": 14.44
+   "rank": 14.42
   },
   {
    "id": "4598befee3b4",
@@ -772,7 +792,7 @@
    "base": 17.15,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 46,
-   "rank": 14.11
+   "rank": 14.09
   },
   {
    "id": "152b32450210",
@@ -793,7 +813,7 @@
    "base": 14.35,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 40,
-   "rank": 13.75
+   "rank": 13.73
   },
   {
    "id": "29f51ea833f7",
@@ -835,7 +855,7 @@
    "base": 13.2,
    "first_seen": "2026-12-18T19:50:28.173973+00:00",
    "importance": 38,
-   "rank": 13.14
+   "rank": 13.12
   },
   {
    "id": "1bfb6e4d04ce",
@@ -857,7 +877,7 @@
    "base": 15.5,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 43,
-   "rank": 13.13
+   "rank": 13.11
   },
   {
    "id": "98fd633cc534",
@@ -899,7 +919,7 @@
    "base": 14.35,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 40,
-   "rank": 12.79
+   "rank": 12.77
   },
   {
    "id": "ff59a6b2b724",
@@ -953,7 +973,7 @@
    "base": 12.64,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 36,
-   "rank": 12.59
+   "rank": 12.57
   },
   {
    "id": "e94034c9d25a",
@@ -996,7 +1016,7 @@
    "base": 13.77,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 39,
-   "rank": 12.35
+   "rank": 12.34
   },
   {
    "id": "10b754942730",
@@ -1023,7 +1043,7 @@
    "base": 13.96,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 39,
-   "rank": 12.2
+   "rank": 12.18
   },
   {
    "id": "eff64cd2b0a1",
@@ -1068,6 +1088,27 @@
    "rank": 11.8
   },
   {
+   "id": "447b267de094",
+   "title": "وزير المالية في لقائه مع نظيره القطري على هامش «المنتدى المالي الآسيوي»: مصر نجحت خلال العقد الماضي.. في تأسيس بنية تحتية قوية جاذبة وداعمة للاستثمارات المحلية والأجنبية",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBub29MQmVXYXhVMVVYYlNYSnA1bjlwc0pxWHNxTWJtUlIzdlVlQWwwXzFyWDhfemZLYUxoV2hMUXp0bEN3QWpTWkxQdUlNekNBYktpWGlIM0N3ejl1TFlObktQalRnU0VuVUdCRnlRTmE1eUh3M3c?oc=5",
+   "summary": "",
+   "source": "Ministry of Finance",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T13:16:06+00:00",
+   "sources": [
+    "Ministry of Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.8,
+   "first_seen": "2026-12-18T20:39:17.373353+00:00",
+   "importance": 34,
+   "rank": 11.8
+  },
+  {
    "id": "203d42ffd231",
    "title": "مصر.. غضب بعد رفع أسعار الوقود للمرة الثانية",
    "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOZ1hBNGlyclQxTEhReDVTYWxfdGlybC1WenZkb2tkOWZpNGJ2dXRJQkhfbjRnR211ODZPSzBpekFkd1JPNjRJYnl4aVh0Mk9Eb0R6enZrSWVGOExVRURjeUpLeENaVktoSTV0NEVXVWNTX0VrMmpISlFEVmdNQmR1RF9GWEI5a0FVRXVNcEM2OHA5eXVxLV9FSWRvbVNUb1JXYzlENFBMZ240VnhJYnJFRTdfVERuSVE0NmVvcU43SnQ0SmF6QTVYc3htWUhvWGR3UHNzRzk1bkdYMkl5TnpSdDd1LU82bVhDUDdiUGphSkpuVFUtY1Z4R2x3MmZIc3BNNjJBNGNJMjVwazVWbS05cUV5RkliOGlxSTM3RnlXQVp3Q1o4LTlzTUtmbzhvaDhMTXY2VnEtWkRMdWhQN3JDckJybHFvclE?oc=5",
@@ -1086,7 +1127,7 @@
    "base": 13.45,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 38,
-   "rank": 11.79
+   "rank": 11.78
   },
   {
    "id": "75b5fa0f62d9",
@@ -1276,7 +1317,7 @@
    "base": 13.0,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 37,
-   "rank": 10.74
+   "rank": 10.73
   },
   {
    "id": "9d3f1898b59e",
@@ -1302,7 +1343,7 @@
    "base": 10.8,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 10.7
+   "rank": 10.69
   },
   {
    "id": "7e586550ea61",
@@ -1354,7 +1395,7 @@
    "base": 22.29,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 55,
-   "rank": 10.59
+   "rank": 10.57
   },
   {
    "id": "4306dfabc395",
@@ -1375,7 +1416,7 @@
    "base": 10.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 10.41
+   "rank": 10.4
   },
   {
    "id": "7bd0b2663084",
@@ -1396,7 +1437,7 @@
    "base": 12.4,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 36,
-   "rank": 10.35
+   "rank": 10.34
   },
   {
    "id": "dc02c2e88be7",
@@ -1417,7 +1458,7 @@
    "base": 11.8,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 34,
-   "rank": 10.34
+   "rank": 10.32
   },
   {
    "id": "9303aad796d9",
@@ -1522,7 +1563,7 @@
    "base": 10.6,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 10.22
+   "rank": 10.21
   },
   {
    "id": "c1b153bb0022",
@@ -1543,7 +1584,7 @@
    "base": 10.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 10.12
+   "rank": 10.11
   },
   {
    "id": "3ef77cf29215",
@@ -1649,7 +1690,28 @@
    "base": 11.46,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 34,
-   "rank": 9.78
+   "rank": 9.76
+  },
+  {
+   "id": "5d1c4c3c3f32",
+   "title": "Shell to begin drilling oil exploration wells in Egypt in September",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVejhSSHZ6WUtVLTZZRVJmTDFNNE5PVWVOa1hheXVCZWl6WWdIbHEzT2tuMzdCeVhLeWIxU0RpeTlzNlhnTDFmNHk1Vm1Bd1RKQ3c?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T09:44:23+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-18T20:39:17.373353+00:00",
+   "importance": 29,
+   "rank": 9.75
   },
   {
    "id": "91559936fd02",
@@ -1670,7 +1732,7 @@
    "base": 9.75,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 29,
-   "rank": 9.72
+   "rank": 9.71
   },
   {
    "id": "09c0be137b82",
@@ -1696,7 +1758,7 @@
    "base": 10.8,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 9.66
+   "rank": 9.65
   },
   {
    "id": "65a31c31d9bf",
@@ -1718,7 +1780,7 @@
    "base": 11.51,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 34,
-   "rank": 9.63
+   "rank": 9.61
   },
   {
    "id": "4ab31eb753c1",
@@ -1739,7 +1801,7 @@
    "base": 10.3,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 31,
-   "rank": 9.6
+   "rank": 9.59
   },
   {
    "id": "895d4f0f7b59",
@@ -1781,7 +1843,7 @@
    "base": 9.75,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 29,
-   "rank": 9.34
+   "rank": 9.33
   },
   {
    "id": "1cf61828c626",
@@ -1802,7 +1864,7 @@
    "base": 10.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 9.23
+   "rank": 9.22
   },
   {
    "id": "de5c736ada96",
@@ -1823,7 +1885,7 @@
    "base": 11.0,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 9.16
+   "rank": 9.15
   },
   {
    "id": "6def165622ac",
@@ -1844,7 +1906,7 @@
    "base": 10.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 9.14
+   "rank": 9.13
   },
   {
    "id": "9e05fb51eaef",
@@ -1889,27 +1951,6 @@
    "rank": 9.0
   },
   {
-   "id": "6643165e3b6e",
-   "title": "«اقتصادية قناة السويس»... رهان مصري لدعم سلاسل الإمداد بالمنطقة",
-   "link": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPVW51OUxrV293S0lwellWVzBjU0FwVExGOGZhTFY4bFN3cWNrQXNOUHFwMlJLSU9sekRNeUZmSWl6X3JoNXIyaUZIX21RcnNiUGc3NWR0Mi1tdUprVlp4cHFtazZaNWZSRFRYQll6ejhwM21XSGJicDFPRWNJTUV3YWJvVElhbXVYTkR1RENDUlF0QTRRX1NZYWxwZDU2WTB0R2tVbUZ5emJRVFVDVmFXNHd1a3JDR0FBM3dyclFTQ3RDLVVmeEVBMXlKdC1Bc1JqcjhqaXowUDFDOFd2bXAyeDg4WmZRUG1IV2pmVkg2QzhOMENEVi1wdzdQeVhYWHZ3ZFhwNy1IWnYxb1FEUFk0d1NoSFFibkxPSE5TcDh3d3pabC1Ccm84VlBjUHZQcXpTcnEzSl9iaS1HdzVLQWFERDduc2JMUnBZMER0YnpDUUs3NW14cGxOTzV3UVZaRjFsaVhnZXJGZ21uU2dPWnk3MHJpU2pkYmFkMFR0Y0d5eWJRZWQ3bm90QU9kWlVaNHd6QnJ1SkpYRTEtbzdlSzlCQkVnMF85djJ3aUN5NW5FbEdTNWt5eW5XMzF0Y0VFNF9GX0x3cTVwSHotQ1JoWXg1UE9TaFd2UjNiLXpBeFBQbEpJclllSk8wREY2ZXFKbWhhVXllY2xEYWswZ3BhVXcwakxXaWQzYnBBV3NfbUhNQi1waTE1TnV4aDdZTldyUWY0NjJidnJzaGNzMnQyS0cwZWcxZ0dwV0NTOEY0VWZpQTRXZWNfVnhOVG91WW9HU2tQVTgtZXZTelF3dTBpbkp6SGpfQW9xTHpCdTQweDZJamFiUmtTSEtVNm9yMG5xUnU3a0pUT2UyY1pnR2ZkZGZ1d0x2UlRTRTFl?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-17T23:14:09+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 31,
-   "rank": 8.96
-  },
-  {
    "id": "48ecbebc2d02",
    "title": "سعر الذهب اليوم في مصر يواصل الانخفاض بحلول التعاملات المسائية",
    "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxQZGozaDVYREVHekczNnlnZ0hETmR3Ull5Z1NjU3VabGxaOXZZUk5heWpRWnZ5YUlpTXhMT1dsRWotVDRuVWpPVDRfSGVYTEZKcVV0NjVMelRUMUgyR1M0eHRWXzZGWXBkS0tkU1dzRGxodVBTY3dIYXp2WFV4VVNOZTBVNGFrWE9kQXRBeGNwU2UyWUxaMUZib3B5Q29mSVM4MDBKcXZqblN0VGpBRlR2NGRydGU2QkNJeVJOcWg1Zlp0a2QyaktlYUtHc0NJWWJya3Q3QkEwU3c2TDI3Y2NIaUJXb3J5Y09NUzg1TUhzaFRWR2hwM0tiY05TaHQ4SXZFcWZuV294REhreWxtT0UtclpxMktXTmZING5lQ3pOZkRHbkNGeVlvazZZazFKRjF0VEYyNDg1N0QtUWVrUE9UUFE0angwdDIzdGpzdlpfbFljTEk1MHlhaE5oN3dYc3ZUU2hRUEVqVmZRbWtWcTc0VmRkUVBodXo4TWRZbDQ2RmRIMTFnNFRuZ3NlRkNyRFdvQkx4RnlHN0NUZ3h6OUZ3T2JaakdlS2p0MmlCQjFXTnNHY3ZhVFFsRHZZTllaY2NDcVdXc2dkM0poeUxCRzQxTmUtREpZc2tEVGJCNXM1SEVqXzR0S1J1SGNWVHY5VlVQVFNrMmoyREFYWkdTTG5OQU9Pa0FIV0xpNkdIX2oxcXFwZFkyc0ZiTVNaTHRHZV9KelRTRHluNFV4bllT0gGyBEFVX3lxTFBpODlqSUx1d1RsSXd6SzdLWHNnX3BLQmZfU19XT0xTOS1tcGFTS0lYa0xtRlVPZnFDUU1TY203cmNwbHNhb3dMc1ZtN3RxWHJWelBpS2RETlRRS3BMai15enVvUXlZUFpEcmF2ck1sY1UwbTJuV1lGZk1sYWtna1VmdEY0Y2JYT09RVzVVVklzNnl2YWxKNklMUlhvUDRfLVFoOFlkX3RweXJjbnJCWlBJemMtY0dTRzlqTTZQVEk4YVZzNVJ6aFg3RUJhM1JMWUpVVmFaR2VMZkFJanVWaG9LZlRzMkpGcXBwSFRMakREdTI3X3VkbTJwbUpsRl9vcFdGbVZOMXU4c214Z05maFJqVjZQNHFrV0FEOXhfMTR0aFBleGxfNXRlODJSYVFOWmRpU29mY0pzazUyOWYtUTAyS0l0aF9CV3haQ2prYW9LTW9hUDNNOV9lc0hSVG5mLVRjalhuR2RHNGYyd0FuQlIta0RuLWltMjZkOHhMcEsxNHR5NGtsSDc0QTNMaUt2WTkwa1I1SnQwTS1ZSUg4YWtHZWxKTFpjT0t3VllYZHNtM2FyYjI0NlhJYTF2akZEb0p2UHk1emJvTm8zSGs0aG5uVkxlTkJqbW05bHNJek50S25LMjBzbjlWTHJXNHJsSGtTQ1RZV2puNmNKeTl4WHF0R2owdVo0dGF6RGVkY01QOUI3T2dfMXBFc2lOSFlfOUxtczQ3YWdBSXdwTjhDMFlfRWc?oc=5",
@@ -1929,6 +1970,27 @@
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 27,
    "rank": 8.96
+  },
+  {
+   "id": "6643165e3b6e",
+   "title": "«اقتصادية قناة السويس»... رهان مصري لدعم سلاسل الإمداد بالمنطقة",
+   "link": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPVW51OUxrV293S0lwellWVzBjU0FwVExGOGZhTFY4bFN3cWNrQXNOUHFwMlJLSU9sekRNeUZmSWl6X3JoNXIyaUZIX21RcnNiUGc3NWR0Mi1tdUprVlp4cHFtazZaNWZSRFRYQll6ejhwM21XSGJicDFPRWNJTUV3YWJvVElhbXVYTkR1RENDUlF0QTRRX1NZYWxwZDU2WTB0R2tVbUZ5emJRVFVDVmFXNHd1a3JDR0FBM3dyclFTQ3RDLVVmeEVBMXlKdC1Bc1JqcjhqaXowUDFDOFd2bXAyeDg4WmZRUG1IV2pmVkg2QzhOMENEVi1wdzdQeVhYWHZ3ZFhwNy1IWnYxb1FEUFk0d1NoSFFibkxPSE5TcDh3d3pabC1Ccm84VlBjUHZQcXpTcnEzSl9iaS1HdzVLQWFERDduc2JMUnBZMER0YnpDUUs3NW14cGxOTzV3UVZaRjFsaVhnZXJGZ21uU2dPWnk3MHJpU2pkYmFkMFR0Y0d5eWJRZWQ3bm90QU9kWlVaNHd6QnJ1SkpYRTEtbzdlSzlCQkVnMF85djJ3aUN5NW5FbEdTNWt5eW5XMzF0Y0VFNF9GX0x3cTVwSHotQ1JoWXg1UE9TaFd2UjNiLXpBeFBQbEpJclllSk8wREY2ZXFKbWhhVXllY2xEYWswZ3BhVXcwakxXaWQzYnBBV3NfbUhNQi1waTE1TnV4aDdZTldyUWY0NjJidnJzaGNzMnQyS0cwZWcxZ0dwV0NTOEY0VWZpQTRXZWNfVnhOVG91WW9HU2tQVTgtZXZTelF3dTBpbkp6SGpfQW9xTHpCdTQweDZJamFiUmtTSEtVNm9yMG5xUnU3a0pUT2UyY1pnR2ZkZGZ1d0x2UlRTRTFl?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-17T23:14:09+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 31,
+   "rank": 8.95
   },
   {
    "id": "397d8812a8cb",
@@ -1979,7 +2041,7 @@
    "base": 10.6,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 32,
-   "rank": 8.78
+   "rank": 8.77
   },
   {
    "id": "d801d5609b11",
@@ -2000,7 +2062,7 @@
    "base": 10.15,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 30,
-   "rank": 8.63
+   "rank": 8.62
   },
   {
    "id": "7f2fc325c791",
@@ -2021,7 +2083,7 @@
    "base": 10.3,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 31,
-   "rank": 8.6
+   "rank": 8.59
   },
   {
    "id": "c8f175ee9a2b",
@@ -2042,7 +2104,7 @@
    "base": 9.25,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 28,
-   "rank": 8.28
+   "rank": 8.27
   },
   {
    "id": "61b6f9272345",
@@ -2063,7 +2125,7 @@
    "base": 8.96,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 27,
-   "rank": 7.89
+   "rank": 7.88
   },
   {
    "id": "54a9af192a50",
@@ -2085,7 +2147,7 @@
    "base": 13.9,
    "first_seen": "2026-12-18T19:50:28.173973+00:00",
    "importance": 39,
-   "rank": 6.65
+   "rank": 6.64
   },
   {
    "id": "a27bdc2e9c22",
@@ -2127,7 +2189,7 @@
    "base": 12.8,
    "first_seen": "2026-12-18T19:50:28.173973+00:00",
    "importance": 37,
-   "rank": 5.92
+   "rank": 5.91
   },
   {
    "id": "0b8abae62d36",
@@ -2192,7 +2254,7 @@
    "base": 10.6,
    "first_seen": "2026-12-18T19:50:28.173973+00:00",
    "importance": 32,
-   "rank": 5.01
+   "rank": 5.0
   },
   {
    "id": "608207aaa01c",

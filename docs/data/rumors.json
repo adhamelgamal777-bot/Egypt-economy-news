@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:34:59.978810+00:00",
+ "updated": "2026-12-18T20:39:17.373353+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -30,7 +30,6 @@
   "Mada Masr",
   "Ministry of Finance",
   "Moody's",
-  "Reddit (social)",
   "Reuters",
   "S&P Global",
   "Semafor",
@@ -61,8 +60,38 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 6,
+ "count": 8,
  "stories": [
+  {
+   "id": "676bc316406b",
+   "title": "خبراء مصرفيون لـ«الدستور»: تثبيت الفائدة يوازن بين احتواء التضخم ودعم الاستثمار.. وتوقعات بخفض تدريجي خلال 2027",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ibWFkV0FxazdPVl8xYnZmTEdNUEpNS3FEak84Ukg5TGxBQ1V3S0M4eUh3am42aEt4WkxQSmFjMU1BMXI5?oc=5",
+   "summary": "",
+   "source": "الدستور",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Inflation",
+    "Banking sector",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T14:34:45+00:00",
+   "sources": [
+    "الدستور"
+   ],
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 29.82,
+   "plausibility": 35,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الدستور): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-18T20:39:17.373353+00:00",
+   "importance": 66,
+   "rank": 29.82
+  },
   {
    "id": "6f96ea2086a5",
    "title": "مصادر: مصر تتسلم آخر تمويلات «النقد الدولى» بـ2.3 مليار دولار",
@@ -87,7 +116,7 @@
    ],
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 45,
-   "rank": 15.45
+   "rank": 15.44
   },
   {
    "id": "8d359f91e160",
@@ -142,7 +171,7 @@
    ],
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 46,
-   "rank": 14.11
+   "rank": 14.09
   },
   {
    "id": "56bcefb94c9c",
@@ -172,6 +201,66 @@
    "rank": 13.45
   },
   {
+   "id": "39ba60031cbc",
+   "title": "من الحقل إلى المصنع والأسواق العالمية.. هل يعيد مشروع قانون حماة الوطن إحياء صناعة الكتان فى مصر؟ .. 97 مادة تشريعية تفتح معركة القيمة المضافة.. المشروع يراهن على تحويل المحصول من خام زراعى إلى صناعة متكاملة",
+   "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQZmY5YXM5RWhOT2ZUcklpbWRuaW1KamgzS0VBOThraVZSOXNjenp3YmphZEdHRVdMMF84endWd3VfNDVVOHZRZWZXWWxISmYwaUJXSVliUXJ4RUJhTVVPaFV4Nml2QWZaVTlfazFYRkJMTThDSE1mckZCQ0Z2SUNJOU1fUTVLWmVyaXAzQWNuU0tvRUdaLXVRR3MyeUxoakt3TnFNRGJILVI4WTJlMzRNTHZ2Tkx4OTQ3VWQ2bDl4aHVMT05sWGtIZHVxem10Zm1ibTA4TXRGcFo1Q0kzY010aWlsODl6Wk5KVmNiNUpQQmFVaFZvdk1fdWExMl9uOGlpYVR5TmMxZ0Zma0FMRWVLbXAzLUpiX20wZWhfVXFJbnhYT1psaW8xV1BQTnJIdjNIeGNlNG1JVUs5QzZoOFgxRUVUR0JRYVZtclVBaWtDMXg0aXE1VzVIY2RHWFNHeEdVRFBGTFJETjNIczE3RXdjUzBDMmUwTnRUclpwbENxVU1faXA5N2RlS1NvTldpU0dGeWYzMGdjSEF1R2o4eDRoODJJRW02VmJsb0sxSTJ3TnBZS2lnTHpIT21UU2s1MjBVQjBKalhYS29oeVVwTE5GOFVtQ3Z3TDRycUdpeVNXSmpQNC1keTJJ0gHiA0FVX3lxTE85amVUekNZTEVMZ1hKNGxHLWVjdzQ0TUROMVdsZ0EzaEtwcGlvZnZvb191MUZXTWM2aG5oaWZEd01tY0cxT3lTb0VjLUtRUUwxellXVEVZWHZ6RnNHbWNIZFZxRjJNZ2tCN3YyWFlLMmN5UkxialVFclZrMS1JX2k4OVBUSHNVUUx5Vk4xN3ppRHZ6VThUc1cyek9UZE8xbVg3NW5Ud1dDYXQ1YjVsTUhjUHIzX0Z6RVRtbnZJYUxCUFFRZHdBNjlXTXdhM3poUVZ2ekJ6Rm1WT1F2TFRmVVI2RHpjekl2MEFoZ3dNTGZLbmNMVTRWQzdSTEw4SFJuazNjLXVLMWpqdVZyaEIyVmd3eU51YnhRWlp4OVdUT0FSSHlUd3lTMHYwR3FFNTl0a2pzT0tucU5RZWM3R2ZuTk9wWjNWTE9XMC04dF9jMmlCN0xuTDVtZzBvRjM5TGdSVUlreHJKRjVUU2c0UEJZYVFLQk9zeXBCakhBXzB1aFU2OTFXdDBxMHJnUUZkN0pDQkUtVXpmMVRwS1RGVXhKenJiYXNHSEJZdFNLcXM2VlF1bXcyakM2RHNEaG5hTTgyY1U1Q01kUW84NG1ycXM2a0F0SkppR3V3VUFnaFZDSk1LN0Z3?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Regulation"
+   ],
+   "published": "2026-12-17T21:14:00+00:00",
+   "sources": [
+    "اليوم السابع",
+    "برلماني"
+   ],
+   "also": [
+    {
+     "source": "برلماني",
+     "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOdWRKR0ZMZ2FtTFd3cFhNZ3hPQkRyNkl6WGlOVGVhcHg3T3ctYjFacTVscHBoa3lQcWR5TS1UbW5TaGNDWGZvMk5YY0lSVE0xVWxkcjJuNU9tRlRvQmJvbHNDUjBDaHFhb21xbHpLQUtfOEVTUjhUaS01YmxQZTdYX0tTSnlhcWRIcmowRFRBbW9CYlhSZkRfNno5S3EtdFUwazV1cXJtbHBxbVZxNHM5dmtEUlR2eFcwNWUtRjZZbi1WUDJheVpNck5LV1VGQU1zVlVIZUU3LVJNR3piVUlXT0ZLVm5hVjdaRU9RcXd0cHFfN294azV2bm5CbmRFeEx3emdRM0RHZldVSFZKSzd1SEpUbEJ1aGNSamdrTklsU04tZUtHVWxWeElwbFJtTkhrQ1VidTdpLUF2dE4yLUcxNThLd0VidGZVV1AxbGFPN2N2MS1WR1dTRE5WV2taaTQ1eVcwX3hUOGlCSzFRN0h2Rk94dExDbkd1M1E5c3dUb3BhdlEzTzRuQjM5RFFPWVRjUmRLeXgzQUVZWHhkY192SmlxMEJoUHZMVXJsbzFNa1JzNDRMUGtvaHFxLTBVRmZLbnVXTW8zTHdoMkcxaS1xaUJWbjduZGJUNVBsSA?oc=5"
+    }
+   ],
+   "rumor": "Under consideration",
+   "base": 12.34,
+   "plausibility": 53,
+   "why": [
+    "Under consideration: base 45",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 36,
+   "rank": 10.38
+  },
+  {
+   "id": "eae5659d56f0",
+   "title": "البنك المركزي يتوقع وصول الناتج المحلي لـ 5.1% خلال العام المالي الجاري",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1id3ZuWmRyQ3MxVS1yQVVhcDVReWFPUTRRRjlKMkFnbEhET2dTcEFKeWFPa0dFYUJSWERTMHpDaVdCVDhQQjFV?oc=5",
+   "summary": "",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Growth & data"
+   ],
+   "published": "2026-12-17T21:00:00+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 12.21,
+   "plausibility": 35,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-18T20:39:17.373353+00:00",
+   "importance": 35,
+   "rank": 10.23
+  },
+  {
    "id": "b3fa478d3e0f",
    "title": "أراضٍ وشقق بأسعار تنافسية.. مقترح برلماني جديد لتحفيز المصريين بالخارج على الاستثمار",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZeGFNTWI3bW92dGtTelZmYUxWZnhxbFh1aHc1SDRzbWxaVzhKTFBnSnJNcl9lQTdfNmk0eFlDU3BIbmZfdEF4R0ZseFJ0SHBGQ1l4b3EtR0lDVWJ3?oc=5",
@@ -196,32 +285,6 @@
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 30,
    "rank": 10.0
-  },
-  {
-   "id": "39ba60031cbc",
-   "title": "من الحقل إلى المصنع والأسواق العالمية.. هل يعيد مشروع قانون حماة الوطن إحياء صناعة الكتان فى مصر؟ .. 97 مادة تشريعية تفتح معركة القيمة المضافة.. المشروع يراهن على تحويل المحصول من خام زراعى إلى صناعة متكاملة",
-   "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQZmY5YXM5RWhOT2ZUcklpbWRuaW1KamgzS0VBOThraVZSOXNjenp3YmphZEdHRVdMMF84endWd3VfNDVVOHZRZWZXWWxISmYwaUJXSVliUXJ4RUJhTVVPaFV4Nml2QWZaVTlfazFYRkJMTThDSE1mckZCQ0Z2SUNJOU1fUTVLWmVyaXAzQWNuU0tvRUdaLXVRR3MyeUxoakt3TnFNRGJILVI4WTJlMzRNTHZ2Tkx4OTQ3VWQ2bDl4aHVMT05sWGtIZHVxem10Zm1ibTA4TXRGcFo1Q0kzY010aWlsODl6Wk5KVmNiNUpQQmFVaFZvdk1fdWExMl9uOGlpYVR5TmMxZ0Zma0FMRWVLbXAzLUpiX20wZWhfVXFJbnhYT1psaW8xV1BQTnJIdjNIeGNlNG1JVUs5QzZoOFgxRUVUR0JRYVZtclVBaWtDMXg0aXE1VzVIY2RHWFNHeEdVRFBGTFJETjNIczE3RXdjUzBDMmUwTnRUclpwbENxVU1faXA5N2RlS1NvTldpU0dGeWYzMGdjSEF1R2o4eDRoODJJRW02VmJsb0sxSTJ3TnBZS2lnTHpIT21UU2s1MjBVQjBKalhYS29oeVVwTE5GOFVtQ3Z3TDRycUdpeVNXSmpQNC1keTJJ0gHiA0FVX3lxTE85amVUekNZTEVMZ1hKNGxHLWVjdzQ0TUROMVdsZ0EzaEtwcGlvZnZvb191MUZXTWM2aG5oaWZEd01tY0cxT3lTb0VjLUtRUUwxellXVEVZWHZ6RnNHbWNIZFZxRjJNZ2tCN3YyWFlLMmN5UkxialVFclZrMS1JX2k4OVBUSHNVUUx5Vk4xN3ppRHZ6VThUc1cyek9UZE8xbVg3NW5Ud1dDYXQ1YjVsTUhjUHIzX0Z6RVRtbnZJYUxCUFFRZHdBNjlXTXdhM3poUVZ2ekJ6Rm1WT1F2TFRmVVI2RHpjekl2MEFoZ3dNTGZLbmNMVTRWQzdSTEw4SFJuazNjLXVLMWpqdVZyaEIyVmd3eU51YnhRWlp4OVdUT0FSSHlUd3lTMHYwR3FFNTl0a2pzT0tucU5RZWM3R2ZuTk9wWjNWTE9XMC04dF9jMmlCN0xuTDVtZzBvRjM5TGdSVUlreHJKRjVUU2c0UEJZYVFLQk9zeXBCakhBXzB1aFU2OTFXdDBxMHJnUUZkN0pDQkUtVXpmMVRwS1RGVXhKenJiYXNHSEJZdFNLcXM2VlF1bXcyakM2RHNEaG5hTTgyY1U1Q01kUW84NG1ycXM2a0F0SkppR3V3VUFnaFZDSk1LN0Z3?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Regulation"
-   ],
-   "published": "2026-12-17T22:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 10.0,
-   "plausibility": 45,
-   "why": [
-    "Under consideration: base 45"
-   ],
-   "social": false,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 30,
-   "rank": 8.53
   }
  ]
 }

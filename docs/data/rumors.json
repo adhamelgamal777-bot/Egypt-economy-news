@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:47:19.741799+00:00",
+ "updated": "2026-12-18T19:50:28.173973+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -58,8 +58,36 @@
   "مباشر",
   "مصراوي"
  ],
- "count": 5,
+ "count": 7,
  "stories": [
+  {
+   "id": "55d3c8005ded",
+   "title": "Fitch Solutions’ BMI downgrades forecasts for Egypt’s FY2024/25 economic growth",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mWUY5R3ZzTVB2aEZJanNLaTQwZkgtbEowdHA2VmpxMTE0bFJuYlN4TGRCM1d6dktGRUxGdEZWOXYzU0JXMG50OUtUVFFyUUNBNmpR?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "en",
+   "topics": [
+    "Credit rating",
+    "Growth & data"
+   ],
+   "published": "2026-12-18T08:16:04+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 21.82,
+   "plausibility": 75,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (Arab Finance): +15",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "first_seen": "2026-12-18T19:50:28.173973+00:00",
+   "importance": 54,
+   "rank": 21.82
+  },
   {
    "id": "6f96ea2086a5",
    "title": "مصادر: مصر تتسلم آخر تمويلات «النقد الدولى» بـ2.3 مليار دولار",
@@ -84,7 +112,33 @@
    ],
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 45,
-   "rank": 15.64
+   "rank": 15.63
+  },
+  {
+   "id": "8d359f91e160",
+   "title": "توقعات بتداول الجنيه المصري عند 45 دولار بحلول نهاية العام",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5dUJ4YjBTWWphWmlyZ2hzQnp2WWxYdGFibU9RMFF4cnB2cFA4QnBDYTFhN1J3WURXazIyVFlSQzZzdjlkS2lTeUJNNF9abmczZm5n?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-18T11:02:33+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 14.35,
+   "plausibility": 65,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (Arab Finance): +15"
+   ],
+   "first_seen": "2026-12-18T19:50:28.173973+00:00",
+   "importance": 40,
+   "rank": 14.35
   },
   {
    "id": "caef7ce665a9",
@@ -112,7 +166,7 @@
    ],
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 46,
-   "rank": 14.3
+   "rank": 14.29
   },
   {
    "id": "56bcefb94c9c",
@@ -188,7 +242,7 @@
    ],
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 30,
-   "rank": 8.64
+   "rank": 8.63
   }
  ]
 }

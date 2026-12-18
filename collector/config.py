@@ -72,6 +72,11 @@ SOURCES = {
     "elwatannews.com": ("الوطن", 1.00),
     "alqaheranews.net": ("القاهرة الإخبارية", 1.00),
     "masress.com": ("مصرس", 0.0),  # aggregator: ignored on purpose
+    # Fact-checkers (track rumors that spread on social media)
+    "matsda2sh.com": ("متصدقش (fact-check)", 1.10),
+    "fatabyyano.net": ("فتبينوا (fact-check)", 1.10),
+    # Social media (low trust on their own; used only on the Rumors page)
+    "reddit.com": ("Reddit (social)", 0.60),
 }
 
 # ---------------------------------------------------------------------------
@@ -286,6 +291,7 @@ MAX_ITEMS = 600         # hard cap on stored stories
 #    They go to the Rumors page with a plausibility score instead of the main list.
 # ---------------------------------------------------------------------------
 RUMOR_QUERIES_EN = [
+    "Egypt social media rumor bank OR pound OR dollar",
     "Egypt central bank expected",
     "Egypt sources said",
     "Egypt considering OR mulls OR weighs",
@@ -295,6 +301,13 @@ RUMOR_QUERIES_EN = [
     "Egypt bank stake sale",
 ]
 RUMOR_QUERIES_AR = [
+    "مواقع التواصل الاجتماعي الدولار مصر",
+    "السوشيال ميديا البنوك المصرية",
+    "منشور متداول البنك المركزي",
+    "متداول على مواقع التواصل الجنيه",
+    "شائعة البنوك مصر",
+    "رصد شائعات مجلس الوزراء",
+    "متصدقش اقتصاد",
     "مصادر مصرفية",
     "مصادر حكومية الاقتصاد",
     "توقعات أسعار الفائدة مصر",
@@ -321,8 +334,10 @@ RUMOR_KINDS = {
                                  "proposal", "draft bill", "draft law",
                                  "يدرس", "تدرس", "دراسة", "تتجه", "يتجه", "مفاوضات", "محادثات", "مقترح", "مشروع قانون",
                                  "تعتزم", "يعتزم", "خطة لـ"]),
+    "Social media post": (20, ["__social__"]),
     "Unverified rumor": (25, ["rumor", "rumour", "speculation", "unconfirmed", "reportedly",
-                              "شائعة", "شائعات", "أنباء عن", "أنباء", "تكهنات", "غير مؤكد", "جدل"]),
+                              "شائعة", "شائعات", "أنباء عن", "أنباء", "تكهنات", "غير مؤكد", "جدل",
+                              "مواقع التواصل", "السوشيال ميديا", "متداول", "منشور", "رواد", "social media", "viral"]),
 }
 
 # Named analysts/institutions that make a forecast more credible.
@@ -333,3 +348,14 @@ ANALYST_NAMES = [
     "جولدمان", "جي بي مورجان", "مورجان ستانلي", "إتش إس بي سي", "سيتي", "كابيتال إيكونوميكس", "فيتش", "موديز",
     "ستاندرد", "صندوق النقد", "البنك الدولي", "هيرميس", "بلتون", "نعيم", "سي آي كابيتال", "استطلاع رويترز",
 ]
+
+# Social media: Reddit search feeds (free, no key). Posts here are treated as rumors.
+SOCIAL_TERMS = ["dollar", "pound", "bank", "inflation", "IMF", "economy", "interest rate", "devaluation",
+                "الدولار", "الجنيه", "البنك", "الاقتصاد"]
+SOCIAL_FEEDS = [
+    "https://www.reddit.com/r/Egypt/search.rss?q={q}&restrict_sr=1&sort=new&t=week",
+    "https://www.reddit.com/r/Cairo/search.rss?q={q}&restrict_sr=1&sort=new&t=week",
+]
+
+MAX_AGE_HOURS = 48       # drop anything published earlier than this when collected
+RUMOR_DAYS = 3           # rumors page keeps only the last few days

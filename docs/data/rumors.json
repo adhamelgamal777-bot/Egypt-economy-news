@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:50:28.173973+00:00",
+ "updated": "2026-12-18T20:32:02.248702+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -30,6 +30,7 @@
   "Mada Masr",
   "Ministry of Finance",
   "Moody's",
+  "Reddit (social)",
   "Reuters",
   "S&P Global",
   "Semafor",
@@ -55,39 +56,13 @@
   "اندبندنت عربية",
   "بوابة الأهرام",
   "سكاي نيوز عربية",
+  "فتبينوا (fact-check)",
   "مباشر",
+  "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 7,
+ "count": 6,
  "stories": [
-  {
-   "id": "55d3c8005ded",
-   "title": "Fitch Solutions’ BMI downgrades forecasts for Egypt’s FY2024/25 economic growth",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mWUY5R3ZzTVB2aEZJanNLaTQwZkgtbEowdHA2VmpxMTE0bFJuYlN4TGRCM1d6dktGRUxGdEZWOXYzU0JXMG50OUtUVFFyUUNBNmpR?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "en",
-   "topics": [
-    "Credit rating",
-    "Growth & data"
-   ],
-   "published": "2026-12-18T08:16:04+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 21.82,
-   "plausibility": 75,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (Arab Finance): +15",
-    "Named bank, rating agency or institution behind it: +10"
-   ],
-   "first_seen": "2026-12-18T19:50:28.173973+00:00",
-   "importance": 54,
-   "rank": 21.82
-  },
   {
    "id": "6f96ea2086a5",
    "title": "مصادر: مصر تتسلم آخر تمويلات «النقد الدولى» بـ2.3 مليار دولار",
@@ -112,7 +87,7 @@
    ],
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 45,
-   "rank": 15.63
+   "rank": 15.47
   },
   {
    "id": "8d359f91e160",
@@ -136,6 +111,7 @@
     "Analyst forecast: base 50",
     "Most trusted outlet reporting it (Arab Finance): +15"
    ],
+   "social": false,
    "first_seen": "2026-12-18T19:50:28.173973+00:00",
    "importance": 40,
    "rank": 14.35
@@ -166,7 +142,7 @@
    ],
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 46,
-   "rank": 14.29
+   "rank": 14.12
   },
   {
    "id": "56bcefb94c9c",
@@ -190,6 +166,7 @@
     "Under consideration: base 45",
     "Most trusted outlet reporting it (الشرق الأوسط): +5"
    ],
+   "social": false,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 38,
    "rank": 13.45
@@ -215,6 +192,7 @@
    "why": [
     "Under consideration: base 45"
    ],
+   "social": false,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 30,
    "rank": 10.0
@@ -240,9 +218,10 @@
    "why": [
     "Under consideration: base 45"
    ],
+   "social": false,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 30,
-   "rank": 8.63
+   "rank": 8.54
   }
  ]
 }

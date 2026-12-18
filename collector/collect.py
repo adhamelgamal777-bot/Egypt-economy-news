@@ -13,6 +13,7 @@ import hashlib
 import html
 import json
 import math
+import os
 import re
 import sys
 import time
@@ -38,14 +39,14 @@ STOP = set("the a an of in on to for and or with by at as is are from after over
 
 
 # ---------------------------------------------------------------- fetching
-def fetch(url: str, timeout: int = 20) -> bytes | None:
+def fetch(url: str, timeout: int = 20, tries: int = 3) -> bytes | None:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, */*"})
-    for attempt in range(3):
+    for attempt in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
         except Exception as e:  # network errors must never stop the run
-            if attempt == 2:
+            if attempt == tries - 1:
                 print(f"  ! failed {url[:90]}: {e}", file=sys.stderr)
             time.sleep(2 * (attempt + 1))
     return None
@@ -123,6 +124,30 @@ def parse_rss(raw: bytes, lang_hint: str, fixed_source: str | None = None):
     return out
 
 
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def parse_atom_social(raw: bytes):
+    """Reddit search feeds (Atom). Every post becomes a social-media rumor candidate."""
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        return []
+    out = []
+    for e in root.iter(ATOM + "entry"):
+        title = clean(e.findtext(ATOM + "title"))
+        link_el = e.find(ATOM + "link")
+        link = link_el.get("href") if link_el is not None else ""
+        published = parse_date(e.findtext(ATOM + "published") or e.findtext(ATOM + "updated"))
+        if not title or not link or not published:
+            continue
+        name, tier = config.SOURCES["reddit.com"]
+        out.append({"title": title, "link": link, "summary": clean(e.findtext(ATOM + "content"))[:300],
+                    "source": name, "domain": "reddit.com", "tier": tier, "social": True,
+                    "lang": "ar" if AR_CHARS.search(title) else "en", "published": published.isoformat()})
+    return out
+
+
 def collect_raw():
     items = []
     jobs = [(config.GOOGLE_NEWS_EN.format(q=urllib.parse.quote_plus(q)), "en", None) for q in config.QUERIES_EN]
@@ -136,6 +161,18 @@ def collect_raw():
             got = parse_rss(raw, lang, dom)
             items.extend(got)
         time.sleep(0.7)  # be polite to Google News
+    social = 0
+    feeds = [] if os.environ.get("SKIP_SOCIAL") else config.SOCIAL_FEEDS
+    for feed in feeds:
+        for term in config.SOCIAL_TERMS:
+            raw = fetch(feed.format(q=urllib.parse.quote_plus(term)), tries=1)
+            if raw is None:
+                break  # site refused us: skip the rest of this feed
+            got = parse_atom_social(raw)
+            social += len(got)
+            items.extend(got)
+            time.sleep(1.5)
+    print(f"social media posts fetched: {social}")
     print(f"fetched {len(items)} whitelisted entries from {len(jobs)} feeds")
     return items
 
@@ -173,8 +210,10 @@ def contains(text: str, term: str) -> bool:
 
 def analyse(item):
     item["title"] = SECTION_TAIL.sub("", item["title"]).strip()
+    if is_stale(item):
+        return None
     text = norm(item["title"] + " " + item.get("summary", ""))
-    if item["domain"] not in config.EGYPT_DOMAINS and not any(contains(text, t) for t in NORM_EGYPT):
+    if item["domain"] not in config.EGYPT_DOMAINS and item["domain"] != "reddit.com" and not any(contains(text, t) for t in NORM_EGYPT):
         return None
     if any(contains(text, t) for t in NORM_EXCLUDE):
         return None
@@ -194,11 +233,36 @@ def analyse(item):
     topic_score = weights[0] + 0.5 * sum(weights[1:3])
     item["topics"] = topics
     item["rumor"] = rumor_kind(text)
+    if item.get("social") and item["rumor"] != "Denied by officials":
+        item["rumor"] = "Social media post"
     penalty = sum(v for k, v in NORM_ROUTINE.items() if contains(text, k))
     if DATED_TICKER.search(item["title"]):  # "... اليوم 18 ديسمبر 2026" style daily price posts
         penalty += 6
     item["base"] = round(max(1.0, topic_score + sum(impacts) - penalty) * item["tier"], 2)
     return item
+
+
+YEAR = re.compile(r"(?<!\d)(20\d\d)(?:\s*/\s*(\d\d)(?!\d))?")
+
+
+def is_stale(item) -> bool:
+    """Old articles re-surfaced by search: too old a date, or a headline only about past years."""
+    now = datetime.now(timezone.utc)
+    if now - datetime.fromisoformat(item["published"]) > timedelta(hours=config.MAX_AGE_HOURS):
+        return True
+    return stale_title(item["title"])
+
+
+def stale_title(title: str) -> bool:
+    now = datetime.now(timezone.utc)
+    years = []
+    for y, y2 in YEAR.findall(title):
+        years.append(int(y))
+        if y2:
+            years.append(2000 + int(y2))
+    # Early in the year, last year's results are still news.
+    limit = now.year if now.month > 3 else now.year - 1
+    return bool(years) and max(years) < limit
 
 
 def rumor_kind(text: str):
@@ -209,7 +273,7 @@ def rumor_kind(text: str):
     return None
 
 
-def plausibility(story, members, text):
+def plausibility(story, members, text, news_index=()):
     """0-100: how likely an unconfirmed story is to be right, with the reasons shown to the reader."""
     kind = story["rumor"]
     base = NORM_RUMOR[kind][0]
@@ -226,6 +290,12 @@ def plausibility(story, members, text):
     if kind in ("Analyst forecast", "Insider leak") and any(contains(text, a) for a in NORM_ANALYSTS):
         why.append("Named bank, rating agency or institution behind it: +10")
         tier_pts += 10
+    if kind in ("Social media post", "Unverified rumor") and news_index:
+        tk = tokens(story["title"])
+        match = next((n for n in news_index if n[0] == story["lang"] and len(tk & n[1]) >= 3), None)
+        if match:
+            why.append(f"Same subject also reported by news outlets ({match[2]}): +25")
+            tier_pts += 25
     score = base + tier_pts
     if kind == "Denied by officials":
         score = min(score, 15)
@@ -252,14 +322,14 @@ def cluster(items):
         tk = tokens(it["title"])
         placed = False
         for c in clusters:
-            if c["lang"] != it["lang"]:
+            if c["lang"] != it["lang"] or c["social"] != bool(it.get("social")):
                 continue
             if similar(tk, c["tokens"]):
                 c["members"].append(it)
                 placed = True
                 break
         if not placed:
-            clusters.append({"lang": it["lang"], "tokens": tk, "members": [it]})
+            clusters.append({"lang": it["lang"], "social": bool(it.get("social")), "tokens": tk, "members": [it]})
     return clusters
 
 
@@ -325,7 +395,7 @@ def save_json(path: Path, obj):
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def merge_store(path: Path, fresh, now):
+def merge_store(path: Path, fresh, now, keep_days=None):
     """Merge this run's stories into the stored ones (same event => same id), apply recency and trim."""
     old = {s["id"]: s for s in load_json(path, {"stories": []}).get("stories", [])}
     old_tokens = {k: (v["lang"], tokens(v["title"])) for k, v in old.items()}
@@ -348,11 +418,11 @@ def merge_store(path: Path, fresh, now):
             s["first_seen"] = now.isoformat()
         old[s["id"]] = s
 
-    cutoff = now - timedelta(days=config.KEEP_DAYS)
+    cutoff = now - timedelta(days=keep_days or config.KEEP_DAYS)
     stories = []
     for s in old.values():
         pub = datetime.fromisoformat(s["published"])
-        if pub < cutoff:
+        if pub < cutoff or stale_title(s["title"]):
             continue
         s["importance"] = to_score(s["base"])          # importance of the event itself
         age_h = max(0.0, (now - pub).total_seconds() / 3600)
@@ -379,14 +449,16 @@ def main():
 
     news_fresh = [s for s in fresh if not s["rumor"]]
     rumor_fresh = [s for s in fresh if s["rumor"]]
+    news_index = [(n["lang"], tokens(n["title"]), n["source"]) for n in news_fresh]
     for s in rumor_fresh:
         text = norm(" ".join(m["title"] + " " + m.get("summary", "") for m in s["_members"]))
-        s["plausibility"], s["why"] = plausibility(s, s["_members"], text)
+        s["plausibility"], s["why"] = plausibility(s, s["_members"], text, news_index)
+        s["social"] = any(m.get("social") for m in s["_members"])
     for s in fresh:
         s.pop("_members", None)
 
     stories = merge_store(DATA / "news.json", news_fresh, now)
-    rumors = merge_store(DATA / "rumors.json", rumor_fresh, now)
+    rumors = merge_store(DATA / "rumors.json", rumor_fresh, now, keep_days=config.RUMOR_DAYS)
     meta = {"updated": now.isoformat(), "sources": sorted({v[0] for v in config.SOURCES.values() if v[1] > 0})}
     save_json(DATA / "news.json", {**meta, "count": len(stories), "stories": stories})
     save_json(DATA / "rumors.json", {**meta, "count": len(rumors), "stories": rumors})

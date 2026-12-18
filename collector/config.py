@@ -47,7 +47,7 @@ SOURCES = {
     "egypttoday.com": ("Egypt Today", 1.05),
     "egyptindependent.com": ("Egypt Independent", 1.05),
     "madamasr.com": ("Mada Masr", 1.10),
-    "arabfinance.com": ("Arab Finance", 1.15),
+    "arabfinance.com": ("Arab Finance", 0.0),  # off: Google News shows its old articles with new dates
     "amwalalghad.com": ("Amwal Al Ghad", 1.15),
     "egyptoil-gas.com": ("Egypt Oil & Gas", 1.05),
     # Arabic-language economic press
@@ -254,7 +254,8 @@ IMPACT_TERMS = {
 # Stories mentioning these are almost always noise for this dashboard.
 EXCLUDE_TERMS = [
     "football", "match", "league", "celebrity", "horoscope", "recipe",
-    "مباراة", "الدوري", "كأس", "فنانة", "مسلسل", "حظك اليوم", "الأبراج", "وصفة",
+    "مباراة", "الدوري", "كأس", "فنانة", "مسلسل", "حظك اليوم", "الأبراج", "وصفة", "ملعب",
+    "stadium",
 ]
 
 # Sources whose stories are about Egypt even if the headline doesn't say "Egypt".

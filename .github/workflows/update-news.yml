@@ -2,7 +2,7 @@ name: Update news
 
 on:
   schedule:
-    - cron: "7 * * * *"   # every hour (UTC)
+    - cron: "7,37 * * * *"   # twice an hour, so news is never more than an hour old even if GitHub delays a run
   workflow_dispatch:       # "Run workflow" button for a manual refresh
 
 permissions:

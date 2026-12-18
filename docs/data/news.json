@@ -1,15 +1,17 @@
 {
- "updated": "2026-12-18T20:44:00.216497+00:00",
+ "updated": "2026-12-18T21:00:56.152892+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
   "Ahram Online",
+  "Al Jazeera",
   "Al-Monitor",
   "Amwal Al Ghad",
-  "Arab Finance",
   "Arab News",
   "Associated Press",
+  "Axios",
   "BBC",
+  "Barron's",
   "Bloomberg",
   "CAPMAS",
   "CNBC",
@@ -23,26 +25,48 @@
   "Egyptian Cabinet",
   "Egyptian Exchange",
   "Enterprise",
+  "Federal Reserve",
   "Financial Regulatory Authority",
   "Financial Times",
   "Fitch Ratings",
+  "Gulf News",
   "IMF",
+  "Investing.com",
+  "Khaleej Times",
   "Mada Masr",
+  "MarketWatch",
   "Ministry of Finance",
   "Moody's",
+  "New York Times",
+  "OPEC",
+  "Politico",
+  "Qatar News Agency",
   "Reuters",
   "S&P Global",
+  "Saudi Gazette",
+  "Saudi Press Agency",
   "Semafor",
   "State Information Service",
   "The Economist",
   "The National",
+  "US Bureau of Labor Statistics",
+  "US Treasury",
+  "WAM (UAE news agency)",
   "Wall Street Journal",
+  "Washington Post",
   "World Bank",
+  "Yahoo Finance",
   "Zawya (LSEG)",
   "أخبار اليوم",
   "أرقام",
   "الأهرام",
+  "الاتحاد",
+  "الاقتصادية",
   "البورصة",
+  "البيان",
+  "الجزيرة نت",
+  "الخليج",
+  "الرياض",
   "الشرق الأوسط",
   "الشرق بلومبرغ",
   "الشروق",
@@ -55,13 +79,83 @@
   "اندبندنت عربية",
   "بوابة الأهرام",
   "سكاي نيوز عربية",
+  "عكاظ",
   "فتبينوا (fact-check)",
   "مباشر",
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 99,
+ "count": 96,
  "stories": [
+  {
+   "id": "b9a0c7eab7c3",
+   "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
+   "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQa1NTQnZ0MEhKaFJKQW41QmJJd2lnS19ncGoyM19JT0JQak03UmYyV0RrM2xQTmtlTHNDRGFpM2s2WXRLZ3lHVzBfak1TUmJoeGhJakJQTV9NYzV6LW1IaWp5TENpX2owYWU2STBkc3hobWlWMnZ6U2hyRVRpVHh4cS1oUFp6Mk9ua1R0NUdUYjBiMWJteE1nS1JmVXhnWDIwcEVfbEkwa1o2VFFzRFpSQVhSLThqV1QxMENPU0JtVkRXeUN2RE05RENTUThHRmUyQWt6eDZ0bjRCNW1LVW9lMXV4Ylc0VmRib3ZVdlNyZGQ5MjduQThSMHJpZGZ5UkZBdFBkakJBaW0yWXFBQ04wOWlVMUpxbXFyeWRCd0k2eXFlVFB0V0p2NEVuQTVtTF9NWVllbF9MdW1CUFFoUk1iY3RlYTNuNThYRFh2UGNKRkMzM1RjVE9hVW1UUFpnMkhZbGZQeHYwdUo2Z200MEVLenU3U0dZdDBxclFXam43ZWg0aDJMSFphc1pYdWU5M3h0Uk9ROEEzRmQyTXhrSks2d3hob2JUVGNpd0hMaXlhc1l4MWhEc0IxT25zeGlQbXJBenhmMkFLT0V1UzlnQVlKN3EtMElzb3drVEhPcGNIako3eFlFNHNHWlRWLXo3WGRLb08yUE5tSWZvSHNJckFYeldXOExSUUVvVjlrb0lrMVJKRVcwYUJz?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Inflation"
+   ],
+   "published": "2026-12-18T17:36:56+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 24.35,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 67,
+   "rank": 22.07
+  },
+  {
+   "id": "27d73b576614",
+   "title": "قرار جمهورى بالموافقة على تعديل اتفاقية مبادرة التعليم العالي المصرية الأمريكية",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oc3JqLUxvWFJhbTdIU3hqOXFMTHViMWRDU2pLQjlwTjJoRm41dGxxWV94bGVrVXc0aVNzelBRaDBFazVxMDlLdTlNQkVWR0stLWc?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "ar",
+   "topics": [
+    "Regulation"
+   ],
+   "published": "2026-12-18T18:09:31+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 20.3,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 60,
+   "rank": 18.69
+  },
+  {
+   "id": "d27d98d09b22",
+   "title": "سعر الدولار امام الجنيه المصري",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOel9MOERPcVUycXN2eDRFWUdPZHJuUldWX3ZlYW5FdFU3Q3Q4YWdHSEg3ZkNWQkxmcHo4Z2dJMDdoSFFfUHdMZWtRMzFIaS1xNEEycHhTM3RTZmlTMlpkU0xaVm5fMVhEVDdwcGo1dEN1el9UTGtMTzV3T1h5MEVydl9majl2dFdLUWp6RUM0dnhNOGp2SlRHejdkR0dFb3NPUUY1QzMyNXlzUUtJRmZxZnZLLUl0czA4Nm40dWczdHdfa2VnOUFfRTUzdjV2NDBiRFE2YldNeWRZelZnLXZmdl9KNHh6cW1kT19YYW0wSTJMZ0Nfb2FmUGVmckVHZXB1LWRuTTBIcmgyTGJEa1NuSUVwTlg4ZnB4Rm14eVF3ckJuYnpKLUpET3VvR0owd2stY0dNQmt1RXk?oc=5",
+   "summary": "",
+   "source": "أخبار اليوم",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-18T17:38:16+00:00",
+   "sources": [
+    "أخبار اليوم"
+   ],
+   "also": [
+    {
+     "source": "أخبار اليوم",
+     "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNYjRTaHRNY0pXSEF5RjA4TkFVWklzNlBSME9IRUU5YXVCbjVCeTdkWDR5VTJZaVFMWjlnbkR1SlBHcE9nd0VfTkdhbWpuTmxoU3FBdjU2dTBfeDJ2NEJMQThrRnVwYjlwSGZRUUFPd0xxOFlaS2lvN2NtNnlKbmFVOXZHSFB3OW9uN3owQXJrZGxjVmYtdzFhTjhaM1JLTDNqSGhKQmxqZUsxa3ptR2JGdzRyNHM4T0hBSEVqdVFLOFB2OXdieVhGZE5xY3FMdnVmSElrc0N0MFlCMndZVDJSVUo0Q190Q0ZiTnhRX0ctcVhFS2ZrUWR3TjdQNWxyS2gyams0S19SSVpGeGZnUmdBdlM1WjZNOFA2Y3U1TDVwZFM2aGNmRVJqeXhTMWtwcmZCUGxXNGN4TkRoRlIzZVE5RDJxTXhrcUhTU1RlWlYwN1N0d3ZEdlFnWkxuMVNhV1ZUYnowZU1OUks4MGxmMUN5dQ?oc=5"
+    }
+   ],
+   "rumor": null,
+   "base": 20.47,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 61,
+   "rank": 18.57
+  },
   {
    "id": "53ef949a9152",
    "title": "سعر الدولار أمام الجنيه بعد قرار البنك المركزي بتثبيت سعر الفائدة",
@@ -90,10 +184,32 @@
     }
    ],
    "rumor": null,
-   "base": 31.83,
+   "base": 32.87,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 76,
-   "rank": 27.01
+   "importance": 78,
+   "rank": 16.83
+  },
+  {
+   "id": "c8b1118ce54c",
+   "title": "IMF Committee Urges Cooperation to Achieve 'Balanced Growth'",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGg4MzM1d2F4STBieVVKU1l0NXFOSEZtemwtMlExN0llcjROSE5RM3hKeGlZNzFSX3lNR2RDYVZRemFtcG9iSWJmZzdaX3ZSdlJLdHhPamdHM3prdjNrOHBuRjZhbWdydE84OXBMcXhKYzItVW1mRFQxcW5qdlNwRDNxWmFuNW91cHc5eWxtZUdGWUx3Z1FTMzQwbVU3dzBoRkVv?oc=5",
+   "summary": "",
+   "source": "Ministry of Finance",
+   "lang": "en",
+   "topics": [
+    "IMF & financing",
+    "Growth & data"
+   ],
+   "published": "2026-12-18T16:25:08+00:00",
+   "sources": [
+    "Ministry of Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 18.95,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 58,
+   "rank": 16.59
   },
   {
    "id": "dd6686887b78",
@@ -115,29 +231,71 @@
    "base": 26.05,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 69,
-   "rank": 24.42
+   "rank": 16.04
   },
   {
-   "id": "b9a0c7eab7c3",
-   "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
-   "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQa1NTQnZ0MEhKaFJKQW41QmJJd2lnS19ncGoyM19JT0JQak03UmYyV0RrM2xQTmtlTHNDRGFpM2s2WXRLZ3lHVzBfak1TUmJoeGhJakJQTV9NYzV6LW1IaWp5TENpX2owYWU2STBkc3hobWlWMnZ6U2hyRVRpVHh4cS1oUFp6Mk9ua1R0NUdUYjBiMWJteE1nS1JmVXhnWDIwcEVfbEkwa1o2VFFzRFpSQVhSLThqV1QxMENPU0JtVkRXeUN2RE05RENTUThHRmUyQWt6eDZ0bjRCNW1LVW9lMXV4Ylc0VmRib3ZVdlNyZGQ5MjduQThSMHJpZGZ5UkZBdFBkakJBaW0yWXFBQ04wOWlVMUpxbXFyeWRCd0k2eXFlVFB0V0p2NEVuQTVtTF9NWVllbF9MdW1CUFFoUk1iY3RlYTNuNThYRFh2UGNKRkMzM1RjVE9hVW1UUFpnMkhZbGZQeHYwdUo2Z200MEVLenU3U0dZdDBxclFXam43ZWg0aDJMSFphc1pYdWU5M3h0Uk9ROEEzRmQyTXhrSks2d3hob2JUVGNpd0hMaXlhc1l4MWhEc0IxT25zeGlQbXJBenhmMkFLT0V1UzlnQVlKN3EtMElzb3drVEhPcGNIako3eFlFNHNHWlRWLXo3WGRLb08yUE5tSWZvSHNJckFYeldXOExSUUVvVjlrb0lrMVJKRVcwYUJz?oc=5",
+   "id": "5017953c5e9e",
+   "title": "بنك التنمية الأفريقي يوافق على قرض ميسر لمصر بقيمة 500 مليون دولار",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNb2tPQWV3SFk0c2sxTGdVOHFLdjdYTndHWDNBUjNlZ1k2ZkpBbEhSRUpTa0hsSXZWdlVzNE5KemNUR05oczk5WlM5MGlZZHV3ZmdibDlUMmhVcWJWTElxZkZoaG5DZElNR0FWTlpreU8xc3ZfbGZFTm4wVTlYd3p5ZzMzaHFqR1F5OXp1cDgxRUdHRVJNOGNtcDNScVU2VEh1UmVfVDl2em8zZ0Rvd2dPT3pSb2VyNWNLSzZjR1BLMnNmWVhTZGlxSFBmRk1yZi00Y0l3SkxhSDNLTndfWXpkeXNRamtudGl1T1ZrLUNPR1ZiNXZWMVY2VmJKSmFCcG83VnJ2WDF3cGpTQ2ZJRDJvellVZ3VVcC1tRjJFVEVYdTN0bV9NaDFPLTJ3eFVJLUhlZjV3eXc2Wm1DNU02aHU2Y1dPT2otdmk3bnNpSnpLb0MtWFJCdUE?oc=5",
    "summary": "",
-   "source": "الشرق الأوسط",
+   "source": "المال",
    "lang": "ar",
    "topics": [
-    "Monetary policy",
-    "Inflation"
+    "IMF & financing"
    ],
-   "published": "2026-12-18T17:36:56+00:00",
+   "published": "2026-12-18T17:16:03+00:00",
    "sources": [
-    "الشرق الأوسط"
+    "المال"
    ],
    "also": [],
    "rumor": null,
-   "base": 24.35,
+   "base": 17.8,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 67,
-   "rank": 24.35
+   "importance": 55,
+   "rank": 15.97
+  },
+  {
+   "id": "d4cc716dd18e",
+   "title": "Egypt: African Development Bank approves $500 million loan to strengthen economic resilience",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmxtRWZMdG43UkJjdm5LQlhCVjlFLUMxaExaa3ZFWjI3RlNRYkFvTVp6NG1wOEUyd2lvVGFBbnVGWVJMeFlORzBqOW9NNDd1WU05NEpiZVJOM3llMlYxUlV5X1JyTmVKSTMxZE13Mjg2UDB5Qy1HbWxTdm9fN3RxanlBUDNCUU1lcHRBLWlkUUVwZzRpdHpoU0FfdVV3ZTVYS3NLZ1Vmaw?oc=5",
+   "summary": "",
+   "source": "African Development Bank",
+   "lang": "en",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-18T14:19:04+00:00",
+   "sources": [
+    "African Development Bank"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 19.0,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 58,
+   "rank": 15.66
+  },
+  {
+   "id": "61f14f7d6452",
+   "title": "خبير مصرفي: تثبيت الفائدة متوازن ومدروس.. ومعدل الادخار في مصر 1.2%",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFNmLTctT3RQS0N0Z1dONU1HUEh5T3RWVGZzMG9qUkd3OVA1a1lqRVdlaFBWZXBXUC1iSHZ6TW5zN0NnQkVwQ0dFaXFCUzNFcVJNV2VvWFpoWGh1ODRLenByR1IwVzNvNHZxVUZ1Z2MwdkNjLXhhZGgycFhFejVBT0luWFE2TTl2Rzhfb0F0NVhJVWVJTjJ2SldJZE5CU2MyMTQ5Tk1RUQ?oc=5",
+   "summary": "",
+   "source": "الشروق",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Banking sector"
+   ],
+   "published": "2026-12-18T19:08:17+00:00",
+   "sources": [
+    "الشروق"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 16.08,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 52,
+   "rank": 15.23
   },
   {
    "id": "aca9692709bf",
@@ -150,16 +308,81 @@
     "Monetary policy",
     "Inflation"
    ],
-   "published": "2026-12-18T15:02:21+00:00",
+   "published": "2026-12-18T00:27:25+00:00",
    "sources": [
-    "المال"
+    "الخليج",
+    "المال",
+    "اليوم السابع"
    ],
    "also": [],
    "rumor": null,
-   "base": 22.45,
+   "base": 27.45,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 64,
-   "rank": 22.45
+   "importance": 71,
+   "rank": 15.16
+  },
+  {
+   "id": "2a29f1960884",
+   "title": "المركزى يثبت الفائدة والريال القطرى يسجل هذه المستويات أمام الجنيه",
+   "link": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPVUluQUw1a1VVdTVudHdIMEdlRFJ1SlhhQ1ZWMkZyd1FfaERTakxhOGt0eGd3eVdjNS1nSUJObXNOelhPOFNscnFob0ZOU0IxTkJmV25BdGdnbXluNkh2cXJ2ZEVpSWctNjNRM1NESG1kcWI1dzIzai12UnRxM3N2M2w2U0dNUmp4bjFScGN3RnFic05CWFR0Rm1yZXRXRmlteFFMV1ZCU2s2UFhremlQeVExVlZqRTRETldvTnRiU1BRTmlGVVNwVDVISkxhbGxzN09BdVNPV0xrQ2w2b2NUV3FwNzhjWndOZ2JydW5zNGtOMENsd3ZQYlJNU3NqSGthQV8yUzVWUTg4VnRPMlpEZGRDZV9rbEU5cTZ4eWJ5dDVOT1hFZVJ2azViTmNpTzRPMUs2UndOVFBxUUxIUlp4RzRHMHBWblpKVlhHUGU3NC1DVnRZU2FqV3d6RG56ampORkw2eDJGSnB5UHlWMGY4VVlHcDRrRFZQYXFDYnJDZTU1VmlCLVowZC1iejJ5RWw4S0d0bXdIU1prTDV3WVpFQU1aZDZFdVVFZW9MM0YwU01ZN0g4dlQ2bWUwRkNaN1BtRWpaUEplb2xfUWs1czJURXQ0TGxqTUhMN0Jsd2VFZmpIejBXTHVUbTREMnRFREp1NmNsMVI5ZndqQkh4UWg0OWsybF9KdFRxMzd4cEZFWmtKR1lqczVWZ09HdDFUdUg0N2t2cnVDQW1sNkZDODZz0gGqBEFVX3lxTE5vblNpOEhSNVd2bGVNbkNGSXM5bmVpTkU3cDViZ3BwLUxaeVZnaE85V1ZEMzc1WkI1a2R0VW5XRXFmNG4yOVQyRUR2NmVBTGlVY2ZWYlB3bzNNMnlseGNRTXgwWGtUSEFVSkM4SU5nd3VscVozNXVwNUdranprZ2Zsa29makk5b3V2LVA5bmlFcVlWbDU1Vm5Db043LWNFdXVvTzYyQlZKMndfVWVXWjFuZm9wZXYxb2s0Rzh5a2x3Q2N1WW5yVGxBbG91Vi1taHZKbmR6RWJOYjJpdFBnMm5weVNJM1dhR0E2bHJ5Ny1ublJKRm5sSWV0aGUweEREVWlYY25xT2JleFBhOE9XeXNGWlVzY0QtdjgyM1dWamRydDBvZXNWNF9nQWFXVkdzaDd1MHBvYjJ3SUl6ZnBwTEVlYkNmRzBYUGFJYUhtNG5fNlE5eF9oZUpPb01WTUh3YzlqeVQ1OHBGRWkxSHN5dmdrSXJBanI4UFp5eXhlMXhpaGlRS2l1UDBwSWo3OVZBZzFXbDhremwzX3d5c0JnVDhKN2FoU1lXV3dRN1JsUVQwYzFUZk80VUx5aVlKRmpRWWJWZGdiT1RfVDRJaUUxbDdZWlloQ2lWb2JQV0JhWnZpRlltV3VJQnNBVU5CU1pGTkFHZHNkNXJlWnh1dGFrM25TTEtvNXVOZ1gteHdKMUZ4a2tVY0pGTlJlMDVlSGhicXBrakp5N0xIWC13?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-18T13:30:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 18.5,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 57,
+   "rank": 14.89
+  },
+  {
+   "id": "731a1671e5f4",
+   "title": "The Monetary Policy Committee (MPC) at the Central Bank of Egypt (CBE)",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEt3bFF0bzg5QWN2eVNXQUhSXzFDUE42WHRtTFMyZlp6MUxSTEN2SUNvTzNtdUV1RGhkdUVSOVdjUWtIakNmWmZFYWdQZm40T0Jvby14dUQ2RTRXWTd4RmlWYkFMU3BHYWdKXy0xZ0hDSXAxMWswX3ZaT3NMUVVHZkQxZkc0Qk5NVzVhM3RNZlhjamdFN2x0QXE0V3dYN3pLX3k2QWg4VVBnNXBwUXc?oc=5",
+   "summary": "",
+   "source": "Ministry of Finance",
+   "lang": "en",
+   "topics": [
+    "Monetary policy"
+   ],
+   "published": "2026-12-18T14:40:14+00:00",
+   "sources": [
+    "Ministry of Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 54,
+   "rank": 14.15
+  },
+  {
+   "id": "4598befee3b4",
+   "title": "الأموال الساخنة تعزز معروض الدولار في أسبوع.. كيف تحرك الجنيه مقابل العملة الأمريكية؟",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNSHFIejlET2otYi1qNi0yS0lVYTl4Q05JQjhFeVBaR2hFQ2h5eXZmeFBaTmt1c2YwNTMyRjgyU0JHWS1yaDZaeDVDSlNYX21ERXFobWFVQUpHMFNHSlFj?oc=5",
+   "summary": "",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-18T19:57:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 14.26,
+   "first_seen": "2026-12-18T20:32:02.248702+00:00",
+   "importance": 48,
+   "rank": 13.83
   },
   {
    "id": "204e2182dcb0",
@@ -180,7 +403,95 @@
    "base": 22.65,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 64,
-   "rank": 21.04
+   "rank": 13.7
+  },
+  {
+   "id": "0a5f12e61ded",
+   "title": "الدولار بين المركزي والبنوك الخاصة.. 21 قرشًا تفصل سعري البيع",
+   "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPVEZjUnNZajh5NjNOc1RXODRrX193T3BhWEtHZ2NUNE9zWVY5VGg1ZDBIQzE5Q3EtbXdJTHZHeGZMMERKNXM0R0pJMThMSWhBTVU2R3llaEpMMjMyYVI4Q3dMU2FzOEJnakpsZXE3X1FYVTMxX3p5Ml9pZzZfc19mNDhyQmZZOHlPQUY4dTFNLTFvYTJ1MGhCSjZFU3lYSEkycXEwVWNvLVY3OW4wWkM0TGxiNFNDemY4Q0hBTjhaWUU4ZWN4NFdSQVNvZlVOUVNuek5IZ0M3R282OEVkdUxXeDA0SENta3RVREdZMWlqazUyVGdJekFLOG9vTjVDVWUwaWlzb2M5SVNQYkUyQnR1aWdyTi1kejRKYUlHRVlKbUlhRGNySmVSUzZKcWduVkJkT0l5T0pjVHdFZlBVUVkzWlFJa3FwUk5rYy1PanlhcWdRQVhIcVZuMFVvZFZUak9iVEowWVFoZmwwSzNJc2FYb2l1ME9FYkZVLVhfOVNySVdYNThVektnNV9IVUptZEl3NG91cnlmSXo3d0EzN0kzcjR1WWNyR1pKX1JVLXlVV2s5eHB1Sll2Q09YRDkzNUpLY2FlbVRIYTNmaW9xbFZhZDZGdWRvN3lBalJzLUxGRElSS2lxSzZhMGZR0gHkA0FVX3lxTE1pS3dfbEdITHk3ajh4dldEMUQyTDJfeDVEZ196RnJBcHJsNjdBR2NhN3daVHhBV2RmMXhPcTdVX0RKUVdOZDhTcUJfcDhYa09kNW9MOU1zcEIzZ3hqckpUeE5UdGI1eVZFOTFkZlFrWkZtb094NVF2OVdfazliWGllcWVkdGp0Nkc0QkozZkdzS05oVzk4a1B5QWRiYjFiMjFJZUNnZFB2Tzhuc0QwTGhDa2dnNmdjeU9HX1VkeTdaanJFaHZzN0N6cmdfSnlWUThrU0FwYlF6YmRtMWlBdFdpNVkyYkhPYktfbkZhaGQxWHA3eWJjQlBPRjN1R1hPY3hNVWhfc3dpY1dldF93dUxEUmF4YlNubExuUVdncDctMW9QSVFCUldUem82OFQ0Z0dDTEwzcWpPUVNEOGVTOGVROE5LWmFCaGhTeUJiNEN4VU9JU1FicThXU1p3WnQtbVdqeXd2TkdqQlE5Q05rcHBMMWVwSTBONnphaEhCb1BRX2FVYWJCTjJUSWZQTEZwQzdlZnJjVHMtTkc2eUVPMHNUeExDWi0ySGZqZUhlLUowN00zUEpHWEdULTc4RHd0am5sbjNxSHN0d0RodFpmRnllU0RlTldSZGQ3X3JiTTlrR29hZEQ?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector"
+   ],
+   "published": "2026-12-18T14:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 16.5,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 53,
+   "rank": 13.47
+  },
+  {
+   "id": "eceb9abe20dc",
+   "title": "الذهب البنفسجي يتصدر التريند.. سر الجنيه السعودي النادر ومكوناته وسبب لونه",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93VjdBVjZlRmxBam1PemQwVlVVVWVDNHQ1YU8zaFRLaGdwbVVJMzVITzNhQVUyRWNlU3RhX2o3NFlzMEFicmx2c3p0eTJpbGp0MU4zVzJaelRDTDlB?oc=5",
+   "summary": "",
+   "source": "الوطن",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T16:05:45+00:00",
+   "sources": [
+    "الوطن"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 15.5,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 51,
+   "rank": 13.45
+  },
+  {
+   "id": "fd053ddffffa",
+   "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmFLSDNITTloelZMbjN1YmZCbXJTYU9TNXhVa0l4Yjg2NV94YWJNREdKY2RxcnkyTVlzNG1SME5jUzFSY2ZvOVh4ejNpUUhQamZQVWFWbWtvNW5WT3ZDbXRVbi1pbFBmT21oUS1MTEZYdFBDNmc2Q3pDbTNfR0ZmNWE0MmhlZUFzZGZQZ01zN3Y0d2RDSXhpbTcxdjFXZWQtSm53WXQyS25xTWM2MWxJWDE3ejdxbHhUUW5mcm02Ulg?oc=5",
+   "summary": "",
+   "source": "Egypt Independent",
+   "lang": "en",
+   "topics": [
+    "Monetary policy",
+    "Inflation"
+   ],
+   "published": "2026-12-18T04:12:17+00:00",
+   "sources": [
+    "Egypt Independent"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 21.2,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 62,
+   "rank": 13.05
+  },
+  {
+   "id": "d79fee4f0d6e",
+   "title": "تحويلات المصريين من قطر.. خريطة أسعار الريال القطري بالبنوك المصرية",
+   "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxObERiNDBuV2J2YU5SLURfb2ZoZ1dySHBCZjQ4dS1Zd1l2OE10cG0tMzZtUU14RjBMR2VrQVNsRFVhdW1fZkZiVDBXWXlsOG9ISzVMNEg1QlgzSnQ4Q1NwdjQ2OWd6emVnd0VpaHk2Uml4dFBjU0ZfMGJ2OFIzby0tbGFHTEhIeE5oUXRNT01yZTdtSVc1SDRHeVlKT1ZqS1BIbWJ0X2dKOEZNOFZzd0szemMyQTlUYUtPRDUyQVNmSDF0LU9WUEpJb0czbVhNNU95TDNhdGdZV1JBVlhtRUJVR2pFZlFqak5OeWhMT1VJX1U2b3dqcDFWc25EZEE1TnFSZDJON1ZDd25OTnVURC00UWQzSTNVb0FWdHVEVGU4SjE5ZFM3blpJQ1Z4MFRNWGMtZWZ4RkJ3UUFIejRBVkd4ellUQTgzQ2VsaVRHbi1SYTlKWlJzZU1TRWNIS1JOY202T2NOMjJTeUtFY1h0ZkptNVBOcmtqMDdvNFpWd2dKMHE3YXhfYU9OS2duNFlwMVBqWWVtUmFCN0g2QTdIMUl3a0dKREI3bjZPaVlJa2g4b3kzdFVWNUlxUlo0ZGc3SXF3amJLXzNGQWxKaTQwbHM5RGZ3bmhseWhrUXVvNGJkZmxfYnlwT3JJcTc0OUREcTI2amd0X0hIcTVjREtpU2Q2UkduaVFnWVM2c3lLdnR5eklxVmN2UExwY2FtSGN6ekhtUS1PZ21zWQ?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "External sector"
+   ],
+   "published": "2026-12-18T11:33:20+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 16.5,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 53,
+   "rank": 12.56
   },
   {
    "id": "06482c53bcbd",
@@ -212,54 +523,7 @@
    "base": 25.61,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 69,
-   "rank": 21.02
-  },
-  {
-   "id": "d27d98d09b22",
-   "title": "سعر الدولار امام الجنيه المصري",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOel9MOERPcVUycXN2eDRFWUdPZHJuUldWX3ZlYW5FdFU3Q3Q4YWdHSEg3ZkNWQkxmcHo4Z2dJMDdoSFFfUHdMZWtRMzFIaS1xNEEycHhTM3RTZmlTMlpkU0xaVm5fMVhEVDdwcGo1dEN1el9UTGtMTzV3T1h5MEVydl9majl2dFdLUWp6RUM0dnhNOGp2SlRHejdkR0dFb3NPUUY1QzMyNXlzUUtJRmZxZnZLLUl0czA4Nm40dWczdHdfa2VnOUFfRTUzdjV2NDBiRFE2YldNeWRZelZnLXZmdl9KNHh6cW1kT19YYW0wSTJMZ0Nfb2FmUGVmckVHZXB1LWRuTTBIcmgyTGJEa1NuSUVwTlg4ZnB4Rm14eVF3ckJuYnpKLUpET3VvR0owd2stY0dNQmt1RXk?oc=5",
-   "summary": "",
-   "source": "أخبار اليوم",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-18T17:38:16+00:00",
-   "sources": [
-    "أخبار اليوم"
-   ],
-   "also": [
-    {
-     "source": "أخبار اليوم",
-     "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNYjRTaHRNY0pXSEF5RjA4TkFVWklzNlBSME9IRUU5YXVCbjVCeTdkWDR5VTJZaVFMWjlnbkR1SlBHcE9nd0VfTkdhbWpuTmxoU3FBdjU2dTBfeDJ2NEJMQThrRnVwYjlwSGZRUUFPd0xxOFlaS2lvN2NtNnlKbmFVOXZHSFB3OW9uN3owQXJrZGxjVmYtdzFhTjhaM1JLTDNqSGhKQmxqZUsxa3ptR2JGdzRyNHM4T0hBSEVqdVFLOFB2OXdieVhGZE5xY3FMdnVmSElrc0N0MFlCMndZVDJSVUo0Q190Q0ZiTnhRX0ctcVhFS2ZrUWR3TjdQNWxyS2gyams0S19SSVpGeGZnUmdBdlM1WjZNOFA2Y3U1TDVwZFM2aGNmRVJqeXhTMWtwcmZCUGxXNGN4TkRoRlIzZVE5RDJxTXhrcUhTU1RlWlYwN1N0d3ZEdlFnWkxuMVNhV1ZUYnowZU1OUks4MGxmMUN5dQ?oc=5"
-    }
-   ],
-   "rumor": null,
-   "base": 20.47,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 61,
-   "rank": 20.47
-  },
-  {
-   "id": "27d73b576614",
-   "title": "قرار جمهورى بالموافقة على تعديل اتفاقية مبادرة التعليم العالي المصرية الأمريكية",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oc3JqLUxvWFJhbTdIU3hqOXFMTHViMWRDU2pLQjlwTjJoRm41dGxxWV94bGVrVXc0aVNzelBRaDBFazVxMDlLdTlNQkVWR0stLWc?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "ar",
-   "topics": [
-    "Regulation"
-   ],
-   "published": "2026-12-18T18:09:31+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 20.3,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 60,
-   "rank": 20.3
+   "rank": 12.37
   },
   {
    "id": "b5eb191cb690",
@@ -310,72 +574,119 @@
    "base": 23.72,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 66,
-   "rank": 20.24
+   "rank": 12.26
   },
   {
-   "id": "fd053ddffffa",
-   "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmFLSDNITTloelZMbjN1YmZCbXJTYU9TNXhVa0l4Yjg2NV94YWJNREdKY2RxcnkyTVlzNG1SME5jUzFSY2ZvOVh4ejNpUUhQamZQVWFWbWtvNW5WT3ZDbXRVbi1pbFBmT21oUS1MTEZYdFBDNmc2Q3pDbTNfR0ZmNWE0MmhlZUFzZGZQZ01zN3Y0d2RDSXhpbTcxdjFXZWQtSm53WXQyS25xTWM2MWxJWDE3ejdxbHhUUW5mcm02Ulg?oc=5",
+   "id": "2b5096cace3f",
+   "title": "هل تنجح «التدابير المشتركة» بين القاهرة وأبوظبي في احتواء أزمة «بنك مصر؟»",
+   "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPUU9ELTNKREJ0dlVQcVVzaW55N1VXaUdsVWlzVExYb2xPVTFPb1NkZzAwM3VmejZfUVo3RURYczZKVzNlNkpNYWNFbWp1cTlJUEVobk5KZWRqQ0FTWEtWRExfdlZ6M1pmTEVUSjhTR0EyMWN1b21nWmxpMUEtMVZtMzBJc1A3Z2ZicVdJWXN4MmJDNGVJOU5CbHJUNlJjOHgzM1FQV3Bka3dXaVdsd1o3di0zMUxOcnoycWZTUXVsSTBLdUIyOHJvUXhtNjFFMktVNVFqNldJMTBkcmE5dFQtYVVYdXM1enQyNHo5UVlqa3htNGFyc0toNnpoN1RlZVNaQVpqNnFReXJTcldreHNkWUhVUGFsYTRtVndpNU1ScDNFV1dMbUhNNGR1TkZYQzhfX20yWlViV2JSUmtUUGswekhsYW5qSFZ6aVlCa2lRQnBHN2dMbGFxZG9FSmVUT0VrUHFEMm41QVBVak5fNGJmSHJKakwwUDNSdzV4VFdrc1lGTEpuSzJrcWxac1NHbGZnVDlfX1otRHluM2YyY0R5QjBNQ25tenAweGcyUHVzRlRyTjhLWlN6YnNIU3pwbF9tcUl1TXBWVENfOEttNDdlOC1mc0ZxMEE4dWZtMkQxYXlaR3pvUm1tMjMxNWdXSE1NM0N3UWkyM2QxVjgtbGdDRTZ5Vnh1WHgyUUNPOGctYzRnRm1pd21nQXlGWGFJVkRCQXIyaERuWFFfQUtPVnFFTThBS0NIMHY1ZGp5d0JnRk5TdW9qdWl6OEJId2FqNGZaajlnUHFqWjlOcDF3MHRiUXFhU05uZ3Nxd3ViaUpRQjJTUFFzSGJuVUp0dktfVmYySnc?oc=5",
    "summary": "",
-   "source": "Egypt Independent",
-   "lang": "en",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
    "topics": [
-    "Monetary policy",
-    "Inflation"
+    "Banking sector"
    ],
-   "published": "2026-12-18T04:12:17+00:00",
+   "published": "2026-12-18T11:54:42+00:00",
    "sources": [
-    "Egypt Independent"
+    "الشرق الأوسط"
    ],
    "also": [],
    "rumor": null,
-   "base": 21.2,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 62,
-   "rank": 19.87
+   "base": 15.55,
+   "first_seen": "2026-12-18T20:39:17.373353+00:00",
+   "importance": 51,
+   "rank": 11.95
   },
   {
-   "id": "d4cc716dd18e",
-   "title": "Egypt: African Development Bank approves $500 million loan to strengthen economic resilience",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmxtRWZMdG43UkJjdm5LQlhCVjlFLUMxaExaa3ZFWjI3RlNRYkFvTVp6NG1wOEUyd2lvVGFBbnVGWVJMeFlORzBqOW9NNDd1WU05NEpiZVJOM3llMlYxUlV5X1JyTmVKSTMxZE13Mjg2UDB5Qy1HbWxTdm9fN3RxanlBUDNCUU1lcHRBLWlkUUVwZzRpdHpoU0FfdVV3ZTVYS3NLZ1Vmaw?oc=5",
+   "id": "3ef77cf29215",
+   "title": "أسعار الذهب اليوم الجمعة 18-12-2026 في مصر.. بكام عيار 21؟",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GNjBSQjY5TUJBN3IwdkV3MnJZOHJQSmVBX1dPbVhTZ2tiLWgyT1dEb2VWTUhYbUMycjVfNTd5NEUwcFJ2ZXZydG5rM2NzMG10dkJKdnNR?oc=5",
    "summary": "",
-   "source": "African Development Bank",
-   "lang": "en",
+   "source": "بوابة الأهرام",
+   "lang": "ar",
    "topics": [
-    "IMF & financing"
+    "Energy & commodities"
    ],
-   "published": "2026-12-18T14:19:04+00:00",
+   "published": "2026-12-18T15:48:36+00:00",
    "sources": [
-    "African Development Bank"
+    "الخليج",
+    "بوابة الأهرام"
+   ],
+   "also": [
+    {
+     "source": "الخليج",
+     "link": "https://news.google.com/rss/articles/CBMihAVBVV95cUxOYy1KYUpSbkktUzVPMTB3MDlORmJab3p4REtuRjhKSHBrRGtRWG55cXlabFUycWFscVpzeG9YZkV2OURLdUx2Q0wxX1hMMmR4MkluYi1UNjA0RkVYRlM2bmhVMmpiZmh1S0hza3ZOd3oyWG1ReFdMRE84Rk5iaDRqN0t2WW53MHdDS1pMLW43ZU5SZWZDdXJQa0FiZFlIamtacHNtUkFqT3FvZ0ZZb0s0bWlaLVJxWWY5N2ZZbGRhTDBVQ3libGRmN1JIeE4wRm1WQmxTa2xyV0xRX3dnZkp5dXh3UjFmbEJvWXBtc2VMeXhCQTFHZU1pWENTWE9JOTI2V2I4WmZETElsSFY1NVRLQmRqbDVZWFY3bFBJdkcwcW9tUklDR0RtU2tBY3gtWS1FemdYQi1HQ2x1bGZleFBiNjhtYmFDN0dMamdjaTJlR3hZT0xpWjBtbGNhYS1Fc0hZOFBMTU1OZDV3LW9QS0dLZTlhem1OWnluQ1h5ZV9yMTRYQndUS0tpTVVpWGxkdzNJUTRFSmNuWEVIbTFZWjhVcFBTODVCTlBqWFZkcnFNVE5xeXVZZ1JfZXoxaHJwWjRHOGVTVXpHMGJ6eHR6QUY1RGdpelhYUF9FUHYwTFlMYTRkekowamxiMXBMUUQ2dHNJckkyZ0FlclFqdzg2czJaRHJIUlZNdGxDakRWdEoyZkNDVjZfSktrRHdzQjU1aVM5QnNpUmFBeWJ3MXZiN2o5WW84NXVOQm1QdFdpVUtsR0RPdXBDU3dOcXNwT3psNFpYWnhEektXdzBuZGtWWXp1UHJRZHl5bl9kWHpDQjhMb1l6ZEsxMnR3Z2RkZFdLcm9GazFMMg?oc=5"
+    }
+   ],
+   "rumor": null,
+   "base": 13.24,
+   "first_seen": "2026-12-18T20:32:02.248702+00:00",
+   "importance": 45,
+   "rank": 11.39
+  },
+  {
+   "id": "a8834c01742b",
+   "title": "لماذا لا تزال UBS تُفضّل الجنيه الإسترليني بعد قرار بنك إنجلترا المفاجئ",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mWjBSZ0Z6NGVjNmJqeGN2aFZtV3JLVnI0THRPZWFiUWpEOUFaOVRCaTRYVmZxcUJfZGEyS0RJM0k4eVBvNktqdVQ2THplRDBYdVRsSUE4S3ZRTVNSZGdQNXBKZjhrUnhUclE?oc=5",
+   "summary": "",
+   "source": "Investing.com",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Regulation"
+   ],
+   "published": "2026-12-18T10:25:00+00:00",
+   "sources": [
+    "Investing.com"
    ],
    "also": [],
    "rumor": null,
-   "base": 19.0,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 58,
-   "rank": 19.0
+   "base": 15.4,
+   "first_seen": "2026-12-18T21:00:56.152892+00:00",
+   "importance": 50,
+   "rank": 11.34
   },
   {
-   "id": "c8b1118ce54c",
-   "title": "IMF Committee Urges Cooperation to Achieve 'Balanced Growth'",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGg4MzM1d2F4STBieVVKU1l0NXFOSEZtemwtMlExN0llcjROSE5RM3hKeGlZNzFSX3lNR2RDYVZRemFtcG9iSWJmZzdaX3ZSdlJLdHhPamdHM3prdjNrOHBuRjZhbWdydE84OXBMcXhKYzItVW1mRFQxcW5qdlNwRDNxWmFuNW91cHc5eWxtZUdGWUx3Z1FTMzQwbVU3dzBoRkVv?oc=5",
+   "id": "98fd633cc534",
+   "title": "الأسهم المصرية تسجل تراجعًا جماعيًا في أسبوع وسط ضغوط بيعية",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hQ1NaRlpoWG02T2dYZ2lNWjhjdzkwZHJwOUM4OGVHdTZ3NFRXX1pwRXhmb1dmRkp3OTJyN3hoZUY3Z3VvU2IzODB4OVZBSmJxNjMtTzhB?oc=5",
    "summary": "",
-   "source": "Ministry of Finance",
-   "lang": "en",
+   "source": "بوابة الأهرام",
+   "lang": "ar",
    "topics": [
-    "IMF & financing",
-    "Growth & data"
+    "Markets"
    ],
-   "published": "2026-12-18T16:25:08+00:00",
+   "published": "2026-12-18T16:31:00+00:00",
    "sources": [
-    "Ministry of Finance"
+    "بوابة الأهرام"
    ],
    "also": [],
    "rumor": null,
-   "base": 18.95,
+   "base": 12.8,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 58,
-   "rank": 18.95
+   "importance": 44,
+   "rank": 11.24
+  },
+  {
+   "id": "e94034c9d25a",
+   "title": "ارتفاع أسعار الوقود يدفع مصريين إلى البحث عن «بدائل موفرة»",
+   "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNMVBEejRBZGJ5VzhmQUJFSm96VHF4cVNsNWxDNlphdURkdVRVT0huaUYzbDY5MkRHeVdnM1NuTDI5cFRSaEM0cTY2ekNZOE9FN3NFdzZhcEVkcDBaTG5zai0tX2J5Zi1fMG9qQTh6T0JSbEdaNmZ4ZFJHcHVBM1hKQVlTMk1wOWg3NE43LXl5bnJYdnpGaTNTWlhUdHJNTDV6b0xZWDlaWlcxbTViNnFoUmtKNm9ZbFlXeTJpX3BMOGNGZFVNclpieEN5Qkkzd2NSZ0NHeHVQUTZ4WkRncU4tdmVzYzlDdDdfQzV2RXZuYzcxSENLSXpXd2JMWEpRZFFpQ0Zkb3loRG5EUkdpbGpnNHRHbmVtalFUSVVzUVl5THkyN2JHQndsY0wzVUdXUnN2MVVWT3lXVWFsWldfMWZlNnFTZ1lYWnBPVDNnQTJ1cXRTZVZKMTVyUEJXYUZyTVhKQXZSQTNrMVZIcEVjX0RlaV9GS0J2czJrTWdNX3dfRlFJRTNBNWVZN205Yi1lSEprSHFra3BvQ3Z2NWdhWHQ5WVR3YWtWZ1RNbkNuOHBrdUlCZWxrZVlJMmFscXRQOVFONVNIbmNLSDVYMXFXNGZuaFFaeEVRS0NKT3QyVVNacnhsX1BzN0tYRkFjcTVNU0ZNQ1ZjMU9jVm5XOVpaQmgzMjNmdUdWQQ?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T17:33:59+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 12.4,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 43,
+   "rank": 11.22
   },
   {
    "id": "749f728addf9",
@@ -399,527 +710,28 @@
    "base": 22.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 65,
-   "rank": 18.85
+   "rank": 11.12
   },
   {
-   "id": "2a29f1960884",
-   "title": "المركزى يثبت الفائدة والريال القطرى يسجل هذه المستويات أمام الجنيه",
-   "link": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPVUluQUw1a1VVdTVudHdIMEdlRFJ1SlhhQ1ZWMkZyd1FfaERTakxhOGt0eGd3eVdjNS1nSUJObXNOelhPOFNscnFob0ZOU0IxTkJmV25BdGdnbXluNkh2cXJ2ZEVpSWctNjNRM1NESG1kcWI1dzIzai12UnRxM3N2M2w2U0dNUmp4bjFScGN3RnFic05CWFR0Rm1yZXRXRmlteFFMV1ZCU2s2UFhremlQeVExVlZqRTRETldvTnRiU1BRTmlGVVNwVDVISkxhbGxzN09BdVNPV0xrQ2w2b2NUV3FwNzhjWndOZ2JydW5zNGtOMENsd3ZQYlJNU3NqSGthQV8yUzVWUTg4VnRPMlpEZGRDZV9rbEU5cTZ4eWJ5dDVOT1hFZVJ2azViTmNpTzRPMUs2UndOVFBxUUxIUlp4RzRHMHBWblpKVlhHUGU3NC1DVnRZU2FqV3d6RG56ampORkw2eDJGSnB5UHlWMGY4VVlHcDRrRFZQYXFDYnJDZTU1VmlCLVowZC1iejJ5RWw4S0d0bXdIU1prTDV3WVpFQU1aZDZFdVVFZW9MM0YwU01ZN0g4dlQ2bWUwRkNaN1BtRWpaUEplb2xfUWs1czJURXQ0TGxqTUhMN0Jsd2VFZmpIejBXTHVUbTREMnRFREp1NmNsMVI5ZndqQkh4UWg0OWsybF9KdFRxMzd4cEZFWmtKR1lqczVWZ09HdDFUdUg0N2t2cnVDQW1sNkZDODZz0gGqBEFVX3lxTE5vblNpOEhSNVd2bGVNbkNGSXM5bmVpTkU3cDViZ3BwLUxaeVZnaE85V1ZEMzc1WkI1a2R0VW5XRXFmNG4yOVQyRUR2NmVBTGlVY2ZWYlB3bzNNMnlseGNRTXgwWGtUSEFVSkM4SU5nd3VscVozNXVwNUdranprZ2Zsa29makk5b3V2LVA5bmlFcVlWbDU1Vm5Db043LWNFdXVvTzYyQlZKMndfVWVXWjFuZm9wZXYxb2s0Rzh5a2x3Q2N1WW5yVGxBbG91Vi1taHZKbmR6RWJOYjJpdFBnMm5weVNJM1dhR0E2bHJ5Ny1ublJKRm5sSWV0aGUweEREVWlYY25xT2JleFBhOE9XeXNGWlVzY0QtdjgyM1dWamRydDBvZXNWNF9nQWFXVkdzaDd1MHBvYjJ3SUl6ZnBwTEVlYkNmRzBYUGFJYUhtNG5fNlE5eF9oZUpPb01WTUh3YzlqeVQ1OHBGRWkxSHN5dmdrSXJBanI4UFp5eXhlMXhpaGlRS2l1UDBwSWo3OVZBZzFXbDhremwzX3d5c0JnVDhKN2FoU1lXV3dRN1JsUVQwYzFUZk80VUx5aVlKRmpRWWJWZGdiT1RfVDRJaUUxbDdZWlloQ2lWb2JQV0JhWnZpRlltV3VJQnNBVU5CU1pGTkFHZHNkNXJlWnh1dGFrM25TTEtvNXVOZ1gteHdKMUZ4a2tVY0pGTlJlMDVlSGhicXBrakp5N0xIWC13?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-18T13:30:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 18.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 57,
-   "rank": 18.5
-  },
-  {
-   "id": "5017953c5e9e",
-   "title": "بنك التنمية الأفريقي يوافق على قرض ميسر لمصر بقيمة 500 مليون دولار",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNb2tPQWV3SFk0c2sxTGdVOHFLdjdYTndHWDNBUjNlZ1k2ZkpBbEhSRUpTa0hsSXZWdlVzNE5KemNUR05oczk5WlM5MGlZZHV3ZmdibDlUMmhVcWJWTElxZkZoaG5DZElNR0FWTlpreU8xc3ZfbGZFTm4wVTlYd3p5ZzMzaHFqR1F5OXp1cDgxRUdHRVJNOGNtcDNScVU2VEh1UmVfVDl2em8zZ0Rvd2dPT3pSb2VyNWNLSzZjR1BLMnNmWVhTZGlxSFBmRk1yZi00Y0l3SkxhSDNLTndfWXpkeXNRamtudGl1T1ZrLUNPR1ZiNXZWMVY2VmJKSmFCcG83VnJ2WDF3cGpTQ2ZJRDJvellVZ3VVcC1tRjJFVEVYdTN0bV9NaDFPLTJ3eFVJLUhlZjV3eXc2Wm1DNU02aHU2Y1dPT2otdmk3bnNpSnpLb0MtWFJCdUE?oc=5",
-   "summary": "",
-   "source": "المال",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing"
-   ],
-   "published": "2026-12-18T17:16:03+00:00",
-   "sources": [
-    "المال"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 17.8,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 55,
-   "rank": 17.8
-  },
-  {
-   "id": "731a1671e5f4",
-   "title": "The Monetary Policy Committee (MPC) at the Central Bank of Egypt (CBE)",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEt3bFF0bzg5QWN2eVNXQUhSXzFDUE42WHRtTFMyZlp6MUxSTEN2SUNvTzNtdUV1RGhkdUVSOVdjUWtIakNmWmZFYWdQZm40T0Jvby14dUQ2RTRXWTd4RmlWYkFMU3BHYWdKXy0xZ0hDSXAxMWswX3ZaT3NMUVVHZkQxZkc0Qk5NVzVhM3RNZlhjamdFN2x0QXE0V3dYN3pLX3k2QWg4VVBnNXBwUXc?oc=5",
-   "summary": "",
-   "source": "Ministry of Finance",
-   "lang": "en",
-   "topics": [
-    "Monetary policy"
-   ],
-   "published": "2026-12-18T14:40:14+00:00",
-   "sources": [
-    "Ministry of Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 17.0,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 54,
-   "rank": 17.0
-  },
-  {
-   "id": "d79fee4f0d6e",
-   "title": "تحويلات المصريين من قطر.. خريطة أسعار الريال القطري بالبنوك المصرية",
-   "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxObERiNDBuV2J2YU5SLURfb2ZoZ1dySHBCZjQ4dS1Zd1l2OE10cG0tMzZtUU14RjBMR2VrQVNsRFVhdW1fZkZiVDBXWXlsOG9ISzVMNEg1QlgzSnQ4Q1NwdjQ2OWd6emVnd0VpaHk2Uml4dFBjU0ZfMGJ2OFIzby0tbGFHTEhIeE5oUXRNT01yZTdtSVc1SDRHeVlKT1ZqS1BIbWJ0X2dKOEZNOFZzd0szemMyQTlUYUtPRDUyQVNmSDF0LU9WUEpJb0czbVhNNU95TDNhdGdZV1JBVlhtRUJVR2pFZlFqak5OeWhMT1VJX1U2b3dqcDFWc25EZEE1TnFSZDJON1ZDd25OTnVURC00UWQzSTNVb0FWdHVEVGU4SjE5ZFM3blpJQ1Z4MFRNWGMtZWZ4RkJ3UUFIejRBVkd4ellUQTgzQ2VsaVRHbi1SYTlKWlJzZU1TRWNIS1JOY202T2NOMjJTeUtFY1h0ZkptNVBOcmtqMDdvNFpWd2dKMHE3YXhfYU9OS2duNFlwMVBqWWVtUmFCN0g2QTdIMUl3a0dKREI3bjZPaVlJa2g4b3kzdFVWNUlxUlo0ZGc3SXF3amJLXzNGQWxKaTQwbHM5RGZ3bmhseWhrUXVvNGJkZmxfYnlwT3JJcTc0OUREcTI2amd0X0hIcTVjREtpU2Q2UkduaVFnWVM2c3lLdnR5eklxVmN2UExwY2FtSGN6ekhtUS1PZ21zWQ?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "External sector"
-   ],
-   "published": "2026-12-18T11:33:20+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 16.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 53,
-   "rank": 16.5
-  },
-  {
-   "id": "0a5f12e61ded",
-   "title": "الدولار بين المركزي والبنوك الخاصة.. 21 قرشًا تفصل سعري البيع",
-   "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPVEZjUnNZajh5NjNOc1RXODRrX193T3BhWEtHZ2NUNE9zWVY5VGg1ZDBIQzE5Q3EtbXdJTHZHeGZMMERKNXM0R0pJMThMSWhBTVU2R3llaEpMMjMyYVI4Q3dMU2FzOEJnakpsZXE3X1FYVTMxX3p5Ml9pZzZfc19mNDhyQmZZOHlPQUY4dTFNLTFvYTJ1MGhCSjZFU3lYSEkycXEwVWNvLVY3OW4wWkM0TGxiNFNDemY4Q0hBTjhaWUU4ZWN4NFdSQVNvZlVOUVNuek5IZ0M3R282OEVkdUxXeDA0SENta3RVREdZMWlqazUyVGdJekFLOG9vTjVDVWUwaWlzb2M5SVNQYkUyQnR1aWdyTi1kejRKYUlHRVlKbUlhRGNySmVSUzZKcWduVkJkT0l5T0pjVHdFZlBVUVkzWlFJa3FwUk5rYy1PanlhcWdRQVhIcVZuMFVvZFZUak9iVEowWVFoZmwwSzNJc2FYb2l1ME9FYkZVLVhfOVNySVdYNThVektnNV9IVUptZEl3NG91cnlmSXo3d0EzN0kzcjR1WWNyR1pKX1JVLXlVV2s5eHB1Sll2Q09YRDkzNUpLY2FlbVRIYTNmaW9xbFZhZDZGdWRvN3lBalJzLUxGRElSS2lxSzZhMGZR0gHkA0FVX3lxTE1pS3dfbEdITHk3ajh4dldEMUQyTDJfeDVEZ196RnJBcHJsNjdBR2NhN3daVHhBV2RmMXhPcTdVX0RKUVdOZDhTcUJfcDhYa09kNW9MOU1zcEIzZ3hqckpUeE5UdGI1eVZFOTFkZlFrWkZtb094NVF2OVdfazliWGllcWVkdGp0Nkc0QkozZkdzS05oVzk4a1B5QWRiYjFiMjFJZUNnZFB2Tzhuc0QwTGhDa2dnNmdjeU9HX1VkeTdaanJFaHZzN0N6cmdfSnlWUThrU0FwYlF6YmRtMWlBdFdpNVkyYkhPYktfbkZhaGQxWHA3eWJjQlBPRjN1R1hPY3hNVWhfc3dpY1dldF93dUxEUmF4YlNubExuUVdncDctMW9QSVFCUldUem82OFQ0Z0dDTEwzcWpPUVNEOGVTOGVROE5LWmFCaGhTeUJiNEN4VU9JU1FicThXU1p3WnQtbVdqeXd2TkdqQlE5Q05rcHBMMWVwSTBONnphaEhCb1BRX2FVYWJCTjJUSWZQTEZwQzdlZnJjVHMtTkc2eUVPMHNUeExDWi0ySGZqZUhlLUowN00zUEpHWEdULTc4RHd0am5sbjNxSHN0d0RodFpmRnllU0RlTldSZGQ3X3JiTTlrR29hZEQ?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Banking sector"
-   ],
-   "published": "2026-12-18T14:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 16.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 53,
-   "rank": 16.5
-  },
-  {
-   "id": "5ca88a47abe8",
-   "title": "Minister of Finance: Disbursement of EGP 1.9 billion as a new tranche of \"Exporters Support\" today to 560 companies.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYkttaWdLRnhUc2ZlZndqanVtRzl0bzVTeHR6czV4ZjdKVUp6eGx2cTVOOVIzcGJIYUVXcDB6OWpObldKTEQ2N25INVMxSnZBNG5fdWNoZ2NYelBfLXdfQW1yTEJkdWVhWTdLWG9MMDVGMkhXUjZ5cmVHSEN0Smt1dUpKZXJoVFFrZ1hyVjlJNW1JdWNBR21rVFd1Vy1GdUVpWXpFSFBVVzdoMl9sVFZPRXVHQWVRVERSTm96c2pFb29RbkI0aGQzOFdRa1Y1MV9tRkhra0h2Sk9ub0tVZXllSEVsc2xWd3YtM3dj?oc=5",
-   "summary": "",
-   "source": "Ministry of Finance",
-   "lang": "en",
-   "topics": [
-    "IMF & financing"
-   ],
-   "published": "2026-12-17T20:41:09+00:00",
-   "sources": [
-    "Ministry of Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 19.6,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 59,
-   "rank": 16.32
-  },
-  {
-   "id": "61f14f7d6452",
-   "title": "خبير مصرفي: تثبيت الفائدة متوازن ومدروس.. ومعدل الادخار في مصر 1.2%",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFNmLTctT3RQS0N0Z1dONU1HUEh5T3RWVGZzMG9qUkd3OVA1a1lqRVdlaFBWZXBXUC1iSHZ6TW5zN0NnQkVwQ0dFaXFCUzNFcVJNV2VvWFpoWGh1ODRLenByR1IwVzNvNHZxVUZ1Z2MwdkNjLXhhZGgycFhFejVBT0luWFE2TTl2Rzhfb0F0NVhJVWVJTjJ2SldJZE5CU2MyMTQ5Tk1RUQ?oc=5",
-   "summary": "",
-   "source": "الشروق",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Banking sector"
-   ],
-   "published": "2026-12-18T19:08:17+00:00",
-   "sources": [
-    "الشروق"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 16.08,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 52,
-   "rank": 16.08
-  },
-  {
-   "id": "888e527508b9",
-   "title": "متى يخفض البنك المركزي أسعار الفائدة؟.. خبير مصرفي يوضح",
-   "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNV1h6Rkc4UjBNUmFTa3hCY2YwY0NVR25lMjJtaktoazJZM1BpNncycmlGd2R3d1VJaUJHZ3lmYVNtenZQUzEzQzlHUnJvTzA3T1dyTXFrUzZtc0NfLUNtZDVqN0k5YmR6azRjd0l6eHdwc1VJeVlqT2NaMjFwVzdrdFBLTHlPYjc1MERIU3M3eUpJdXlpN1lqZ3pmVXlKOXEzd2NSTVVHMk5xNTJtVGdJXzhpNzhwcTUxcTIweFdKTnhkbzhILWpVbWZjVzBZWVp2OWh2SlZ2eEFmWnlJTC1Ya3F3bWN6b3FpcUYzemhxMzRjMmV1bHBtUDQtaDJINGNMUVRQM0xGUndXVzhUSEY0bGRKblFLUk0wTlpBRk1vME9jcjZLU2h1SWFTaEJsX2RGYXZsZ19LN3RXTzB1dVpXc0RRVEJwN3ZveThvSjdlQkVsUWh6clM5WFhOSFpXNkFqX3NEUGxHeU5La2ZDb1RSS1lNWHRyV1JRTW5rMTBfUUdwNUJQRmFiaGVPakc4QjZDOUhmbjJHajd0S0p4QS1DVzl6Z192SXk1QWhkZUI3c1E1TnRlUDFIaXZvTGJKUmhJY3NtVUh6NlJQUE1Zdzk0RGdQNWN2X2RnVS11RWdhMG_SAeYDQVVfeXFMTjZCSkhIbkZxb3prTU1uQjAtWThheEk2ZmVlVVU1dWt5LWNUeGFPb2lwVFNiVHhzc28xRkE4RVY4dUNocGt4NkRFZVRfLVQ0a2duM0k2UkhrUWJ6Z20ySXI3SmNGVWtLMktlTHBmaWp3V3JhWEJTTzVFNFFUN0NTN1BESTRtbWpRNE9NV0twMU0xVWhvTGVkckhHTVhSNEQ4Sjc3Q2lOODhMd1lzS3VWUkIwbzdiWnpWLVhvZER0aTdydV9zLVhWcGZ4cFY3ekN0aUhwcF9CbnBNaE1pdnRxNEtrRUVfenF6Z0hLVGk3OWtNNy1lMEMxYWhGeUVrckJzbTJoOFA3QjdNa3F3NFVDSkg2dVNYRGxyWDQ1bmczcHVYam1IeU12VFRoSTNyUGUza0VUTGMxRUdtVENEUWxDaDJyczBiN0lOT2tnX282eFFnYmRRR003ZUVpUzI1U21ZbE5tU2dpSFMwVmJpNEFEODB4NndiOWI3b3BBVzIyMjVMMzUwTGRJaHhtUm5NLU9ZMGQxdWJlbFEzbGd2WldKc0ZTVmllVThLYWdRZkhMY19yQ1lDdFUwUTBYR1BWNEo4aHRtTnJpLU0wV2RDa25KMkJyYzJrN2ZsdTZCMVItY1VUeElUT3Fn?oc=5",
-   "summary": "",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Banking sector"
-   ],
-   "published": "2026-12-17T22:20:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 18.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 57,
-   "rank": 15.83
-  },
-  {
-   "id": "de243981164b",
-   "title": "رسميًا بعد قرار المركزي الجديد.. أعلى عائد على شهادات الادخار في البنوك المصرية (الـ100 ألف جنيه تكسب كام؟)",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkNW40akhUbXY0NExEMXN1UTZoV1BmNXZ2bnIxdllxZV9yUlVPU3MxSkJaZkJsenJ6cGpKaE5EMjFZblE4MlVfc0N0RFBQV1NUTW9SZEJuWWF6Xy14LXdV?oc=5",
+   "id": "75b5fa0f62d9",
+   "title": "بفارق 240 جنيهًا.. «الشعبة» تكشف سبب الفجوة بين سعر الذهب في مصر مقارنة بالعالمي",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lazJrdEFiZGlNeTVzMEtINXA3TElFaDlSUkJrUmltUGhUOFdxXzJoRXVMZTMyWG14V3ZNMkZyRUFpWHNMdHgzTjNZR2pJT1NvN3FTU1htVDB1OE9GX1Nz?oc=5",
    "summary": "",
    "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
-    "Banking sector",
-    "Regulation"
-   ],
-   "published": "2026-12-17T22:11:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 18.46,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 57,
-   "rank": 15.76
-  },
-  {
-   "id": "3a5377407560",
-   "title": "رسميًا بعد قرار المركزي الجديد.. الحد الأقصى للسحب النقدي اليومي من البنوك والـATM وإنستاباي (تفاصيل)",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82RFFiNWM3VmZXM0ZUZDJTdmxjdVdxQkdnQ0xTOUFWaDNUVTQ2R0Y2a2dvTmdVaHUtbnlnYXRvc0ZPa0Rhc0EwN0pLTE1TaDZKcEZvdG43bEx1bXppX3lB?oc=5",
-   "summary": "",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Regulation"
-   ],
-   "published": "2026-12-17T22:11:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 18.46,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 57,
-   "rank": 15.76
-  },
-  {
-   "id": "2b5096cace3f",
-   "title": "هل تنجح «التدابير المشتركة» بين القاهرة وأبوظبي في احتواء أزمة «بنك مصر؟»",
-   "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPUU9ELTNKREJ0dlVQcVVzaW55N1VXaUdsVWlzVExYb2xPVTFPb1NkZzAwM3VmejZfUVo3RURYczZKVzNlNkpNYWNFbWp1cTlJUEVobk5KZWRqQ0FTWEtWRExfdlZ6M1pmTEVUSjhTR0EyMWN1b21nWmxpMUEtMVZtMzBJc1A3Z2ZicVdJWXN4MmJDNGVJOU5CbHJUNlJjOHgzM1FQV3Bka3dXaVdsd1o3di0zMUxOcnoycWZTUXVsSTBLdUIyOHJvUXhtNjFFMktVNVFqNldJMTBkcmE5dFQtYVVYdXM1enQyNHo5UVlqa3htNGFyc0toNnpoN1RlZVNaQVpqNnFReXJTcldreHNkWUhVUGFsYTRtVndpNU1ScDNFV1dMbUhNNGR1TkZYQzhfX20yWlViV2JSUmtUUGswekhsYW5qSFZ6aVlCa2lRQnBHN2dMbGFxZG9FSmVUT0VrUHFEMm41QVBVak5fNGJmSHJKakwwUDNSdzV4VFdrc1lGTEpuSzJrcWxac1NHbGZnVDlfX1otRHluM2YyY0R5QjBNQ25tenAweGcyUHVzRlRyTjhLWlN6YnNIU3pwbF9tcUl1TXBWVENfOEttNDdlOC1mc0ZxMEE4dWZtMkQxYXlaR3pvUm1tMjMxNWdXSE1NM0N3UWkyM2QxVjgtbGdDRTZ5Vnh1WHgyUUNPOGctYzRnRm1pd21nQXlGWGFJVkRCQXIyaERuWFFfQUtPVnFFTThBS0NIMHY1ZGp5d0JnRk5TdW9qdWl6OEJId2FqNGZaajlnUHFqWjlOcDF3MHRiUXFhU05uZ3Nxd3ViaUpRQjJTUFFzSGJuVUp0dktfVmYySnc?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-18T11:54:42+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-18T20:39:17.373353+00:00",
-   "importance": 51,
-   "rank": 15.55
-  },
-  {
-   "id": "eceb9abe20dc",
-   "title": "الذهب البنفسجي يتصدر التريند.. سر الجنيه السعودي النادر ومكوناته وسبب لونه",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93VjdBVjZlRmxBam1PemQwVlVVVWVDNHQ1YU8zaFRLaGdwbVVJMzVITzNhQVUyRWNlU3RhX2o3NFlzMEFicmx2c3p0eTJpbGp0MU4zVzJaelRDTDlB?oc=5",
-   "summary": "",
-   "source": "الوطن",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
     "Energy & commodities"
    ],
-   "published": "2026-12-18T16:05:45+00:00",
-   "sources": [
-    "الوطن"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 51,
-   "rank": 15.5
-  },
-  {
-   "id": "1eebaba2fe10",
-   "title": "بعد قرار المركزي.. تعرف على فوائد شهادات بنك مصر اليوم",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XQzZ2S1FhT2N3Rm5tM0owdUZfaUEwSFllX3E0OXhIWmNCamgtR2ZXMWtJdk45SzRzQzNiY0xKVUpsR2tEMnJGYXpKNExmWGRHVGVOQ2loaVRBYzgtT19R?oc=5",
-   "summary": "",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Regulation"
-   ],
-   "published": "2026-12-17T20:20:00+00:00",
+   "published": "2026-12-18T18:03:00+00:00",
    "sources": [
     "المصري اليوم"
    ],
    "also": [],
    "rumor": null,
-   "base": 18.46,
+   "base": 11.75,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 57,
-   "rank": 15.28
-  },
-  {
-   "id": "2975ab5e9c7b",
-   "title": "البنك الدولى يشيد باستثمارات مصر فى البنية التحتية",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBscXUyOGw1YWd5SGx2VlFrODVzTHVYNEpXYmlZM0s1ekNHcGhRckVCNEhYd0xfMFNDeThHVFhtYU1rV3NlWEFKNjFTTUE4b1RrTi12cUkwSjFuZE5GX0t3?oc=5",
-   "summary": "",
-   "source": "بوابة الأهرام",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-17T22:55:46+00:00",
-   "sources": [
-    "بوابة الأهرام"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 17.2,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 54,
-   "rank": 14.86
-  },
-  {
-   "id": "25320c4520d2",
-   "title": "سعر الدولار ينخفض مقابل الجنيه في 9 بنوك خلال أسبوع.. كم سجل؟",
-   "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPYnBidy15alY5cUhNeUV6WmdLc0tXa0NzeV9PUi13RlZuY1FjSDliR2QtamthcU9qZE45azdlb1NFYTVHNTlWVjVuNktkdVdSQnV3c0dxOUE0QUpRYzhGVnRQVldodWx6LXFrYm5HUXc5dTFoUlRjLURtV2taRk5tbElHMG9SOUpwLUtVWG12OElpQ2Z3bEhrT1hzb1JEZ01VdWVwSUppZkFtLU5BOGFwMHg5ZXlDaUdEeFI3NGlCTi1PM1g3Y3YtQnZkSUE3SDRmZmN0LUJLODhhV3dQZ0EzaWtVd3huYXFrY3pydDVweG4xVHZRQUN3aDV2NVgwQjJnZFBhMkxnRFZaT0ozLURJTHhWbHV0bU5wWUQyMUdRMFBpUUFNZzNsYzZwSy1aOThGUWdSRnBJMUhZbUtNTkFmcEdEazFJSnEyU3RNYTUxbmNLN0dodmZMSWdub0k2RzdQbGVsVFlYdXR0dzR0Q0FUdUkwYzk3RFBhenl4Q2dCZm5SSkM3d1V3Q19TMGtoaXp4VVVsT0E4WnV4NEZrRG10Vl9vcDhwdEIxWVVCcW02V1V5QzQ3NXI5Y01BUW11VmNTZ0JldDdpTzVKaXMyajlUZkI3UDVjcFlsZ1lid182Q0huWXg2RkFlQTZnbDFaaThuVW1wTC0yeDU5UdIB_wNBVV95cUxQZ1ZDUFlEaTZTU1RpajgwWEw0V0pUYmhUZ0dqTDlEWkhrdHF5cjRSSFpSM0xuTndvRlgya1MwUWUydllDUmt5OGxxM1oxaDVFem1XV0UxX0FUSkhWbG12NFZxZ2p2bDE3SU9DQVFWdVRjSmdYaVVmSS1seXR1cEcwaHJiUVcxaVdUUXhMX3ZISUhFdTJTV1pUajhLS1c0c1VSYkJsVnBNM3dtVnBkSnpnRDVNRHo4a1gtRDM1OTBjR0xadHU4UC1DbENZUW9VNDk2UXNQZDlBRWU0cU5CMnM0TjBZMHdJZmV3eG5zWWtFeUtRdXJ3UkZ4OHlJSElJVDF1Q0xudFFRWlBZTWItUUhUUEVRZlhDcVdSMUtrMHlUNDVhZHJyOEVnczNGOFIxY1FmLS1QQzhuRWVFWC1sNmxvUWdHOHpKaEpUWlZMaDBVMVA5d1p6N2hwMmhid0l3TXZqQS1XYmNwQld3d01UVWlDRVU2R3hQcTA1WkhuOFItYWdlR2hnYjdEWGptaGRGSE1PcFhTM2VRRkVxZW9lMXVHZ2ZUazVIcXFxNktxelRGSU8tRnBpS2ZNQ2F4YzJSZ0FRdnRKWng1N0NjTlR4N1FQN29jWWd0UGFhVVN0dG95X1JRcmJRMjVjZjVZaVlSdWRON2Y2eGlKeWs4TDB2Qk44?oc=5",
-   "summary": "",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-18T09:14:48+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "also": [
-    {
-     "source": "مصراوي",
-     "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNa2swUVJMLXZHT2ZYRV8ySHU4OHRnUk1zN2I2V3NUSktsM2ZiWXI4QjFzdWhkdFBxUUM2WXlRTllrZ0VmUXBKOGh5U1VHRklfNnVJNG5ydmt3ZlEybDNyY0Y3NURlUFphRUV2bnZRNUZqRWNvQzhBVEYzS2ZRUERUVmpSc19TUkdfWWV3QmU2S2VNMldwZnVDbmZpRE92b1ptV0M5Z3lMVlF3Vjg5YUo4VXlpQTg1c2FYQmZaWWdHa1piV2pjYVZ3eG1MemNQeThFRjJzM2VCNnBMbFZadGFfeHpqN3ZQYllIczJEVGotTVJ5VnRDaGhkUWRXSXU2cWw3UEtjQnVidlZ6RkVaMmE3ZS1MN1lid0VFcHlLeUtETmZic2RJa3JIY3o5MFNBZnUyQzh2SkdPQ3Q5QlAtdmszQXlGVGtoaVBVV2FGX3JuQ3pFTTF6Y1phSzRRWl9pNXMyRV9FWHpHRlNYaTRRY0szZU1YRWFZR1lUV0dPcWVkd0hzb003TEtCWHFnMHdWckxOZnA5eURCRDNUV0tZem90aUN2WE1RN0t2X29aaWFDV2Z2dzducVFoaXdvcGdLTTZnYkJyQjg5M3JOQWl4c1VoTUdXUmxjV2ZMdHZhNjFyOGY0RDU5RzlwbWlJeVc3b2xRdW15TnMtTE9pSi15SWs40gGEBEFVX3lxTE1OVk1FUTRBUENqbXRVN25ORmZLQ1U2VTh5d2ZnQnNrdEkwalZhNFJ0UUs5VkVrNXBWQ25FeS1pMTFwT0UyM1dOUlV5RmFiekZITTljU2MwNUxDWXFGWWZJMm5FWmdFUHdSZ1kyQS0xZUozRUNGWTZPZWQ0RjlMU0lKemhyZDRFMVlfOV9rbEk4VXBtVzdEYlBFX2w5TWd4U2NHUGNxYkNrXzNzSFI2cXFjNWdZV29aNTN1dnpVLU5KMmdaN2k0dlRyR3g0QlBDV0ZHN2JPODBBc1JVT0tWTmpEamJTd1VMY3JrYXF5aDNWLTQwTlhod1pyYnN6N3VBYkZMNDFzQ0xQSk5vaEtSV21EVTBwNXEyaVNOVnJiMnF1aW92V0NTa1pkNWx1bkJORWNITk9RbWNmeUZNbXlha0xPV2VEWVB5UDc3OFExcWpZYUR3bDhMSGV0U0JOWDhQcHZ5Nzd1X3BjWDJjRVpDNTRoMWxYeVMwcVRQdWRwY0RJX19nWjBieG9zem1PUC1zcVBiVFBUWkVCOWpLSk01M1pUNkJOUG9Gckl0UUZqaE9ZdTdyWVMxZlYyWWhiQnRrblZaSTgtX0lCcU12VWpBMHNQaFpRUGNmMzE4cEtGbGJOdGRiZDJBbjJFUVRiQmVnSVB4NDNjLUxPLWNWQTZMWlZ1Q1JINg?oc=5"
-    }
-   ],
-   "rumor": null,
-   "base": 14.8,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 49,
-   "rank": 14.8
-  },
-  {
-   "id": "0798839851ab",
-   "title": "كيف تسهم أراضي البحر الأحمر في خفض الدين العام بمصر؟",
-   "link": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQS2tlbTRWNnVwYkJQdjVTTW9HSnUzNDFxcEw3aHhNb1FsM1VvdGZ1c1E4SzdVajBqblZyMkFDSEdLMDNVM0UwNWIwVHNmeWtZWno5T3Y0OUxxSWh3RWVXOEFseWE4WlZtSTRpbVphSzZ4WVBCQjBwaUdJWUhsWmd0cm1KTXIzRUdGak40aHVENFB4b0d0MmNjSGFjU25pa1N6OFpJN3RPaHJPNHV5QlFuTW5nS2tsRnZLVEpxeHRiMWZJMm1BSkxCNHVfZ3BxbFF1SFYzTHZ3NWNpMG1EVzBCamR0RnpoQVQyVVpxRUIyVkNrTmh5Z2pOd1hPaW1lSE5sRnRkOXZiMDJkZ09JQkt2QXM0YnpGMTgxZ0hEYjI5U0IxN0dLZ3RsaW5EREtKS2FqcFFvN2V6VFhOYktUU2d5OUlqT2NLcDBfMkRjZGFGak40TkU3dGJaLVhVTGYxemJDTENlQUtWUXU4T2dCdFZUQXdMbU9Ka0RnbVV5TnAzX1hLVnpCbE1fcG1JanQxRHRISWJPdzEwOFRXYkZGVnBRcnpHdnpfMnhQOGhIaHBtRVBicVFRRTEwQ3dXR2JwTHRCdktDVDVzRHFmWVhVVkotTXNSUEg5ZzZuV0JIdkNQSzdvNVNUUEFtRFZhdEZFMExLX0NQdy1rY1FYV2hxN0hud2Jsa1JNSU5YS0FpMzFzTUt2VTZlYXdkR2plZFI4a1p1Tm5IQlQ2ZHZ4cUU0S2FGcUE3QzFSWXdXajhqTklueTZqMzhiNmc3OTNsUndLR1Q3bXdOQzJkRTJFZ0hYSmZicVZR?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Reserves & debt",
-    "External sector"
-   ],
-   "published": "2026-12-17T23:12:59+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 16.6,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 53,
-   "rank": 14.41
-  },
-  {
-   "id": "4598befee3b4",
-   "title": "الأموال الساخنة تعزز معروض الدولار في أسبوع.. كيف تحرك الجنيه مقابل العملة الأمريكية؟",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNSHFIejlET2otYi1qNi0yS0lVYTl4Q05JQjhFeVBaR2hFQ2h5eXZmeFBaTmt1c2YwNTMyRjgyU0JHWS1yaDZaeDVDSlNYX21ERXFobWFVQUpHMFNHSlFj?oc=5",
-   "summary": "",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-18T19:57:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 14.26,
-   "first_seen": "2026-12-18T20:32:02.248702+00:00",
-   "importance": 48,
-   "rank": 14.26
-  },
-  {
-   "id": "9ded0d98649b",
-   "title": "كيف تحرك البنك المركزي المصري بشأن أسعار الفائدة على الايداع والإقراض في 2026 ؟",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbGhzdFJtYVpDYTNsbDh2QlBWSDJOLUtoNXdJbzlybC0tb2JzaHgySXVLbnlHak1fQ0ZVLXVsUG92akVxeUpzSFpPV0hCVGFCbzFsQ0NfUjd3TV94bFB4Z0hLYTNRdWx2Rl9URzY5THNUYXNicVIyLWQ2S2Z3XzNNODVrZEd1Y2VEenhOazg0UzFEd2JRRWVzaWdISXdtbTdMcDY3bUZ1T3NmOF84aTlaRV9DR283SkVFTzVQcGFqX2ZTNFNudV8zMXVHcFJhRFVNc3U4dFVnYjR5OGM5REE1bTU1ZXZ4NVF5N191QURTdUI0LU42?oc=5",
-   "summary": "",
-   "source": "أخبار اليوم",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy"
-   ],
-   "published": "2026-12-17T19:49:39+00:00",
-   "sources": [
-    "أخبار اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 17.15,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 54,
-   "rank": 14.08
-  },
-  {
-   "id": "152b32450210",
-   "title": "البنك الدولي: إصلاحات هيكلية قد ترفع نمو الاقتصاد المصري إلى 6% سنويًا حتى 2050",
-   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPZ3dmbVJKQjlXMl9iVXZmSXk4N2ZTb1ozUHVVWmpSdUZYNTBvNi1YeDRHZ01iYlZ2TERsRzZCZnRhbHllNEw1YUJHQXVQWmxYNXIwdzVNRW5OWm1zb21LejN0STVGUHhXdHVQZGhmeVZSSGFQZGxHZWFUMUR6aEFyMXdBd0NQMkYwbUhXanVpeG4yQ21JTUhTOS1xVFVRM0tmSDVxWkNqYTZ5N25RanhpMHhCWVIxTmZJZjRpMXFZbEJfeE5EY2xrd0RWVTQ0V2dDV0xiVGZ6cUNlODhGZUwtY0x2YjdMZHd1c2lwTVE0TXUxRjg2YVBka2V3bVpIQ2MxZ3ExNThoOWdIWTM0QWpjZi1qUWlLaVNyb0g2MWM3aXlqUDlYR0o4eEJpY1VSRFEtTkxNb21FVXlKcWNXQ0ZiNTdvYWZJOTBrLU9iN1NFdHhZbzdDUXlSS3BfX2RlWjhxLUo5LWdvXzlxS3Vqenc2SG9YTl9PTHNEWGtiUW1TZ1VweDA?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing"
-   ],
-   "published": "2026-12-18T05:32:59+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 48,
-   "rank": 13.72
-  },
-  {
-   "id": "29f51ea833f7",
-   "title": "الدكتور نوار: الاقتصاد المصري ينتقل من إصلاح تفرضه برامج التمويل إلى إصلاح وطني مستدام",
-   "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQeWkwZ2dTQTM0a3U2MkpJZ2VYVlZaTnJJOF9CRW1VS1FpME5vdHBIZDE2X3BPNGdSdlU2WjVqd0ZOUmR1MFA4THQ3clRJSW5DY0dWdEVra195dGpydURUcjNucW5WaVlwS1FKc2lTWTZTQm1pZmNYYzJkRkdlYlgyNDI1c0tZSEJfZ2t6TDZpdjdJcUxRMGo4WmcyaHpqR1R3X2QyTDMtYWNKR0VNek9BWV8xSGtKVFMwT3MweW5tQ0U3T1NXbWtlelpUV1Aydk9BS1c5el9qV2FhTGs3VWJOTVhaMXM3YmlkV3dPQ2xIQ2k2SGdlbE51WjZRdmY0Um9uX1gwT2NkZWt4ODhZdlFJY1FSWXJreVQ1Qjh6aWlFeV91MXlhemkzbjA4SmhvOU9CS3A1R0hpNS1MRzVyX2ZLaG5DOGU2Z0dWY0FEYnhCQWVzR2djNVItelBsYjk3QjlXamUyd3NaZ0Q4eUJZVnZPdGU0OXlJOEVZZnppQW5PWTlRdw?oc=5",
-   "summary": "",
-   "source": "أخبار اليوم",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing"
-   ],
-   "published": "2026-12-18T08:40:40+00:00",
-   "sources": [
-    "أخبار اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 13.45,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 46,
-   "rank": 13.44
-  },
-  {
-   "id": "e31a96a8996d",
-   "title": "المركزي للإحصاء: التضخم السنوي في مصر يسجل 27.1% في يونيو",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ybVB2c2p6eFlrVWdtTDlSTmt5Wm51Y25zSzBpSjd6Zk9fVmpzM2NtVGVzMXpEdVJEQm1SRW1iRFMxTW1zXzMySkFLM0VNUU5VME9F?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "ar",
-   "topics": [
-    "Inflation"
-   ],
-   "published": "2026-12-18T08:14:31+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 13.2,
-   "first_seen": "2026-12-18T19:50:28.173973+00:00",
-   "importance": 45,
-   "rank": 13.11
-  },
-  {
-   "id": "1bfb6e4d04ce",
-   "title": "الماظة للتنمية العقارية تتخارج بالكامل من بنك البركة مصر بصفقة قيمتها 623.3 مليون جنيه",
-   "link": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQRFVFelFfSUlzam5pRkRuanhrTmtWODdaMm9CbVBuZm44VUF1TXVDaF9rd3d4enJNZFJHWW5FLU9ZUXpyVDIwZ3J2eUdoRkxSMURaUHJ4QWwyVVlhS3B0ZHVOQnQ2TlJTbG9IT2VrZzNoS21UMUNfTHY0cVZvRi16QVJRMGZTNGRiRFotMmFWZ1VyTFJjUktBbEtzVG5VYkNiX19xc2xDdXVsSEpVZDcwSXBSbHRUYW9CWDNnS3dRNW5BTGJoQzBJMWZLT19DaC1GRVVLNDljN1hkU0swVjFLRjJIZHNrNktNTzU4bGFKaTlycVBLZVNIZDlIUF80MlVLZHhHeW41WTk5aDJ5OFBRekZqb3lwVjJERGVVek5JcjhTS2dkb2FsekluUTRkeE9rcUJ2SHkwNlE0cF9lU3hxVGp3dHpKN2dLQlBmTkFXUUZRWnN3bkVyVzViTG1yNzB1WXVickxscGtYeE1telZzZDB3WXVTY3lHZVpsX3FRNkhFOU9BMnU0RlJXLTZtTkxTWUdqU0hMQUxVNlo5M1VwUU5OTkFEZGNTY1RWdVJ5TUVlSVZpS1k5ZUxNZXFBRFNFTlFsRmxKYVFaYlJQS09EWXV4YjJqV1puYkFlV3M2aWZ2NVI1YTJzUUdWbk9QbmVYQS1qMG1tWnlQYjdkRU5TN0FOd0hLMXFhUjQzT01BbENZenYtNkN6WnRTTTlQdEVMMHFGUTR6Rm1LMVV3TERWb29tX05qX0lILVJycWR2R1hYUXZ5UXdZbzZhMmxwVWZkNjY4V3hGeEFOSXNSLXJYM0lKMVNKd25FSkd5TC1sdlpleXp3V1dOS0hmYVpFdHpjMVhTR01LVTJSNUI0SmNuWXgyX0VJWG5MblE?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-17T21:34:01+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 51,
-   "rank": 13.1
-  },
-  {
-   "id": "98fd633cc534",
-   "title": "الأسهم المصرية تسجل تراجعًا جماعيًا في أسبوع وسط ضغوط بيعية",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hQ1NaRlpoWG02T2dYZ2lNWjhjdzkwZHJwOUM4OGVHdTZ3NFRXX1pwRXhmb1dmRkp3OTJyN3hoZUY3Z3VvU2IzODB4OVZBSmJxNjMtTzhB?oc=5",
-   "summary": "",
-   "source": "بوابة الأهرام",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T16:31:00+00:00",
-   "sources": [
-    "بوابة الأهرام"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 12.8,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 44,
-   "rank": 12.8
-  },
-  {
-   "id": "81286a0630c5",
-   "title": "مصر تتفاوض على 200 مليون يورو من أوروبا لتمويل خط كهرباء",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05aDNFSlBUdTR0bm1zWEtUczd6VHJMNjN1YUk0TmNUbURGTTRRWnY2b3lrMnZfcHdRVlZwQlRIQzg2Rks3bW1KbUI2QlN0d29CM013?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing"
-   ],
-   "published": "2026-12-18T00:44:07+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 48,
-   "rank": 12.76
+   "importance": 41,
+   "rank": 10.79
   },
   {
    "id": "ff59a6b2b724",
@@ -946,7 +758,485 @@
    "base": 12.64,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 44,
-   "rank": 12.64
+   "rank": 10.68
+  },
+  {
+   "id": "25320c4520d2",
+   "title": "سعر الدولار ينخفض مقابل الجنيه في 9 بنوك خلال أسبوع.. كم سجل؟",
+   "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPYnBidy15alY5cUhNeUV6WmdLc0tXa0NzeV9PUi13RlZuY1FjSDliR2QtamthcU9qZE45azdlb1NFYTVHNTlWVjVuNktkdVdSQnV3c0dxOUE0QUpRYzhGVnRQVldodWx6LXFrYm5HUXc5dTFoUlRjLURtV2taRk5tbElHMG9SOUpwLUtVWG12OElpQ2Z3bEhrT1hzb1JEZ01VdWVwSUppZkFtLU5BOGFwMHg5ZXlDaUdEeFI3NGlCTi1PM1g3Y3YtQnZkSUE3SDRmZmN0LUJLODhhV3dQZ0EzaWtVd3huYXFrY3pydDVweG4xVHZRQUN3aDV2NVgwQjJnZFBhMkxnRFZaT0ozLURJTHhWbHV0bU5wWUQyMUdRMFBpUUFNZzNsYzZwSy1aOThGUWdSRnBJMUhZbUtNTkFmcEdEazFJSnEyU3RNYTUxbmNLN0dodmZMSWdub0k2RzdQbGVsVFlYdXR0dzR0Q0FUdUkwYzk3RFBhenl4Q2dCZm5SSkM3d1V3Q19TMGtoaXp4VVVsT0E4WnV4NEZrRG10Vl9vcDhwdEIxWVVCcW02V1V5QzQ3NXI5Y01BUW11VmNTZ0JldDdpTzVKaXMyajlUZkI3UDVjcFlsZ1lid182Q0huWXg2RkFlQTZnbDFaaThuVW1wTC0yeDU5UdIB_wNBVV95cUxQZ1ZDUFlEaTZTU1RpajgwWEw0V0pUYmhUZ0dqTDlEWkhrdHF5cjRSSFpSM0xuTndvRlgya1MwUWUydllDUmt5OGxxM1oxaDVFem1XV0UxX0FUSkhWbG12NFZxZ2p2bDE3SU9DQVFWdVRjSmdYaVVmSS1seXR1cEcwaHJiUVcxaVdUUXhMX3ZISUhFdTJTV1pUajhLS1c0c1VSYkJsVnBNM3dtVnBkSnpnRDVNRHo4a1gtRDM1OTBjR0xadHU4UC1DbENZUW9VNDk2UXNQZDlBRWU0cU5CMnM0TjBZMHdJZmV3eG5zWWtFeUtRdXJ3UkZ4OHlJSElJVDF1Q0xudFFRWlBZTWItUUhUUEVRZlhDcVdSMUtrMHlUNDVhZHJyOEVnczNGOFIxY1FmLS1QQzhuRWVFWC1sNmxvUWdHOHpKaEpUWlZMaDBVMVA5d1p6N2hwMmhid0l3TXZqQS1XYmNwQld3d01UVWlDRVU2R3hQcTA1WkhuOFItYWdlR2hnYjdEWGptaGRGSE1PcFhTM2VRRkVxZW9lMXVHZ2ZUazVIcXFxNktxelRGSU8tRnBpS2ZNQ2F4YzJSZ0FRdnRKWng1N0NjTlR4N1FQN29jWWd0UGFhVVN0dG95X1JRcmJRMjVjZjVZaVlSdWRON2Y2eGlKeWs4TDB2Qk44?oc=5",
+   "summary": "",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-18T09:14:48+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "also": [
+    {
+     "source": "مصراوي",
+     "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNa2swUVJMLXZHT2ZYRV8ySHU4OHRnUk1zN2I2V3NUSktsM2ZiWXI4QjFzdWhkdFBxUUM2WXlRTllrZ0VmUXBKOGh5U1VHRklfNnVJNG5ydmt3ZlEybDNyY0Y3NURlUFphRUV2bnZRNUZqRWNvQzhBVEYzS2ZRUERUVmpSc19TUkdfWWV3QmU2S2VNMldwZnVDbmZpRE92b1ptV0M5Z3lMVlF3Vjg5YUo4VXlpQTg1c2FYQmZaWWdHa1piV2pjYVZ3eG1MemNQeThFRjJzM2VCNnBMbFZadGFfeHpqN3ZQYllIczJEVGotTVJ5VnRDaGhkUWRXSXU2cWw3UEtjQnVidlZ6RkVaMmE3ZS1MN1lid0VFcHlLeUtETmZic2RJa3JIY3o5MFNBZnUyQzh2SkdPQ3Q5QlAtdmszQXlGVGtoaVBVV2FGX3JuQ3pFTTF6Y1phSzRRWl9pNXMyRV9FWHpHRlNYaTRRY0szZU1YRWFZR1lUV0dPcWVkd0hzb003TEtCWHFnMHdWckxOZnA5eURCRDNUV0tZem90aUN2WE1RN0t2X29aaWFDV2Z2dzducVFoaXdvcGdLTTZnYkJyQjg5M3JOQWl4c1VoTUdXUmxjV2ZMdHZhNjFyOGY0RDU5RzlwbWlJeVc3b2xRdW15TnMtTE9pSi15SWs40gGEBEFVX3lxTE1OVk1FUTRBUENqbXRVN25ORmZLQ1U2VTh5d2ZnQnNrdEkwalZhNFJ0UUs5VkVrNXBWQ25FeS1pMTFwT0UyM1dOUlV5RmFiekZITTljU2MwNUxDWXFGWWZJMm5FWmdFUHdSZ1kyQS0xZUozRUNGWTZPZWQ0RjlMU0lKemhyZDRFMVlfOV9rbEk4VXBtVzdEYlBFX2w5TWd4U2NHUGNxYkNrXzNzSFI2cXFjNWdZV29aNTN1dnpVLU5KMmdaN2k0dlRyR3g0QlBDV0ZHN2JPODBBc1JVT0tWTmpEamJTd1VMY3JrYXF5aDNWLTQwTlhod1pyYnN6N3VBYkZMNDFzQ0xQSk5vaEtSV21EVTBwNXEyaVNOVnJiMnF1aW92V0NTa1pkNWx1bkJORWNITk9RbWNmeUZNbXlha0xPV2VEWVB5UDc3OFExcWpZYUR3bDhMSGV0U0JOWDhQcHZ5Nzd1X3BjWDJjRVpDNTRoMWxYeVMwcVRQdWRwY0RJX19nWjBieG9zem1PUC1zcVBiVFBUWkVCOWpLSk01M1pUNkJOUG9Gckl0UUZqaE9ZdTdyWVMxZlYyWWhiQnRrblZaSTgtX0lCcU12VWpBMHNQaFpRUGNmMzE4cEtGbGJOdGRiZDJBbjJFUVRiQmVnSVB4NDNjLUxPLWNWQTZMWlZ1Q1JINg?oc=5"
+    }
+   ],
+   "rumor": null,
+   "base": 14.8,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 49,
+   "rank": 10.54
+  },
+  {
+   "id": "5ca88a47abe8",
+   "title": "Minister of Finance: Disbursement of EGP 1.9 billion as a new tranche of \"Exporters Support\" today to 560 companies.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYkttaWdLRnhUc2ZlZndqanVtRzl0bzVTeHR6czV4ZjdKVUp6eGx2cTVOOVIzcGJIYUVXcDB6OWpObldKTEQ2N25INVMxSnZBNG5fdWNoZ2NYelBfLXdfQW1yTEJkdWVhWTdLWG9MMDVGMkhXUjZ5cmVHSEN0Smt1dUpKZXJoVFFrZ1hyVjlJNW1JdWNBR21rVFd1Vy1GdUVpWXpFSFBVVzdoMl9sVFZPRXVHQWVRVERSTm96c2pFb29RbkI0aGQzOFdRa1Y1MV9tRkhra0h2Sk9ub0tVZXllSEVsc2xWd3YtM3dj?oc=5",
+   "summary": "",
+   "source": "Ministry of Finance",
+   "lang": "en",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-17T20:41:09+00:00",
+   "sources": [
+    "Ministry of Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 19.6,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 59,
+   "rank": 9.71
+  },
+  {
+   "id": "888e527508b9",
+   "title": "متى يخفض البنك المركزي أسعار الفائدة؟.. خبير مصرفي يوضح",
+   "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNV1h6Rkc4UjBNUmFTa3hCY2YwY0NVR25lMjJtaktoazJZM1BpNncycmlGd2R3d1VJaUJHZ3lmYVNtenZQUzEzQzlHUnJvTzA3T1dyTXFrUzZtc0NfLUNtZDVqN0k5YmR6azRjd0l6eHdwc1VJeVlqT2NaMjFwVzdrdFBLTHlPYjc1MERIU3M3eUpJdXlpN1lqZ3pmVXlKOXEzd2NSTVVHMk5xNTJtVGdJXzhpNzhwcTUxcTIweFdKTnhkbzhILWpVbWZjVzBZWVp2OWh2SlZ2eEFmWnlJTC1Ya3F3bWN6b3FpcUYzemhxMzRjMmV1bHBtUDQtaDJINGNMUVRQM0xGUndXVzhUSEY0bGRKblFLUk0wTlpBRk1vME9jcjZLU2h1SWFTaEJsX2RGYXZsZ19LN3RXTzB1dVpXc0RRVEJwN3ZveThvSjdlQkVsUWh6clM5WFhOSFpXNkFqX3NEUGxHeU5La2ZDb1RSS1lNWHRyV1JRTW5rMTBfUUdwNUJQRmFiaGVPakc4QjZDOUhmbjJHajd0S0p4QS1DVzl6Z192SXk1QWhkZUI3c1E1TnRlUDFIaXZvTGJKUmhJY3NtVUh6NlJQUE1Zdzk0RGdQNWN2X2RnVS11RWdhMG_SAeYDQVVfeXFMTjZCSkhIbkZxb3prTU1uQjAtWThheEk2ZmVlVVU1dWt5LWNUeGFPb2lwVFNiVHhzc28xRkE4RVY4dUNocGt4NkRFZVRfLVQ0a2duM0k2UkhrUWJ6Z20ySXI3SmNGVWtLMktlTHBmaWp3V3JhWEJTTzVFNFFUN0NTN1BESTRtbWpRNE9NV0twMU0xVWhvTGVkckhHTVhSNEQ4Sjc3Q2lOODhMd1lzS3VWUkIwbzdiWnpWLVhvZER0aTdydV9zLVhWcGZ4cFY3ekN0aUhwcF9CbnBNaE1pdnRxNEtrRUVfenF6Z0hLVGk3OWtNNy1lMEMxYWhGeUVrckJzbTJoOFA3QjdNa3F3NFVDSkg2dVNYRGxyWDQ1bmczcHVYam1IeU12VFRoSTNyUGUza0VUTGMxRUdtVENEUWxDaDJyczBiN0lOT2tnX282eFFnYmRRR003ZUVpUzI1U21ZbE5tU2dpSFMwVmJpNEFEODB4NndiOWI3b3BBVzIyMjVMMzUwTGRJaHhtUm5NLU9ZMGQxdWJlbFEzbGd2WldKc0ZTVmllVThLYWdRZkhMY19yQ1lDdFUwUTBYR1BWNEo4aHRtTnJpLU0wV2RDa25KMkJyYzJrN2ZsdTZCMVItY1VUeElUT3Fn?oc=5",
+   "summary": "",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Banking sector"
+   ],
+   "published": "2026-12-17T22:20:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 18.5,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 57,
+   "rank": 9.61
+  },
+  {
+   "id": "de243981164b",
+   "title": "رسميًا بعد قرار المركزي الجديد.. أعلى عائد على شهادات الادخار في البنوك المصرية (الـ100 ألف جنيه تكسب كام؟)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkNW40akhUbXY0NExEMXN1UTZoV1BmNXZ2bnIxdllxZV9yUlVPU3MxSkJaZkJsenJ6cGpKaE5EMjFZblE4MlVfc0N0RFBQV1NUTW9SZEJuWWF6Xy14LXdV?oc=5",
+   "summary": "",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Regulation"
+   ],
+   "published": "2026-12-17T22:11:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 18.46,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 57,
+   "rank": 9.55
+  },
+  {
+   "id": "3a5377407560",
+   "title": "رسميًا بعد قرار المركزي الجديد.. الحد الأقصى للسحب النقدي اليومي من البنوك والـATM وإنستاباي (تفاصيل)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82RFFiNWM3VmZXM0ZUZDJTdmxjdVdxQkdnQ0xTOUFWaDNUVTQ2R0Y2a2dvTmdVaHUtbnlnYXRvc0ZPa0Rhc0EwN0pLTE1TaDZKcEZvdG43bEx1bXppX3lB?oc=5",
+   "summary": "",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Regulation"
+   ],
+   "published": "2026-12-17T22:11:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 18.46,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 57,
+   "rank": 9.55
+  },
+  {
+   "id": "8d2af8cd5b62",
+   "title": "غرفة صناعة الجلود تبحث مع الرقابة على الصادرات تعزيز جودة المنتجات المصرية وزيادة تنافسيتها",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOYnJoOE8xb2Nwc1dkZWstRGROVVhIMHF2MllZaXlMdDFITWQ1UFluaXExQVA0NW5zVmp1cjQyS1dnRzk2bno3WlBOaUVURHJROW1UZEJTNFZrUy1Oc05nZ3RoTEhOa3BSSnNtTzVfamd3eWZnT1pRUVcwN1VJcU16ZGJGYjVvU1lxZ1RsWmZQcm1pTlU0ZC1MTExwX3NUWWZUUnRjT3F2SUhrZXZpaWJzWHVoSnJ4bTR5TENOb2hNLU1ZeXNYR01XX19UMzN1NWRJQnMwUUlac2FZc1JGUWZfMGlCUDFIb2ozMldIbWF4RldYbWN5VHNSLU9Wbk9ZV1VaMm8yYy14SWxXbU5TZUJlVzQxTThGOGVwcmhVWVpzeDdyclJhc25Ec3F0Q1BsWnlBdlc5cnNoUlRZeEZZTUplRHNxWVdTOU10MkVuUVhzV0NFZlk2dFE?oc=5",
+   "summary": "",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-18T16:24:20+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.9,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 39,
+   "rank": 9.54
+  },
+  {
+   "id": "447b267de094",
+   "title": "وزير المالية في لقائه مع نظيره القطري على هامش «المنتدى المالي الآسيوي»: مصر نجحت خلال العقد الماضي.. في تأسيس بنية تحتية قوية جاذبة وداعمة للاستثمارات المحلية والأجنبية",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBub29MQmVXYXhVMVVYYlNYSnA1bjlwc0pxWHNxTWJtUlIzdlVlQWwwXzFyWDhfemZLYUxoV2hMUXp0bEN3QWpTWkxQdUlNekNBYktpWGlIM0N3ejl1TFlObktQalRnU0VuVUdCRnlRTmE1eUh3M3c?oc=5",
+   "summary": "",
+   "source": "Ministry of Finance",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T13:16:06+00:00",
+   "sources": [
+    "Ministry of Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.8,
+   "first_seen": "2026-12-18T20:39:17.373353+00:00",
+   "importance": 42,
+   "rank": 9.43
+  },
+  {
+   "id": "29f51ea833f7",
+   "title": "الدكتور نوار: الاقتصاد المصري ينتقل من إصلاح تفرضه برامج التمويل إلى إصلاح وطني مستدام",
+   "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQeWkwZ2dTQTM0a3U2MkpJZ2VYVlZaTnJJOF9CRW1VS1FpME5vdHBIZDE2X3BPNGdSdlU2WjVqd0ZOUmR1MFA4THQ3clRJSW5DY0dWdEVra195dGpydURUcjNucW5WaVlwS1FKc2lTWTZTQm1pZmNYYzJkRkdlYlgyNDI1c0tZSEJfZ2t6TDZpdjdJcUxRMGo4WmcyaHpqR1R3X2QyTDMtYWNKR0VNek9BWV8xSGtKVFMwT3MweW5tQ0U3T1NXbWtlelpUV1Aydk9BS1c5el9qV2FhTGs3VWJOTVhaMXM3YmlkV3dPQ2xIQ2k2SGdlbE51WjZRdmY0Um9uX1gwT2NkZWt4ODhZdlFJY1FSWXJreVQ1Qjh6aWlFeV91MXlhemkzbjA4SmhvOU9CS3A1R0hpNS1MRzVyX2ZLaG5DOGU2Z0dWY0FEYnhCQWVzR2djNVItelBsYjk3QjlXamUyd3NaZ0Q4eUJZVnZPdGU0OXlJOEVZZnppQW5PWTlRdw?oc=5",
+   "summary": "",
+   "source": "أخبار اليوم",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-18T08:40:40+00:00",
+   "sources": [
+    "أخبار اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 13.45,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 46,
+   "rank": 9.42
+  },
+  {
+   "id": "60fb165e32b5",
+   "title": "حلول «غير تقليدية» تدعم تعافي قناة السويس من تداعيات الصراعات",
+   "link": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQamV3UnBuOXFoN2dYZEM1TnN5N3phYnBHSjhCdklIa1Y2TG50Q0d2SVhuZC1oNUw1QmJlZGRNR2d6VUIxQlEyYXU3eHF1OTVKRWtpMC1XMjJzVlJLSmdmbnQyZ3dWeGZlNk1WcmRCNzhwWHVHYUIzU1hQU3Jqbnp6MTExYnNkd0JTX2l2aEpQd3NCTVloMUt1NzR2c3RvRHNvb19lU3hPSldrTU1menRqVUN4cVhRMWc2a19EY2htNUxtLUtrMGJJZ1pxTmZQSUNFYlMzdURvWEwyYzVDR1dJR1ZsWWhicFBSb1ZDSXhyMXktTTRPbXZNNnpjS2plYXN4dDA5WjMzeVhVekFBbG1XbTRSTXpCeVZPd1ZKT2owRk11d1RyME50NDZBRjBaRnY0VEZjaUlnQlFVLTZwelR3aTNMSUEtcnVWV1VPV1Y2RmtRbU05WEtWV0pBVmp0VVlNS3ViRThRbWRXNFN0Q3JVLVVxYk5lejVZVEJPQjhwMFdidDlyOVJYRU5Lbk1WRDE2emxKOUMwbVJ3MENnRXB0QnY0eEpuTVdfRG1SSG14YW9xY21fdWtJbXRqdV9tbFFKa3BvbkRTUkJEcmxwRE1sZE1wWkhxRVhwU3k4Uy1jcFZabUxpYy0wTS1ES21kclhSajNSRjBQbG8xU1hkZDd2UURaOHJJWXNidlRodDJMTGhWODB4djVqajNJakdLRDdlT2s0MFBUcWl1Qk1scEkwSTZXcFZhSWVrczlrWnNpX3V3NFJJN1pES3NOQ0hCTC1pc2ZYWllkVldWSVJEQ1RiX2JyR1UwYUNjeUxGTW8wZk5MODRKR0lkSlFxX0Z0aVo3TGFQYlg1VUhGc0EtdFcxM1hWMGpPaHhGaVE?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-18T17:12:44+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 37,
+   "rank": 9.23
+  },
+  {
+   "id": "1329d0b0fae4",
+   "title": "تحويلات المصريين بالخارج... عوائد اقتصادية واجتماعية متنامية",
+   "link": "https://news.google.com/rss/articles/CBMingVBVV95cUxOQmtOUmZwUDZ3SWMtOXRnZVFNZnN3T1MwVVdFOG9kOFBKaFh0clJFRXp2cGw4eFVCSXBXRC00VmVRa1I0bDJhcHl4VEp0TEJEVmtsWVZOYzE0ZnU4b1hZXzMzYnh5Um01aURKUC1jYk85eWo3b1RZZllteUExSC0xY3hWNEdaOGxKNE81QmZjT1VzV2VCTlZjX2twbWRJclJlSExfWHQ2cTEzVWt4T0M1U0VLRzViRkRzUUpKTl9SV1MxMmY5Rkh2WFdETVFSdjRRNVF6NWV2TEQ0MnV1djBZYXdtYWh5OVpnSGF1VFhxQUhUeVhPMzNKUHRUN2lJUnpRVFpnMmQzemg2UlF4ZkNfY3JEOHNyZ215VE5DU05Rbi1NMlEtX25lRkJSeHRGRmx5OVc3TnlPNTRNLTY5TVlubFRaQjBQejVfaDc3cnM4eWJDUjd3ZmpnblZCYlhoN3Jub0J2VkhXc29IX0o4VWhuYWxGNEhHNXFMYlVoWnlVRXhMQ1JiM0VueG5hOUczZFczbXdSX1F1WHRjbFlYcGFZNTV4X1d0QS1vQ1owR3czSkh6VHNhLWhLalZOM0xlTnJhbS1ac1U1LWpVQXh0WUlrdnVQYnpsejhWY1ZYNEJrenh5RUJUc045M1dPUE11MFZ2dVEzTHNMY01jb3l5NkhaYUZxTHRtYkRGWEVBRjkwZDRYRktTTThhZ0JjZ0JzRXpwRXJnd21PdV9tb3ZjYV9NMGxqRmlqcjV2UkNJS2lqNi1sNFFxZHlyMktrSEpxLVQ5dWJ6c3FpM09GSUZsYzFXeXExdHlET1A5aVN4TzlpM3FtdGhUdUJvN3BYQzJ2N2VEVzNSTFB4ZFVFeTUtd09CWmtKVjFUWEd2eTZyTzJ3?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-18T17:11:27+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 37,
+   "rank": 9.22
+  },
+  {
+   "id": "152b32450210",
+   "title": "البنك الدولي: إصلاحات هيكلية قد ترفع نمو الاقتصاد المصري إلى 6% سنويًا حتى 2050",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPZ3dmbVJKQjlXMl9iVXZmSXk4N2ZTb1ozUHVVWmpSdUZYNTBvNi1YeDRHZ01iYlZ2TERsRzZCZnRhbHllNEw1YUJHQXVQWmxYNXIwdzVNRW5OWm1zb21LejN0STVGUHhXdHVQZGhmeVZSSGFQZGxHZWFUMUR6aEFyMXdBd0NQMkYwbUhXanVpeG4yQ21JTUhTOS1xVFVRM0tmSDVxWkNqYTZ5N25RanhpMHhCWVIxTmZJZjRpMXFZbEJfeE5EY2xrd0RWVTQ0V2dDV0xiVGZ6cUNlODhGZUwtY0x2YjdMZHd1c2lwTVE0TXUxRjg2YVBka2V3bVpIQ2MxZ3ExNThoOWdIWTM0QWpjZi1qUWlLaVNyb0g2MWM3aXlqUDlYR0o4eEJpY1VSRFEtTkxNb21FVXlKcWNXQ0ZiNTdvYWZJOTBrLU9iN1NFdHhZbzdDUXlSS3BfX2RlWjhxLUo5LWdvXzlxS3Vqenc2SG9YTl9PTHNEWGtiUW1TZ1VweDA?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-18T05:32:59+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 48,
+   "rank": 9.18
+  },
+  {
+   "id": "7e586550ea61",
+   "title": "Egypt to become key investment hub following Capricorn acquisition: British Genel Energy - Energy",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ1pON3ZOeVE5MmVzSmUtTExwcHZ1RlJDWVNFdHlXdWJXcEhRLXpmOUtoMkdrZVFUVnBRd3g3RUlQaFdiVW15NDROZ0h3c3dBZ3VaUllOUUlPSEtPSkZlVDBXTldyTEhMZl84RFpiVnZ0c2RUUmZJZmdybzNNcm1DMXZDaU81Wlo5Ti1oaVlrZGNsM3NPR3V5NkVsSFpXbmRLVkVWZ1dGWWdfSXhIdHRKT0NiclR4bklmaFBQYTBRYmxzZw?oc=5",
+   "summary": "",
+   "source": "Ahram Online",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T15:44:23+00:00",
+   "sources": [
+    "Ahram Online"
+   ],
+   "also": [
+    {
+     "source": "Ahram Online",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV0UtVjFHdTFDNzRmdW5IWnNiN2xxcVJMOHZkMFNCOVlBQ2duV0FSMU96dEdiclRYNjNHVHB2U3hiVi16YnkzcXBmZHN2SmNyLTBLNC1BeERaUkVpR0VUVWxSNWQyczBMZHBVSzFVcUNmS1dxcjlCYTBWcGdrMi1SZkRCU1pnazV3RGN1a1pWTUpIVDg2ak1HV1ZjaDFRVXAzOEQ5azJzeXBoa1hHRXh5bFF2M3JLdw?oc=5"
+    }
+   ],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 38,
+   "rank": 9.1
+  },
+  {
+   "id": "2975ab5e9c7b",
+   "title": "البنك الدولى يشيد باستثمارات مصر فى البنية التحتية",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBscXUyOGw1YWd5SGx2VlFrODVzTHVYNEpXYmlZM0s1ekNHcGhRckVCNEhYd0xfMFNDeThHVFhtYU1rV3NlWEFKNjFTTUE4b1RrTi12cUkwSjFuZE5GX0t3?oc=5",
+   "summary": "",
+   "source": "بوابة الأهرام",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-17T22:55:46+00:00",
+   "sources": [
+    "بوابة الأهرام"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 17.2,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 54,
+   "rank": 9.09
+  },
+  {
+   "id": "eff64cd2b0a1",
+   "title": "Egypt foreign investment $ 1.7 bln in first fiscal quarter",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDMyYkliQ2gwdnlBUDgybUxUOGpVZDA2bGVjNURRenFDNnFnVXhhS2NOVU9RUDhRQ0wzV3Bwc3ZzZ2dCWVZUZ3lFOFEtT2RTQ3NtdWZOa3owTWdxZklBbkNLTmwyUTEtbUlpdlNyYkJvUG43cmwtRWNpSVdDZlZwZmNuLTBKekxQeS1GTjlRRXpuWWV4LU5BYU5aREl1Qkxk?oc=5",
+   "summary": "",
+   "source": "Ministry of Finance",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T11:56:34+00:00",
+   "sources": [
+    "Ministry of Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.8,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 42,
+   "rank": 9.08
+  },
+  {
+   "id": "7aa62a896325",
+   "title": "أعلى عائد سنوي في مصر.. كل ما تريد معرفته عن وديعة بنك مصر الجديدة",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uUWlhUWtkRXAzd05uUmpLRk5VMGIwZl8xWm8tQTM1RjZ6enJvdEFOYzFtTVoyOU54RHE4WnRKMEFubXQxdEUxUEMyRGZDT1pwZEhZdlZOQ0RZZ0g2?oc=5",
+   "summary": "",
+   "source": "الوطن",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-18T14:17:26+00:00",
+   "sources": [
+    "الوطن"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.0,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 39,
+   "rank": 9.06
+  },
+  {
+   "id": "1eebaba2fe10",
+   "title": "بعد قرار المركزي.. تعرف على فوائد شهادات بنك مصر اليوم",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XQzZ2S1FhT2N3Rm5tM0owdUZfaUEwSFllX3E0OXhIWmNCamgtR2ZXMWtJdk45SzRzQzNiY0xKVUpsR2tEMnJGYXpKNExmWGRHVGVOQ2loaVRBYzgtT19R?oc=5",
+   "summary": "",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Regulation"
+   ],
+   "published": "2026-12-17T20:20:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 18.46,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 57,
+   "rank": 9.05
+  },
+  {
+   "id": "2e3e88e6284f",
+   "title": "قبل نهاية سبتمبر الحالي :طرح المناقصة الخاصة بتنفيذ برنامج إنشاء 50 مدرسة في إطار شراكة القطاع العام والخاص معا بنظام الPPP",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FOHI5LXo0Y3BBYU9lZDRTaktwMFp3emwwNENqY0RmNElIMk9qM2pqc2dIU3NqZHVBQ2JLTGpOR0hOX0ZtQnctZkZNTEktRHp4T3Yxb1NtRk1jdU1SUnZYNEc0X3BocWR2NUIzcmpzXy1DbElsNmc?oc=5",
+   "summary": "",
+   "source": "Ministry of Finance",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T11:20:44+00:00",
+   "sources": [
+    "Ministry of Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.8,
+   "first_seen": "2026-12-18T20:32:02.248702+00:00",
+   "importance": 42,
+   "rank": 8.92
+  },
+  {
+   "id": "5da672300fac",
+   "title": "بنك القاهرة (BQDC) - المساهمين | مباشر",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sQlNGMFBRcDAyN0dyMFg5U3c0OWVnMllDQ0ltVWpIZjg2ZndDUXYxTTQ5NjI1ZEsyZl9acjBqNDExQ3FWeVhicG43QjdRMllFTmN1T2JtRzhoU2lOcnZxcE82SVh5Q29uWktvVHhmSUc?oc=5",
+   "summary": "",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-18T11:21:10+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.7,
+   "first_seen": "2026-12-18T19:50:28.173973+00:00",
+   "importance": 41,
+   "rank": 8.85
+  },
+  {
+   "id": "0798839851ab",
+   "title": "كيف تسهم أراضي البحر الأحمر في خفض الدين العام بمصر؟",
+   "link": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQS2tlbTRWNnVwYkJQdjVTTW9HSnUzNDFxcEw3aHhNb1FsM1VvdGZ1c1E4SzdVajBqblZyMkFDSEdLMDNVM0UwNWIwVHNmeWtZWno5T3Y0OUxxSWh3RWVXOEFseWE4WlZtSTRpbVphSzZ4WVBCQjBwaUdJWUhsWmd0cm1KTXIzRUdGak40aHVENFB4b0d0MmNjSGFjU25pa1N6OFpJN3RPaHJPNHV5QlFuTW5nS2tsRnZLVEpxeHRiMWZJMm1BSkxCNHVfZ3BxbFF1SFYzTHZ3NWNpMG1EVzBCamR0RnpoQVQyVVpxRUIyVkNrTmh5Z2pOd1hPaW1lSE5sRnRkOXZiMDJkZ09JQkt2QXM0YnpGMTgxZ0hEYjI5U0IxN0dLZ3RsaW5EREtKS2FqcFFvN2V6VFhOYktUU2d5OUlqT2NLcDBfMkRjZGFGak40TkU3dGJaLVhVTGYxemJDTENlQUtWUXU4T2dCdFZUQXdMbU9Ka0RnbVV5TnAzX1hLVnpCbE1fcG1JanQxRHRISWJPdzEwOFRXYkZGVnBRcnpHdnpfMnhQOGhIaHBtRVBicVFRRTEwQ3dXR2JwTHRCdktDVDVzRHFmWVhVVkotTXNSUEg5ZzZuV0JIdkNQSzdvNVNUUEFtRFZhdEZFMExLX0NQdy1rY1FYV2hxN0hud2Jsa1JNSU5YS0FpMzFzTUt2VTZlYXdkR2plZFI4a1p1Tm5IQlQ2ZHZ4cUU0S2FGcUE3QzFSWXdXajhqTklueTZqMzhiNmc3OTNsUndLR1Q3bXdOQzJkRTJFZ0hYSmZicVZR?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Reserves & debt",
+    "External sector"
+   ],
+   "published": "2026-12-17T23:12:59+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 16.6,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 53,
+   "rank": 8.84
+  },
+  {
+   "id": "341a889283a8",
+   "title": "Egyptian Expat Remittances Yield Growing Economic, Social Benefits",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnpQYzhHZ0sxekRqSWtqdGNfSXpMRy12SzVCTWxfMXp2RmlZU051VUxtN2h5bHdYLXJQUWRWblZkQlEtd3VQY3VReU4wSEE2aWpiSmJYbnlySlYtOTMyZ2tWU1poNWhMNjBpMFRTYlozeEJtNGFLd0RGbXRvN0tTU25VN0N0dGthNXB5aThkYjRFMm8xQnRxMHhHZG5Sc1dLTVZvTEhFTGVla1JHNDhXZw?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "en",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-18T15:42:27+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 37,
+   "rank": 8.84
+  },
+  {
+   "id": "e80d2d542988",
+   "title": "Planning Minister unveils National Investment Bank restructuring, investment plans for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUm1faHR0SWZaR1BSaEx5ZnhmSFdmZXl2ZXJILVhJVklkOVZiM0tfb3R4QndQb09vRW92aFQ2YWhUMzZxQlFMSlRyS3ZOS1lHOWlFRHpvT20xMWV6ZXYxMlRZNW9UejRyb1JrNVF6TmZCVXdWcV9TM1Z1VHFERUx0Rkp6UjVWVXVuZUduT3JRM09jN0VDUk9SNl82RHhocElkcU9MSU5qd1V0a1JReWVqQTlySS1oVXhRY2RvZXJOS1lQMFJHRkw5MXlNNA?oc=5",
+   "summary": "",
+   "source": "State Information Service",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T12:37:35+00:00",
+   "sources": [
+    "State Information Service"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.2,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 40,
+   "rank": 8.79
+  },
+  {
+   "id": "30a026ec7a55",
+   "title": "مصر تتلقى 300 مليون دولار من الآسيوي للاستثمار في البنية التحتية قريبا",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HME01Z0tZcHRRY0tGWUpHWXl4THZ0el91MjFjNmJWS3V0cGFOWkpPaWFlVnQxSnpvNVVNWm9ZV3NBamFMaGE4ZGRQWmxYOGQ1RXhn?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T13:29:20+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.9,
+   "first_seen": "2026-12-18T20:34:59.978810+00:00",
+   "importance": 39,
+   "rank": 8.77
   },
   {
    "id": "6fae6a0aa34d",
@@ -973,50 +1263,239 @@
    "base": 12.64,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 44,
-   "rank": 12.56
+   "rank": 8.75
   },
   {
-   "id": "e94034c9d25a",
-   "title": "ارتفاع أسعار الوقود يدفع مصريين إلى البحث عن «بدائل موفرة»",
-   "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNMVBEejRBZGJ5VzhmQUJFSm96VHF4cVNsNWxDNlphdURkdVRVT0huaUYzbDY5MkRHeVdnM1NuTDI5cFRSaEM0cTY2ekNZOE9FN3NFdzZhcEVkcDBaTG5zai0tX2J5Zi1fMG9qQTh6T0JSbEdaNmZ4ZFJHcHVBM1hKQVlTMk1wOWg3NE43LXl5bnJYdnpGaTNTWlhUdHJNTDV6b0xZWDlaWlcxbTViNnFoUmtKNm9ZbFlXeTJpX3BMOGNGZFVNclpieEN5Qkkzd2NSZ0NHeHVQUTZ4WkRncU4tdmVzYzlDdDdfQzV2RXZuYzcxSENLSXpXd2JMWEpRZFFpQ0Zkb3loRG5EUkdpbGpnNHRHbmVtalFUSVVzUVl5THkyN2JHQndsY0wzVUdXUnN2MVVWT3lXVWFsWldfMWZlNnFTZ1lYWnBPVDNnQTJ1cXRTZVZKMTVyUEJXYUZyTVhKQXZSQTNrMVZIcEVjX0RlaV9GS0J2czJrTWdNX3dfRlFJRTNBNWVZN205Yi1lSEprSHFra3BvQ3Z2NWdhWHQ5WVR3YWtWZ1RNbkNuOHBrdUlCZWxrZVlJMmFscXRQOVFONVNIbmNLSDVYMXFXNGZuaFFaeEVRS0NKT3QyVVNacnhsX1BzN0tYRkFjcTVNU0ZNQ1ZjMU9jVm5XOVpaQmgzMjNmdUdWQQ?oc=5",
+   "id": "895d4f0f7b59",
+   "title": "After EFF conclusion: Can Egypt turn stability into self-sustaining growth? (Part 5 of 5)",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSkxkLVBhS2NBYmV2cmhvZ09ySDRfYndVd2tsV2lvRUhXMVdRLW5fZVpqRmpLUDVBT2RKTGxPLU12NW01UnFMelUxZ0lLMjF1WDVHSkU0RlY4Wm10RFNoUWMxUXBIZ2thNjNGZjJiR2h5SElTdVhmNjhtZGlmNTBTVlotT21nYTBQbFZPMFM1X042VVFlVmpjS0ZFTmVTeDRURXAwWmxFb25RNnpyNEowbUM4TTU1QQ?oc=5",
    "summary": "",
-   "source": "الشرق الأوسط",
+   "source": "Ahram Online",
+   "lang": "en",
+   "topics": [
+    "Growth & data"
+   ],
+   "published": "2026-12-18T16:44:11+00:00",
+   "sources": [
+    "Ahram Online"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 9.5,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 35,
+   "rank": 8.4
+  },
+  {
+   "id": "9303aad796d9",
+   "title": "مارينا يخوت قناة السويس بالإسماعيلية تستقبل سفينة الركاب ASTORIA GRANDE للمرة الثانية",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16S0I4VFZkLTBDb21razZtN1gyUEJVZWt0ZHJZYnJLeDBwenJhZFBxOFZQRkMwUFNTSFlsZnNkTWJLV0w2WE1wMDlCUmtieHh6QVhxcFRtX1h5Y0ZUSENV?oc=5",
+   "summary": "",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-18T13:47:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 37,
+   "rank": 8.36
+  },
+  {
+   "id": "9ded0d98649b",
+   "title": "كيف تحرك البنك المركزي المصري بشأن أسعار الفائدة على الايداع والإقراض في 2026 ؟",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbGhzdFJtYVpDYTNsbDh2QlBWSDJOLUtoNXdJbzlybC0tb2JzaHgySXVLbnlHak1fQ0ZVLXVsUG92akVxeUpzSFpPV0hCVGFCbzFsQ0NfUjd3TV94bFB4Z0hLYTNRdWx2Rl9URzY5THNUYXNicVIyLWQ2S2Z3XzNNODVrZEd1Y2VEenhOazg0UzFEd2JRRWVzaWdISXdtbTdMcDY3bUZ1T3NmOF84aTlaRV9DR283SkVFTzVQcGFqX2ZTNFNudV8zMXVHcFJhRFVNc3U4dFVnYjR5OGM5REE1bTU1ZXZ4NVF5N191QURTdUI0LU42?oc=5",
+   "summary": "",
+   "source": "أخبار اليوم",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy"
+   ],
+   "published": "2026-12-17T19:49:39+00:00",
+   "sources": [
+    "أخبار اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 17.15,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 54,
+   "rank": 8.29
+  },
+  {
+   "id": "88084bb32df6",
+   "title": "مصرف أبو ظبي الإسلامي - مصر (ADIB) - حركة السعر | مباشر",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43QXFJa2xaOS14N1FHUTdYTU9lX2RwcFZ5MHVjbEVyUEV4c0JnOTBhZzk1c1lSTnl3WlJiTTI5VFFVemxmSVF5emthYzRQVWpVbk02Y0NmS1VMMUVpRXBMRk5wNl9OZGxqTU1kcXhqSU9kZw?oc=5",
+   "summary": "",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-18T08:52:40+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.7,
+   "first_seen": "2026-12-18T19:50:28.173973+00:00",
+   "importance": 41,
+   "rank": 8.24
+  },
+  {
+   "id": "9d3f1898b59e",
+   "title": "سعر الذهب اليوم في مصر يرتفع ببداية تعاملات الجمعة",
+   "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNS1FNYmpvZDhPblZYZXNFd2FGQlV2OWJOY3hJUm9hRFlUWE51b0F6dDluOG9OUWxrc3ZKTmJxNDhmVTdWS250clctaVE3MFRYeXN4ZEVIUjA1NGUtUEJLdU1iTDVKSlE0SzZ2b0hCUDNzd25mR3RrRV9VQ01ENDJMSkk0cFM3MThVUjl4Y1ZNM3hENzlKS0I2U2x6VE9jWG0yVVloUWJaTDlRWHprM0lPZVk1bURqQk1URHdmdWcwcTF4RjFDNm9ocENBMktMNy1zVmVlZmNsNTIySjAtaXMzU2lJM1VQeU02SmdGQ1FfRHpJdGJ4Y1ZndFdIQWpWMWVhRnlQYWYzZmR5UVRGX3VfUVRtT2xWbW80T2JudUlwQzAxMjFuY191S0N0X2lWOVdwZ25WMTcwSXhReUZ0MHZpeUFHaFRqbEZHMjhZRVNqQ2JXZ2Vac0t4YnN0bWFNS0tfdUlqSHhfN09pWHpWdGYtcUFUUXNacDliQkl4bkt5LUFMMERsWnlLamlXVnI3VVIxOElBZE5uSFJQVnlwWGU1WnpaV2ZVUXRjSVVsQ2JPYVNnRE45VnZwY1hUWEdVSGpZZG4yNm9md1hBWTB4TlFGbzFOb9IB2ANBVV95cUxNXzRodFhQQXlXcTZQVFV4SnVFdC1KSVJsWGZndENrYVlQcUpDUkVQay1qajVGaU9rWG5JYXVZczM1Vkd6YkE5RHBhUXhEeUJrQkJuZkhjbElPVkJHQ2o3OHFDX19YdHgzcS1HODV2b0piVlp0VWd0eVVCa3pBalA4SjZiZFU5NHNMOHZpXzVvQjlLWVNFd2xsT1hTZ3VWY1NSSXNLYVNHblZGejRFZGtXdGNIb0JLbVFoVTBRS0QwN3o1UFpNbXdSSmZZVW56U09qYzhLcGc1NkJaNmtkWEwxaEFhOS1DU1BPQTI0WkoxMFM2WW5nNFc4c3VPNHhJX1E0UUFaR01jcWtsMVVJTjJ0cE5kdjZXeW1JU2F6dWQzVWVrSVdzNVpULTZnR1JpVF96Tzd5Y2FkZVlHbFdBMlNNcXpaSXR3RGt1bjRQcDEyd3A3NXpPNHpDbno2LWoxZ1F6QTZVNW9vN09RTkpWbDVNNkc4OG5FMC1sU0pjenNXSU85MmxOaEFGbm1jUVU4ejUyRUkzNExaWmNMY1FuT1B6Ri1KblFtYnlESmlib09VelZOb3g0RlptY0ZnU2pVc2dLNVR6WUxUSFpPbzBLVTNraTJRQy1KQzV2?oc=5",
+   "summary": "",
+   "source": "مصراوي",
    "lang": "ar",
    "topics": [
     "Energy & commodities"
    ],
-   "published": "2026-12-18T17:33:59+00:00",
+   "published": "2026-12-18T07:54:00+00:00",
    "sources": [
-    "الشرق الأوسط"
+    "مصراوي"
    ],
    "also": [],
    "rumor": null,
-   "base": 12.4,
+   "base": 12.02,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 43,
-   "rank": 12.4
+   "importance": 42,
+   "rank": 8.23
   },
   {
-   "id": "18fabf980821",
-   "title": "الرقابة المالية تعتمد 80 سهما من مؤشر EGX100 للتعامل بآلية الشورت سيلينج",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZlRFSEVUMlJEamdJTk9xYlJQVFhWcnlzTXJ5YWtweTYwSlFkZDV4cDgtVzBYa1JEUld6VERHLUV5Nlk0TVhtT2tkWWptRmFHTzJLX2RJQUowcm5DWHE0OFowRjQwQjUyTDJLc1V1ZjBqTnNCVmVKMXpqNnByaGtSdGlLWHVONXFVenNPbkxBWUJOWE5ha3pXcmVub0V5S3M5ZWd5cWRCWHU1b3pqeS02N2F3X1psLUpRcHNJTG5FbnFHVzVTV0VFcTVmNFhWSnlhQjlRdk8zVGhha3VtRlgwcEpDanVJUmJvYnFlbnlnM3BlT1RDYWFkdUxCOVJVRkx2VjJjYVg3N09ERHpaTUh1ejJ3ODVrMUI0bGgtZk1sYXJBYWtVMDRnajBDZ1pnVy1pbWxxSEJOWlU?oc=5",
+   "id": "cd9a6a848e12",
+   "title": "الدولار يتراجع 10 قروش في المركزي ويرتفع 5 قروش بأبو ظبي خلال أسبوع",
+   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNQVRfWVlHODJxQ1Fkd1BhdkRCQkVYeUJGcThLdnNWSmJrNW9YSzlORHdjREdEdTJKZlFDcjVWVUxIRElHdkkxam9JRXM5MHpucFl6WFFFckt4V0N1ZHhEZ2dBOEtCLVVtYll4VEtzNmlxN1lwMmFfNmlLNS05SVZDaHNoOG0zbDgwcWRXTE9fTDBOa01BZ1ZFb1BQZlJPY2pRT0dQa0lSOGJKUnc3d253NEV2TWdqRG9CcDk1RUxMUmFkaEZIbWJ4aGI4Y015WFgxSDVfc2JYSEwzbS0xWWxSVkUySG9DTWVUa0F2aDBKcU84RVRmNDVuU005YUpZNGlmcy11aVZlakJrNDd2aGIwU0JIRmR5NmVHbnMzVG9CZ0kyUGxqMTJ3cVBoLS12NGxpMWh5aFVXU28tMGppVy1ILXJ0WXJJVmVVQkVxalNxZGt0amd4OTdWZXdRNm1jSXJWN0tNa2R5M2piczZxdVNfS2xPdENXTjJnWUlMaE0xUERwd0NWR1NsUmVkY3B3MGZXMHhGWjRnQlV2dEdIUTBIdklleEhCYnByQnZz0gGmA0FVX3lxTE1XeDVpYXlIRThEaXg3eE4xWF8wdzVNNGlPek9qOVZ5cWNMQ3lZbWRGTVMtT1FXMkVudWlDYV9SVjVYT1RFMW5tWU81OW1DQ2VKSjRnemp6RllKQ1pnNnF4QUxULVFWSHJRbmNOd0FSU01IOGNCYkRnVkhNTmgtWGJrVGV3elZRdnNkUTg5Mkx0Nm1RdDBwcldka3p0eVV0OWIzZnp3Y1l4dTFEM2loMVBCYy13MjFOa0ZVZkJxQWtBR05teFQ5VkpiZ0ZEUC1QSktNNGRsVkltcHhlZ0VwUHBjMEh1UjVnaEJXU0l4VkdUc1ZCbFdfNzh4OXRzbGYtUkJHMzdZVk5EbFBpcXlSY0tRMmJKMlJSVUZVMUFqN2FWN0p5NTloVWxKMmJITGNrbnFtYnJxdHdIN0ZUTjdEWFZMVzAwZjVlTUE1ZkdhekFaQnR1UHR1bm1JbjdZMFhOdm9BRzFjek4tSDJNMHVPNjVkR2ZsMEZjRE9xOVVNN1Z3LWVhQWpZSmNDeXhrUFoxMG1LUUEtMXozdXJTUVV3ZVI4aDJZa1d3?oc=5",
    "summary": "",
-   "source": "المال",
+   "source": "اليوم السابع",
    "lang": "ar",
    "topics": [
-    "Regulation",
-    "Markets"
+    "Currency (EGP)"
    ],
-   "published": "2026-12-18T01:10:59+00:00",
+   "published": "2026-12-18T09:00:00+00:00",
    "sources": [
-    "المال"
+    "اليوم السابع"
    ],
    "also": [],
    "rumor": null,
-   "base": 13.77,
+   "base": 11.5,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 47,
-   "rank": 12.33
+   "importance": 41,
+   "rank": 8.13
+  },
+  {
+   "id": "48ecbebc2d02",
+   "title": "سعر الذهب اليوم في مصر يواصل الانخفاض بحلول التعاملات المسائية",
+   "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxQZGozaDVYREVHekczNnlnZ0hETmR3Ull5Z1NjU3VabGxaOXZZUk5heWpRWnZ5YUlpTXhMT1dsRWotVDRuVWpPVDRfSGVYTEZKcVV0NjVMelRUMUgyR1M0eHRWXzZGWXBkS0tkU1dzRGxodVBTY3dIYXp2WFV4VVNOZTBVNGFrWE9kQXRBeGNwU2UyWUxaMUZib3B5Q29mSVM4MDBKcXZqblN0VGpBRlR2NGRydGU2QkNJeVJOcWg1Zlp0a2QyaktlYUtHc0NJWWJya3Q3QkEwU3c2TDI3Y2NIaUJXb3J5Y09NUzg1TUhzaFRWR2hwM0tiY05TaHQ4SXZFcWZuV294REhreWxtT0UtclpxMktXTmZING5lQ3pOZkRHbkNGeVlvazZZazFKRjF0VEYyNDg1N0QtUWVrUE9UUFE0angwdDIzdGpzdlpfbFljTEk1MHlhaE5oN3dYc3ZUU2hRUEVqVmZRbWtWcTc0VmRkUVBodXo4TWRZbDQ2RmRIMTFnNFRuZ3NlRkNyRFdvQkx4RnlHN0NUZ3h6OUZ3T2JaakdlS2p0MmlCQjFXTnNHY3ZhVFFsRHZZTllaY2NDcVdXc2dkM0poeUxCRzQxTmUtREpZc2tEVGJCNXM1SEVqXzR0S1J1SGNWVHY5VlVQVFNrMmoyREFYWkdTTG5OQU9Pa0FIV0xpNkdIX2oxcXFwZFkyc0ZiTVNaTHRHZV9KelRTRHluNFV4bllT0gGyBEFVX3lxTFBpODlqSUx1d1RsSXd6SzdLWHNnX3BLQmZfU19XT0xTOS1tcGFTS0lYa0xtRlVPZnFDUU1TY203cmNwbHNhb3dMc1ZtN3RxWHJWelBpS2RETlRRS3BMai15enVvUXlZUFpEcmF2ck1sY1UwbTJuV1lGZk1sYWtna1VmdEY0Y2JYT09RVzVVVklzNnl2YWxKNklMUlhvUDRfLVFoOFlkX3RweXJjbnJCWlBJemMtY0dTRzlqTTZQVEk4YVZzNVJ6aFg3RUJhM1JMWUpVVmFaR2VMZkFJanVWaG9LZlRzMkpGcXBwSFRMakREdTI3X3VkbTJwbUpsRl9vcFdGbVZOMXU4c214Z05maFJqVjZQNHFrV0FEOXhfMTR0aFBleGxfNXRlODJSYVFOWmRpU29mY0pzazUyOWYtUTAyS0l0aF9CV3haQ2prYW9LTW9hUDNNOV9lc0hSVG5mLVRjalhuR2RHNGYyd0FuQlIta0RuLWltMjZkOHhMcEsxNHR5NGtsSDc0QTNMaUt2WTkwa1I1SnQwTS1ZSUg4YWtHZWxKTFpjT0t3VllYZHNtM2FyYjI0NlhJYTF2akZEb0p2UHk1emJvTm8zSGs0aG5uVkxlTkJqbW05bHNJek50S25LMjBzbjlWTHJXNHJsSGtTQ1RZV2puNmNKeTl4WHF0R2owdVo0dGF6RGVkY01QOUI3T2dfMXBFc2lOSFlfOUxtczQ3YWdBSXdwTjhDMFlfRWc?oc=5",
+   "summary": "",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T17:30:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 8.96,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 33,
+   "rank": 8.09
+  },
+  {
+   "id": "12f0acaf450e",
+   "title": "استقرار نسبي لسعر الريال السعودي في البنوك المصرية صباح الجمعة 18 ديسمبر 2026 (أسعار الشراء والبيع)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kdk9rUnJ2bjhibnc2NkhmOGEzQkY0dzBibF8wRFlZUXo0RkdpNzRpV1lnV2lkMVFLQk1nLTNHV3F3LTNKZGFRR0tienRCaVg5SmRiOTBuWWFwRnJ6YXZB?oc=5",
+   "summary": "",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-18T10:47:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.85,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 39,
+   "rank": 8.07
+  },
+  {
+   "id": "81286a0630c5",
+   "title": "مصر تتفاوض على 200 مليون يورو من أوروبا لتمويل خط كهرباء",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05aDNFSlBUdTR0bm1zWEtUczd6VHJMNjN1YUk0TmNUbURGTTRRWnY2b3lrMnZfcHdRVlZwQlRIQzg2Rks3bW1KbUI2QlN0d29CM013?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-18T00:44:07+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 48,
+   "rank": 7.99
+  },
+  {
+   "id": "3bc9a2e3c95f",
+   "title": "سفير كندا: نسعى إلى زيادة حجم التجارة الثنائية والاستثمارات مع مصر",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBRWFPaGgwWVBZNVBxblBkbU9kOGZjaW1wLUFmeUJrNEtEd0JjQXd2ODVNQW83V09NR0dSeGRtcHBpV2ZMMUVuNjJETlJpRWlJczFJQjhCU3VQZXpn?oc=5",
+   "summary": "",
+   "source": "الوطن",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T12:59:02+00:00",
+   "sources": [
+    "الوطن"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.0,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 37,
+   "rank": 7.93
+  },
+  {
+   "id": "1bfb6e4d04ce",
+   "title": "الماظة للتنمية العقارية تتخارج بالكامل من بنك البركة مصر بصفقة قيمتها 623.3 مليون جنيه",
+   "link": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQRFVFelFfSUlzam5pRkRuanhrTmtWODdaMm9CbVBuZm44VUF1TXVDaF9rd3d4enJNZFJHWW5FLU9ZUXpyVDIwZ3J2eUdoRkxSMURaUHJ4QWwyVVlhS3B0ZHVOQnQ2TlJTbG9IT2VrZzNoS21UMUNfTHY0cVZvRi16QVJRMGZTNGRiRFotMmFWZ1VyTFJjUktBbEtzVG5VYkNiX19xc2xDdXVsSEpVZDcwSXBSbHRUYW9CWDNnS3dRNW5BTGJoQzBJMWZLT19DaC1GRVVLNDljN1hkU0swVjFLRjJIZHNrNktNTzU4bGFKaTlycVBLZVNIZDlIUF80MlVLZHhHeW41WTk5aDJ5OFBRekZqb3lwVjJERGVVek5JcjhTS2dkb2FsekluUTRkeE9rcUJ2SHkwNlE0cF9lU3hxVGp3dHpKN2dLQlBmTkFXUUZRWnN3bkVyVzViTG1yNzB1WXVickxscGtYeE1telZzZDB3WXVTY3lHZVpsX3FRNkhFOU9BMnU0RlJXLTZtTkxTWUdqU0hMQUxVNlo5M1VwUU5OTkFEZGNTY1RWdVJ5TUVlSVZpS1k5ZUxNZXFBRFNFTlFsRmxKYVFaYlJQS09EWXV4YjJqV1puYkFlV3M2aWZ2NVI1YTJzUUdWbk9QbmVYQS1qMG1tWnlQYjdkRU5TN0FOd0hLMXFhUjQzT01BbENZenYtNkN6WnRTTTlQdEVMMHFGUTR6Rm1LMVV3TERWb29tX05qX0lILVJycWR2R1hYUXZ5UXdZbzZhMmxwVWZkNjY4V3hGeEFOSXNSLXJYM0lKMVNKd25FSkd5TC1sdlpleXp3V1dOS0hmYVpFdHpjMVhTR01LVTJSNUI0SmNuWXgyX0VJWG5MblE?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-17T21:34:01+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 15.5,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 51,
+   "rank": 7.87
   },
   {
    "id": "10b754942730",
@@ -1040,73 +1519,53 @@
     }
    ],
    "rumor": null,
-   "base": 13.96,
+   "base": 14.52,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 48,
+   "rank": 7.8
+  },
+  {
+   "id": "18fabf980821",
+   "title": "الرقابة المالية تعتمد 80 سهما من مؤشر EGX100 للتعامل بآلية الشورت سيلينج",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZlRFSEVUMlJEamdJTk9xYlJQVFhWcnlzTXJ5YWtweTYwSlFkZDV4cDgtVzBYa1JEUld6VERHLUV5Nlk0TVhtT2tkWWptRmFHTzJLX2RJQUowcm5DWHE0OFowRjQwQjUyTDJLc1V1ZjBqTnNCVmVKMXpqNnByaGtSdGlLWHVONXFVenNPbkxBWUJOWE5ha3pXcmVub0V5S3M5ZWd5cWRCWHU1b3pqeS02N2F3X1psLUpRcHNJTG5FbnFHVzVTV0VFcTVmNFhWSnlhQjlRdk8zVGhha3VtRlgwcEpDanVJUmJvYnFlbnlnM3BlT1RDYWFkdUxCOVJVRkx2VjJjYVg3N09ERHpaTUh1ejJ3ODVrMUI0bGgtZk1sYXJBYWtVMDRnajBDZ1pnVy1pbWxxSEJOWlU?oc=5",
+   "summary": "",
+   "source": "المال",
+   "lang": "ar",
+   "topics": [
+    "Regulation",
+    "Markets"
+   ],
+   "published": "2026-12-18T01:10:59+00:00",
+   "sources": [
+    "المال"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 13.77,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 47,
-   "rank": 12.17
+   "rank": 7.77
   },
   {
-   "id": "eff64cd2b0a1",
-   "title": "Egypt foreign investment $ 1.7 bln in first fiscal quarter",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDMyYkliQ2gwdnlBUDgybUxUOGpVZDA2bGVjNURRenFDNnFnVXhhS2NOVU9RUDhRQ0wzV3Bwc3ZzZ2dCWVZUZ3lFOFEtT2RTQ3NtdWZOa3owTWdxZklBbkNLTmwyUTEtbUlpdlNyYkJvUG43cmwtRWNpSVdDZlZwZmNuLTBKekxQeS1GTjlRRXpuWWV4LU5BYU5aREl1Qkxk?oc=5",
+   "id": "eb28a56f46d1",
+   "title": "السيارات الكهربائية تقترب من منافسة البنزين في مصر.. ماذا تغير خلال 2026؟",
+   "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxQazVKcHREQXE2WTJ3TW1HQm56Y0FVSWtNeGN1V1lCUXd2Sm9iY0Vnc3lsM2ZtcG50cmFNbUg2SF9fV0w0UXU4NUJfY0M4VHBrbkNUWVAyM01ldTlNTVlaZkM2dHBTbXl2bDBHWVU3Wk82SUYxdnkzRWNrWVpUelMySll1MlRvdWhTNmE3MmtuckVJbXU2M1lPUWU4WkpPRHAzYUhaamM2Y08wYXBCMjB0NmtwcHhaWkdXcFhWOVRJQXZpUFVJQjE3R1NoTUxmTFN2dlp3cUhFTXI0emZpUm5xQXdRSTh0WlZ6RzFJdEFKZHFxdzVaRU5XcTVRN2Uzb3h5TnNrMkROWDBXZVpobUJaMWxOOGVTWEo0V2E3bS01NEdwbHJFVXRtbGdGWExXbTNqc3JhZ29lRmNLbjBIOWdzXzh2YU9iZXE0Njh3bnR1VzZRdEpWazBkRmtTQ0VkMHFEd2FQM2ZlUlpkdG5VQk05YVhsSEs3V3ZyaThaTlV0aUExRHdDYlJTekk4QURsbm5NQVZXYUxKUlkwdDhjSWpEbnRjVnlDc2dQZ09LdmEwdzAwdk80VWwwM0FIN2FxN0t5eFNNM2d3am5oOHMxbjVzSXVUeDRUT29LTE1SU3dsSWI5SVptams2R3VtaFd5bkxlVHRZcS1heEQydnY0ZlBRUEx1YlNTRVFVUF9GZUgzYVQyelVxeFNmd1hLT29ra2JRY3RMQ2RBcHJHeS1DcERXRWEtcXZDckFkYU1rNWRFTkpHVE9n0gHKBEFVX3lxTFBwd1E1ZllCLTVXRS1tR2NWZlBPaDdZa1lEdmFFNC1tT3ZQSWlTb1Z6X1VLdE5sa3J4WDZGdEpfSEJlSXRNM0dobi1YWVZRQm5BUXQ5bWM4eUxsWkJ3eGZUNWdFelY5ZzNwVXkta3AyNWZ2c0wtTUNXN0ZLbDg5Sl91Z3hIRUdBay1PLVV5dHlGQ2p3dWh1RC1pU1RtLU5fU3JKMjd6YTlOTXUxUHk0QzVVQzNCNWhyQzlxc3FHSDB4YWxSQUNocHJRcWNrdmpoMWI1Q21tMnhaY0NFSzZKVEJTbDc5YjlWWFFTWjZIbFlOckczRmswdWdmTF9NTXJTU1FOU1VEWVJlZWpyNUs0NGdQZEwzTWZtU2hxNnlZQmdSY0FSN1hIWXFMZktKLXNPQWJzbWlsakQ3MnAyQkdFZ1MxMWpCckVXaldXS0JnY3lkT1F2eDVaTEU0VkFFUjAwb2JjUGZiTUljNC1uNW5STzVHVkFpT01sa2lEWGkzcDN5alZSa0FKYjA0RXlpUlNCOGlvWHA5OHY1ZWFoelVxVmJ0bTV3WUttM1FyM1lrdkNVWHdQcVhCbEd3aWNibGwtY3NsX09DUEk1dVlRM1JBSmkxZ0dmdWxleHpWWFdBeHB6bUk3cFJzeWVQVEIyM1NtZkpORzFYSXVzY2MxYWJQVTU2dXJPYkpLVWMwczJoc3VpZnpDaTFpNGJuMmdKU0NTMy01b2puVDF4eVZUNG4weElJVDI5TzEwVmJFSUloYk5yZ1pzTER2Vk1qRHc?oc=5",
    "summary": "",
-   "source": "Ministry of Finance",
-   "lang": "en",
+   "source": "مصراوي",
+   "lang": "ar",
    "topics": [
-    "Investment & FDI"
+    "Energy & commodities"
    ],
-   "published": "2026-12-18T11:56:34+00:00",
+   "published": "2026-12-18T15:20:23+00:00",
    "sources": [
-    "Ministry of Finance"
+    "مصراوي"
    ],
    "also": [],
    "rumor": null,
-   "base": 11.8,
+   "base": 9.0,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 42,
-   "rank": 11.8
-  },
-  {
-   "id": "2e3e88e6284f",
-   "title": "قبل نهاية سبتمبر الحالي :طرح المناقصة الخاصة بتنفيذ برنامج إنشاء 50 مدرسة في إطار شراكة القطاع العام والخاص معا بنظام الPPP",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FOHI5LXo0Y3BBYU9lZDRTaktwMFp3emwwNENqY0RmNElIMk9qM2pqc2dIU3NqZHVBQ2JLTGpOR0hOX0ZtQnctZkZNTEktRHp4T3Yxb1NtRk1jdU1SUnZYNEc0X3BocWR2NUIzcmpzXy1DbElsNmc?oc=5",
-   "summary": "",
-   "source": "Ministry of Finance",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-18T11:20:44+00:00",
-   "sources": [
-    "Ministry of Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.8,
-   "first_seen": "2026-12-18T20:32:02.248702+00:00",
-   "importance": 42,
-   "rank": 11.8
-  },
-  {
-   "id": "447b267de094",
-   "title": "وزير المالية في لقائه مع نظيره القطري على هامش «المنتدى المالي الآسيوي»: مصر نجحت خلال العقد الماضي.. في تأسيس بنية تحتية قوية جاذبة وداعمة للاستثمارات المحلية والأجنبية",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBub29MQmVXYXhVMVVYYlNYSnA1bjlwc0pxWHNxTWJtUlIzdlVlQWwwXzFyWDhfemZLYUxoV2hMUXp0bEN3QWpTWkxQdUlNekNBYktpWGlIM0N3ejl1TFlObktQalRnU0VuVUdCRnlRTmE1eUh3M3c?oc=5",
-   "summary": "",
-   "source": "Ministry of Finance",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-18T13:16:06+00:00",
-   "sources": [
-    "Ministry of Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.8,
-   "first_seen": "2026-12-18T20:39:17.373353+00:00",
-   "importance": 42,
-   "rank": 11.8
+   "importance": 34,
+   "rank": 7.64
   },
   {
    "id": "203d42ffd231",
@@ -1127,527 +1586,7 @@
    "base": 13.45,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 46,
-   "rank": 11.76
-  },
-  {
-   "id": "75b5fa0f62d9",
-   "title": "بفارق 240 جنيهًا.. «الشعبة» تكشف سبب الفجوة بين سعر الذهب في مصر مقارنة بالعالمي",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lazJrdEFiZGlNeTVzMEtINXA3TElFaDlSUkJrUmltUGhUOFdxXzJoRXVMZTMyWG14V3ZNMkZyRUFpWHNMdHgzTjNZR2pJT1NvN3FTU1htVDB1OE9GX1Nz?oc=5",
-   "summary": "",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T18:03:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.75,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 41,
-   "rank": 11.75
-  },
-  {
-   "id": "88084bb32df6",
-   "title": "مصرف أبو ظبي الإسلامي - مصر (ADIB) - حركة السعر | مباشر",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43QXFJa2xaOS14N1FHUTdYTU9lX2RwcFZ5MHVjbEVyUEV4c0JnOTBhZzk1c1lSTnl3WlJiTTI5VFFVemxmSVF5emthYzRQVWpVbk02Y0NmS1VMMUVpRXBMRk5wNl9OZGxqTU1kcXhqSU9kZw?oc=5",
-   "summary": "",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-18T08:52:40+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.7,
-   "first_seen": "2026-12-18T19:50:28.173973+00:00",
-   "importance": 41,
-   "rank": 11.7
-  },
-  {
-   "id": "5da672300fac",
-   "title": "بنك القاهرة (BQDC) - المساهمين | مباشر",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sQlNGMFBRcDAyN0dyMFg5U3c0OWVnMllDQ0ltVWpIZjg2ZndDUXYxTTQ5NjI1ZEsyZl9acjBqNDExQ3FWeVhicG43QjdRMllFTmN1T2JtRzhoU2lOcnZxcE82SVh5Q29uWktvVHhmSUc?oc=5",
-   "summary": "",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-18T11:21:10+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.7,
-   "first_seen": "2026-12-18T19:50:28.173973+00:00",
-   "importance": 41,
-   "rank": 11.7
-  },
-  {
-   "id": "cd9a6a848e12",
-   "title": "الدولار يتراجع 10 قروش في المركزي ويرتفع 5 قروش بأبو ظبي خلال أسبوع",
-   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNQVRfWVlHODJxQ1Fkd1BhdkRCQkVYeUJGcThLdnNWSmJrNW9YSzlORHdjREdEdTJKZlFDcjVWVUxIRElHdkkxam9JRXM5MHpucFl6WFFFckt4V0N1ZHhEZ2dBOEtCLVVtYll4VEtzNmlxN1lwMmFfNmlLNS05SVZDaHNoOG0zbDgwcWRXTE9fTDBOa01BZ1ZFb1BQZlJPY2pRT0dQa0lSOGJKUnc3d253NEV2TWdqRG9CcDk1RUxMUmFkaEZIbWJ4aGI4Y015WFgxSDVfc2JYSEwzbS0xWWxSVkUySG9DTWVUa0F2aDBKcU84RVRmNDVuU005YUpZNGlmcy11aVZlakJrNDd2aGIwU0JIRmR5NmVHbnMzVG9CZ0kyUGxqMTJ3cVBoLS12NGxpMWh5aFVXU28tMGppVy1ILXJ0WXJJVmVVQkVxalNxZGt0amd4OTdWZXdRNm1jSXJWN0tNa2R5M2piczZxdVNfS2xPdENXTjJnWUlMaE0xUERwd0NWR1NsUmVkY3B3MGZXMHhGWjRnQlV2dEdIUTBIdklleEhCYnByQnZz0gGmA0FVX3lxTE1XeDVpYXlIRThEaXg3eE4xWF8wdzVNNGlPek9qOVZ5cWNMQ3lZbWRGTVMtT1FXMkVudWlDYV9SVjVYT1RFMW5tWU81OW1DQ2VKSjRnemp6RllKQ1pnNnF4QUxULVFWSHJRbmNOd0FSU01IOGNCYkRnVkhNTmgtWGJrVGV3elZRdnNkUTg5Mkx0Nm1RdDBwcldka3p0eVV0OWIzZnp3Y1l4dTFEM2loMVBCYy13MjFOa0ZVZkJxQWtBR05teFQ5VkpiZ0ZEUC1QSktNNGRsVkltcHhlZ0VwUHBjMEh1UjVnaEJXU0l4VkdUc1ZCbFdfNzh4OXRzbGYtUkJHMzdZVk5EbFBpcXlSY0tRMmJKMlJSVUZVMUFqN2FWN0p5NTloVWxKMmJITGNrbnFtYnJxdHdIN0ZUTjdEWFZMVzAwZjVlTUE1ZkdhekFaQnR1UHR1bm1JbjdZMFhOdm9BRzFjek4tSDJNMHVPNjVkR2ZsMEZjRE9xOVVNN1Z3LWVhQWpZSmNDeXhrUFoxMG1LUUEtMXozdXJTUVV3ZVI4aDJZa1d3?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-18T09:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 41,
-   "rank": 11.5
-  },
-  {
-   "id": "e80d2d542988",
-   "title": "Planning Minister unveils National Investment Bank restructuring, investment plans for 2027",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUm1faHR0SWZaR1BSaEx5ZnhmSFdmZXl2ZXJILVhJVklkOVZiM0tfb3R4QndQb09vRW92aFQ2YWhUMzZxQlFMSlRyS3ZOS1lHOWlFRHpvT20xMWV6ZXYxMlRZNW9UejRyb1JrNVF6TmZCVXdWcV9TM1Z1VHFERUx0Rkp6UjVWVXVuZUduT3JRM09jN0VDUk9SNl82RHhocElkcU9MSU5qd1V0a1JReWVqQTlySS1oVXhRY2RvZXJOS1lQMFJHRkw5MXlNNA?oc=5",
-   "summary": "",
-   "source": "State Information Service",
-   "lang": "en",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-18T12:37:35+00:00",
-   "sources": [
-    "State Information Service"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.2,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 40,
-   "rank": 11.2
-  },
-  {
-   "id": "7aa62a896325",
-   "title": "أعلى عائد سنوي في مصر.. كل ما تريد معرفته عن وديعة بنك مصر الجديدة",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uUWlhUWtkRXAzd05uUmpLRk5VMGIwZl8xWm8tQTM1RjZ6enJvdEFOYzFtTVoyOU54RHE4WnRKMEFubXQxdEUxUEMyRGZDT1pwZEhZdlZOQ0RZZ0g2?oc=5",
-   "summary": "",
-   "source": "الوطن",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-18T14:17:26+00:00",
-   "sources": [
-    "الوطن"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 39,
-   "rank": 11.0
-  },
-  {
-   "id": "8d2af8cd5b62",
-   "title": "غرفة صناعة الجلود تبحث مع الرقابة على الصادرات تعزيز جودة المنتجات المصرية وزيادة تنافسيتها",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOYnJoOE8xb2Nwc1dkZWstRGROVVhIMHF2MllZaXlMdDFITWQ1UFluaXExQVA0NW5zVmp1cjQyS1dnRzk2bno3WlBOaUVURHJROW1UZEJTNFZrUy1Oc05nZ3RoTEhOa3BSSnNtTzVfamd3eWZnT1pRUVcwN1VJcU16ZGJGYjVvU1lxZ1RsWmZQcm1pTlU0ZC1MTExwX3NUWWZUUnRjT3F2SUhrZXZpaWJzWHVoSnJ4bTR5TENOb2hNLU1ZeXNYR01XX19UMzN1NWRJQnMwUUlac2FZc1JGUWZfMGlCUDFIb2ozMldIbWF4RldYbWN5VHNSLU9Wbk9ZV1VaMm8yYy14SWxXbU5TZUJlVzQxTThGOGVwcmhVWVpzeDdyclJhc25Ec3F0Q1BsWnlBdlc5cnNoUlRZeEZZTUplRHNxWVdTOU10MkVuUVhzV0NFZlk2dFE?oc=5",
-   "summary": "",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-18T16:24:20+00:00",
-   "sources": [
-    "Amwal Al Ghad"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 39,
-   "rank": 10.9
-  },
-  {
-   "id": "30a026ec7a55",
-   "title": "مصر تتلقى 300 مليون دولار من الآسيوي للاستثمار في البنية التحتية قريبا",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HME01Z0tZcHRRY0tGWUpHWXl4THZ0el91MjFjNmJWS3V0cGFOWkpPaWFlVnQxSnpvNVVNWm9ZV3NBamFMaGE4ZGRQWmxYOGQ1RXhn?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-18T13:29:20+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-18T20:34:59.978810+00:00",
-   "importance": 39,
-   "rank": 10.9
-  },
-  {
-   "id": "b30b53621c1a",
-   "title": "تليفزيون اليوم السابع يستعرض تفاصيل قرار البنك المركزى بتثبيت الفائدة.. فيديو",
-   "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNaHVCVHJGdDRwZldjcVMzdFhTM3FxQ0dmZXdfYVJuZTctQWxEYVN5c29jbmtRdTN4Zmk5QzZBSkZBdWotZUpobk42NkpIYW1FS05Zbm45dlVKS0VfZkFLc0FpZ0p1Sl9BYzFOczhvdnZacGIwcU5iMHB1SGtoRHJrdVBaTGpja0RSaUdHNlpTUFQ4VEFlaklHTjlvYUktbHpGcDU1dnIwcHNUREZsc3F5ZFpRaXRxMGhuZ195ZWRwVFJOS3cyeHhPd2tJQWphWEtEaXB1LVlhVEphWUZKTFNXRmQzZXkwcnZCZE4yYkRXS1lRd3htZS1JUndWNkFKUlJHd2ZTOWdPZHZITU5FWDN4T1NmOHNLNDVoOEZXbzBrLWxreFpqdWl4NGI4cmUxc09oZkMxTjVzaWEyaVlLa1k5aXN6OWVCOUtsUU9rbkwtVHNCalN4NTVzbVl2UVJKZ3hyTUlQRnZ5QUdSTkZmclBnU1FxNG5xUGd4Yi1JOGt3aTZoZXE1aXRYM1J2NFdPRjJzOGFybzgyZng5YzdXNmNMdko1S3ZMVFk1dGhyTmZYRUV3N1BKLVUtZlpPS0xsa3JaTVpHbnAzaXI4UzJCekREUnFyZGV1bjY2d05maURUdVNfRlNkRk4tS2wwTjRJaG9zWDJsUGo4V0k5cFU3QUpjTzhRNEZHeTBZMG1LZF83a2hfbHdPWmRlREJmSTBmelhMTXdLMmwzUy1lM1ZsdWppbU5wMXBHT3NfZVFJWGpzdFhSUjh0OWZr0gHCBEFVX3lxTE9COGJrMzM4YlVSODZ4cUR0YzkzeGhEWk1qZm9RbkFpVUE0QUNRZUJjSkFEdmFXWmhWVnpQR0ZiZzZDeFV3MjRNdTZMNldPTHZHdDlXN2FTdDJYclpuVHl5YVRIc0FPOVh2Vmlydjhva0I5WkFiVFNJQjMtMnVndkJOY1NlRVFqbTUxX213RDFBREZWWkxYdEktYVNEOGcwN3VpdmlKdHA0SXgtajRNMkpoQXZ0bmdaOFZ4TWdHRFJxVlpOUV9hSFVnZEQ3RDhHbWI3Zjd3WjBvd1l3UE9iZjFlQWdxcDN3T213OEpvMC1UNXNRSW1Zc01NQkZhaVNuLUVOZkR1NWlsWHprd0lQTEkzMGJlN19GMk9HaDBhNmFLS19zOVF3Mjd3UURQQ25HWlA4b2l3WkVBQUhKQ0FuSXh2a3NMZFJ6MlBFcW56Yk56dmp1TVd1cEJobHg5WkEtS2R0QnJHVzBTejA1eGtUR0IwWkhRaXA3eS1FeVhBMTM2d0VUVnRFWFRPN2FmbzNpY3Z6QzEyVERVaDZhRXg1cHRHbHJwckFMRUxYUHhYWTB1bS1LamV6YUlLNjZ3NndwcEdlSk1jYWVIZFExWTBMcnljSEJwNzQyYjgxcFpSc0NGLUhDazloRWVtVmw4SWJlVTAyVURadHpVNVNHUWNTTGJNckhpQ2RseC1FWVZ0U1BZa2JlZXFnMldJeXluMEJwUFh6eXBnem1KVUZ5VWxmQ2paakM1MVZzUE1BcUd4MDFvMEJR?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Regulation"
-   ],
-   "published": "2026-12-17T20:03:21+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 13.0,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 45,
-   "rank": 10.71
-  },
-  {
-   "id": "9d3f1898b59e",
-   "title": "سعر الذهب اليوم في مصر يرتفع ببداية تعاملات الجمعة",
-   "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNS1FNYmpvZDhPblZYZXNFd2FGQlV2OWJOY3hJUm9hRFlUWE51b0F6dDluOG9OUWxrc3ZKTmJxNDhmVTdWS250clctaVE3MFRYeXN4ZEVIUjA1NGUtUEJLdU1iTDVKSlE0SzZ2b0hCUDNzd25mR3RrRV9VQ01ENDJMSkk0cFM3MThVUjl4Y1ZNM3hENzlKS0I2U2x6VE9jWG0yVVloUWJaTDlRWHprM0lPZVk1bURqQk1URHdmdWcwcTF4RjFDNm9ocENBMktMNy1zVmVlZmNsNTIySjAtaXMzU2lJM1VQeU02SmdGQ1FfRHpJdGJ4Y1ZndFdIQWpWMWVhRnlQYWYzZmR5UVRGX3VfUVRtT2xWbW80T2JudUlwQzAxMjFuY191S0N0X2lWOVdwZ25WMTcwSXhReUZ0MHZpeUFHaFRqbEZHMjhZRVNqQ2JXZ2Vac0t4YnN0bWFNS0tfdUlqSHhfN09pWHpWdGYtcUFUUXNacDliQkl4bkt5LUFMMERsWnlLamlXVnI3VVIxOElBZE5uSFJQVnlwWGU1WnpaV2ZVUXRjSVVsQ2JPYVNnRE45VnZwY1hUWEdVSGpZZG4yNm9md1hBWTB4TlFGbzFOb9IB2ANBVV95cUxNXzRodFhQQXlXcTZQVFV4SnVFdC1KSVJsWGZndENrYVlQcUpDUkVQay1qajVGaU9rWG5JYXVZczM1Vkd6YkE5RHBhUXhEeUJrQkJuZkhjbElPVkJHQ2o3OHFDX19YdHgzcS1HODV2b0piVlp0VWd0eVVCa3pBalA4SjZiZFU5NHNMOHZpXzVvQjlLWVNFd2xsT1hTZ3VWY1NSSXNLYVNHblZGejRFZGtXdGNIb0JLbVFoVTBRS0QwN3o1UFpNbXdSSmZZVW56U09qYzhLcGc1NkJaNmtkWEwxaEFhOS1DU1BPQTI0WkoxMFM2WW5nNFc4c3VPNHhJX1E0UUFaR01jcWtsMVVJTjJ0cE5kdjZXeW1JU2F6dWQzVWVrSVdzNVpULTZnR1JpVF96Tzd5Y2FkZVlHbFdBMlNNcXpaSXR3RGt1bjRQcDEyd3A3NXpPNHpDbno2LWoxZ1F6QTZVNW9vN09RTkpWbDVNNkc4OG5FMC1sU0pjenNXSU85MmxOaEFGbm1jUVU4ejUyRUkzNExaWmNMY1FuT1B6Ri1KblFtYnlESmlib09VelZOb3g0RlptY0ZnU2pVc2dLNVR6WUxUSFpPbzBLVTNraTJRQy1KQzV2?oc=5",
-   "summary": "",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T07:54:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "also": [
-    {
-     "source": "مصراوي",
-     "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPcWQxSWtXamc3ZnpJLVAybUNtNlROYmhWWWlsc25VZF9RVFE1U3UwMjRKRW1mSHl4bkt3c0JUMDB4dUw4LXpkS2Zvc2pfM09qbjlUUFdMQWNOYkEzSDg3cWhPdkdSdGpHWm5HMjI5N09Tby1hcnV6RWZRcE5vV1duT1ItZmM5SC0zU3hNOTAwNWMtb1pTdFB4X3RkeXdCaXVFU0J2Z0luMUVjZVpsWGpFa1lINUxxRnlTcTNuMnFlcHBtNzRQSUY5R2ZDd3d0UnZ0YmVXQ1BPRkZxQ2JSU25kd0VzMWtqbDAxNlp2ekppNkRwQWQwSGZodEkydWVySVdxTlRDRS1oQl9tNkZWZWFUZ3NCZmFjUzdSNkZqMlZnaWlwMjBjS24tWFVQQTNEbHlaNUpUWkJtVHczUUN4QVlUWDdCNUZ3ZUlsSWRLOTV5Sm12V0cxVk1Yb2E1VnAyLVlmWnNLbWg0V3Y4LWQ1a1pPalkwel9lWXpxNXdaS2ZYS1R5RV9vVndXb05uMVdUdi0teWdCaVRvWnQ4M05tVDRZeF9BMmY5YXZwYWFqRFVEaDZXYmdJSmswTDBsVi1yTHdmZHZXX0tDRTlmS3JTdG9aYlJURnR0SW5ud2ZULWVSVmlCRENEMl9EQjRmeVBwck9XWW01c2pvWUlpMHlXSlh1T0VtQ2FTQdIBiwRBVV95cUxOVmp4S09hTlM5eFdMQzBHVnlpb3FYVWRnWHI0dVVZZ1dubnVCMWx3V2JCTUxEbk5NeUFiSUdtU2YzRkxqb0JNUDU1SDUtLTZ0M0RMUXlRbnF6N2FyVm54dm85SEswSGlOUWlIaEFGNjVrT0FKM05VeXI0ZE15WkU4bjZjQklqZlBwVzVqMFNwandkS2Z2ckFoM1VCdmtrOUE5LTFwMmM5M1N3ajZ6M2VFcnY0czhaRjNDNXdldWEweWNDdk5aOVZiNGZXRFRMSzJfT0lQcWdySml3NWE1bVN3ZHJOUXMzYjBhN0phLTdLMk5fVWp1UDh4dmhieEJSMlM5ZENod1dDeTA3NHV2dFNjMlMzVXB1eXR2U3MyRC1vY2ZzMkpoNm1BdUtJcHVJbXVjWEpPbElUcmxBbEgtN04zMmVWRUN0ejJmRVRKcEwwcFo4QUJhNFVaVVJQY25jVXBtNWtrR0swbVAxYzBwMGljWTVLMlFDeHhSdTBHZ3ZKRy1MVnlJdXZuYWYxRWdVUUpsakhuVkxaVkVZa2VvRzdBd2lRVW5oSjV5TzU4SUpXa1ZvaXhqTC03UXBWQndyNmR2TVoyNHdEVnFkT2I3YnVLLWlIdnFNX2U0anBDZXdxRTlBWWZ5Wk1qN3FPZmJoUC1WTGJGeHVoaXJPRVZYRU9RcGsxcEFHbjk4aDQ4?oc=5"
-    }
-   ],
-   "rumor": null,
-   "base": 10.8,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 39,
-   "rank": 10.67
-  },
-  {
-   "id": "7e586550ea61",
-   "title": "Egypt to become key investment hub following Capricorn acquisition: British Genel Energy - Energy",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jQUowWExqTkM5aWl5WG55dnVHUlIxZXpxUUlRVjRDVFpIX1ROcW5aNzgxckhQMjhvMUZqV3k5ZjduXzJMTmdCRmRQMG5ONVFJQVRObTBfZkk?oc=5",
-   "summary": "",
-   "source": "Ahram Online",
-   "lang": "en",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-18T15:44:23+00:00",
-   "sources": [
-    "Ahram Online"
-   ],
-   "also": [
-    {
-     "source": "Ahram Online",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ1pON3ZOeVE5MmVzSmUtTExwcHZ1RlJDWVNFdHlXdWJXcEhRLXpmOUtoMkdrZVFUVnBRd3g3RUlQaFdiVW15NDROZ0h3c3dBZ3VaUllOUUlPSEtPSkZlVDBXTldyTEhMZl84RFpiVnZ0c2RUUmZJZmdybzNNcm1DMXZDaU81Wlo5Ti1oaVlrZGNsM3NPR3V5NkVsSFpXbmRLVkVWZ1dGWWdfSXhIdHRKT0NiclR4bklmaFBQYTBRYmxzZw?oc=5"
-    },
-    {
-     "source": "Ahram Online",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV0UtVjFHdTFDNzRmdW5IWnNiN2xxcVJMOHZkMFNCOVlBQ2duV0FSMU96dEdiclRYNjNHVHB2U3hiVi16YnkzcXBmZHN2SmNyLTBLNC1BeERaUkVpR0VUVWxSNWQyczBMZHBVSzFVcUNmS1dxcjlCYTBWcGdrMi1SZkRCU1pnazV3RGN1a1pWTUpIVDg2ak1HV1ZjaDFRVXAzOEQ5azJzeXBoa1hHRXh5bFF2M3JLdw?oc=5"
-    }
-   ],
-   "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 38,
-   "rank": 10.6
-  },
-  {
-   "id": "f177649bb199",
-   "title": "CBE keeps key interest rates unchanged at final 2026 meeting",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdEVCRUZRUzREc3J3Nl9HOFZ2aEFmdGVlUlVqcURNTnJqbFRoemlHZzJIX3d4ZEFXXzVKWUZXMUQwZDZZb3RMWDBuUGlwSzNjamtPOGFYOUxWVjJaUExBMlhuVzhQWG9lNGYtUjRYS2ZDb1dsWnBlNEtDRDhtbnFUMmJJR1JXU0JZV2pKR2l3V1ZhS0tQeWhQNU0xOTdPcXZXMWtEV052OVhSb0h1aUxBdkpKWUZ3ak5vU1dnLUNhODhvYzg?oc=5",
-   "summary": "",
-   "source": "Ahram Online",
-   "lang": "en",
-   "topics": [
-    "Monetary policy"
-   ],
-   "published": "2026-12-16T18:47:21+00:00",
-   "sources": [
-    "Ahram Online",
-    "Daily News Egypt"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 22.29,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 64,
-   "rank": 10.54
-  },
-  {
-   "id": "4306dfabc395",
-   "title": "Egypt extends ban on exporting sugar for 6 months starting October 7th",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wNE4teC1xQnZRZlF4a1B1VmxaNVV6UFUtY0otYV85bEx1UVROQzdveG8zQVRRaS1UbEpmSnRkVzZBdWZ4bFAxaFVGYzJkMjBxd0s4?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "en",
-   "topics": [
-    "Regulation"
-   ],
-   "published": "2026-12-18T05:20:16+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 39,
-   "rank": 10.39
-  },
-  {
-   "id": "7bd0b2663084",
-   "title": "تعويل على «منتدى مصر» للوصول إلى حلول اقتصادية جديدة لملف الديون",
-   "link": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxQMDlVWUpCQlQxbzV1ZllwdEhKdVFaVTJYQXpBMUlveXBpa0JrcjgtTUFuYU9uN3lTcDZmaFBEbGhhM2dyREpMeVNHcWtZVnpuZ2YwTWVORUlQSkNMWnFfRXRtd3gzdHdhM2JWakNsb3NfWkRWOGFMTDBWMEpyOERSUXA2MnlYaVl2eXVTWnVHcTcxa0MteUNfcFpMRS1ScHExQm5CZEROZXhSTnRaVXpGeVc4Q2puRU13NU5IN01xVlJJbWZGNG1NdXV5aVNnVkdWS3U0enJvU2xKLUo3RHowb1VLaF9PVWZSZDZOei1CalY1ak4xMnc5Z1VkMzBKdktOWDFmWWF4T0huME9zM0I5TWJOUDd3NERkbGJGYW9jcGpCZjgtbVpVY1FzclhjY0kzV0UwTExQX250TWh6V20yYWQwUzhGQWFERElZYmlWTDFGWU9xSFdfVkZmY18wNTRvR2NTQzROUGxJMVRyOEhVMTFacXhCcHpPTEpVcm5vcHMxRDNCTTVEZG5oM0tjTHU0Sm9DNkk2UlpqbFQ1dzB0MmNCN0c4dDZuak9zRU81V3ZpUmJrTFJlVDdoUmlUSS1iaWJSLTJJSFA0OU5rcXY3WEtDdXBOQ3pNdFFtLTBLVVVPTE5LN3dCajNfNGkySWZYMEpUZU50VFpMSFlSTHZQYzJyUVpCRXkyN01CZWtuZmc5X3NURGd3MnMxdFl6Y0lQLVo1WDltX3pSZkZzaW11akVhVmFDSmhsWUs2OXZTQlRWcXJXRWptQllFN0ZEd0E0Zjd4WjFDODNxbDRiQWlNV1huMndxR3hjX21nZTNRN1BLMkNWdzFBN29IajVBSmliVWxKX2lPZFh0bUJsNzVpUmV4ZlBjU0pzbzZlTHpTMjlPT18yV05faU9Ncw?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Reserves & debt"
-   ],
-   "published": "2026-12-17T20:42:22+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 12.4,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 43,
-   "rank": 10.33
-  },
-  {
-   "id": "dc02c2e88be7",
-   "title": "Dr. Samir Radwan during His Meeting with British Trade & Investment Minister",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUF2RDNYRlRCU1JrWGNQSzQ2YkxhY3FOVFBrSTlUYnBadFROdlVkSUdqbGtwSzZmVlEtZzRlSUpzcjB3akRtbTZhQWE3dm1RalVsS2pWSTNhNE0tejB1UTRBMEZGTlRmNlVianhYbTdRWGFrbkM2V1JzMHZBN1BXR3dLM3VOY2E3NnlDR0FEUEpNeHZWYklwd2trNVhFT3M3WlZYdkF6d0VNWVZ0ZkRLUmp2WWhJNms?oc=5",
-   "summary": "",
-   "source": "Ministry of Finance",
-   "lang": "en",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-17T23:39:13+00:00",
-   "sources": [
-    "Ministry of Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.8,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 42,
-   "rank": 10.31
-  },
-  {
-   "id": "9303aad796d9",
-   "title": "مارينا يخوت قناة السويس بالإسماعيلية تستقبل سفينة الركاب ASTORIA GRANDE للمرة الثانية",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16S0I4VFZkLTBDb21razZtN1gyUEJVZWt0ZHJZYnJLeDBwenJhZFBxOFZQRkMwUFNTSFlsZnNkTWJLV0w2WE1wMDlCUmtieHh6QVhxcFRtX1h5Y0ZUSENV?oc=5",
-   "summary": "",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-18T13:47:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 10.3
-  },
-  {
-   "id": "341a889283a8",
-   "title": "Egyptian Expat Remittances Yield Growing Economic, Social Benefits",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnpQYzhHZ0sxekRqSWtqdGNfSXpMRy12SzVCTWxfMXp2RmlZU051VUxtN2h5bHdYLXJQUWRWblZkQlEtd3VQY3VReU4wSEE2aWpiSmJYbnlySlYtOTMyZ2tWU1poNWhMNjBpMFRTYlozeEJtNGFLd0RGbXRvN0tTU25VN0N0dGthNXB5aThkYjRFMm8xQnRxMHhHZG5Sc1dLTVZvTEhFTGVla1JHNDhXZw?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "en",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-18T15:42:27+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 10.3
-  },
-  {
-   "id": "1329d0b0fae4",
-   "title": "تحويلات المصريين بالخارج... عوائد اقتصادية واجتماعية متنامية",
-   "link": "https://news.google.com/rss/articles/CBMingVBVV95cUxOQmtOUmZwUDZ3SWMtOXRnZVFNZnN3T1MwVVdFOG9kOFBKaFh0clJFRXp2cGw4eFVCSXBXRC00VmVRa1I0bDJhcHl4VEp0TEJEVmtsWVZOYzE0ZnU4b1hZXzMzYnh5Um01aURKUC1jYk85eWo3b1RZZllteUExSC0xY3hWNEdaOGxKNE81QmZjT1VzV2VCTlZjX2twbWRJclJlSExfWHQ2cTEzVWt4T0M1U0VLRzViRkRzUUpKTl9SV1MxMmY5Rkh2WFdETVFSdjRRNVF6NWV2TEQ0MnV1djBZYXdtYWh5OVpnSGF1VFhxQUhUeVhPMzNKUHRUN2lJUnpRVFpnMmQzemg2UlF4ZkNfY3JEOHNyZ215VE5DU05Rbi1NMlEtX25lRkJSeHRGRmx5OVc3TnlPNTRNLTY5TVlubFRaQjBQejVfaDc3cnM4eWJDUjd3ZmpnblZCYlhoN3Jub0J2VkhXc29IX0o4VWhuYWxGNEhHNXFMYlVoWnlVRXhMQ1JiM0VueG5hOUczZFczbXdSX1F1WHRjbFlYcGFZNTV4X1d0QS1vQ1owR3czSkh6VHNhLWhLalZOM0xlTnJhbS1ac1U1LWpVQXh0WUlrdnVQYnpsejhWY1ZYNEJrenh5RUJUc045M1dPUE11MFZ2dVEzTHNMY01jb3l5NkhaYUZxTHRtYkRGWEVBRjkwZDRYRktTTThhZ0JjZ0JzRXpwRXJnd21PdV9tb3ZjYV9NMGxqRmlqcjV2UkNJS2lqNi1sNFFxZHlyMktrSEpxLVQ5dWJ6c3FpM09GSUZsYzFXeXExdHlET1A5aVN4TzlpM3FtdGhUdUJvN3BYQzJ2N2VEVzNSTFB4ZFVFeTUtd09CWmtKVjFUWEd2eTZyTzJ3?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-18T17:11:27+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 10.3
-  },
-  {
-   "id": "60fb165e32b5",
-   "title": "حلول «غير تقليدية» تدعم تعافي قناة السويس من تداعيات الصراعات",
-   "link": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQamV3UnBuOXFoN2dYZEM1TnN5N3phYnBHSjhCdklIa1Y2TG50Q0d2SVhuZC1oNUw1QmJlZGRNR2d6VUIxQlEyYXU3eHF1OTVKRWtpMC1XMjJzVlJLSmdmbnQyZ3dWeGZlNk1WcmRCNzhwWHVHYUIzU1hQU3Jqbnp6MTExYnNkd0JTX2l2aEpQd3NCTVloMUt1NzR2c3RvRHNvb19lU3hPSldrTU1menRqVUN4cVhRMWc2a19EY2htNUxtLUtrMGJJZ1pxTmZQSUNFYlMzdURvWEwyYzVDR1dJR1ZsWWhicFBSb1ZDSXhyMXktTTRPbXZNNnpjS2plYXN4dDA5WjMzeVhVekFBbG1XbTRSTXpCeVZPd1ZKT2owRk11d1RyME50NDZBRjBaRnY0VEZjaUlnQlFVLTZwelR3aTNMSUEtcnVWV1VPV1Y2RmtRbU05WEtWV0pBVmp0VVlNS3ViRThRbWRXNFN0Q3JVLVVxYk5lejVZVEJPQjhwMFdidDlyOVJYRU5Lbk1WRDE2emxKOUMwbVJ3MENnRXB0QnY0eEpuTVdfRG1SSG14YW9xY21fdWtJbXRqdV9tbFFKa3BvbkRTUkJEcmxwRE1sZE1wWkhxRVhwU3k4Uy1jcFZabUxpYy0wTS1ES21kclhSajNSRjBQbG8xU1hkZDd2UURaOHJJWXNidlRodDJMTGhWODB4djVqajNJakdLRDdlT2s0MFBUcWl1Qk1scEkwSTZXcFZhSWVrczlrWnNpX3V3NFJJN1pES3NOQ0hCTC1pc2ZYWllkVldWSVJEQ1RiX2JyR1UwYUNjeUxGTW8wZk5MODRKR0lkSlFxX0Z0aVo3TGFQYlg1VUhGc0EtdFcxM1hWMGpPaHhGaVE?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-18T17:12:44+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 10.3
-  },
-  {
-   "id": "8f4ecd0901fd",
-   "title": "45 vessels transit Suez Canal on Tuesday with 2.2 mln net tonnes",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yMm1SenBlYUV3aEhtZjB2NWhNR2N3R2lrLW9IcTRveTJ2cWN3YzUzU09ySEpkdWVPMEU4SmxKMHN0eEdUbmhtLTF0MDZlUF91RzBQc2ZOd19uRTJveGQ0bFdvY0I3WjNMaXIzVi1DVmZWOG5KcUVv?oc=5",
-   "summary": "",
-   "source": "Ahram Online",
-   "lang": "en",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-18T06:01:08+00:00",
-   "sources": [
-    "Ahram Online"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 38,
-   "rank": 10.2
-  },
-  {
-   "id": "3ef77cf29215",
-   "title": "أسعار الذهب اليوم الجمعة 18-12-2026 في مصر.. بكام عيار 21؟",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GNjBSQjY5TUJBN3IwdkV3MnJZOHJQSmVBX1dPbVhTZ2tiLWgyT1dEb2VWTUhYbUMycjVfNTd5NEUwcFJ2ZXZydG5rM2NzMG10dkJKdnNR?oc=5",
-   "summary": "",
-   "source": "بوابة الأهرام",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T20:16:00+00:00",
-   "sources": [
-    "بوابة الأهرام"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.1,
-   "first_seen": "2026-12-18T20:32:02.248702+00:00",
-   "importance": 37,
-   "rank": 10.1
-  },
-  {
-   "id": "c1b153bb0022",
-   "title": "مصر تعرض فرصها الاستثمارية في المملكة المتحدة خلال بعثة أعمال رسمية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90cUdBQURTazg3UzcyUkszV05laUlnWWhfR3JTSEFYeC0tclpYemVaZGxWYUgtTXFVbVdJejRna1NoX2tuYUs0T1JrXy1LOWs2cmtF?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-18T03:24:48+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 39,
-   "rank": 10.09
-  },
-  {
-   "id": "12f0acaf450e",
-   "title": "استقرار نسبي لسعر الريال السعودي في البنوك المصرية صباح الجمعة 18 ديسمبر 2026 (أسعار الشراء والبيع)",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kdk9rUnJ2bjhibnc2NkhmOGEzQkY0dzBibF8wRFlZUXo0RkdpNzRpV1lnV2lkMVFLQk1nLTNHV3F3LTNKZGFRR0tienRCaVg5SmRiOTBuWWFwRnJ6YXZB?oc=5",
-   "summary": "",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-18T10:47:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.05,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 10.05
-  },
-  {
-   "id": "3bc9a2e3c95f",
-   "title": "سفير كندا: نسعى إلى زيادة حجم التجارة الثنائية والاستثمارات مع مصر",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBRWFPaGgwWVBZNVBxblBkbU9kOGZjaW1wLUFmeUJrNEtEd0JjQXd2ODVNQW83V09NR0dSeGRtcHBpV2ZMMUVuNjJETlJpRWlJczFJQjhCU3VQZXpn?oc=5",
-   "summary": "",
-   "source": "الوطن",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-18T12:59:02+00:00",
-   "sources": [
-    "الوطن"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.0,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 10.0
+   "rank": 7.27
   },
   {
    "id": "5a5f53cfd2cc",
@@ -1668,71 +1607,70 @@
    "base": 10.0,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 37,
-   "rank": 10.0
+   "rank": 7.17
   },
   {
-   "id": "89a4ed24e94a",
-   "title": "تحديث لحظي.. آخر سعر للدولار مقابل الجنيه داخل البنوك المصرية",
-   "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOaVhuNzVRYWFGbTlFWENrb0ZvQ2ZkbHRmQ2gzeksyb3dITzkxeDlMeGdKZlZmeHYwM0JZckFmZkRVdmVfd3ZPYUlVV0Ezd0dBRWQ4OElKOGoxVDh1R21Uc3haWFNvWFFET1hGQ3A0eXk3Q2tzV2UwZWxfMHlyQW9GTDJGQWtBc0NVSzQ4azFOSnR5clNhSHFQSWVkQk9GZGhrVnpoQjc2WXBzM0VVdV9FSEZvazc4Z2Rpbjl5VEZhOW1uQXB0aGVEcjBFenIyYml4Ni1kQ09lLUlVZkR3akItTGc0MzdQLWlQRWh0S0NXYldBejhVd2RTY2QwZUZMcXBKVEp6V2tyR0tEdGNlb0t2NWw4OWY1RXFkdXVFY3pGdko1bXBGUXN2bW5sVVJFLUlLV0ktbTFiU19Ea3Z0S2llNTlxY3RBZTFFUzV6SHNfTXN1eFVCZXl3dFR1a1RJUkp4M2RsNTVGVXJWZkJUdldrSjNCMkJhekFGeDZVREtZZ2RyZXJKOURSOW8zZzJDaW1XMGkxQTV6SGFYSlo0aE5yc2p1amg3bm90UEplN01DeUo3RHdJOTNYUzlGNjRDcDJha09LMkZiMHhlOHFZbERPRXhJNUM2cnRtME95a003MHI0WWV1Y3djY090ZkVxNU50T0dMWVdiSdIB8gNBVV95cUxNRC1Ld2o3RGdqOExmb0xRa0ZCdVJQQmRYMmk2U2tpTjBRUVRqUUVwNXd4bXBYUkJSOWFiV0hiWUlacF9JNktGTEp6RDdqS3ZFZnNoTEtSRmFEZFR0Nlc1TkZYUXU2TTR4dEZva3Q2RC12M0ZmVXBsVDUxY2loUDZSV1hoVEYtQTRieGlqQnVSSkdFekU5N01tV0g0N0ZtRkRyaFNoV2lIQUJMLVNKSlZtaV9NdTY0U0w1Ml9rXzdHSVp4OWJLVDFnVUJubGpTN1JGVXoyZFhFYUlIMGlsbDc1dlFGeW1IMmVXRzU1U1RvaGZTWU1Ud0V1amJGbUpZUkhVaS0wSXgtLUNscmg0VXNhWUdUTVZHUElySkRhUlQ5TmFFMmhJRTEySEt5NFBaTUpWMXZlN2dzV3hZYUo4a3RTTXpKclI4aGptYVlFYUdEY01hUlN0dGh2TkM4UkpVOFF2OTQwVFhCRkotYnR3UjltcXZXN1RDX1lkSjBfUmk1dmV4YV9zQWFwbHQ3MGdRUUFxdDlUMmVTZDNyb25sTHNENTFOd2RHQ2Q4S3pXUUhjOVdRRjJKTW5QOEFpTks2RjRuU0tNSkEzeHpzTWRyUFY3WXltd1JyOC1BbFJGYzJjeEJaTUtvUG03TnQycWp2TnFXSmc?oc=5",
+   "id": "397d8812a8cb",
+   "title": "خبير: الجنيه المصري مرشح للتعافي 2027 وهذه قيمة الدولار العادلة",
+   "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNNlJWTjlXeE0wR2NUUDhGcUdrMVNsWEp0Z2JnNHFQZVg1UmZ3b01nc2ItVzZNZDBRTThMMkRrc0Q0enJJajdNSlZyZmgwOEszQ3VWUW5sc0lMcUhBR3RQSEdNVUVjaVBsaEtFLTdFVEhnOEdHY2xybEZxejEyak9lVlBYd3d1c09WeWgxeTRyXzltcS1pUnFYMDlCSW5sQkdVa1dmTURoWDNQdG12RTFlck02TXAycGp5eGFVMTJJRXlWZ2dScGoyZWh1TTdXYzJGQ3ZxR0NLXzRWZWc4M2FycV83MHBCY19Yb1c0X0FWaEpJV01aaDMzVDRHb0ZIX0VnMHZHeEt0Q2s4c3FsX3JwSjJBX085bEZZR0VlMGRBY3BoaGxyaWZ6TnpRQkFCcm9Ycy1BdkZMaGlPbnJWbWFYRlVsNnJ5aGp4aXpPakhJS2c3NUk1aHplN2szaUhOR1JJX0hpRXFfaXBOY0VhdzhnTkxsN0JFTkRqTzk4NG1RVFVKcm02Vm9QRmhzU2VwUG1IRUtDZWhZMmU2LU1iR0tOM0xOS19MXzF5SEFPcm5LWkVrVXhqWnN2Tmc5TEZTd1dIZkF3Nzh4MmRfejhuUVRyTFAtbw?oc=5",
    "summary": "",
-   "source": "اليوم السابع",
+   "source": "الشرق بلومبرغ",
    "lang": "ar",
    "topics": [
-    "Currency (EGP)",
-    "Banking sector"
+    "Currency (EGP)"
    ],
-   "published": "2026-12-17T22:00:00+00:00",
+   "published": "2026-12-18T13:35:50+00:00",
    "sources": [
-    "اليوم السابع"
+    "الشرق بلومبرغ"
    ],
    "also": [],
    "rumor": null,
-   "base": 11.46,
+   "base": 8.8,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 41,
-   "rank": 9.75
+   "importance": 33,
+   "rank": 7.1
   },
   {
-   "id": "5d1c4c3c3f32",
-   "title": "Shell to begin drilling oil exploration wells in Egypt in September",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVejhSSHZ6WUtVLTZZRVJmTDFNNE5PVWVOa1hheXVCZWl6WWdIbHEzT2tuMzdCeVhLeWIxU0RpeTlzNlhnTDFmNHk1Vm1Bd1RKQ3c?oc=5",
+   "id": "8f4ecd0901fd",
+   "title": "45 vessels transit Suez Canal on Tuesday with 2.2 mln net tonnes",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yMm1SenBlYUV3aEhtZjB2NWhNR2N3R2lrLW9IcTRveTJ2cWN3YzUzU09ySEpkdWVPMEU4SmxKMHN0eEdUbmhtLTF0MDZlUF91RzBQc2ZOd19uRTJveGQ0bFdvY0I3WjNMaXIzVi1DVmZWOG5KcUVv?oc=5",
    "summary": "",
-   "source": "Arab Finance",
+   "source": "Ahram Online",
    "lang": "en",
    "topics": [
-    "Energy & commodities"
+    "External sector"
    ],
-   "published": "2026-12-18T09:44:23+00:00",
+   "published": "2026-12-18T06:01:08+00:00",
    "sources": [
-    "Arab Finance"
+    "Ahram Online"
    ],
    "also": [],
    "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-18T20:39:17.373353+00:00",
-   "importance": 36,
-   "rank": 9.75
+   "base": 10.6,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 38,
+   "rank": 6.87
   },
   {
-   "id": "91559936fd02",
-   "title": "مصر ترفع وارداتها من الغاز الإسرائيلي 20% بدءاً من أكتوبر",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YUmQ2OFE4X3JLSXVkY05HTXctQXRKV2FON2dLWjJOalpSVGwwdWZDSmNaR3phaW9Tb0xFR1J4RmhPVEJab0lKTWtEYV85dGhKd2Yw?oc=5",
+   "id": "c1b153bb0022",
+   "title": "مصر تعرض فرصها الاستثمارية في المملكة المتحدة خلال بعثة أعمال رسمية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90cUdBQURTazg3UzcyUkszV05laUlnWWhfR3JTSEFYeC0tclpYemVaZGxWYUgtTXFVbVdJejRna1NoX2tuYUs0T1JrXy1LOWs2cmtF?oc=5",
    "summary": "",
    "source": "Arab Finance",
    "lang": "ar",
    "topics": [
-    "Energy & commodities"
+    "Investment & FDI"
    ],
-   "published": "2026-12-18T08:20:33+00:00",
+   "published": "2026-12-18T03:24:48+00:00",
    "sources": [
     "Arab Finance"
    ],
    "also": [],
    "rumor": null,
-   "base": 9.75,
+   "base": 10.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 36,
-   "rank": 9.7
+   "importance": 39,
+   "rank": 6.56
   },
   {
    "id": "09c0be137b82",
@@ -1755,10 +1693,180 @@
     }
    ],
    "rumor": null,
+   "base": 11.46,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 41,
+   "rank": 6.43
+  },
+  {
+   "id": "9e05fb51eaef",
+   "title": "الذهب فى مصر.. خسائر أسبوعية جديدة بسبب الفائدة الأمريكية",
+   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxON1QxNWh0MFJRZGJvWUlzWEhYOFRFYWdOMjJ4RC0tRXh2M3ZSN0RlZmhGa3BmNVRLbDh6d1YyLVJwV3ZoXzlweWdxWmt4SEwwQXhneW5GcXcwV29tdkxVb3FSRk9EOHNVbktwYTFya1JIRVRDZlNidmpINXdzUlRjME40N0ZWNF8tbjdyeUZuSWtwQUVyeEZiTnNVZEFzN1d3T2JaZnFOb2ZrbmpmajIwOHNYUDRHZGhLaThNVHppVjBMclhkRzg2MDBwenJIeW4waFZYVG9PODFBTE5tOFpiMDlJVGJXQWdrcWxtS0JnR1pDR0pXRWJzNjhWZEVEWEEyd3FURGN6bV9TLUN1TV9aYXZpRTVLQnpCQXR6Qk9xeDJCZ1BvT3FhcU9pSVlYYmZaWWtTblk2X0RQdF8xN2oweUVYaUE3MXFXejhYZHdCMUJ3UnBEdjl1dlJQM1pSaWwwV2FDUDFYa2xLbENDdDdzWmlRdzQ5TzJmRWJRUnUyMDlnNEtLTUFMZnJpbGM0UmtzREx0bk84Wk1LUVY0YnFvamZLSVJnX3dLbHlnSkE4M1dVNWU3SU4xWV9PbWItUHNfVWhHdXlGNmNTdktIMFZzcXZYemNNVFNoS2VMbW9R0gHYA0FVX3lxTFAzQ3F3TjhTb3dyWXpxdXFJRFlfNVk5UXQxSVFrQ0ptWlEwV1BUSkFxelMzSVYyNVBWeHJsR3RLM2xEeWN6MFUzQ2xzc0M2VWk1bGdYeU5DUm9DOERXeUdZMnNaaXctZUpRaWRZRUl4QnVoc1hvRGJmQ2ZwcUJ2ZS1PSHE4XzNvTGJZdmk3cDJfRUhtQW1EalJSbVRVTEtGUHN6bGhCWjVtZHp6dHBxeEFDS0dvbUVfMnFlZ3pEOFJ5Z2lJNWlzbkdleC0tQ01BbFlRLXYtb1U1Mm1JbFNScUxBc1VlUkUzN21GUzJVeE91dHFKVDZfZDBjR3J6ajk4a2xMV0NvSVlZZkYxVEI4RjV0cEM0WFhnWVE4eDZHbUN3bENZdXVjd3BhT3BFdHZZWmtFZEY3Slg3clVwSTAtM1BwdzNsSjFEWXRPTG5nTll4ajIycFNORDlpNmRLTUw3OUN4SWRQS2M4aTlvQkZCRHY1RXN5Wk45cmRYLUtkRERhZFZIQlpWbUdNSFhFZW9rcEwyaFZyWnBvN1pJRS1meERmWGVadHpYNDlXZ2h3NWpqX014eFRNTVJTRXl5cFVWbVQ0X0tqUm9pUVdVNGRid3ZhYVNVaEhjTHI?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T09:22:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 34,
+   "rank": 6.43
+  },
+  {
+   "id": "dc02c2e88be7",
+   "title": "Dr. Samir Radwan during His Meeting with British Trade & Investment Minister",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUF2RDNYRlRCU1JrWGNQSzQ2YkxhY3FOVFBrSTlUYnBadFROdlVkSUdqbGtwSzZmVlEtZzRlSUpzcjB3akRtbTZhQWE3dm1RalVsS2pWSTNhNE0tejB1UTRBMEZGTlRmNlVianhYbTdRWGFrbkM2V1JzMHZBN1BXR3dLM3VOY2E3NnlDR0FEUEpNeHZWYklwd2trNVhFT3M3WlZYdkF6d0VNWVZ0ZkRLUmp2WWhJNms?oc=5",
+   "summary": "",
+   "source": "Ministry of Finance",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-17T23:39:13+00:00",
+   "sources": [
+    "Ministry of Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.8,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 42,
+   "rank": 6.37
+  },
+  {
+   "id": "b30b53621c1a",
+   "title": "تليفزيون اليوم السابع يستعرض تفاصيل قرار البنك المركزى بتثبيت الفائدة.. فيديو",
+   "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNaHVCVHJGdDRwZldjcVMzdFhTM3FxQ0dmZXdfYVJuZTctQWxEYVN5c29jbmtRdTN4Zmk5QzZBSkZBdWotZUpobk42NkpIYW1FS05Zbm45dlVKS0VfZkFLc0FpZ0p1Sl9BYzFOczhvdnZacGIwcU5iMHB1SGtoRHJrdVBaTGpja0RSaUdHNlpTUFQ4VEFlaklHTjlvYUktbHpGcDU1dnIwcHNUREZsc3F5ZFpRaXRxMGhuZ195ZWRwVFJOS3cyeHhPd2tJQWphWEtEaXB1LVlhVEphWUZKTFNXRmQzZXkwcnZCZE4yYkRXS1lRd3htZS1JUndWNkFKUlJHd2ZTOWdPZHZITU5FWDN4T1NmOHNLNDVoOEZXbzBrLWxreFpqdWl4NGI4cmUxc09oZkMxTjVzaWEyaVlLa1k5aXN6OWVCOUtsUU9rbkwtVHNCalN4NTVzbVl2UVJKZ3hyTUlQRnZ5QUdSTkZmclBnU1FxNG5xUGd4Yi1JOGt3aTZoZXE1aXRYM1J2NFdPRjJzOGFybzgyZng5YzdXNmNMdko1S3ZMVFk1dGhyTmZYRUV3N1BKLVUtZlpPS0xsa3JaTVpHbnAzaXI4UzJCekREUnFyZGV1bjY2d05maURUdVNfRlNkRk4tS2wwTjRJaG9zWDJsUGo4V0k5cFU3QUpjTzhRNEZHeTBZMG1LZF83a2hfbHdPWmRlREJmSTBmelhMTXdLMmwzUy1lM1ZsdWppbU5wMXBHT3NfZVFJWGpzdFhSUjh0OWZr0gHCBEFVX3lxTE9COGJrMzM4YlVSODZ4cUR0YzkzeGhEWk1qZm9RbkFpVUE0QUNRZUJjSkFEdmFXWmhWVnpQR0ZiZzZDeFV3MjRNdTZMNldPTHZHdDlXN2FTdDJYclpuVHl5YVRIc0FPOVh2Vmlydjhva0I5WkFiVFNJQjMtMnVndkJOY1NlRVFqbTUxX213RDFBREZWWkxYdEktYVNEOGcwN3VpdmlKdHA0SXgtajRNMkpoQXZ0bmdaOFZ4TWdHRFJxVlpOUV9hSFVnZEQ3RDhHbWI3Zjd3WjBvd1l3UE9iZjFlQWdxcDN3T213OEpvMC1UNXNRSW1Zc01NQkZhaVNuLUVOZkR1NWlsWHprd0lQTEkzMGJlN19GMk9HaDBhNmFLS19zOVF3Mjd3UURQQ25HWlA4b2l3WkVBQUhKQ0FuSXh2a3NMZFJ6MlBFcW56Yk56dmp1TVd1cEJobHg5WkEtS2R0QnJHVzBTejA1eGtUR0IwWkhRaXA3eS1FeVhBMTM2d0VUVnRFWFRPN2FmbzNpY3Z6QzEyVERVaDZhRXg1cHRHbHJwckFMRUxYUHhYWTB1bS1LamV6YUlLNjZ3NndwcEdlSk1jYWVIZFExWTBMcnljSEJwNzQyYjgxcFpSc0NGLUhDazloRWVtVmw4SWJlVTAyVURadHpVNVNHUWNTTGJNckhpQ2RseC1FWVZ0U1BZa2JlZXFnMldJeXluMEJwUFh6eXBnem1KVUZ5VWxmQ2paakM1MVZzUE1BcUd4MDFvMEJR?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Regulation"
+   ],
+   "published": "2026-12-17T20:03:21+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 13.0,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 45,
+   "rank": 6.32
+  },
+  {
+   "id": "4ab31eb753c1",
+   "title": "«ربيع»: «قناة السويس» تعاملت باحترافية مع التحديات والأزمات",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OVlhWTmM5TjYtMlpoWlJxTUlxVEZVWExZS19VVmRIaDRTTWxlWGRFWElNU2ZZN0QwRWtJOG02clFaVXZValpNazJhT1R1N2JaN0JET0VFNWx0eFZpaXow?oc=5",
+   "summary": "",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-18T03:40:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 37,
+   "rank": 6.24
+  },
+  {
+   "id": "6c2595fa3924",
+   "title": "مصر تنضم إلى 45 سوقًا عالميًا تتيح البيع على المكشوف بعد تنفيذ أولى العمليات بالبورصة",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUW5WNXZVWmF4bGxxQ2VsQlo5eUx2b0xzY0sxOWU1SWhNYnN5eV9GTU5UNDAxUEU0R05VTnNLa1VGVmZ5YmQyeE5QbnlHVHdmc0J1MERDVzlUQm9sa09jQXM4WTdHUm9RNV82ZDBpaEc4QWdSNUpNQmh6SjBqM09YZlhianYwZXBmb2hUY183RzZnUGcxWTNwbDlWVWxvYl8wRy1QNWJ1Ymp2OXMyazVyYlNWSXVSYm14SkNSbjZGc1N0UlhJWHliLWdNMXBwbFVGVVpySHhyV2kyMkNCOVpWQXpxU0tlTVdoblpDYWtVX0JZTndYcWtIQXgwaGU1Smx4YkZ5ZnZ0a2g5TG5xX1ZaOExkRGtsWEwtOFdJejdMd0pYT3p4dllr?oc=5",
+   "summary": "",
+   "source": "Arab Finance",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T05:32:59+00:00",
+   "sources": [
+    "Arab Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 36,
+   "rank": 6.24
+  },
+  {
+   "id": "7bd0b2663084",
+   "title": "تعويل على «منتدى مصر» للوصول إلى حلول اقتصادية جديدة لملف الديون",
+   "link": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxQMDlVWUpCQlQxbzV1ZllwdEhKdVFaVTJYQXpBMUlveXBpa0JrcjgtTUFuYU9uN3lTcDZmaFBEbGhhM2dyREpMeVNHcWtZVnpuZ2YwTWVORUlQSkNMWnFfRXRtd3gzdHdhM2JWakNsb3NfWkRWOGFMTDBWMEpyOERSUXA2MnlYaVl2eXVTWnVHcTcxa0MteUNfcFpMRS1ScHExQm5CZEROZXhSTnRaVXpGeVc4Q2puRU13NU5IN01xVlJJbWZGNG1NdXV5aVNnVkdWS3U0enJvU2xKLUo3RHowb1VLaF9PVWZSZDZOei1CalY1ak4xMnc5Z1VkMzBKdktOWDFmWWF4T0huME9zM0I5TWJOUDd3NERkbGJGYW9jcGpCZjgtbVpVY1FzclhjY0kzV0UwTExQX250TWh6V20yYWQwUzhGQWFERElZYmlWTDFGWU9xSFdfVkZmY18wNTRvR2NTQzROUGxJMVRyOEhVMTFacXhCcHpPTEpVcm5vcHMxRDNCTTVEZG5oM0tjTHU0Sm9DNkk2UlpqbFQ1dzB0MmNCN0c4dDZuak9zRU81V3ZpUmJrTFJlVDdoUmlUSS1iaWJSLTJJSFA0OU5rcXY3WEtDdXBOQ3pNdFFtLTBLVVVPTE5LN3dCajNfNGkySWZYMEpUZU50VFpMSFlSTHZQYzJyUVpCRXkyN01CZWtuZmc5X3NURGd3MnMxdFl6Y0lQLVo1WDltX3pSZkZzaW11akVhVmFDSmhsWUs2OXZTQlRWcXJXRWptQllFN0ZEd0E0Zjd4WjFDODNxbDRiQWlNV1huMndxR3hjX21nZTNRN1BLMkNWdzFBN29IajVBSmliVWxKX2lPZFh0bUJsNzVpUmV4ZlBjU0pzbzZlTHpTMjlPT18yV05faU9Ncw?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Reserves & debt"
+   ],
+   "published": "2026-12-17T20:42:22+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 12.4,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 43,
+   "rank": 6.14
+  },
+  {
+   "id": "89a4ed24e94a",
+   "title": "تحديث لحظي.. آخر سعر للدولار مقابل الجنيه داخل البنوك المصرية",
+   "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOaVhuNzVRYWFGbTlFWENrb0ZvQ2ZkbHRmQ2gzeksyb3dITzkxeDlMeGdKZlZmeHYwM0JZckFmZkRVdmVfd3ZPYUlVV0Ezd0dBRWQ4OElKOGoxVDh1R21Uc3haWFNvWFFET1hGQ3A0eXk3Q2tzV2UwZWxfMHlyQW9GTDJGQWtBc0NVSzQ4azFOSnR5clNhSHFQSWVkQk9GZGhrVnpoQjc2WXBzM0VVdV9FSEZvazc4Z2Rpbjl5VEZhOW1uQXB0aGVEcjBFenIyYml4Ni1kQ09lLUlVZkR3akItTGc0MzdQLWlQRWh0S0NXYldBejhVd2RTY2QwZUZMcXBKVEp6V2tyR0tEdGNlb0t2NWw4OWY1RXFkdXVFY3pGdko1bXBGUXN2bW5sVVJFLUlLV0ktbTFiU19Ea3Z0S2llNTlxY3RBZTFFUzV6SHNfTXN1eFVCZXl3dFR1a1RJUkp4M2RsNTVGVXJWZkJUdldrSjNCMkJhekFGeDZVREtZZ2RyZXJKOURSOW8zZzJDaW1XMGkxQTV6SGFYSlo0aE5yc2p1amg3bm90UEplN01DeUo3RHdJOTNYUzlGNjRDcDJha09LMkZiMHhlOHFZbERPRXhJNUM2cnRtME95a003MHI0WWV1Y3djY090ZkVxNU50T0dMWVdiSdIB8gNBVV95cUxNRC1Ld2o3RGdqOExmb0xRa0ZCdVJQQmRYMmk2U2tpTjBRUVRqUUVwNXd4bXBYUkJSOWFiV0hiWUlacF9JNktGTEp6RDdqS3ZFZnNoTEtSRmFEZFR0Nlc1TkZYUXU2TTR4dEZva3Q2RC12M0ZmVXBsVDUxY2loUDZSV1hoVEYtQTRieGlqQnVSSkdFekU5N01tV0g0N0ZtRkRyaFNoV2lIQUJMLVNKSlZtaV9NdTY0U0w1Ml9rXzdHSVp4OWJLVDFnVUJubGpTN1JGVXoyZFhFYUlIMGlsbDc1dlFGeW1IMmVXRzU1U1RvaGZTWU1Ud0V1amJGbUpZUkhVaS0wSXgtLUNscmg0VXNhWUdUTVZHUElySkRhUlQ5TmFFMmhJRTEySEt5NFBaTUpWMXZlN2dzV3hZYUo4a3RTTXpKclI4aGptYVlFYUdEY01hUlN0dGh2TkM4UkpVOFF2OTQwVFhCRkotYnR3UjltcXZXN1RDX1lkSjBfUmk1dmV4YV9zQWFwbHQ3MGdRUUFxdDlUMmVTZDNyb25sTHNENTFOd2RHQ2Q4S3pXUUhjOVdRRjJKTW5QOEFpTks2RjRuU0tNSkEzeHpzTWRyUFY3WXltd1JyOC1BbFJGYzJjeEJaTUtvUG03TnQycWp2TnFXSmc?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector"
+   ],
+   "published": "2026-12-17T22:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.46,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 41,
+   "rank": 5.9
+  },
+  {
+   "id": "61b6f9272345",
+   "title": "الجنيه الذهب اليوم الجمعة في مصر عند 46560 جنيهًا",
+   "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNLUs1WU5hbXhvZnY0WWcwWWI4eW5Yb0hCQzRlcnkydk5ZVl9EOEJDekFIZUlFeDBPZjZnOXYtTmtER3VmaGJ4c2ZpVDFMaHc5c1JOek1tME1oRlZRMlBWZG1Kd2VaQl9nQVBxVjM5Tkd0bjBIcEJGTXA1Q2FFOGtvdllvLWxQZG16WVNaT0FEMUF4MEpjUkVCdWMtdGpXZndXMlNBLUZGVXpJMV85aDNEZjYyRVdZeE9NbEltSFd2UDRIdUd5Z3FQemVvN2IyMUI3cFBhMF8xOU01YndEQXpqeFNicTZvM2dCS1pTZmJUWWtrbUh3WkV5bkRuUUw2Wkl4eDdicHhYbVowaDlRQW1sT1d5U01yNjdYeUVkcVFKaGlyRm8xVzlkdHZQSkM5aU9HWGtOLXJaYVZxbUotZUNqS2xvaTVUSGhVTHN6c2tPWGtITk03VXpvV2FqTnZHY1puVTBFcWcyWVhIUG01TlEzNklRUzhhYXhZLTlKenE3QnBKRU44NHkyU3pNTzbSAYcDQVVfeXFMUG9GdGlVd3ZqTUV1ZDgxU1JITVlUUlpDUE5keml2WmFiYWRHMmdTdlVSQ0RVbHBnZFpDSFIzOGFTQXFrdFg5VUU4TjVWOW5xZmRZbFBFb3ppZ29wLUxHQlJnaEtVU2tFeVdydk5adVFBT2UtdnliYW12ajdMZzgtZkZuVnM5ZXlNY2lMZTA1TjhFakNQZ1NuampLbXlJMzBDUFZmX2xSZExjN2dBb3AzS0FxdmI1ODlXQkVIdDFPQWVHVEFZbEh5RThlMjNDYkV3S1lBZ0UxLTFRNUQ5SEJOcVRCLWE1bTJwdG9NLXJnTGFSQlE2UVRSUVFqcm9lal9tVmFjcGVhWHFjdmFsaGdzZXZsZ3NPcjV5RzRsSUJaUjFqSGlDOHdMVGlmdy1yNVByUnNMRDJ4QUFjd3hpM2szbW5TNXgyTTdwYTJhemhSeDVfdUpNNUFHd0NoVUE3NExSeXA3T0ZMWjRMelZMNERybV9VWnhIVmVZOGJDOW1BV2lJM3FCZHRRbw?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T00:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "also": [],
+   "rumor": null,
    "base": 10.8,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 39,
-   "rank": 9.64
+   "rank": 5.89
   },
   {
    "id": "65a31c31d9bf",
@@ -1780,70 +1888,7 @@
    "base": 11.51,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 41,
-   "rank": 9.6
-  },
-  {
-   "id": "4ab31eb753c1",
-   "title": "«ربيع»: «قناة السويس» تعاملت باحترافية مع التحديات والأزمات",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OVlhWTmM5TjYtMlpoWlJxTUlxVEZVWExZS19VVmRIaDRTTWxlWGRFWElNU2ZZN0QwRWtJOG02clFaVXZValpNazJhT1R1N2JaN0JET0VFNWx0eFZpaXow?oc=5",
-   "summary": "",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-18T03:40:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 9.58
-  },
-  {
-   "id": "895d4f0f7b59",
-   "title": "After EFF conclusion: Can Egypt turn stability into self-sustaining growth? (Part 5 of 5)",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSkxkLVBhS2NBYmV2cmhvZ09ySDRfYndVd2tsV2lvRUhXMVdRLW5fZVpqRmpLUDVBT2RKTGxPLU12NW01UnFMelUxZ0lLMjF1WDVHSkU0RlY4Wm10RFNoUWMxUXBIZ2thNjNGZjJiR2h5SElTdVhmNjhtZGlmNTBTVlotT21nYTBQbFZPMFM1X042VVFlVmpjS0ZFTmVTeDRURXAwWmxFb25RNnpyNEowbUM4TTU1QQ?oc=5",
-   "summary": "",
-   "source": "Ahram Online",
-   "lang": "en",
-   "topics": [
-    "Growth & data"
-   ],
-   "published": "2026-12-18T16:44:11+00:00",
-   "sources": [
-    "Ahram Online"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 9.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 35,
-   "rank": 9.5
-  },
-  {
-   "id": "6c2595fa3924",
-   "title": "مصر تنضم إلى 45 سوقًا عالميًا تتيح البيع على المكشوف بعد تنفيذ أولى العمليات بالبورصة",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUW5WNXZVWmF4bGxxQ2VsQlo5eUx2b0xzY0sxOWU1SWhNYnN5eV9GTU5UNDAxUEU0R05VTnNLa1VGVmZ5YmQyeE5QbnlHVHdmc0J1MERDVzlUQm9sa09jQXM4WTdHUm9RNV82ZDBpaEc4QWdSNUpNQmh6SjBqM09YZlhianYwZXBmb2hUY183RzZnUGcxWTNwbDlWVWxvYl8wRy1QNWJ1Ymp2OXMyazVyYlNWSXVSYm14SkNSbjZGc1N0UlhJWHliLWdNMXBwbFVGVVpySHhyV2kyMkNCOVpWQXpxU0tlTVdoblpDYWtVX0JZTndYcWtIQXgwaGU1Smx4YkZ5ZnZ0a2g5TG5xX1ZaOExkRGtsWEwtOFdJejdMd0pYT3p4dllr?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T05:32:59+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 36,
-   "rank": 9.32
+   "rank": 5.72
   },
   {
    "id": "1cf61828c626",
@@ -1864,112 +1909,7 @@
    "base": 10.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 39,
-   "rank": 9.21
-  },
-  {
-   "id": "de5c736ada96",
-   "title": "بنك مصر يطرح وديعة فليكس بلس لمدة عام بسعر فائدة يصل إلى 17.5%",
-   "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQcXdIRnV6MjRsblFVS3pUemtoZnc5YXdDSVJrc1c4eUZYMjJqYzhjSWJZR0RldE1GckJZMWNDUDZGNTUtVXZhWGhqbFdOLVo1bUJjMlExN0gyWWQ5NWVOQzRFd1RlcWpaQ0d4ME5pQ2Ryb01aa3FRcUVTQU9ZYm1CSTZxYjB6YlZXbEIxNGtMRVc2bGNNVm9ackNnVDVrMEFZNER3bnFudXhDdXA2eS1JRUVMcTlMVWM2LS1Rb1NZZGJQUzd5LVVKUUNRQjgzSnRMcDN5NDNDaW1Kbno0VXJoOF94WmtnTXM2NzhKYldzOG05eTdnVkFDXzg4MEFtTkNTcmxULThWRGl0cUsyaHhnSFZIM1JlSWxzbmRtMEhYampmRTZvQTRqS285WG5Ub1RLNktkcG5ncVV3VlRUQWk2TDg2ZkVfQ3BTTVZWdUtOVUhnMU40NFp3QXg0UURzWVA1bjhFRU50XzE1Wk94c04xVlM4MHBXZ1ZyTDRMVkdqQlhpakhZdEZvSjJhX2wyZVpHQjRaV1RLSEk4TmJkcjFvS1FKSTZLNy15LVdIOGFIcjJaa1RnSFJOVy13T3IydXpzWXJFZFFnRGI1eXc3WU1MOHRWUVU0RXREMmVOdndqd2E3eU1tTmRPcjEzTFQ2Wm1fOWVzWlJLSdIB_ANBVV95cUxOOEk5OGdLSmctNXoyOVpSRzdUaXZwYzhyc1ppbzlLeDVUNGNJQTk3WTNOazFDOXhNTVlmMkFBNmp5YXJrZDdBbWJIcUxDNUNpY2M4OW15akNMWXFaNnhVREh6Q2MwUkJ4WXZaNExRaHhtZEVmdFFra2RVYjBSUklCVzNHSlNVbTJ3VTNMMm1sX0Q2M3FzMTNYMnY0bm9sYTRyVHhuLTJGSHhLSVFlSENWbTQwMWs0aGVUR2hUdnNlaHVmNlUwWWFmemZLZjMyYmFtSl9SQjJTZWFQOU4wbUpyQkl0VTgxT2hwWFVXVjBBaTJkak41WG9JblFOVG9UaXAtelFUQkhmLUdNMzR4OTYxYlVabWdFT04tYVBpZ0hGaG1IMmpsbHJab2NYaHdFQlBDbi1mZVFzczB3cjlIeExuR2c0eFI3NUZvWUJNU19HNlpZOU9Ec0l5SS1nRkRQbG9SQlBqN2JsYzlhUDNsZVMwYUg4c010RDZwbkctRVloSVVZcl91akRtXzdGUzNsUTZZeVlWcmVLLWEzZ09LZXFnSkFKOEctYnlTeVYwb1gyY0l0WGVyU0x3TmY3dU9IbG8yS0FOY19ncnBMS3VDanhNUFJRb3VnUzRJbVp1bmFiRU5UY1k0c1VVVktqcUpPTlVFV3Y0VTQ4RVZJYnlK?oc=5",
-   "summary": "",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-17T20:31:39+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 39,
-   "rank": 9.14
-  },
-  {
-   "id": "6def165622ac",
-   "title": "Egypt eyes selling 40% stake in Helwan Fertilizers",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NSHRVY25jUVFQUUFnTVpsTTZKWFpqZGlOYXVxa3BnNVlnM1lPUVJrRHRjRXcyVmI2bG1GbDh1UzVBMXNvSy1leHVIZE13MWYtQmc?oc=5",
-   "summary": "",
-   "source": "Arab Finance",
-   "lang": "en",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-17T20:56:22+00:00",
-   "sources": [
-    "Arab Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 39,
-   "rank": 9.11
-  },
-  {
-   "id": "9e05fb51eaef",
-   "title": "الذهب فى مصر.. خسائر أسبوعية جديدة بسبب الفائدة الأمريكية",
-   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxON1QxNWh0MFJRZGJvWUlzWEhYOFRFYWdOMjJ4RC0tRXh2M3ZSN0RlZmhGa3BmNVRLbDh6d1YyLVJwV3ZoXzlweWdxWmt4SEwwQXhneW5GcXcwV29tdkxVb3FSRk9EOHNVbktwYTFya1JIRVRDZlNidmpINXdzUlRjME40N0ZWNF8tbjdyeUZuSWtwQUVyeEZiTnNVZEFzN1d3T2JaZnFOb2ZrbmpmajIwOHNYUDRHZGhLaThNVHppVjBMclhkRzg2MDBwenJIeW4waFZYVG9PODFBTE5tOFpiMDlJVGJXQWdrcWxtS0JnR1pDR0pXRWJzNjhWZEVEWEEyd3FURGN6bV9TLUN1TV9aYXZpRTVLQnpCQXR6Qk9xeDJCZ1BvT3FhcU9pSVlYYmZaWWtTblk2X0RQdF8xN2oweUVYaUE3MXFXejhYZHdCMUJ3UnBEdjl1dlJQM1pSaWwwV2FDUDFYa2xLbENDdDdzWmlRdzQ5TzJmRWJRUnUyMDlnNEtLTUFMZnJpbGM0UmtzREx0bk84Wk1LUVY0YnFvamZLSVJnX3dLbHlnSkE4M1dVNWU3SU4xWV9PbWItUHNfVWhHdXlGNmNTdktIMFZzcXZYemNNVFNoS2VMbW9R0gHYA0FVX3lxTFAzQ3F3TjhTb3dyWXpxdXFJRFlfNVk5UXQxSVFrQ0ptWlEwV1BUSkFxelMzSVYyNVBWeHJsR3RLM2xEeWN6MFUzQ2xzc0M2VWk1bGdYeU5DUm9DOERXeUdZMnNaaXctZUpRaWRZRUl4QnVoc1hvRGJmQ2ZwcUJ2ZS1PSHE4XzNvTGJZdmk3cDJfRUhtQW1EalJSbVRVTEtGUHN6bGhCWjVtZHp6dHBxeEFDS0dvbUVfMnFlZ3pEOFJ5Z2lJNWlzbkdleC0tQ01BbFlRLXYtb1U1Mm1JbFNScUxBc1VlUkUzN21GUzJVeE91dHFKVDZfZDBjR3J6ajk4a2xMV0NvSVlZZkYxVEI4RjV0cEM0WFhnWVE4eDZHbUN3bENZdXVjd3BhT3BFdHZZWmtFZEY3Slg3clVwSTAtM1BwdzNsSjFEWXRPTG5nTll4ajIycFNORDlpNmRLTUw3OUN4SWRQS2M4aTlvQkZCRHY1RXN5Wk45cmRYLUtkRERhZFZIQlpWbUdNSFhFZW9rcEwyaFZyWnBvN1pJRS1meERmWGVadHpYNDlXZ2h3NWpqX014eFRNTVJTRXl5cFVWbVQ0X0tqUm9pUVdVNGRid3ZhYVNVaEhjTHI?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T09:22:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 34,
-   "rank": 9.0
-  },
-  {
-   "id": "eb28a56f46d1",
-   "title": "السيارات الكهربائية تقترب من منافسة البنزين في مصر.. ماذا تغير خلال 2026؟",
-   "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxQazVKcHREQXE2WTJ3TW1HQm56Y0FVSWtNeGN1V1lCUXd2Sm9iY0Vnc3lsM2ZtcG50cmFNbUg2SF9fV0w0UXU4NUJfY0M4VHBrbkNUWVAyM01ldTlNTVlaZkM2dHBTbXl2bDBHWVU3Wk82SUYxdnkzRWNrWVpUelMySll1MlRvdWhTNmE3MmtuckVJbXU2M1lPUWU4WkpPRHAzYUhaamM2Y08wYXBCMjB0NmtwcHhaWkdXcFhWOVRJQXZpUFVJQjE3R1NoTUxmTFN2dlp3cUhFTXI0emZpUm5xQXdRSTh0WlZ6RzFJdEFKZHFxdzVaRU5XcTVRN2Uzb3h5TnNrMkROWDBXZVpobUJaMWxOOGVTWEo0V2E3bS01NEdwbHJFVXRtbGdGWExXbTNqc3JhZ29lRmNLbjBIOWdzXzh2YU9iZXE0Njh3bnR1VzZRdEpWazBkRmtTQ0VkMHFEd2FQM2ZlUlpkdG5VQk05YVhsSEs3V3ZyaThaTlV0aUExRHdDYlJTekk4QURsbm5NQVZXYUxKUlkwdDhjSWpEbnRjVnlDc2dQZ09LdmEwdzAwdk80VWwwM0FIN2FxN0t5eFNNM2d3am5oOHMxbjVzSXVUeDRUT29LTE1SU3dsSWI5SVptams2R3VtaFd5bkxlVHRZcS1heEQydnY0ZlBRUEx1YlNTRVFVUF9GZUgzYVQyelVxeFNmd1hLT29ra2JRY3RMQ2RBcHJHeS1DcERXRWEtcXZDckFkYU1rNWRFTkpHVE9n0gHKBEFVX3lxTFBwd1E1ZllCLTVXRS1tR2NWZlBPaDdZa1lEdmFFNC1tT3ZQSWlTb1Z6X1VLdE5sa3J4WDZGdEpfSEJlSXRNM0dobi1YWVZRQm5BUXQ5bWM4eUxsWkJ3eGZUNWdFelY5ZzNwVXkta3AyNWZ2c0wtTUNXN0ZLbDg5Sl91Z3hIRUdBay1PLVV5dHlGQ2p3dWh1RC1pU1RtLU5fU3JKMjd6YTlOTXUxUHk0QzVVQzNCNWhyQzlxc3FHSDB4YWxSQUNocHJRcWNrdmpoMWI1Q21tMnhaY0NFSzZKVEJTbDc5YjlWWFFTWjZIbFlOckczRmswdWdmTF9NTXJTU1FOU1VEWVJlZWpyNUs0NGdQZEwzTWZtU2hxNnlZQmdSY0FSN1hIWXFMZktKLXNPQWJzbWlsakQ3MnAyQkdFZ1MxMWpCckVXaldXS0JnY3lkT1F2eDVaTEU0VkFFUjAwb2JjUGZiTUljNC1uNW5STzVHVkFpT01sa2lEWGkzcDN5alZSa0FKYjA0RXlpUlNCOGlvWHA5OHY1ZWFoelVxVmJ0bTV3WUttM1FyM1lrdkNVWHdQcVhCbEd3aWNibGwtY3NsX09DUEk1dVlRM1JBSmkxZ0dmdWxleHpWWFdBeHB6bUk3cFJzeWVQVEIyM1NtZkpORzFYSXVzY2MxYWJQVTU2dXJPYkpLVWMwczJoc3VpZnpDaTFpNGJuMmdKU0NTMy01b2puVDF4eVZUNG4weElJVDI5TzEwVmJFSUloYk5yZ1pzTER2Vk1qRHc?oc=5",
-   "summary": "",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T15:20:23+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 34,
-   "rank": 9.0
-  },
-  {
-   "id": "48ecbebc2d02",
-   "title": "سعر الذهب اليوم في مصر يواصل الانخفاض بحلول التعاملات المسائية",
-   "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxQZGozaDVYREVHekczNnlnZ0hETmR3Ull5Z1NjU3VabGxaOXZZUk5heWpRWnZ5YUlpTXhMT1dsRWotVDRuVWpPVDRfSGVYTEZKcVV0NjVMelRUMUgyR1M0eHRWXzZGWXBkS0tkU1dzRGxodVBTY3dIYXp2WFV4VVNOZTBVNGFrWE9kQXRBeGNwU2UyWUxaMUZib3B5Q29mSVM4MDBKcXZqblN0VGpBRlR2NGRydGU2QkNJeVJOcWg1Zlp0a2QyaktlYUtHc0NJWWJya3Q3QkEwU3c2TDI3Y2NIaUJXb3J5Y09NUzg1TUhzaFRWR2hwM0tiY05TaHQ4SXZFcWZuV294REhreWxtT0UtclpxMktXTmZING5lQ3pOZkRHbkNGeVlvazZZazFKRjF0VEYyNDg1N0QtUWVrUE9UUFE0angwdDIzdGpzdlpfbFljTEk1MHlhaE5oN3dYc3ZUU2hRUEVqVmZRbWtWcTc0VmRkUVBodXo4TWRZbDQ2RmRIMTFnNFRuZ3NlRkNyRFdvQkx4RnlHN0NUZ3h6OUZ3T2JaakdlS2p0MmlCQjFXTnNHY3ZhVFFsRHZZTllaY2NDcVdXc2dkM0poeUxCRzQxTmUtREpZc2tEVGJCNXM1SEVqXzR0S1J1SGNWVHY5VlVQVFNrMmoyREFYWkdTTG5OQU9Pa0FIV0xpNkdIX2oxcXFwZFkyc0ZiTVNaTHRHZV9KelRTRHluNFV4bllT0gGyBEFVX3lxTFBpODlqSUx1d1RsSXd6SzdLWHNnX3BLQmZfU19XT0xTOS1tcGFTS0lYa0xtRlVPZnFDUU1TY203cmNwbHNhb3dMc1ZtN3RxWHJWelBpS2RETlRRS3BMai15enVvUXlZUFpEcmF2ck1sY1UwbTJuV1lGZk1sYWtna1VmdEY0Y2JYT09RVzVVVklzNnl2YWxKNklMUlhvUDRfLVFoOFlkX3RweXJjbnJCWlBJemMtY0dTRzlqTTZQVEk4YVZzNVJ6aFg3RUJhM1JMWUpVVmFaR2VMZkFJanVWaG9LZlRzMkpGcXBwSFRMakREdTI3X3VkbTJwbUpsRl9vcFdGbVZOMXU4c214Z05maFJqVjZQNHFrV0FEOXhfMTR0aFBleGxfNXRlODJSYVFOWmRpU29mY0pzazUyOWYtUTAyS0l0aF9CV3haQ2prYW9LTW9hUDNNOV9lc0hSVG5mLVRjalhuR2RHNGYyd0FuQlIta0RuLWltMjZkOHhMcEsxNHR5NGtsSDc0QTNMaUt2WTkwa1I1SnQwTS1ZSUg4YWtHZWxKTFpjT0t3VllYZHNtM2FyYjI0NlhJYTF2akZEb0p2UHk1emJvTm8zSGs0aG5uVkxlTkJqbW05bHNJek50S25LMjBzbjlWTHJXNHJsSGtTQ1RZV2puNmNKeTl4WHF0R2owdVo0dGF6RGVkY01QOUI3T2dfMXBFc2lOSFlfOUxtczQ3YWdBSXdwTjhDMFlfRWc?oc=5",
-   "summary": "",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T17:30:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 8.96,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 33,
-   "rank": 8.96
+   "rank": 5.54
   },
   {
    "id": "6643165e3b6e",
@@ -1990,28 +1930,113 @@
    "base": 10.3,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 37,
-   "rank": 8.94
+   "rank": 5.49
   },
   {
-   "id": "397d8812a8cb",
-   "title": "خبير: الجنيه المصري مرشح للتعافي 2027 وهذه قيمة الدولار العادلة",
-   "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNNlJWTjlXeE0wR2NUUDhGcUdrMVNsWEp0Z2JnNHFQZVg1UmZ3b01nc2ItVzZNZDBRTThMMkRrc0Q0enJJajdNSlZyZmgwOEszQ3VWUW5sc0lMcUhBR3RQSEdNVUVjaVBsaEtFLTdFVEhnOEdHY2xybEZxejEyak9lVlBYd3d1c09WeWgxeTRyXzltcS1pUnFYMDlCSW5sQkdVa1dmTURoWDNQdG12RTFlck02TXAycGp5eGFVMTJJRXlWZ2dScGoyZWh1TTdXYzJGQ3ZxR0NLXzRWZWc4M2FycV83MHBCY19Yb1c0X0FWaEpJV01aaDMzVDRHb0ZIX0VnMHZHeEt0Q2s4c3FsX3JwSjJBX085bEZZR0VlMGRBY3BoaGxyaWZ6TnpRQkFCcm9Ycy1BdkZMaGlPbnJWbWFYRlVsNnJ5aGp4aXpPakhJS2c3NUk1aHplN2szaUhOR1JJX0hpRXFfaXBOY0VhdzhnTkxsN0JFTkRqTzk4NG1RVFVKcm02Vm9QRmhzU2VwUG1IRUtDZWhZMmU2LU1iR0tOM0xOS19MXzF5SEFPcm5LWkVrVXhqWnN2Tmc5TEZTd1dIZkF3Nzh4MmRfejhuUVRyTFAtbw?oc=5",
+   "id": "6def165622ac",
+   "title": "Egypt eyes selling 40% stake in Helwan Fertilizers",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NSHRVY25jUVFQUUFnTVpsTTZKWFpqZGlOYXVxa3BnNVlnM1lPUVJrRHRjRXcyVmI2bG1GbDh1UzVBMXNvSy1leHVIZE13MWYtQmc?oc=5",
    "summary": "",
-   "source": "الشرق بلومبرغ",
-   "lang": "ar",
+   "source": "Arab Finance",
+   "lang": "en",
    "topics": [
-    "Currency (EGP)"
+    "Investment & FDI"
    ],
-   "published": "2026-12-18T13:35:50+00:00",
+   "published": "2026-12-17T20:56:22+00:00",
    "sources": [
-    "الشرق بلومبرغ"
+    "Arab Finance"
    ],
    "also": [],
    "rumor": null,
-   "base": 8.8,
+   "base": 10.9,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 33,
-   "rank": 8.8
+   "importance": 39,
+   "rank": 5.44
+  },
+  {
+   "id": "de5c736ada96",
+   "title": "بنك مصر يطرح وديعة فليكس بلس لمدة عام بسعر فائدة يصل إلى 17.5%",
+   "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQcXdIRnV6MjRsblFVS3pUemtoZnc5YXdDSVJrc1c4eUZYMjJqYzhjSWJZR0RldE1GckJZMWNDUDZGNTUtVXZhWGhqbFdOLVo1bUJjMlExN0gyWWQ5NWVOQzRFd1RlcWpaQ0d4ME5pQ2Ryb01aa3FRcUVTQU9ZYm1CSTZxYjB6YlZXbEIxNGtMRVc2bGNNVm9ackNnVDVrMEFZNER3bnFudXhDdXA2eS1JRUVMcTlMVWM2LS1Rb1NZZGJQUzd5LVVKUUNRQjgzSnRMcDN5NDNDaW1Kbno0VXJoOF94WmtnTXM2NzhKYldzOG05eTdnVkFDXzg4MEFtTkNTcmxULThWRGl0cUsyaHhnSFZIM1JlSWxzbmRtMEhYampmRTZvQTRqS285WG5Ub1RLNktkcG5ncVV3VlRUQWk2TDg2ZkVfQ3BTTVZWdUtOVUhnMU40NFp3QXg0UURzWVA1bjhFRU50XzE1Wk94c04xVlM4MHBXZ1ZyTDRMVkdqQlhpakhZdEZvSjJhX2wyZVpHQjRaV1RLSEk4TmJkcjFvS1FKSTZLNy15LVdIOGFIcjJaa1RnSFJOVy13T3IydXpzWXJFZFFnRGI1eXc3WU1MOHRWUVU0RXREMmVOdndqd2E3eU1tTmRPcjEzTFQ2Wm1fOWVzWlJLSdIB_ANBVV95cUxOOEk5OGdLSmctNXoyOVpSRzdUaXZwYzhyc1ppbzlLeDVUNGNJQTk3WTNOazFDOXhNTVlmMkFBNmp5YXJrZDdBbWJIcUxDNUNpY2M4OW15akNMWXFaNnhVREh6Q2MwUkJ4WXZaNExRaHhtZEVmdFFra2RVYjBSUklCVzNHSlNVbTJ3VTNMMm1sX0Q2M3FzMTNYMnY0bm9sYTRyVHhuLTJGSHhLSVFlSENWbTQwMWs0aGVUR2hUdnNlaHVmNlUwWWFmemZLZjMyYmFtSl9SQjJTZWFQOU4wbUpyQkl0VTgxT2hwWFVXVjBBaTJkak41WG9JblFOVG9UaXAtelFUQkhmLUdNMzR4OTYxYlVabWdFT04tYVBpZ0hGaG1IMmpsbHJab2NYaHdFQlBDbi1mZVFzczB3cjlIeExuR2c0eFI3NUZvWUJNU19HNlpZOU9Ec0l5SS1nRkRQbG9SQlBqN2JsYzlhUDNsZVMwYUg4c010RDZwbkctRVloSVVZcl91akRtXzdGUzNsUTZZeVlWcmVLLWEzZ09LZXFnSkFKOEctYnlTeVYwb1gyY0l0WGVyU0x3TmY3dU9IbG8yS0FOY19ncnBMS3VDanhNUFJRb3VnUzRJbVp1bmFiRU5UY1k0c1VVVktqcUpPTlVFV3Y0VTQ4RVZJYnlK?oc=5",
+   "summary": "",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-17T20:31:39+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 11.0,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 39,
+   "rank": 5.42
+  },
+  {
+   "id": "f177649bb199",
+   "title": "CBE keeps key interest rates unchanged at final 2026 meeting",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdEVCRUZRUzREc3J3Nl9HOFZ2aEFmdGVlUlVqcURNTnJqbFRoemlHZzJIX3d4ZEFXXzVKWUZXMUQwZDZZb3RMWDBuUGlwSzNjamtPOGFYOUxWVjJaUExBMlhuVzhQWG9lNGYtUjRYS2ZDb1dsWnBlNEtDRDhtbnFUMmJJR1JXU0JZV2pKR2l3V1ZhS0tQeWhQNU0xOTdPcXZXMWtEV052OVhSb0h1aUxBdkpKWUZ3ak5vU1dnLUNhODhvYzg?oc=5",
+   "summary": "",
+   "source": "Ahram Online",
+   "lang": "en",
+   "topics": [
+    "Monetary policy"
+   ],
+   "published": "2026-12-16T18:47:21+00:00",
+   "sources": [
+    "Ahram Online",
+    "Daily News Egypt"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 22.29,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 64,
+   "rank": 5.23
+  },
+  {
+   "id": "c8f175ee9a2b",
+   "title": "رئيس رابطة تجار السيارات: أسعار البنزين في مصر أقل من الدول المنتجة للنقط مثل الكويت والأردن",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVjdvTURXR3hwMjNpMTBDQUtXOEs5WjRpdGdPUWZIZ09fa0NtRFFMZHpQV0xsNERmMUZSZVpxNU45clZHZU9kamEwNUdZZFB2UUF1VWNiX0NWX3d6U1ZoMnFqMlRuZThpVXpBbVMtU1ZLY3lTM1diX2VwRV9rX3NFVHN3WTVWdlNFUEZTcng2VFVJeUZSSnBsWlpmMGlqYWhyLXR2YjNGQQ?oc=5",
+   "summary": "",
+   "source": "الشروق",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T01:03:18+00:00",
+   "sources": [
+    "الشروق"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 9.25,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 34,
+   "rank": 5.2
+  },
+  {
+   "id": "d801d5609b11",
+   "title": "أسعار الذهب اليوم في مصر.. ثبات عيار 21 عند 5830 جنيهًا والأونصة عند 3700 دولار",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNMkpjbFE2cmVtRmdDSzRRN0tWcG1OU3dEUHhRbFNENjhuSjMxakxiSjMwTkZwRjlFQjkxZ1JrZ3Y0Wk5KTzNFTUNYNS1vMm03d0c4YW5ZSE5MTC1aRUxBRzNkMHhBX3FUdDY4Vzc3X2NRLWdhNVBEQ0hjSFdVelZxaHgwdGdsa0dzSG1jQlJlTmFseUZ5Rm1FY2tXT21ZNWFHSUwwTnVHdTduclFhbG1pZm1aczFxMUxsTGs5ZHc2bEJrekxLMXc2U0ROSDEzQmZzV2hFWmZaUURrSUY4SUlRa2wwY3VzWTZ4ZXIwemk5eTN3YnNTUmtrOHJZMnpuVmJ2bVZfNjNrU0tPbXYtdllreUEzckJ1NkZnVHRwN1dYOGlyQ0FEYWVaT3RMQ2VNdw?oc=5",
+   "summary": "",
+   "source": "المال",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-17T21:47:04+00:00",
+   "sources": [
+    "المال"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.15,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 37,
+   "rank": 5.19
   },
   {
    "id": "20359de04f6f",
@@ -2041,28 +2066,7 @@
    "base": 10.6,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 38,
-   "rank": 8.76
-  },
-  {
-   "id": "d801d5609b11",
-   "title": "أسعار الذهب اليوم في مصر.. ثبات عيار 21 عند 5830 جنيهًا والأونصة عند 3700 دولار",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNMkpjbFE2cmVtRmdDSzRRN0tWcG1OU3dEUHhRbFNENjhuSjMxakxiSjMwTkZwRjlFQjkxZ1JrZ3Y0Wk5KTzNFTUNYNS1vMm03d0c4YW5ZSE5MTC1aRUxBRzNkMHhBX3FUdDY4Vzc3X2NRLWdhNVBEQ0hjSFdVelZxaHgwdGdsa0dzSG1jQlJlTmFseUZ5Rm1FY2tXT21ZNWFHSUwwTnVHdTduclFhbG1pZm1aczFxMUxsTGs5ZHc2bEJrekxLMXc2U0ROSDEzQmZzV2hFWmZaUURrSUY4SUlRa2wwY3VzWTZ4ZXIwemk5eTN3YnNTUmtrOHJZMnpuVmJ2bVZfNjNrU0tPbXYtdllreUEzckJ1NkZnVHRwN1dYOGlyQ0FEYWVaT3RMQ2VNdw?oc=5",
-   "summary": "",
-   "source": "المال",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-17T21:47:04+00:00",
-   "sources": [
-    "المال"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.15,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 8.61
+   "rank": 5.18
   },
   {
    "id": "7f2fc325c791",
@@ -2083,113 +2087,7 @@
    "base": 10.3,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 37,
-   "rank": 8.58
-  },
-  {
-   "id": "c8f175ee9a2b",
-   "title": "رئيس رابطة تجار السيارات: أسعار البنزين في مصر أقل من الدول المنتجة للنقط مثل الكويت والأردن",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVjdvTURXR3hwMjNpMTBDQUtXOEs5WjRpdGdPUWZIZ09fa0NtRFFMZHpQV0xsNERmMUZSZVpxNU45clZHZU9kamEwNUdZZFB2UUF1VWNiX0NWX3d6U1ZoMnFqMlRuZThpVXpBbVMtU1ZLY3lTM1diX2VwRV9rX3NFVHN3WTVWdlNFUEZTcng2VFVJeUZSSnBsWlpmMGlqYWhyLXR2YjNGQQ?oc=5",
-   "summary": "",
-   "source": "الشروق",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T01:03:18+00:00",
-   "sources": [
-    "الشروق"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 9.25,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 34,
-   "rank": 8.26
-  },
-  {
-   "id": "61b6f9272345",
-   "title": "الجنيه الذهب اليوم الجمعة في مصر عند 46560 جنيهًا",
-   "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNLUs1WU5hbXhvZnY0WWcwWWI4eW5Yb0hCQzRlcnkydk5ZVl9EOEJDekFIZUlFeDBPZjZnOXYtTmtER3VmaGJ4c2ZpVDFMaHc5c1JOek1tME1oRlZRMlBWZG1Kd2VaQl9nQVBxVjM5Tkd0bjBIcEJGTXA1Q2FFOGtvdllvLWxQZG16WVNaT0FEMUF4MEpjUkVCdWMtdGpXZndXMlNBLUZGVXpJMV85aDNEZjYyRVdZeE9NbEltSFd2UDRIdUd5Z3FQemVvN2IyMUI3cFBhMF8xOU01YndEQXpqeFNicTZvM2dCS1pTZmJUWWtrbUh3WkV5bkRuUUw2Wkl4eDdicHhYbVowaDlRQW1sT1d5U01yNjdYeUVkcVFKaGlyRm8xVzlkdHZQSkM5aU9HWGtOLXJaYVZxbUotZUNqS2xvaTVUSGhVTHN6c2tPWGtITk03VXpvV2FqTnZHY1puVTBFcWcyWVhIUG01TlEzNklRUzhhYXhZLTlKenE3QnBKRU44NHkyU3pNTzbSAYcDQVVfeXFMUG9GdGlVd3ZqTUV1ZDgxU1JITVlUUlpDUE5keml2WmFiYWRHMmdTdlVSQ0RVbHBnZFpDSFIzOGFTQXFrdFg5VUU4TjVWOW5xZmRZbFBFb3ppZ29wLUxHQlJnaEtVU2tFeVdydk5adVFBT2UtdnliYW12ajdMZzgtZkZuVnM5ZXlNY2lMZTA1TjhFakNQZ1NuampLbXlJMzBDUFZmX2xSZExjN2dBb3AzS0FxdmI1ODlXQkVIdDFPQWVHVEFZbEh5RThlMjNDYkV3S1lBZ0UxLTFRNUQ5SEJOcVRCLWE1bTJwdG9NLXJnTGFSQlE2UVRSUVFqcm9lal9tVmFjcGVhWHFjdmFsaGdzZXZsZ3NPcjV5RzRsSUJaUjFqSGlDOHdMVGlmdy1yNVByUnNMRDJ4QUFjd3hpM2szbW5TNXgyTTdwYTJhemhSeDVfdUpNNUFHd0NoVUE3NExSeXA3T0ZMWjRMelZMNERybV9VWnhIVmVZOGJDOW1BV2lJM3FCZHRRbw?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T00:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 8.96,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 33,
-   "rank": 7.87
-  },
-  {
-   "id": "54a9af192a50",
-   "title": "SCZONE seeks to attract more Chinese investment in value-added industries, advanced technologies",
-   "link": "https://dailynewsegypt.com/2026/12/16/sczone-seeks-to-attract-more-chinese-investment-in-value-added-industries-advanced-technologies/",
-   "summary": "Mostafa Sheikhoun, Chairperson of the Suez Canal Economic Zone (SCZONE), received Ren Hongbin, Chairperson of the China Council for the Promotion of International Trade (CCPIT), and an accompanying delegation comprising several senior council officials. The meeting was held during the delegation’s visit to Egypt at the invitation of the Federation of Egyptian Chambers of Commerce […] The post SCZO",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "Investment & FDI",
-    "External sector"
-   ],
-   "published": "2026-12-16T19:02:52+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 13.9,
-   "first_seen": "2026-12-18T19:50:28.173973+00:00",
-   "importance": 47,
-   "rank": 6.62
-  },
-  {
-   "id": "a27bdc2e9c22",
-   "title": "الذهب يتراجع فى مصر.. عيار 21 يسجل 5810 جنيهات والأوقية عند 3661 دولارا",
-   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQRER3TGZsaUlPNUFOMjJiUE1QbzRLczRoZUlKZnpwN0NXSkNWYWQtWFZJVFJBdk0tR2pfeHFubjhLa0xGZTVicHM2ZUZ0YkRSYzNvZXNSbDZ4SzhMX0o2alhla3M4ME96RERDYnpRM0JsOFpvZ3lEQnZXTnZWYTh3NkxESWQ4LVE2d09kdnNoZXB3aFBHQmpTOEQtS3JpeEZaaUxJbkl1Wm9YRENSaDI1Y1hWVGVSS2lPRlAycnF6VWNDSlBNS25zX2U5Qlp3MEo2MkdWYkVHek1jZmI4bDhOemZYQkdLY0tSOU5KTlZlTi1vRkZiSll0N0FQb29UdVdTRmZPbVRSRmRwbFU4Vk1CVzhzdjZEeG9IeHFJelIwd0ZCVWJKVG5NQmt3cnZvUEl3dlFud0ViUVNOLXliOGZKTEFPQmEwNWxXSHNka3hzbzZWaW41OUpsU2ZTVjhNanV5dkhCOHVaeDhoMXVUMjd2S3ptcEwtMFNQUUZhZXBEaHJ6NTJNUEVBMXZDTDZTLTdGQXl4cUtNdE5aY3l2dGhr0gGaA0FVX3lxTE5Vek9zLXVvaDFHa19HZ3czX2o1eUVVMDdQRWJnVFY3eFFfV3FWblA5ajJVT3VSNjZsMUZqTnQ2WjRxbjU2WnpSWVE0UDhnajBqT0hUMi1IbVFPUTJrTHpfRlZJVXVIZVgxaTlFQk5nN19wZ3ozOVphVV93cEVwd1JRVXZhX1hickdvajVqampKclBkRnB4aEVZZ3BqOTJZcEs2dHpWWE9oYlhLOFRfbFM3QnJLeFgyUURCWVNVU1I4dXRoSG9fYWY3WUVVc3RQS21pNE1WZGcyOVBBcFFHTFZHMGx4NlpoN2tUMHE5S1FyejVUWFZmTFlOR08xR3hqa0ZzZ2c4b0R6WTZjZXdIN2NkQzVHdkI2bUxhd2VlQndENFB5YktZSm0zLXo3dHA1T3lxVUE3eFNNcWlLQlJabXdiaXZnSDcxQ0tqb0hjSU1KazBWTU1vM29FUG9UMVBwQUIxVDdJR3BQSWtLMkNENng0dDFlTXZvbFFVbXB5dEZzOXBzOUFUTUxzQ0pzenYzR01iZWhUYk9MRGhB?oc=5",
-   "summary": "",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-17T21:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 7.5,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 29,
-   "rank": 6.28
-  },
-  {
-   "id": "cb913c092a85",
-   "title": "Egypt, ExxonMobil discuss progress on project to transport Cypriot gas to Egyptian facilities",
-   "link": "https://dailynewsegypt.com/2026/12/16/egypt-exxonmobil-discuss-progress-on-project-to-transport-cypriot-gas-to-egyptian-facilities/",
-   "summary": "Egypt’s Minister of Petroleum and Mineral Resources Karim Badawi met with Matthew Chandler, ExxonMobil’s Regional LNG Manager for the Eastern Mediterranean, to discuss progress on a study to transport natural gas from the company’s discoveries in Cypriot waters to Egypt for processing and re-export. The meeting focused on accelerating negotiations over the agreements required to […] The post Egypt",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-16T17:53:58+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 12.8,
-   "first_seen": "2026-12-18T19:50:28.173973+00:00",
-   "importance": 44,
-   "rank": 5.9
+   "rank": 5.1
   },
   {
    "id": "0b8abae62d36",
@@ -2211,7 +2109,28 @@
    "base": 5.15,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 21,
-   "rank": 5.15
+   "rank": 4.08
+  },
+  {
+   "id": "a27bdc2e9c22",
+   "title": "الذهب يتراجع فى مصر.. عيار 21 يسجل 5810 جنيهات والأوقية عند 3661 دولارا",
+   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQRER3TGZsaUlPNUFOMjJiUE1QbzRLczRoZUlKZnpwN0NXSkNWYWQtWFZJVFJBdk0tR2pfeHFubjhLa0xGZTVicHM2ZUZ0YkRSYzNvZXNSbDZ4SzhMX0o2alhla3M4ME96RERDYnpRM0JsOFpvZ3lEQnZXTnZWYTh3NkxESWQ4LVE2d09kdnNoZXB3aFBHQmpTOEQtS3JpeEZaaUxJbkl1Wm9YRENSaDI1Y1hWVGVSS2lPRlAycnF6VWNDSlBNS25zX2U5Qlp3MEo2MkdWYkVHek1jZmI4bDhOemZYQkdLY0tSOU5KTlZlTi1vRkZiSll0N0FQb29UdVdTRmZPbVRSRmRwbFU4Vk1CVzhzdjZEeG9IeHFJelIwd0ZCVWJKVG5NQmt3cnZvUEl3dlFud0ViUVNOLXliOGZKTEFPQmEwNWxXSHNka3hzbzZWaW41OUpsU2ZTVjhNanV5dkhCOHVaeDhoMXVUMjd2S3ptcEwtMFNQUUZhZXBEaHJ6NTJNUEVBMXZDTDZTLTdGQXl4cUtNdE5aY3l2dGhr0gGaA0FVX3lxTE5Vek9zLXVvaDFHa19HZ3czX2o1eUVVMDdQRWJnVFY3eFFfV3FWblA5ajJVT3VSNjZsMUZqTnQ2WjRxbjU2WnpSWVE0UDhnajBqT0hUMi1IbVFPUTJrTHpfRlZJVXVIZVgxaTlFQk5nN19wZ3ozOVphVV93cEVwd1JRVXZhX1hickdvajVqampKclBkRnB4aEVZZ3BqOTJZcEs2dHpWWE9oYlhLOFRfbFM3QnJLeFgyUURCWVNVU1I4dXRoSG9fYWY3WUVVc3RQS21pNE1WZGcyOVBBcFFHTFZHMGx4NlpoN2tUMHE5S1FyejVUWFZmTFlOR08xR3hqa0ZzZ2c4b0R6WTZjZXdIN2NkQzVHdkI2bUxhd2VlQndENFB5YktZSm0zLXo3dHA1T3lxVUE3eFNNcWlLQlJabXdiaXZnSDcxQ0tqb0hjSU1KazBWTU1vM29FUG9UMVBwQUIxVDdJR3BQSWtLMkNENng0dDFlTXZvbFFVbXB5dEZzOXBzOUFUTUxzQ0pzenYzR01iZWhUYk9MRGhB?oc=5",
+   "summary": "",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-17T21:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 7.5,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 29,
+   "rank": 3.75
   },
   {
    "id": "a571210b3994",
@@ -2233,7 +2152,50 @@
    "base": 5.15,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 21,
-   "rank": 5.07
+   "rank": 3.5
+  },
+  {
+   "id": "54a9af192a50",
+   "title": "SCZONE seeks to attract more Chinese investment in value-added industries, advanced technologies",
+   "link": "https://dailynewsegypt.com/2026/12/16/sczone-seeks-to-attract-more-chinese-investment-in-value-added-industries-advanced-technologies/",
+   "summary": "Mostafa Sheikhoun, Chairperson of the Suez Canal Economic Zone (SCZONE), received Ren Hongbin, Chairperson of the China Council for the Promotion of International Trade (CCPIT), and an accompanying delegation comprising several senior council officials. The meeting was held during the delegation’s visit to Egypt at the invitation of the Federation of Egyptian Chambers of Commerce […] The post SCZO",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI",
+    "External sector"
+   ],
+   "published": "2026-12-16T19:02:52+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 13.9,
+   "first_seen": "2026-12-18T19:50:28.173973+00:00",
+   "importance": 47,
+   "rank": 3.28
+  },
+  {
+   "id": "cb913c092a85",
+   "title": "Egypt, ExxonMobil discuss progress on project to transport Cypriot gas to Egyptian facilities",
+   "link": "https://dailynewsegypt.com/2026/12/16/egypt-exxonmobil-discuss-progress-on-project-to-transport-cypriot-gas-to-egyptian-facilities/",
+   "summary": "Egypt’s Minister of Petroleum and Mineral Resources Karim Badawi met with Matthew Chandler, ExxonMobil’s Regional LNG Manager for the Eastern Mediterranean, to discuss progress on a study to transport natural gas from the company’s discoveries in Cypriot waters to Egypt for processing and re-export. The meeting focused on accelerating negotiations over the agreements required to […] The post Egypt",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-16T17:53:58+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 12.8,
+   "first_seen": "2026-12-18T19:50:28.173973+00:00",
+   "importance": 44,
+   "rank": 2.92
   },
   {
    "id": "993f680fa559",
@@ -2254,7 +2216,7 @@
    "base": 10.6,
    "first_seen": "2026-12-18T19:50:28.173973+00:00",
    "importance": 38,
-   "rank": 4.99
+   "rank": 2.47
   },
   {
    "id": "608207aaa01c",
@@ -2275,7 +2237,7 @@
    "base": 10.6,
    "first_seen": "2026-12-18T19:50:28.173973+00:00",
    "importance": 38,
-   "rank": 3.71
+   "rank": 1.27
   }
  ]
 }

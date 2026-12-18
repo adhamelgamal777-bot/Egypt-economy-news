@@ -25,6 +25,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
+import regions  # noqa: E402
+
+for _k, _v in regions.EXTRA_SOURCES.items():
+    config.SOURCES.setdefault(_k, _v)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
@@ -260,8 +264,20 @@ def is_stale(item) -> bool:
     return stale_title(item["title"])
 
 
+EN_MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+             "november", "december"]
+AR_MONTHS = ["يناير", "فبراير", "مارس", "ابريل", "مايو", "يونيو", "يوليو", "اغسطس", "سبتمبر", "اكتوبر", "نوفمبر", "ديسمبر"]
+MONTH_RE = re.compile(r"\b(?:in|since|from|starting|by|for|during|of)\s+(" + "|".join(EN_MONTHS[:4] + EN_MONTHS[5:]) + r")\b"
+                      r"|(?:في|خلال|منذ|بدايه|مطلع|شهر|حتي|من)\s+(" + "|".join(AR_MONTHS) + ")", re.I)
+
+
 def stale_title(title: str) -> bool:
     now = datetime.now(timezone.utc)
+    # A headline that names a month far from now ("inflation in June" in December) is an old story.
+    for en, ar in MONTH_RE.findall(norm(title)):
+        m = EN_MONTHS.index(en.lower()) + 1 if en else AR_MONTHS.index(ar) + 1
+        if min((now.month - m) % 12, (m - now.month) % 12) > 1:
+            return True
     years = []
     for y, y2 in YEAR.findall(title):
         years.append(int(y))
@@ -433,12 +449,111 @@ def merge_store(path: Path, fresh, now, keep_days=None):
             continue
         s["importance"] = to_score(s["base"])          # importance of the event itself
         age_h = max(0.0, (now - pub).total_seconds() / 3600)
-        rec = 1.0 if age_h <= 12 else max(0.35, 1 - (age_h - 12) / 72)
-        s["rank"] = round(s["base"] * rec, 2)          # what's hot right now
+        rec = max(0.12, 0.5 ** (age_h / 24))            # importance halves every 24 hours
+        s["rank"] = round(s["base"] * rec, 2)          # smart order: important AND new
         s.pop("raw", None)
         stories.append(s)
     stories.sort(key=lambda s: -s["rank"])
     return stories[: config.MAX_ITEMS]
+
+
+def compile_region(r):
+    return {
+        "relevance": [norm(t) for t in r["relevance"]],
+        "topics": {k: (w, [norm(t) for t in terms]) for k, (w, terms) in r["topics"].items()},
+    }
+
+
+def analyse_region(item, R):
+    item["title"] = SECTION_TAIL.sub("", item["title"]).strip()
+    if is_stale(item) or item.get("rumor_only"):
+        return None
+    text = norm(item["title"] + " " + item.get("summary", ""))
+    if not any(contains(text, t) for t in R["relevance"]) or any(contains(text, t) for t in NORM_EXCLUDE):
+        return None
+    topics = [name for name, (w, terms) in R["topics"].items() if any(contains(text, t) for t in terms)]
+    if not topics:
+        return None
+    weights = sorted((R["topics"][t][0] for t in topics), reverse=True)
+    impacts = sorted((v for k, v in NORM_IMPACT.items() if contains(text, k)), reverse=True)[:3]
+    penalty = sum(v for k, v in NORM_ROUTINE.items() if contains(text, k))
+    item["topics"] = topics
+    item["rumor"] = None
+    item["base"] = round(max(1.0, weights[0] + 0.5 * sum(weights[1:3]) + sum(impacts) - penalty) * item["tier"], 2)
+    return item
+
+
+def run_region(key, r, now):
+    R = compile_region(r)
+    jobs = [(config.GOOGLE_NEWS_EN.format(q=urllib.parse.quote_plus(q)), "en") for q in r["queries_en"]]
+    jobs += [(config.GOOGLE_NEWS_AR.format(q=urllib.parse.quote_plus(q)), "ar") for q in r["queries_ar"]]
+    items = []
+    for url, lang in jobs:
+        raw = fetch(url)
+        if raw:
+            items.extend(parse_rss(raw, lang))
+        time.sleep(0.7)
+    seen, uniq = set(), []
+    for a in (analyse_region(dict(i), R) for i in items):
+        if a and a["link"] not in seen:
+            seen.add(a["link"])
+            uniq.append(a)
+    fresh = score_clusters(cluster(uniq), now)
+    for s in fresh:
+        s.pop("_members", None)
+    stories = merge_store(DATA / f"{key}.json", fresh, now)
+    save_json(DATA / f"{key}.json", {"updated": now.isoformat(), "title": r["title"], "count": len(stories),
+                                     "stories": stories})
+    print(f"{key}: {len(stories)} stories")
+    return stories
+
+
+def impact_sheet(region_stories, now):
+    """Rule-based 'how this may affect Egypt' sheet from the last 3 days of US and Gulf news."""
+    cutoff = now - timedelta(days=3)
+    rows = []
+    for ch in regions.CHANNELS:
+        pool = []
+        for key in (["us", "gulf"] if ch["region"] == "both" else [ch["region"]]):
+            pool += [s for s in region_stories.get(key, [])
+                     if datetime.fromisoformat(s["published"]) >= cutoff and set(s["topics"]) & set(ch["topics"])]
+        good_t = [norm(t) for t in ch["good"]]
+        bad_t = [norm(t) for t in ch["bad"]]
+        good = bad = 0.0
+        evidence = []
+        for s in sorted(pool, key=lambda s: -s["rank"]):
+            text = norm(s["title"])
+            g = any(contains(text, t) for t in good_t)
+            b = any(contains(text, t) for t in bad_t)
+            w = s["importance"] / 100
+            if g and not b:
+                good += w
+            elif b and not g:
+                bad += w
+            if len(evidence) < 4:
+                evidence.append({"title": s["title"], "link": s["link"], "source": s["source"], "lang": s["lang"],
+                                 "published": s["published"], "signal": "good" if g and not b else "bad" if b and not g else "neutral"})
+        if not pool:
+            direction, text = "quiet", "No significant news on this channel in the last 3 days."
+        elif good > bad * 1.3:
+            direction, text = "positive", ch["if_good"]
+        elif bad > good * 1.3:
+            direction, text = "negative", ch["if_bad"]
+        else:
+            direction, text = "mixed", "Signals are mixed or neutral; watch the headlines below for the direction."
+        strength = min(100, int(round(15 * len(pool) ** 0.5 + 40 * max(good, bad))))
+        rows.append({"channel": ch["name"], "region": ch["region"], "why": ch["why"], "direction": direction,
+                     "assessment": text, "strength": strength if pool else 0, "stories": len(pool),
+                     "evidence": evidence})
+    score = sum((1 if r["direction"] == "positive" else -1 if r["direction"] == "negative" else 0) * r["strength"]
+                for r in rows)
+    total = sum(r["strength"] for r in rows) or 1
+    net = round(100 * score / total)
+    overall = ("Overall, outside news is supportive for Egypt's economy." if net > 15 else
+               "Overall, outside news is putting pressure on Egypt's economy." if net < -15 else
+               "Overall, outside news is balanced for Egypt's economy.")
+    save_json(DATA / "impact.json", {"updated": now.isoformat(), "net": net, "overall": overall, "channels": rows})
+    print(f"impact sheet: net {net}")
 
 
 def main():
@@ -486,6 +601,9 @@ def main():
     days = sorted((p.stem for p in ARCHIVE.glob("????-??-??.json")), reverse=True)
     save_json(ARCHIVE / "index.json", {"days": days})
     print(f"saved {len(stories)} stories; archive days: {len(days)}")
+
+    region_stories = {key: run_region(key, r, now) for key, r in regions.REGIONS.items()}
+    impact_sheet(region_stories, now)
 
 
 if __name__ == "__main__":

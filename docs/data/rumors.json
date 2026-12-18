@@ -1,15 +1,17 @@
 {
- "updated": "2026-12-18T20:44:00.216497+00:00",
+ "updated": "2026-12-18T21:00:56.152892+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
   "Ahram Online",
+  "Al Jazeera",
   "Al-Monitor",
   "Amwal Al Ghad",
-  "Arab Finance",
   "Arab News",
   "Associated Press",
+  "Axios",
   "BBC",
+  "Barron's",
   "Bloomberg",
   "CAPMAS",
   "CNBC",
@@ -23,26 +25,48 @@
   "Egyptian Cabinet",
   "Egyptian Exchange",
   "Enterprise",
+  "Federal Reserve",
   "Financial Regulatory Authority",
   "Financial Times",
   "Fitch Ratings",
+  "Gulf News",
   "IMF",
+  "Investing.com",
+  "Khaleej Times",
   "Mada Masr",
+  "MarketWatch",
   "Ministry of Finance",
   "Moody's",
+  "New York Times",
+  "OPEC",
+  "Politico",
+  "Qatar News Agency",
   "Reuters",
   "S&P Global",
+  "Saudi Gazette",
+  "Saudi Press Agency",
   "Semafor",
   "State Information Service",
   "The Economist",
   "The National",
+  "US Bureau of Labor Statistics",
+  "US Treasury",
+  "WAM (UAE news agency)",
   "Wall Street Journal",
+  "Washington Post",
   "World Bank",
+  "Yahoo Finance",
   "Zawya (LSEG)",
   "أخبار اليوم",
   "أرقام",
   "الأهرام",
+  "الاتحاد",
+  "الاقتصادية",
   "البورصة",
+  "البيان",
+  "الجزيرة نت",
+  "الخليج",
+  "الرياض",
   "الشرق الأوسط",
   "الشرق بلومبرغ",
   "الشروق",
@@ -55,6 +79,7 @@
   "اندبندنت عربية",
   "بوابة الأهرام",
   "سكاي نيوز عربية",
+  "عكاظ",
   "فتبينوا (fact-check)",
   "مباشر",
   "متصدقش (fact-check)",
@@ -81,7 +106,7 @@
    ],
    "also": [],
    "rumor": "Analyst forecast",
-   "base": 29.82,
+   "base": 30.62,
    "plausibility": 35,
    "why": [
     "Analyst forecast: base 50",
@@ -89,34 +114,35 @@
    ],
    "social": false,
    "first_seen": "2026-12-18T20:39:17.373353+00:00",
-   "importance": 74,
-   "rank": 29.82
+   "importance": 75,
+   "rank": 25.43
   },
   {
-   "id": "6f96ea2086a5",
-   "title": "مصادر: مصر تتسلم آخر تمويلات «النقد الدولى» بـ2.3 مليار دولار",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeUp2MkhjVTVZbEFLSzdvSkdkWV9vNWFVYUdtY1RoSV9JczRCNzBlNVRuc1E3RmZkUng1cjRyYUl5cmdDWG00Q3dKY2ozQ2hpR19LZ1VSVkhUbWJUOU1n?oc=5",
+   "id": "56bcefb94c9c",
+   "title": "حذف «صفرين من الجنيه»... مقترح مصري يفتح نقاشاً حول مستقبل العملة",
+   "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxNcnNub1VPem9UdFJEN3hQaDVaRVVUS09TNlJOQW8xY0ZKUkxDS3pwYkxMT2prM01HQWwtX2ZrTGFxM1pqTEpGWFIxN2ZxWFdRRTlmVXFja0hoYlBHU0E4RU42bVc2anR3VGhFOUNNRFVtTVRrdnd1aWZoXzBQbEVWZGd5VTNJdEw3RWdWZmtiWXBIU0N0RTMzX1FCaWlCQ3A1RmhNcS1qM3d5SHB3ZWhHXzhiX1cyT1dQLURKclRMbGxZSU12OF9uMVdvVzB2ZEU4Um9mTktOUkNyVV9sNEdHZjFnLUwzT29Gb1VPTlhpWlM1aW9uM1djWHJJbXR2d1IyOEhHTGc2VVBFQ1B5RW0zUnRmd0RTTnBMaGtqcDV4WnRzR0lGRWhGbTRWREJGRzJkbjdPOUFwemlUV1h4Yl9rYjJ0QkJia2gyM2NmNXU5NVB5cjRRMzNPVkt3dFF2NTlmTXl1b0luYnAzSXRIY0U2QmZpdUlZQm56T0F1cktFcHRYczNtWHJaWW9SRHVLNWdXZ0l0LW85cmlKM2h5bDVwQ3I1bjhjNW50cXd2djN3OFZVQmx2TC1UQ1dlNE8tbC1zOG5KMUFFLXNGekQ4VV8tVno4aGo5WmIwWmxBakUyNTktTnZVZUxtbndPX2FUMEM4dnZTZ1UzSnJZd2RVcFBscVlOV3dVS3VfWG1wcTN0aExGcTZyVE1YcE5GMnlRMkNTVFRuaE4tMHRZVE0yaFY0bkQyVFRYRkk2b2ZPT2RnbWhmc0VhSTRJUzVxYVhocDFiYVdObTc2Vi1pTE9OaG43SUlYVjlpQks3ek5WTnEteVl2MzYyTTlhZVNmYjZjM3REc08yVmVoLWNrQzhaY3BwNlFhcWJ2c2NyMWow?oc=5",
    "summary": "",
-   "source": "المصري اليوم",
+   "source": "الشرق الأوسط",
    "lang": "ar",
    "topics": [
-    "IMF & financing"
+    "Currency (EGP)"
    ],
-   "published": "2026-12-18T03:37:00+00:00",
+   "published": "2026-12-18T14:56:57+00:00",
    "sources": [
-    "المصري اليوم"
+    "الشرق الأوسط"
    ],
    "also": [],
-   "rumor": "Insider leak",
-   "base": 16.6,
-   "plausibility": 60,
+   "rumor": "Under consideration",
+   "base": 13.45,
+   "plausibility": 50,
    "why": [
-    "Insider leak: base 55",
-    "Most trusted outlet reporting it (المصري اليوم): +5"
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (الشرق الأوسط): +5"
    ],
+   "social": false,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 53,
-   "rank": 15.42
+   "importance": 46,
+   "rank": 11.29
   },
   {
    "id": "8d359f91e160",
@@ -143,7 +169,59 @@
    "social": false,
    "first_seen": "2026-12-18T19:50:28.173973+00:00",
    "importance": 48,
-   "rank": 14.35
+   "rank": 10.76
+  },
+  {
+   "id": "6f96ea2086a5",
+   "title": "مصادر: مصر تتسلم آخر تمويلات «النقد الدولى» بـ2.3 مليار دولار",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UeUp2MkhjVTVZbEFLSzdvSkdkWV9vNWFVYUdtY1RoSV9JczRCNzBlNVRuc1E3RmZkUng1cjRyYUl5cmdDWG00Q3dKY2ozQ2hpR19LZ1VSVkhUbWJUOU1n?oc=5",
+   "summary": "",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-18T03:37:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "also": [],
+   "rumor": "Insider leak",
+   "base": 16.6,
+   "plausibility": 60,
+   "why": [
+    "Insider leak: base 55",
+    "Most trusted outlet reporting it (المصري اليوم): +5"
+   ],
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 53,
+   "rank": 10.04
+  },
+  {
+   "id": "b3fa478d3e0f",
+   "title": "أراضٍ وشقق بأسعار تنافسية.. مقترح برلماني جديد لتحفيز المصريين بالخارج على الاستثمار",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZeGFNTWI3bW92dGtTelZmYUxWZnhxbFh1aHc1SDRzbWxaVzhKTFBnSnJNcl9lQTdfNmk0eFlDU3BIbmZfdEF4R0ZseFJ0SHBGQ1l4b3EtR0lDVWJ3?oc=5",
+   "summary": "",
+   "source": "الوطن",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-18T15:07:07+00:00",
+   "sources": [
+    "الوطن"
+   ],
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 10.0,
+   "plausibility": 45,
+   "why": [
+    "Under consideration: base 45"
+   ],
+   "social": false,
+   "first_seen": "2026-12-18T19:47:19.741799+00:00",
+   "importance": 37,
+   "rank": 8.43
   },
   {
    "id": "caef7ce665a9",
@@ -171,34 +249,7 @@
    ],
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 54,
-   "rank": 14.07
-  },
-  {
-   "id": "56bcefb94c9c",
-   "title": "حذف «صفرين من الجنيه»... مقترح مصري يفتح نقاشاً حول مستقبل العملة",
-   "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxNcnNub1VPem9UdFJEN3hQaDVaRVVUS09TNlJOQW8xY0ZKUkxDS3pwYkxMT2prM01HQWwtX2ZrTGFxM1pqTEpGWFIxN2ZxWFdRRTlmVXFja0hoYlBHU0E4RU42bVc2anR3VGhFOUNNRFVtTVRrdnd1aWZoXzBQbEVWZGd5VTNJdEw3RWdWZmtiWXBIU0N0RTMzX1FCaWlCQ3A1RmhNcS1qM3d5SHB3ZWhHXzhiX1cyT1dQLURKclRMbGxZSU12OF9uMVdvVzB2ZEU4Um9mTktOUkNyVV9sNEdHZjFnLUwzT29Gb1VPTlhpWlM1aW9uM1djWHJJbXR2d1IyOEhHTGc2VVBFQ1B5RW0zUnRmd0RTTnBMaGtqcDV4WnRzR0lGRWhGbTRWREJGRzJkbjdPOUFwemlUV1h4Yl9rYjJ0QkJia2gyM2NmNXU5NVB5cjRRMzNPVkt3dFF2NTlmTXl1b0luYnAzSXRIY0U2QmZpdUlZQm56T0F1cktFcHRYczNtWHJaWW9SRHVLNWdXZ0l0LW85cmlKM2h5bDVwQ3I1bjhjNW50cXd2djN3OFZVQmx2TC1UQ1dlNE8tbC1zOG5KMUFFLXNGekQ4VV8tVno4aGo5WmIwWmxBakUyNTktTnZVZUxtbndPX2FUMEM4dnZTZ1UzSnJZd2RVcFBscVlOV3dVS3VfWG1wcTN0aExGcTZyVE1YcE5GMnlRMkNTVFRuaE4tMHRZVE0yaFY0bkQyVFRYRkk2b2ZPT2RnbWhmc0VhSTRJUzVxYVhocDFiYVdObTc2Vi1pTE9OaG43SUlYVjlpQks3ek5WTnEteVl2MzYyTTlhZVNmYjZjM3REc08yVmVoLWNrQzhaY3BwNlFhcWJ2c2NyMWow?oc=5",
-   "summary": "",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-18T14:56:57+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 13.45,
-   "plausibility": 50,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (الشرق الأوسط): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 46,
-   "rank": 13.45
+   "rank": 8.29
   },
   {
    "id": "39ba60031cbc",
@@ -231,7 +282,7 @@
    "social": false,
    "first_seen": "2026-12-18T19:47:19.741799+00:00",
    "importance": 43,
-   "rank": 10.37
+   "rank": 6.21
   },
   {
    "id": "eae5659d56f0",
@@ -258,33 +309,7 @@
    "social": false,
    "first_seen": "2026-12-18T20:39:17.373353+00:00",
    "importance": 43,
-   "rank": 10.22
-  },
-  {
-   "id": "b3fa478d3e0f",
-   "title": "أراضٍ وشقق بأسعار تنافسية.. مقترح برلماني جديد لتحفيز المصريين بالخارج على الاستثمار",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZeGFNTWI3bW92dGtTelZmYUxWZnhxbFh1aHc1SDRzbWxaVzhKTFBnSnJNcl9lQTdfNmk0eFlDU3BIbmZfdEF4R0ZseFJ0SHBGQ1l4b3EtR0lDVWJ3?oc=5",
-   "summary": "",
-   "source": "الوطن",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-18T15:07:07+00:00",
-   "sources": [
-    "الوطن"
-   ],
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 10.0,
-   "plausibility": 45,
-   "why": [
-    "Under consideration: base 45"
-   ],
-   "social": false,
-   "first_seen": "2026-12-18T19:47:19.741799+00:00",
-   "importance": 37,
-   "rank": 10.0
+   "rank": 6.1
   }
  ]
 }

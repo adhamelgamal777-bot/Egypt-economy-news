@@ -32,7 +32,25 @@
   .kpi .l{font-size:12px;color:#cfe3d9;text-transform:uppercase;letter-spacing:.6px}
   .kpi .v{font-size:26px;font-weight:700;margin-top:2px}
   .kpi .v.small{font-size:17px;padding-top:6px}
-  .tabs{display:flex;gap:4px;margin-top:-6px}
+  .tabs{display:flex;gap:4px;margin-top:-6px;overflow-x:auto}
+  .tabs a{white-space:nowrap}
+  .new{background:var(--gold);color:#fff;border-radius:4px;padding:0 6px;font-size:10.5px;font-weight:700;letter-spacing:.4px}
+  .stamp{color:var(--ink-3)}
+  .late{color:#ffd8a8;font-weight:600}
+  .imp{display:grid;gap:12px;padding:22px 0 60px}
+  .net{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;align-items:center}
+  .gauge{height:14px;border-radius:7px;background:linear-gradient(90deg,#b23b3b,#e8e2d3 50%,var(--green-700));position:relative;margin:10px 0 4px}
+  .gauge i{position:absolute;top:-5px;width:4px;height:24px;background:var(--ink);border-radius:2px}
+  .gscale{display:flex;justify-content:space-between;font-size:11.5px;color:var(--ink-3)}
+  .ch{display:grid;grid-template-columns:minmax(0,1.3fr) 120px minmax(0,2fr);gap:18px;align-items:start}
+  .dir{display:inline-block;border-radius:20px;padding:3px 12px;font-weight:700;font-size:12.5px}
+  .dir.positive{background:var(--green-700);color:#fff}.dir.negative{background:#b23b3b;color:#fff}
+  .dir.mixed{background:var(--gold-50);color:var(--gold-dark);border:1px solid #efe2c2}.dir.quiet{background:#eef1f0;color:var(--ink-3)}
+  .ev{margin:8px 0 0;padding:0;list-style:none;font-size:12.5px}
+  .ev li{padding:3px 0;border-top:1px dashed var(--line)}
+  .ev a{color:var(--ink);text-decoration:none}.ev a:hover{color:var(--green-700);text-decoration:underline}
+  .sig{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+  @media (max-width:800px){.ch,.net{grid-template-columns:minmax(0,1fr)}}
   .tabs a{color:#d9e9e1;text-decoration:none;padding:10px 16px;border-radius:8px 8px 0 0;font-weight:600}
   .tabs a.on{background:var(--bg);color:var(--green-800)}
   .tabs a:not(.on):hover{background:rgba(255,255,255,.1)}
@@ -124,16 +142,21 @@
       <div class="kpi"><div class="l">Sources reporting</div><div class="v" id="k3">–</div></div>
       <div class="kpi"><div class="l">Top topic</div><div class="v small" id="k4">–</div></div>
     </div>
-    <nav class="tabs"><a href="#news" id="tabNews" class="on">Top news</a><a href="#rumors" id="tabRumors">Rumors &amp; expectations <span dir="rtl">· الشائعات والتوقعات</span></a></nav>
+    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#impact" data-m="impact">Impact on Egypt</a></nav>
   </div>
 </header>
 
-<div class="filters">
+<div class="filters" id="filters">
   <div class="wrap frow">
     <div class="seg" id="period">
-      <button data-v="now" class="on">Most important now</button>
+      <button data-v="now" class="on">Last 48 hours</button>
       <button data-v="today">Today</button>
       <button data-v="7d">Last 7 days</button>
+    </div>
+    <div class="seg" id="sort">
+      <button data-v="smart" class="on" title="Important stories first, newer ones pushed up">Important + newest</button>
+      <button data-v="new">Newest</button>
+      <button data-v="imp">Most important</button>
     </div>
     <select id="day" title="Archive"><option value="">Archive: pick a day…</option></select>
     <div class="seg" id="lang">
@@ -153,13 +176,14 @@
 </div>
 
 <div class="wrap">
+  <section class="imp" id="impactView" hidden></section>
   <div class="viz" id="viz">
     <div class="panel"><h2 id="v1t">News volume, last 14 days</h2><div id="v1"></div></div>
     <div class="panel"><h2 id="v2t">Topic heat, last 7 days</h2><div id="v2"></div></div>
     <div class="panel"><h2 id="v3t">Top sources</h2><div id="v3"></div></div>
   </div>
   <div id="tip"></div>
-  <main>
+  <main id="mainView">
     <section>
       <h2 id="listTitle">Ranked by importance</h2>
       <div class="disclaimer" id="disc" hidden>These reports are <b>not confirmed</b>: talk spreading on social media, leaks from unnamed sources, analyst forecasts, plans under study, and rumors (including ones officials denied). Only the last 3 days are shown. Each gets a <b>plausibility score</b> showing how likely it is to be right, based on the type of report, how trusted the outlet is, how many outlets report it, and whether a named bank or institution is behind it.</div>
@@ -190,7 +214,7 @@
 <footer><div class="wrap">Headlines link to the original publishers. Independent monitor; not affiliated with any bank. Data refreshes automatically.</div></footer>
 
 <script>
-const S = {mode: "news", news: [], rumors: [], all: [], period: "now", lang: "all", topic: "", min: 0, q: "", day: "", shown: 30, archive: null};
+const S = {mode: "news", sort: "smart", news: [], rumors: [], us: [], gulf: [], impact: null, all: [], updated: null, period: "now", lang: "all", topic: "", min: 0, q: "", day: "", shown: 30, archive: null};
 const $ = id => document.getElementById(id);
 const cairo = d => new Date(d).toLocaleString("en-GB", {timeZone: "Africa/Cairo", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"});
 const cairoDay = d => new Date(d).toLocaleDateString("en-CA", {timeZone: "Africa/Cairo"});
@@ -206,15 +230,16 @@ function ago(d){
 // sequential green for magnitude, gold reserved for the top band
 function scoreColor(n){ return n >= 70 ? "var(--gold-dark)" : n >= 55 ? "var(--green-700)" : n >= 40 ? "var(--green-600)" : "var(--ink-3)"; }
 
+const getJSON = async f => { try { return await (await fetch(`data/${f}?ts=${Date.now()}`)).json(); } catch(e){ return null; } };
+
 async function load(){
-  const d = await (await fetch("data/news.json?ts=" + Date.now())).json();
+  const d = await getJSON("news.json") || {};
   S.news = d.stories || [];
-  try { S.rumors = (await (await fetch("data/rumors.json?ts=" + Date.now())).json()).stories || []; } catch(e){ S.rumors = []; }
-  S.all = S.mode === "rumors" ? S.rumors : S.news;
-  $("updated").textContent = d.updated ? cairo(d.updated) : "—";
+  for (const k of ["rumors", "us", "gulf"]) S[k] = ((await getJSON(k + ".json")) || {}).stories || [];
+  S.impact = await getJSON("impact.json");
+  S.updated = d.updated;
+  stampHeader();
   $("srcs").innerHTML = (d.sources || []).map(s => `<span>${esc(s)}</span>`).join("");
-  const topics = [...new Set([...S.news, ...S.rumors].flatMap(s => s.topics))].sort();
-  $("topic").innerHTML = `<option value="">All topics</option>` + topics.map(t => `<option>${esc(t)}</option>`).join("");
   try {
     const a = await (await fetch("data/archive/index.json?ts=" + Date.now())).json();
     $("day").innerHTML = `<option value="">Archive: pick a day…</option>` + a.days.map(x => `<option>${x}</option>`).join("");
@@ -230,6 +255,18 @@ async function loadDay(day){
   render();
 }
 
+function stampHeader(){
+  if (!S.updated) return;
+  $("updated").textContent = cairo(S.updated);
+  const mins = (Date.now() - new Date(S.updated)) / 60000;
+  const next = new Date(new Date(S.updated).getTime() + 30 * 60000);
+  $("nextup").innerHTML = mins > 90 ? `<span class="late">Last update was ${Math.round(mins / 60)} h ago — GitHub may be delayed</span>` :
+    `Next automatic update around ${next.toLocaleTimeString("en-GB", {timeZone: "Africa/Cairo", hour: "2-digit", minute: "2-digit"})}`;
+}
+const hm = d => { const t = new Date(d); const same = cairoDay(t) === cairoDay(Date.now());
+  return t.toLocaleString("en-GB", {timeZone: "Africa/Cairo", ...(same ? {} : {day: "numeric", month: "short"}), hour: "2-digit", minute: "2-digit"}); };
+const smart = s => s.importance * Math.max(0.12, 0.5 ** ((Date.now() - new Date(s.published)) / 864e5));
+
 function view(){
   let list;
   const today = cairoDay(Date.now());
@@ -241,9 +278,11 @@ function view(){
   const base = list.filter(s => (S.lang === "all" || s.lang === S.lang) && val(s) >= S.min &&
     (!S.q || (s.title + " " + s.sources.join(" ")).toLowerCase().includes(S.q.toLowerCase())));
   const filtered = base.filter(s => !S.topic || s.topics.includes(S.topic));
-  if (S.mode === "rumors") filtered.sort((a,b) => b.plausibility - a.plausibility || b.importance - a.importance);
-  else if (S.period === "now" && !S.day) filtered.sort((a,b) => b.rank - a.rank);
-  else filtered.sort((a,b) => b.importance - a.importance || new Date(b.published) - new Date(a.published));
+  const score = S.mode === "rumors" ? (s => s.plausibility) : (s => s.importance);
+  const newest = (a, b) => new Date(b.published) - new Date(a.published);
+  if (S.sort === "new") filtered.sort(newest);
+  else if (S.sort === "imp") filtered.sort((a,b) => score(b) - score(a) || newest(a, b));
+  else filtered.sort((a,b) => score(b) * smart(b) / (b.importance || 1) - score(a) * smart(a) / (a.importance || 1) || newest(a, b));
   return {base, filtered};
 }
 
@@ -252,18 +291,30 @@ function label(p, kind){
   return p >= 60 ? ["Likely", "st-likely"] : p >= 40 ? ["Possible", "st-possible"] : ["Doubtful", "st-doubtful"];
 }
 
+let lastMode = null;
 function render(){
-  const R = S.mode === "rumors";
-  S.all = R ? S.rumors : S.news;
-  $("tabNews").classList.toggle("on", !R); $("tabRumors").classList.toggle("on", R);
-  $("disc").hidden = !R; $("howR").hidden = !R; $("howN").hidden = R; $("day").hidden = R;
+  const R = S.mode === "rumors", I = S.mode === "impact";
+  document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.m === S.mode));
+  $("impactView").hidden = !I; $("viz").hidden = I; $("mainView").hidden = I; $("filters").hidden = I;
+  if (I){ renderImpact(); return; }
+  S.all = S[S.mode] || [];
+  if (lastMode !== S.mode){
+    lastMode = S.mode;
+    const topics = [...new Set(S.all.flatMap(s => s.topics))].sort();
+    if (!topics.includes(S.topic)) S.topic = "";
+    $("topic").innerHTML = `<option value="">All topics</option>` + topics.map(t => `<option>${esc(t)}</option>`).join("");
+    $("topic").value = S.topic;
+  }
+  $("disc").hidden = !R; $("howR").hidden = !R; $("howN").hidden = R; $("day").hidden = S.mode !== "news";
   $("k1l").textContent = R ? "Reports in view" : "Stories in view";
   $("k2l").textContent = R ? "Likely (60+)" : "High importance (70+)";
-  if (R && S.day){ S.day = ""; S.archive = null; $("day").value = ""; }
+  if (S.mode !== "news" && S.day){ S.day = ""; S.archive = null; $("day").value = ""; }
   const {base, filtered} = view();
   charts();
-  $("listTitle").textContent = R ? "Unconfirmed reports, ranked by plausibility" : S.day ? `Top stories of ${S.day}` :
-    S.period === "now" ? "Most important right now (last 48 hours)" : S.period === "today" ? "Today's stories, ranked by importance" : "Last 7 days, ranked by importance";
+  const what = {news: "Egypt economy & banking", us: "US economy", gulf: "Gulf economy", rumors: "Unconfirmed reports"}[S.mode];
+  const when = S.day ? S.day : {now: "last 48 hours", today: "today", "7d": "last 7 days"}[S.period];
+  const how = {smart: R ? "plausibility and newest" : "importance and newest", new: "newest first", imp: R ? "plausibility" : "importance"}[S.sort];
+  $("listTitle").textContent = `${what}, ${when}, ranked by ${how}`;
   $("k1").textContent = filtered.length;
   $("k2").textContent = filtered.filter(s => (R ? s.plausibility >= 60 && s.rumor !== "Denied by officials" : s.importance >= 70)).length;
   $("k3").textContent = new Set(filtered.flatMap(s => s.sources)).size;
@@ -284,7 +335,7 @@ function render(){
       <div class="rank">${i + 1}</div>
       <div>
         <a class="title" ${rtl} href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a>
-        <div class="meta"><span class="src">${esc(s.source)}</span><span title="${cairo(s.published)} Cairo">${ago(s.published)}</span>
+        <div class="meta">${s.first_seen && Date.now() - new Date(s.first_seen) < 60*60000 ? `<span class="new">NEW</span>` : ""}<span class="src">${esc(s.source)}</span><span class="stamp" title="Published ${cairo(s.published)} Cairo time">Published ${hm(s.published)} (${ago(s.published)})</span>${s.first_seen ? `<span class="stamp" title="When the automatic update added this story">· Added ${hm(s.first_seen)}</span>` : ""}
           ${R ? `<span class="status ${label(s.plausibility, s.rumor)[1]}">${label(s.plausibility, s.rumor)[0]}</span><span class="chip lang">${esc(s.rumor)}</span>` : ""}
           <span class="chip lang">${s.lang === "ar" ? "عربي" : "EN"}</span>
           ${s.topics.map(t => `<span class="chip" data-t="${esc(t)}">${esc(t)}</span>`).join("")}</div>
@@ -361,13 +412,42 @@ document.addEventListener("mousemove", e => {
   tip.style.left = Math.min(innerWidth - 250, e.clientX + 12) + "px"; tip.style.top = (e.clientY + 14) + "px";
 });
 
+function renderImpact(){
+  const d = S.impact;
+  if (!d){ $("impactView").innerHTML = `<div class="empty">The impact sheet will appear after the next automatic update.</div>`; return; }
+  const arrow = {positive: "▲ Supportive", negative: "▼ Pressure", mixed: "◆ Mixed", quiet: "– Quiet"};
+  const sigCol = {good: "var(--green-700)", bad: "#b23b3b", neutral: "var(--ink-3)"};
+  const reg = {us: "US", gulf: "Gulf", both: "US + Gulf"};
+  $("impactView").innerHTML = `
+    <div class="panel net">
+      <div><h2>Net outside effect on Egypt</h2>
+        <div class="gauge"><i style="left:calc(${(d.net + 100) / 2}% - 2px)"></i></div>
+        <div class="gscale"><span>Pressure</span><span>Balanced</span><span>Supportive</span></div></div>
+      <div><p style="margin:0;font-size:16px;font-weight:600;color:var(--green-800)">${esc(d.overall)}</p>
+        <p class="note">Built automatically from the last 3 days of US and Gulf news (updated ${esc(cairo(d.updated))} Cairo). Each channel below shows how outside events reach Egypt's economy, today's direction, and the headlines behind it. This is a rule-based reading of the news, not investment advice.</p></div>
+    </div>
+    ${d.channels.map(c => `<div class="panel ch">
+      <div><h2 style="margin-bottom:6px">${esc(c.channel)}</h2><span class="chip lang">${reg[c.region]}</span>
+        <p class="note">${esc(c.why)}</p></div>
+      <div><span class="dir ${c.direction}">${arrow[c.direction]}</span>
+        <div class="note" style="margin-top:10px">Signal strength</div>
+        <div class="meter" style="height:8px"><i style="width:${c.strength}%;background:var(--green-700)"></i></div>
+        <div class="note">${c.stories} related stories</div></div>
+      <div><p style="margin:0;font-weight:600">${esc(c.assessment)}</p>
+        <ul class="ev">${c.evidence.map(e => `<li><span class="sig" style="background:${sigCol[e.signal]}"></span><a dir="auto" href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.title)}</a> <span class="stamp">· ${esc(e.source)} · ${hm(e.published)}</span></li>`).join("") || `<li class="note">No headlines on this channel recently.</li>`}</ul></div>
+    </div>`).join("")}
+    <p class="note"><span class="sig" style="background:var(--green-700)"></span>headline points to a supportive effect <span class="sig" style="background:#b23b3b;margin-left:12px"></span>points to pressure <span class="sig" style="background:var(--ink-3);margin-left:12px"></span>neutral</p>`;
+}
+
 function rumorScore(s){
   const [, cls] = label(s.plausibility, s.rumor);
   const col = cls === "st-denied" ? "#9b1c1c" : scoreColor(s.plausibility + 10);
   return `<div class="score" title="Plausibility (0-100)"><div class="n" style="color:${col}">${s.plausibility}</div><div class="lbl">Plausibility</div><div class="meter"><i style="width:${s.plausibility}%;background:${col}"></i></div></div>`;
 }
 
-function route(){ S.mode = location.hash === "#rumors" ? "rumors" : "news"; S.shown = 30; render(); }
+const MODES = ["news", "us", "gulf", "rumors", "impact"];
+const modeFromHash = () => { const h = location.hash.slice(1); return MODES.includes(h) ? h : "news"; };
+function route(){ S.mode = modeFromHash(); S.shown = 30; render(); }
 addEventListener("hashchange", route);
 
 function seg(id, key){
@@ -378,13 +458,14 @@ function seg(id, key){
     render();
   });
 }
-seg("period", "period"); seg("lang", "lang");
+seg("period", "period"); seg("lang", "lang"); seg("sort", "sort");
+setInterval(stampHeader, 60000);
 $("topic").onchange = e => { S.topic = e.target.value; render(); };
 $("min").onchange = e => { S.min = +e.target.value; render(); };
 $("q").oninput = e => { S.q = e.target.value.trim(); render(); };
 $("day").onchange = e => { S.day = e.target.value; document.querySelectorAll("#period button").forEach(x => x.classList.toggle("on", !S.day && x.dataset.v === S.period)); loadDay(S.day); };
 $("more").onclick = () => { S.shown += 30; render(); };
-S.mode = location.hash === "#rumors" ? "rumors" : "news";
+S.mode = modeFromHash();
 load();
 setInterval(load, 10 * 60 * 1000); // pick up new data without reloading the page
 </script>

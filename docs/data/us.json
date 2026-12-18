@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T21:42:33.068147+00:00",
+ "updated": "2026-12-18T22:37:57.362813+00:00",
  "title": "US economy",
- "count": 84,
+ "count": 92,
  "stories": [
   {
    "id": "5cd5ca70e463",
@@ -24,7 +24,45 @@
    "base": 25.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 69,
-   "rank": 20.89
+   "rank": 20.34
+  },
+  {
+   "id": "7b4e4324056b",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5",
+   "summary": "",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "US inflation"
+   ],
+   "published": "2026-12-18T13:51:03+00:00",
+   "sources": [
+    "Bloomberg",
+    "CNBC",
+    "Investing.com",
+    "Yahoo Finance"
+   ],
+   "also": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNsRWtDNENQdjhOWXNHUzF1UGEwMEtaR01hQm5Pa29SU2Zvd3B3Q0lXWm1KUlM2cVk1UlI1OXhnUDNMb0tYcXA1Um4yWXRZWXBURzhYcFM4dVp2dGNHdE9hUXFGdURCclBXclQ2ZUZuX2JqRXlwY2VmT0VYZDJvOTNpWTktWEYyMm9oTjNXbzFreUlqM2lGMHdKSGt3cTVpaExXMDRRSkVEMVg0dkNnbEln?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTg4ZXFmaExrVkJfYjltUGRwRXp4eHZiNHFsSmNHRE41cnN4b3RPb09FZHo0UlpGYUtZeXdfVEFRdTJkMlNLTHR6SVozOFJSbUliQ1NHbXBpSWw1V09OYlZ3MDVjTTlVSjVSSmJNVnFqQjVVeXRDYklrWFI5dnpEaGVjLWtYZ09M?oc=5"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZllsdlhfRmdzeG43R2dQZ3dkalE2UWVZZDhmWmNvSUZmTmtJNE5OM19YQzJqd1N3STNJX3IyY1g4SzZqcElGR3JCRHhQQVhQNGlSWVZiaEhuLTZiQktYSHAzZ29qX1AzMVN0V0RqeHN3SzBPQmZQNDlGZkJlWFpQYVFsdDlETUpZRTBlWHV4NlhYR0tVSWZ6WERWZkZMMlVaNEtLRXNlajVVRnE0cXNzcGZRSExkOUpYTkxJdldXT29UOHBuVjVj?oc=5"
+    }
+   ],
+   "rumor": null,
+   "base": 25.39,
+   "first_seen": "2026-12-18T21:00:56.152892+00:00",
+   "importance": 68,
+   "rank": 19.7
   },
   {
    "id": "a0d59b243463",
@@ -45,7 +83,7 @@
    "base": 20.15,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 60,
-   "rank": 19.98
+   "rank": 19.45
   },
   {
    "id": "655058423e97",
@@ -66,40 +104,7 @@
    "base": 26.85,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 70,
-   "rank": 19.54
-  },
-  {
-   "id": "7b4e4324056b",
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5",
-   "summary": "",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates",
-    "US inflation"
-   ],
-   "published": "2026-12-18T13:51:03+00:00",
-   "sources": [
-    "Bloomberg",
-    "CNBC",
-    "Yahoo Finance"
-   ],
-   "also": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNsRWtDNENQdjhOWXNHUzF1UGEwMEtaR01hQm5Pa29SU2Zvd3B3Q0lXWm1KUlM2cVk1UlI1OXhnUDNMb0tYcXA1Um4yWXRZWXBURzhYcFM4dVp2dGNHdE9hUXFGdURCclBXclQ2ZUZuX2JqRXlwY2VmT0VYZDJvOTNpWTktWEYyMm9oTjNXbzFreUlqM2lGMHdKSGt3cTVpaExXMDRRSkVEMVg0dkNnbEln?oc=5"
-    },
-    {
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTg4ZXFmaExrVkJfYjltUGRwRXp4eHZiNHFsSmNHRE41cnN4b3RPb09FZHo0UlpGYUtZeXdfVEFRdTJkMlNLTHR6SVozOFJSbUliQ1NHbXBpSWw1V09OYlZ3MDVjTTlVSjVSSmJNVnFqQjVVeXRDYklrWFI5dnpEaGVjLWtYZ09M?oc=5"
-    }
-   ],
-   "rumor": null,
-   "base": 24.1,
-   "first_seen": "2026-12-18T21:00:56.152892+00:00",
-   "importance": 67,
-   "rank": 19.21
+   "rank": 19.02
   },
   {
    "id": "266cf929e715",
@@ -120,7 +125,7 @@
    "base": 22.3,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 64,
-   "rank": 18.32
+   "rank": 17.84
   },
   {
    "id": "db1c71828667",
@@ -141,7 +146,7 @@
    "base": 19.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 59,
-   "rank": 17.93
+   "rank": 17.46
   },
   {
    "id": "c9421b97e6f3",
@@ -162,7 +167,7 @@
    "base": 19.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 17.75
+   "rank": 17.29
   },
   {
    "id": "b336c32cb52c",
@@ -184,7 +189,7 @@
    "base": 20.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 17.64
+   "rank": 17.18
   },
   {
    "id": "69b18aed1b33",
@@ -206,7 +211,28 @@
    "base": 24.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 66,
-   "rank": 17.62
+   "rank": 17.15
+  },
+  {
+   "id": "69d489cc9504",
+   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGh3YlJLNnVTSF9tX2ZhX1ZwZ1BlbkdFQUhqbGNIYkNPYkVObUo1VGduYl9hOEVhd3g1UHlyMVVfTmkyTHRKUWxpd3JJRWFxSVAwVGlXU09pYzhsYWtDVnpLdkgyc3dRLURzUFdGblltb0o3Z2NRUWVMT2hWSFRJNERJcm01UWhxdGZwYnhpd3liWGN5OWJsMHZtTmdreThjd2hGUXFsU3FnWEdTSy1HN2w3VlY0cUJUUzRhOVVqTmJ0X3FKT2lQQ1NQYw?oc=5",
+   "summary": "",
+   "source": "MarketWatch",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T20:47:00+00:00",
+   "sources": [
+    "MarketWatch"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 17.86,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 56,
+   "rank": 16.93
   },
   {
    "id": "21292422fb29",
@@ -227,7 +253,7 @@
    "base": 20.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 17.24
+   "rank": 16.78
   },
   {
    "id": "c2e81fe6cd32",
@@ -249,7 +275,7 @@
    "base": 19.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 59,
-   "rank": 16.98
+   "rank": 16.53
   },
   {
    "id": "d8b86c66859d",
@@ -270,7 +296,28 @@
    "base": 25.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 69,
-   "rank": 16.76
+   "rank": 16.32
+  },
+  {
+   "id": "21c89a3c2a49",
+   "title": "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWg2ekpRcXkxdEVLeGJLRDB6ZHNEWVk2c0liN3RlZFNSNlFSenhTcXFiX2w3dGlCLWxhS0tkSjgxUG5oMmpVOHNQNnllRmZ2OUxiaXc1T3NWaFdUXzd6ZUw1SHFvRll0TnhGUFBPRmp1Skt5NXNMdEJwdUpjNHgxcmdlanlwMGJlam9MVnd0bnIxeVJ4THZBeFlOcWI0UQ?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T16:14:21+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 19.0,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 58,
+   "rank": 15.8
   },
   {
    "id": "9da4104345e7",
@@ -291,7 +338,7 @@
    "base": 16.95,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 54,
-   "rank": 15.42
+   "rank": 15.02
   },
   {
    "id": "6aa74ac70fb5",
@@ -312,7 +359,7 @@
    "base": 17.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 55,
-   "rank": 15.09
+   "rank": 14.7
   },
   {
    "id": "89f99ceda670",
@@ -333,11 +380,11 @@
    "base": 18.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 14.85
+   "rank": 14.46
   },
   {
    "id": "f4f8b32fb5af",
-   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5",
    "summary": "",
    "source": "CNBC",
@@ -354,14 +401,14 @@
    "base": 20.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 14.58
+   "rank": 14.2
   },
   {
    "id": "64c31dd72dff",
-   "title": "انخفاض النفط لكنه يتجه لتحقيق مكاسب أسبوعية تتجاوز 5%",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CWDk5TUpyNllvNHhOU1ZvTU5fMklqQVB2akZoVDRWcUdBRWRSZUVZR282ajlGLTROQTZDX3pWYVlEUU9SY1QxVlEwcS1VdUNKajdmR2ZESS00aDhwU1R2UDlXdHhsY214ekE?oc=5",
+   "title": "النفط يتراجع لكنه يتجه لمكاسب أسبوعية تتجاوز 5 بالمئة",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSkNUZ0JueVdVR3FFdUFXMlVDVHpiNlFGRnVBZm1YS3BZNjdiSl9Za0pkNk1TRkhiSkFhYXFnZlBqZ2wzdUNKSkR1OHlEMWd2QzJOV3otWUJ5b1NlOFVyeDU4eHlib1d0bmdnWHNBLVg0Y3AzbnV1RkpHOTkwMzlXRXJ3eEhOcDFRZmk0NEVYdldKLU5UN3B4UTNFVmZrQkxDcGZIM3N6Zw?oc=5",
    "summary": "",
-   "source": "أرقام",
+   "source": "الشروق",
    "lang": "ar",
    "topics": [
     "Oil & energy"
@@ -371,17 +418,12 @@
     "أرقام",
     "الشروق"
    ],
-   "also": [
-    {
-     "source": "الشروق",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSkNUZ0JueVdVR3FFdUFXMlVDVHpiNlFGRnVBZm1YS3BZNjdiSl9Za0pkNk1TRkhiSkFhYXFnZlBqZ2wzdUNKSkR1OHlEMWd2QzJOV3otWUJ5b1NlOFVyeDU4eHlib1d0bmdnWHNBLVg0Y3AzbnV1RkpHOTkwMzlXRXJ3eEhOcDFRZmk0NEVYdldKLU5UN3B4UTNFVmZrQkxDcGZIM3N6Zw?oc=5"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 22.34,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 64,
-   "rank": 14.36
+   "rank": 13.99
   },
   {
    "id": "eeccaf02cc85",
@@ -402,7 +444,29 @@
    "base": 19.21,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 14.18
+   "rank": 13.81
+  },
+  {
+   "id": "cddd6f235356",
+   "title": "1 Growth Stock Under $200 Wall Street Expects to Double in 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY20wX2ZKU0gzRHJEUFQ1MnlfdXlNbjNPdVo2UmVKbGVfMEJQcnVxVzFkTS1hVWg0Y2ZSS0dmNXg4dXQ5d3JpOVZrSzlRZDV1eE5sVXp5WVdYRko5c3R5SjJRbFE3NnV2Mmxkdno0d19ZUkF1dDcyNVJjTlBQbllla3BBNjNncDRRNVY0azdMNmlWMGM?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Jobs & growth",
+    "Markets"
+   ],
+   "published": "2026-12-18T12:30:03+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 18.5,
+   "first_seen": "2026-12-18T21:00:56.152892+00:00",
+   "importance": 57,
+   "rank": 13.81
   },
   {
    "id": "43f91e8a0589",
@@ -423,7 +487,7 @@
    "base": 17.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 55,
-   "rank": 14.16
+   "rank": 13.79
   },
   {
    "id": "3984480ee22b",
@@ -450,7 +514,28 @@
    "base": 27.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 72,
-   "rank": 14.13
+   "rank": 13.75
+  },
+  {
+   "id": "260f44115925",
+   "title": "Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BN25pbmxfSjVPU1otVVZzUUlJbWV5QkVmVlRsbFVJZUpueUs1b0NBODdMSm82TFJ2bVBiX19zbUNXUl9WTWRuVlA0ZUpGVXY4Y25TMnZOUF9VREZQN29NWkQwSXRQcEUtNGZUN3Y1VVliZjZQM01QdHhabGlTZw?oc=5",
+   "summary": "",
+   "source": "Barron's",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T20:19:00+00:00",
+   "sources": [
+    "Barron's"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-18T21:00:56.152892+00:00",
+   "importance": 48,
+   "rank": 13.56
   },
   {
    "id": "bc65f2550fff",
@@ -471,7 +556,7 @@
    "base": 14.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 48,
-   "rank": 13.62
+   "rank": 13.26
   },
   {
    "id": "d708f3b9ec4c",
@@ -492,7 +577,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 13.58
+   "rank": 13.22
   },
   {
    "id": "db6da0995a68",
@@ -513,7 +598,7 @@
    "base": 18.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 13.57
+   "rank": 13.22
   },
   {
    "id": "92dd95fea168",
@@ -534,29 +619,7 @@
    "base": 18.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 13.51
-  },
-  {
-   "id": "cddd6f235356",
-   "title": "1 Growth Stock Under $200 Wall Street Expects to Double in 2027",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY20wX2ZKU0gzRHJEUFQ1MnlfdXlNbjNPdVo2UmVKbGVfMEJQcnVxVzFkTS1hVWg0Y2ZSS0dmNXg4dXQ5d3JpOVZrSzlRZDV1eE5sVXp5WVdYRko5c3R5SjJRbFE3NnV2Mmxkdno0d19ZUkF1dDcyNVJjTlBQbllla3BBNjNncDRRNVY0azdMNmlWMGM?oc=5",
-   "summary": "",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Jobs & growth",
-    "Markets"
-   ],
-   "published": "2026-12-18T12:30:03+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 17.46,
-   "first_seen": "2026-12-18T21:00:56.152892+00:00",
-   "importance": 55,
-   "rank": 13.38
+   "rank": 13.15
   },
   {
    "id": "7c641fb930be",
@@ -577,28 +640,7 @@
    "base": 18.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 13.32
-  },
-  {
-   "id": "260f44115925",
-   "title": "Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BN25pbmxfSjVPU1otVVZzUUlJbWV5QkVmVlRsbFVJZUpueUs1b0NBODdMSm82TFJ2bVBiX19zbUNXUl9WTWRuVlA0ZUpGVXY4Y25TMnZOUF9VREZQN29NWkQwSXRQcEUtNGZUN3Y1VVliZjZQM01QdHhabGlTZw?oc=5",
-   "summary": "",
-   "source": "Barron's",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T20:19:00+00:00",
-   "sources": [
-    "Barron's"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 13.46,
-   "first_seen": "2026-12-18T21:00:56.152892+00:00",
-   "importance": 46,
-   "rank": 12.93
+   "rank": 12.97
   },
   {
    "id": "9e05fb51eaef",
@@ -619,7 +661,28 @@
    "base": 17.96,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 12.57
+   "rank": 12.24
+  },
+  {
+   "id": "ab620ccb7b41",
+   "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T17:15:36+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 14.0,
+   "first_seen": "2026-12-18T21:00:56.152892+00:00",
+   "importance": 47,
+   "rank": 11.99
   },
   {
    "id": "ae139043a1a6",
@@ -640,7 +703,7 @@
    "base": 14.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 12.21
+   "rank": 11.88
   },
   {
    "id": "3ae5a205ec25",
@@ -666,7 +729,7 @@
    "base": 15.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 50,
-   "rank": 12.03
+   "rank": 11.71
   },
   {
    "id": "f8d87df6af05",
@@ -687,7 +750,7 @@
    "base": 20.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 60,
-   "rank": 11.91
+   "rank": 11.6
   },
   {
    "id": "d2e067b6f886",
@@ -708,7 +771,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 11.8
+   "rank": 11.49
   },
   {
    "id": "efeae71cda79",
@@ -729,7 +792,7 @@
    "base": 16.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 11.78
+   "rank": 11.47
   },
   {
    "id": "833b57c1be57",
@@ -750,7 +813,7 @@
    "base": 14.96,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 11.68
+   "rank": 11.38
   },
   {
    "id": "6d90678d0307",
@@ -771,7 +834,7 @@
    "base": 16.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 11.47
+   "rank": 11.17
   },
   {
    "id": "cc8cd7010a34",
@@ -792,33 +855,12 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 11.45
-  },
-  {
-   "id": "ab620ccb7b41",
-   "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5",
-   "summary": "",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T17:15:36+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 12.96,
-   "first_seen": "2026-12-18T21:00:56.152892+00:00",
-   "importance": 45,
-   "rank": 11.4
+   "rank": 11.15
   },
   {
    "id": "b48334e09a3d",
    "title": "النفط يسجل مكاسب أسبوعية إثر مهاجمة ناقلات بالشرق الأوسط",
-   "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxPdEpqOEpCWVc0LWlmYlV3UFA4MWhob0NzcnAzeU5fMTFRczNOX2FIMlQ5aU83WGhKcTBJLUNkTDlBVnBFU0RKSjVuT3o2cnZiWENsb0VITGJ3TWx4cXRNdkp3SmFxNzlQUzFKQ2RDUDdPSUhjeV9hSFpaNFQ1QjA3TWs3N28zbGhOMFdIOFR4SWczekFITkxycHlXSWtjVDlTbTN1QS1ncmpldHZpbDhnMFVkeDZNVmRHZjNvYkZfeUt2cWNJTUVhUlVoeWRFQ21HVE5qS0xUT2lvUW9Hem5iWEs0NGhLcnc3T0RkdXVtbVR6N0piU3ZUdmxQcmVDNDBXMTJhR25xTXVsa0NrcmJuajJKai1ub29tRnZzZG1ZMkd2eEpqcUQtLU5ybGYwUmwxd3c4NktUT3pqc1ZQZ3hDZm9Pbnl6dDBqeEt0RERSUERRMnlSTHpQekN4aDROOEVGSDQ3N0s5T24xMDZRLVZEMXNuYVBnelJENUhBOHQya2pibWh2T0MxVmNyalQ1Y2t1SUpBUWprVU45ZzlMR3pnaWRjbWJ5Y0NRT0NoWEVjc19YNXhYUlZmeVBBUnhnMTNHRVdjbHZUVTdzbFJVTEFDWmx0Q0ZOdlBIaVo3WF9mODdvdkE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxNb05GbkJNQ0tQUlhIYkRqTTRWbTFxME9sVTIyNnBfVXNhRFh1dGpXaDdCZk1MTXFUZXNzdTUwVzR0Ql9JNjdZSU1xaDlIY3dfTkpjVF9oUVFHZm1WX2FITVpEaFM3SC1qMkwyNjg2YWUxbjRUeG9FUEp4cUkxd0dFVU1LczJEckpqQ0xjRm8yX2ktSVJ5d1d1czFVWDFYYkRlTzFjWEVjSkJmVnBBOU5zLTBMQTViWlRjQmN0S3U3UlN2WGFKUWwyRkZNWTY2R2p1MkMyZnlvQWlFaEZja3N3RWN6akg4VXlNSUVzLVo2SUtTaTNjR1F6LVZIR1lWMmZyRFpXeTMwVlVFV0U1Wml0SGpySllMczRPV0tyRzdtdHRpdW1rWEgtN1Jfckx6eWVnamdZcVJOVWstdW0zMmlNU0QzMDUwNlJWWHh4MDMtc1dhclZIeV9KYUk1LXpGdTNhTmRUYjBXQXNzaHRtbjZMWFhyaUgwQWE0V01nejE2U0NieEdiNHU2RGpjRkd0VGRqdnRQNmdidnowck4zcmc?oc=5",
    "summary": "",
    "source": "CNBC عربية",
    "lang": "ar",
@@ -834,7 +876,28 @@
    "base": 18.51,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 11.27
+   "rank": 10.97
+  },
+  {
+   "id": "f8e7427c2454",
+   "title": "Micron Stock Falls. Even Big Buybacks Aren’t Reassuring Wall Street.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5",
+   "summary": "",
+   "source": "Barron's",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T15:17:00+00:00",
+   "sources": [
+    "Barron's"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 13.46,
+   "first_seen": "2026-12-18T21:00:56.152892+00:00",
+   "importance": 46,
+   "rank": 10.89
   },
   {
    "id": "744cea35da90",
@@ -856,7 +919,7 @@
    "base": 22.7,
    "first_seen": "2026-12-18T21:05:24.959539+00:00",
    "importance": 64,
-   "rank": 11.17
+   "rank": 10.87
   },
   {
    "id": "1fbcfce6e441",
@@ -877,7 +940,28 @@
    "base": 12.4,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 43,
-   "rank": 11.08
+   "rank": 10.79
+  },
+  {
+   "id": "fea01fd6c438",
+   "title": "Why Wall Street Loves This 1 Lesser-Known Cybersecurity Stock for 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdm5jdVdUUGw1a2doRmcwVzAwWGJ2aFFZTkNUT3lCRXNsU0pZdWJSQTJkWUNnbTMzRkxwSThFMEVubkZlZFg4bnM0SUlsY0FBX2NkLUtzTXBEUlpkZThuTlVVUDJ0b3FrNFlOLXItU0lLQ2cwNTBtRjZRRWJPVU9WT282VHQtMzdLNDFveFg5SHZYZw?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T13:24:18+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 14.0,
+   "first_seen": "2026-12-18T21:00:56.152892+00:00",
+   "importance": 47,
+   "rank": 10.72
   },
   {
    "id": "a61fbf13daf3",
@@ -898,7 +982,7 @@
    "base": 13.85,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 10.91
+   "rank": 10.62
   },
   {
    "id": "6ea556d5d286",
@@ -925,7 +1009,7 @@
    "base": 19.05,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 10.84
+   "rank": 10.55
   },
   {
    "id": "f2dec2960965",
@@ -947,7 +1031,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 10.84
+   "rank": 10.55
   },
   {
    "id": "692df3abe4cf",
@@ -968,7 +1052,28 @@
    "base": 13.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 10.84
+   "rank": 10.55
+  },
+  {
+   "id": "190a7927734c",
+   "title": "US government to extend Trump tariff refunds to small importers",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+   "summary": "",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topics": [
+    "Trade & tariffs"
+   ],
+   "published": "2026-12-18T22:17:57+00:00",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 10.65,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 38,
+   "rank": 10.55
   },
   {
    "id": "0b24b0a68249",
@@ -990,7 +1095,7 @@
    "base": 13.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 10.55
+   "rank": 10.27
   },
   {
    "id": "22f65d881591",
@@ -1016,13 +1121,17 @@
     {
      "source": "Yahoo Finance",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXVYeE1ESDl2ZWZoOERRRnBKMU5LMHBFZUZsTG9YMlNSVE5pejRGeFhfdlRELWlqMXBUcU5OQnh6QTF3UDg3NXhkLXNwVWNPS3hVMDhQcXdaMHpWTmpweTJMQzJ1U2RsZEs3b1B2aEZ0RzZIUlV3dnljdDhtN1ZlaW1iVnNWNmhm?oc=5"
     }
    ],
    "rumor": null,
    "base": 18.21,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 10.52
+   "rank": 10.24
   },
   {
    "id": "134a2afcccc2",
@@ -1043,7 +1152,7 @@
    "base": 11.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 10.48
+   "rank": 10.21
   },
   {
    "id": "86469112e16a",
@@ -1064,28 +1173,28 @@
    "base": 15.66,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 51,
-   "rank": 10.46
+   "rank": 10.18
   },
   {
-   "id": "fea01fd6c438",
-   "title": "Why Wall Street Loves This 1 Lesser-Known Cybersecurity Stock for 2027",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdm5jdVdUUGw1a2doRmcwVzAwWGJ2aFFZTkNUT3lCRXNsU0pZdWJSQTJkWUNnbTMzRkxwSThFMEVubkZlZFg4bnM0SUlsY0FBX2NkLUtzTXBEUlpkZThuTlVVUDJ0b3FrNFlOLXItU0lLQ2cwNTBtRjZRRWJPVU9WT282VHQtMzdLNDFveFg5SHZYZw?oc=5",
+   "id": "4f6149297332",
+   "title": "Jim Cramer Says Wall Street Got Too Negative on Oracle as the Stock Surged 10%",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT09nVDBXdzZPN0ZQQi02UV9SUm1qSHd6RjhyM0VXZkxpX2NTZG1xSmp4aTB5UFdiM1ZXWWs3d1B1UjBNY0JOZnBlTzBxaUJ1US15MG40SlNqMTJsVlRjYktUMXZ5cTFQUXNxbHgydE8yd0Etc1E0VjM1UDBWdnFKVHNRN25tMmQ2UG5BR1dJRjBVSUhYbjdv?oc=5",
    "summary": "",
    "source": "Yahoo Finance",
    "lang": "en",
    "topics": [
     "Markets"
    ],
-   "published": "2026-12-18T13:24:18+00:00",
+   "published": "2026-12-18T11:17:16+00:00",
    "sources": [
     "Yahoo Finance"
    ],
    "also": [],
    "rumor": null,
-   "base": 12.96,
+   "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
-   "importance": 45,
-   "rank": 10.2
+   "importance": 47,
+   "rank": 10.09
   },
   {
    "id": "4124e815d988",
@@ -1106,7 +1215,7 @@
    "base": 10.25,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 37,
-   "rank": 10.16
+   "rank": 9.89
   },
   {
    "id": "1d2396eda45f",
@@ -1138,7 +1247,7 @@
    "base": 18.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 10.15
+   "rank": 9.89
   },
   {
    "id": "5b9fa7709162",
@@ -1159,7 +1268,7 @@
    "base": 15.31,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 50,
-   "rank": 10.12
+   "rank": 9.86
   },
   {
    "id": "7cf24cbf410c",
@@ -1180,28 +1289,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 10.05
-  },
-  {
-   "id": "f8e7427c2454",
-   "title": "Micron Stock Falls. Even Big Buybacks Aren’t Reassuring Wall Street.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5",
-   "summary": "",
-   "source": "Barron's",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T15:17:00+00:00",
-   "sources": [
-    "Barron's"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 12.0,
-   "first_seen": "2026-12-18T21:00:56.152892+00:00",
-   "importance": 42,
-   "rank": 9.97
+   "rank": 9.78
   },
   {
    "id": "5760c9908932",
@@ -1222,28 +1310,7 @@
    "base": 13.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 9.69
-  },
-  {
-   "id": "4f6149297332",
-   "title": "Jim Cramer Says Wall Street Got Too Negative on Oracle as the Stock Surged 10%",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT09nVDBXdzZPN0ZQQi02UV9SUm1qSHd6RjhyM0VXZkxpX2NTZG1xSmp4aTB5UFdiM1ZXWWs3d1B1UjBNY0JOZnBlTzBxaUJ1US15MG40SlNqMTJsVlRjYktUMXZ5cTFQUXNxbHgydE8yd0Etc1E0VjM1UDBWdnFKVHNRN25tMmQ2UG5BR1dJRjBVSUhYbjdv?oc=5",
-   "summary": "",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T11:17:16+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 12.96,
-   "first_seen": "2026-12-18T21:00:56.152892+00:00",
-   "importance": 45,
-   "rank": 9.59
+   "rank": 9.44
   },
   {
    "id": "d85a6e012ae4",
@@ -1264,14 +1331,14 @@
    "base": 15.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 9.57
+   "rank": 9.32
   },
   {
    "id": "87a0255d5b63",
    "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDFKd1paZXJKVW1SUUVoQWJFcDlEN0EwRG9YcjJYVE1ZQk92VU9QTk1yelVqWC11MUxQWFRnS20wUF9tRWxsclptYThSc041VTdvQzZCNmtyN1Zfdktyb1BNS2VwWE50SEctTGV0cUl2MkxwMGVYUmUzQjhUel9SN25ualJRN1JLNXdEc2M3REhQVnJ4enlVSVBrc3d2TkJGWVQ1a0ZieGh5eFJtYVN0dXdmSFRaZWVwSTBUM2k2UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQm5PNE9hMmNqSXNTZGFuSEYwUzNMYkpET25zdjgtcnZBblJZSzBmTURhWkFVZ0JQNjYwMldoMzM4QWR2d0N2SlJZZWFpOU92TUtGYnA1VkFrZjA4VWkwTzNQMTFQbjNqS1JTNnV2UUoyTDBaSmNJSXlxUlZvaHFsNmVvcEtjcEN5bE0tYVVsX1lnRkR4cHpaeXViVmE5dHBZdlNGd01pMERBeW1fV24wMHoydS1QWFQzdnRiWUJ2bFRyYWk5RmhVcWcyMFZXS1hWbHFjWjF2S1ZmWXVPeW9SMEx6Q2djQ2I5b2tzOFhpZU8yT2c?oc=5",
    "summary": "",
-   "source": "Associated Press",
+   "source": "Washington Post",
    "lang": "en",
    "topics": [
     "Trade & tariffs"
@@ -1286,7 +1353,28 @@
    "base": 18.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 9.45
+   "rank": 9.2
+  },
+  {
+   "id": "972863099705",
+   "title": "ثلاث سنوات بين التحذير والانهيار .. كم تبقى لسوق الأسهم الأمريكي؟",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JbVhwc01HekZHUXpXVTNTMERvbnlfZ2V4Zm10VlhtdTcxQktLdVEwcHVfbXV3SEZodDBfZFV4eTA3eko2V1l5VUZHbUhTa0h5Z0otNGtocW1DQ3VXcDBXU0VTa0J3QUJhZWc?oc=5",
+   "summary": "",
+   "source": "أرقام",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T21:22:51+00:00",
+   "sources": [
+    "أرقام"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 9.5,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 35,
+   "rank": 9.16
   },
   {
    "id": "4fa3057f5513",
@@ -1307,7 +1395,7 @@
    "base": 16.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 9.34
+   "rank": 9.09
   },
   {
    "id": "1c8322cf089f",
@@ -1328,7 +1416,7 @@
    "base": 13.15,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 45,
-   "rank": 9.3
+   "rank": 9.06
   },
   {
    "id": "a187180571a0",
@@ -1349,7 +1437,7 @@
    "base": 14.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 48,
-   "rank": 9.27
+   "rank": 9.03
   },
   {
    "id": "26656531579b",
@@ -1370,7 +1458,7 @@
    "base": 12.75,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 44,
-   "rank": 9.22
+   "rank": 8.98
   },
   {
    "id": "ded510c7f4d7",
@@ -1391,7 +1479,28 @@
    "base": 11.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 9.19
+   "rank": 8.95
+  },
+  {
+   "id": "e767c940c585",
+   "title": "Ambiguous Retirement Rule Clouds New York Fed Chief’s Future",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXA1YU5lc0RBR0Q2RXpJQ0N2Yl90TnpoSGdTSFBEeEFIbG9EZGpBc0xMNlBjQnhwaVZIaVJZaWF4aVdwNFRWd2JmWWpaQWprMGM2Qy1DaTM1dWU1UTZxYWlyLTY4Rk9wcnBlYi1PaHMtbXJVc2ZxZXBMeXZlWHpka0VIbFJsQ00tdTZkeHN0ZGlndll6M3NnZ2luOGp6VHZrb0Npb29na0c0RjRQREZ0SDNn?oc=5",
+   "summary": "",
+   "source": "Wall Street Journal",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T02:00:00+00:00",
+   "sources": [
+    "Wall Street Journal"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 16.0,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 52,
+   "rank": 8.82
   },
   {
    "id": "b8eaff6b7f9f",
@@ -1412,7 +1521,7 @@
    "base": 15.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 51,
-   "rank": 8.75
+   "rank": 8.52
   },
   {
    "id": "eb4b6e614884",
@@ -1433,7 +1542,7 @@
    "base": 10.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 37,
-   "rank": 8.64
+   "rank": 8.42
   },
   {
    "id": "5a0099a3a0ec",
@@ -1445,7 +1554,7 @@
    "topics": [
     "Jobs & growth"
    ],
-   "published": "2026-12-18T12:04:21+00:00",
+   "published": "2026-12-18T12:03:10+00:00",
    "sources": [
     "Axios"
    ],
@@ -1454,7 +1563,28 @@
    "base": 11.35,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 8.59
+   "rank": 8.36
+  },
+  {
+   "id": "4464835417c2",
+   "title": "Wall Street’s AI surge lifts Aussie shares",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNlA3SERQNUw5LVRqbmstU0xTdHIzY001TEFYMFZ2MldwTHFTRG1qaWFBektTcHljdkM3NjZPQ3Y2X3ZOX3FKRnVObTdhRW1xWVFJRHBuZkFNZEx3a1VHdFBXN1lRdGh1TTY4VVZ2OE5kR05ZNXRQYTgwNURZcjlldA?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T06:47:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 13.0,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 45,
+   "rank": 8.23
   },
   {
    "id": "a68b213d10fc",
@@ -1480,7 +1610,7 @@
    "base": 11.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 39,
-   "rank": 8.36
+   "rank": 8.14
   },
   {
    "id": "639f1c9d3304",
@@ -1501,7 +1631,7 @@
    "base": 11.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 39,
-   "rank": 8.31
+   "rank": 8.09
   },
   {
    "id": "576470748568",
@@ -1522,7 +1652,7 @@
    "base": 11.56,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 8.17
+   "rank": 7.96
   },
   {
    "id": "9633fc98f67b",
@@ -1543,7 +1673,7 @@
    "base": 12.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 42,
-   "rank": 7.98
+   "rank": 7.77
   },
   {
    "id": "3d575a588fbe",
@@ -1564,7 +1694,7 @@
    "base": 14.75,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 7.71
+   "rank": 7.51
   },
   {
    "id": "c4feb9c256c7",
@@ -1585,7 +1715,33 @@
    "base": 12.4,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 43,
-   "rank": 7.59
+   "rank": 7.39
+  },
+  {
+   "id": "e9395d67dc76",
+   "title": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: ‘Disappointed’",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGxXX3RtXzlxOWh1a05kX2UtNTN3QmxEclp5U3ZhOHYxeHJYUmNLbU5KOGxQSmRkb0dwVldnX1VBUXAtZm5QZU9ZeUY5ek5KTTM3eUxDQmtWR05hdTd2eEh4eXdGbDc4WUJLZHl3ck1iTHJ2Y1ZXYmN1QkdCelE4R0N6RE9Pb2IwdFBRd1oxYWQ3akR6T2Rj?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T00:12:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [
+    {
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5"
+    }
+   ],
+   "rumor": null,
+   "base": 14.0,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 47,
+   "rank": 7.32
   },
   {
    "id": "135579bca66e",
@@ -1606,7 +1762,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 7.46
+   "rank": 7.26
   },
   {
    "id": "5d8d785775fc",
@@ -1627,7 +1783,7 @@
    "base": 14.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 7.43
+   "rank": 7.24
   },
   {
    "id": "585696282e37",
@@ -1648,7 +1804,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 7.34
+   "rank": 7.14
   },
   {
    "id": "f3a73d5f18c7",
@@ -1669,7 +1825,28 @@
    "base": 11.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 7.07
+   "rank": 6.89
+  },
+  {
+   "id": "28a554775937",
+   "title": "خام برنت يرتفع 6.19% خلال أسبوع ويغلق عند 90.02 دولاراً للبرميل",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzeDhpbkxvaTdRLWRVUmk3VWRFaFZwT2d0blVhcEhNcno3ckdGcUhoSko3NnlWTUM3akVKOTRZaExodjhfb2lB?oc=5",
+   "summary": "",
+   "source": "الرياض",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T21:58:49+00:00",
+   "sources": [
+    "الرياض"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 7.0,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 27,
+   "rank": 6.87
   },
   {
    "id": "1aaeaf011317",
@@ -1690,7 +1867,7 @@
    "base": 11.35,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 6.95
+   "rank": 6.77
   },
   {
    "id": "d49b74efe65a",
@@ -1711,7 +1888,7 @@
    "base": 13.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 6.72
+   "rank": 6.55
   },
   {
    "id": "2a428de7a226",
@@ -1732,7 +1909,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 6.68
+   "rank": 6.5
   },
   {
    "id": "ca90701cfbb7",
@@ -1753,7 +1930,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 6.48
+   "rank": 6.31
   },
   {
    "id": "2d0cf9c19210",
@@ -1774,7 +1951,7 @@
    "base": 8.2,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 31,
-   "rank": 6.13
+   "rank": 5.97
   },
   {
    "id": "2430f02a098a",
@@ -1795,7 +1972,7 @@
    "base": 6.2,
    "first_seen": "2026-12-18T21:05:24.959539+00:00",
    "importance": 25,
-   "rank": 5.42
+   "rank": 5.28
   },
   {
    "id": "8c234d519e92",
@@ -1816,7 +1993,7 @@
    "base": 10.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 37,
-   "rank": 5.24
+   "rank": 5.1
   },
   {
    "id": "a8c78d259614",
@@ -1837,7 +2014,7 @@
    "base": 6.2,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 25,
-   "rank": 4.59
+   "rank": 4.47
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:42:33.068147+00:00",
+ "updated": "2026-12-18T22:37:57.362813+00:00",
  "net": -19,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 20,
+   "stories": 23,
    "evidence": [
     {
      "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
@@ -19,6 +19,14 @@
      "lang": "en",
      "published": "2026-12-18T14:40:28+00:00",
      "signal": "bad"
+    },
+    {
+     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-18T13:51:03+00:00",
+     "signal": "neutral"
     },
     {
      "title": "رئيس بنك الاحتياطي الفيدرالي في نيويورك: يتعين أن تتحرك أسعار الفائدة على الأرجح نحو الارتفاع",
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-18T10:42:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-18T13:51:03+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -138,13 +138,21 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 37,
-   "stories": 2,
+   "strength": 42,
+   "stories": 3,
    "evidence": [
     {
+     "title": "US government to extend Trump tariff refunds to small importers",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+     "source": "Al Jazeera",
+     "lang": "en",
+     "published": "2026-12-18T22:17:57+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDFKd1paZXJKVW1SUUVoQWJFcDlEN0EwRG9YcjJYVE1ZQk92VU9QTk1yelVqWC11MUxQWFRnS20wUF9tRWxsclptYThSc041VTdvQzZCNmtyN1Zfdktyb1BNS2VwWE50SEctTGV0cUl2MkxwMGVYUmUzQjhUel9SN25ualJRN1JLNXdEc2M3REhQVnJ4enlVSVBrc3d2TkJGWVQ1a0ZieGh5eFJtYVN0dXdmSFRaZWVwSTBUM2k2UQ?oc=5",
-     "source": "Associated Press",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQm5PNE9hMmNqSXNTZGFuSEYwUzNMYkpET25zdjgtcnZBblJZSzBmTURhWkFVZ0JQNjYwMldoMzM4QWR2d0N2SlJZZWFpOU92TUtGYnA1VkFrZjA4VWkwTzNQMTFQbjNqS1JTNnV2UUoyTDBaSmNJSXlxUlZvaHFsNmVvcEtjcEN5bE0tYVVsX1lnRkR4cHpaeXViVmE5dHBZdlNGd01pMERBeW1fV24wMHoydS1QWFQzdnRiWUJ2bFRyYWk5RmhVcWcyMFZXS1hWbHFjWjF2S1ZmWXVPeW9SMEx6Q2djQ2I5b2tzOFhpZU8yT2c?oc=5",
+     "source": "Washington Post",
      "lang": "en",
      "published": "2026-12-17T22:04:00+00:00",
      "signal": "neutral"
@@ -166,7 +174,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 38,
+   "stories": 39,
    "evidence": [
     {
      "title": "أسعار النفط تتجه لتحقيق مكاسب أسبوعية على وقع هجمات إيرانية على ناقلات في الشرق الأوسط",
@@ -185,7 +193,7 @@
      "signal": "neutral"
     },
     {
-     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+     "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5",
      "source": "CNBC",
      "lang": "en",
@@ -193,9 +201,9 @@
      "signal": "neutral"
     },
     {
-     "title": "انخفاض النفط لكنه يتجه لتحقيق مكاسب أسبوعية تتجاوز 5%",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CWDk5TUpyNllvNHhOU1ZvTU5fMklqQVB2akZoVDRWcUdBRWRSZUVZR282ajlGLTROQTZDX3pWYVlEUU9SY1QxVlEwcS1VdUNKajdmR2ZESS00aDhwU1R2UDlXdHhsY214ekE?oc=5",
-     "source": "أرقام",
+     "title": "النفط يتراجع لكنه يتجه لمكاسب أسبوعية تتجاوز 5 بالمئة",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSkNUZ0JueVdVR3FFdUFXMlVDVHpiNlFGRnVBZm1YS3BZNjdiSl9Za0pkNk1TRkhiSkFhYXFnZlBqZ2wzdUNKSkR1OHlEMWd2QzJOV3otWUJ5b1NlOFVyeDU4eHlib1d0bmdnWHNBLVg0Y3AzbnV1RkpHOTkwMzlXRXJ3eEhOcDFRZmk0NEVYdldKLU5UN3B4UTNFVmZrQkxDcGZIM3N6Zw?oc=5",
+     "source": "الشروق",
      "lang": "ar",
      "published": "2026-12-18T06:25:00+00:00",
      "signal": "neutral"
@@ -208,8 +216,8 @@
    "why": "Gulf states are Egypt's biggest source of foreign direct investment and central bank deposits (for example the Ras El-Hekma deal with the UAE). New deals bring dollars quickly.",
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
-   "strength": 62,
-   "stories": 6,
+   "strength": 64,
+   "stories": 7,
    "evidence": [
     {
      "title": "مصر لتخفيف أعباء ديونها عبر خطط للمبادلة",

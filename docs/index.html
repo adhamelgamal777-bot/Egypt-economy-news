@@ -309,7 +309,7 @@ function scoped(){
 }
 
 function hbars(rows, max){
-  return rows.map(([t, c, col]) => `<div class="bar" title="${esc(t)}: ${c}"><span>${esc(t)}</span><span class="t"><i style="width:${Math.max(4, c / (max || 1) * 100)}%;${col ? "background:" + col : ""}"></i></span><span class="c">${c}</span></div>`).join("") || `<p class="note">No data yet.</p>`;
+  return rows.map(([t, c, col]) => `<div class="bar" title="${esc(t)}: ${c}"><span>${esc(t)}</span><span class="t"><i style="width:${c ? Math.max(4, c / (max || 1) * 100) : 0}%;${col ? "background:" + col : ""}"></i></span><span class="c">${c}</span></div>`).join("") || `<p class="note">No data yet.</p>`;
 }
 
 function charts(){

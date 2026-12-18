@@ -295,6 +295,7 @@ let lastMode = null;
 function render(){
   const R = S.mode === "rumors", I = S.mode === "impact";
   document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.m === S.mode));
+  document.querySelector(".kpis").hidden = I;
   $("impactView").hidden = !I; $("viz").hidden = I; $("mainView").hidden = I; $("filters").hidden = I;
   if (I){ renderImpact(); return; }
   S.all = S[S.mode] || [];

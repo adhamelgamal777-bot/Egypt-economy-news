@@ -114,7 +114,8 @@ CHANNELS = [
         "name": "US interest rates → hot money and the pound",
         "region": "us", "topics": ["Fed & interest rates"],
         "good": ["rate cut", "cuts rates", "cut rates", "lower rates", "dovish", "easing", "خفض الفائدة", "يخفض", "خفض"],
-        "bad": ["rate hike", "raises rates", "hawkish", "higher for longer", "tightening", "رفع الفائدة", "يرفع", "تشديد"],
+        "bad": ["rate hike", "hike", "raises rates", "hawkish", "higher for longer", "higher rates", "tightening",
+                "رفع الفائدة", "يرفع", "تشديد", "رفع"],
         "why": "Foreign investors hold large amounts of Egyptian treasury bills. Lower US rates make Egypt's high yields "
                "more attractive, bringing dollar inflows that support the pound and reserves. Higher US rates pull that "
                "money back to the US.",

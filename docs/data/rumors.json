@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:05:08.229514+00:00",
+ "updated": "2026-12-19T12:50:41.666024+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 10,
+ "count": 11,
  "stories": [
   {
    "id": "52c384d79314",
@@ -116,7 +116,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 16.68
+   "rank": 16.32
   },
   {
    "id": "eb0dc5fc0973",
@@ -148,7 +148,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 13.75
+   "rank": 13.46
   },
   {
    "id": "b9a0c7eab7c3",
@@ -178,7 +178,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 13.66
+   "rank": 13.36
   },
   {
    "id": "d0d7a92f61da",
@@ -207,7 +207,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 12.47
+   "rank": 12.2
   },
   {
    "id": "d1ca7680dfe7",
@@ -243,7 +243,36 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 55,
-   "rank": 9.53
+   "rank": 9.32
+  },
+  {
+   "id": "af4e4e8945de",
+   "title": "بعد تحريك الوقود.. التفاصيل الرسمية حول ​حقيقة زيادة أسعار الإنترنت الأرضي في مصر 35%",
+   "link": "https://www.elbalad.news/7222933",
+   "summary": "اشتعلت محركات البحث ومنصات التواصل الاجتماعي في مصر خلال الساعات الماضية، بعدما ربطت شائعات متداولة تحريك أسعار الوقود بزيادة مرتقبة في باقات الإنترنت الأرضي تصل إلى 35%. صدى البلد : المصدر بعد تحريك الوقود.. التفاصيل الرسمية حول ​حقيقة زيادة أسعار الإنترنت الأرضي في مصر 35%",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-19T12:39:15+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 8.25,
+   "plausibility": 1,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (صدى البلد): +-15",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-19T12:50:41.666024+00:00",
+   "importance": 31,
+   "rank": 8.2
   },
   {
    "id": "2c153b1792f8",
@@ -271,7 +300,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 8.16
+   "rank": 7.98
   },
   {
    "id": "9e05fb51eaef",
@@ -299,7 +328,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 7.58
+   "rank": 7.42
   },
   {
    "id": "657b13c6b5b4",
@@ -327,7 +356,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 7.03
+   "rank": 6.87
   },
   {
    "id": "4b84b6ca32c6",
@@ -356,7 +385,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 5.03
+   "rank": 4.92
   },
   {
    "id": "9cfd3df40bf5",
@@ -385,7 +414,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 4.1
+   "rank": 4.01
   }
  ]
 }

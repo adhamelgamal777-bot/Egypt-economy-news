@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T12:05:08.229514+00:00",
- "net": -64,
+ "updated": "2026-12-19T12:50:41.666024+00:00",
+ "net": -49,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -52,8 +52,8 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 62,
-   "stories": 17,
+   "strength": 64,
+   "stories": 18,
    "evidence": [
     {
      "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
@@ -80,11 +80,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Popular Treasuries Trade Sees 10-Year Yield Under 4% Soon",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-18T12:47:00+00:00",
+     "title": "كيف أثر تثبيت سعر الدولار على الصناعة المصرية؟ أحمد عز يوضح",
+     "link": "https://www.masrawy.com/news/news_economy/details/2026/12/19/3096227/%D9%83%D9%8A%D9%81-%D8%A3%D8%AB%D8%B1-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%B2-%D9%8A%D9%88%D8%B6%D8%AD",
+     "source": "مصراوي",
+     "lang": "ar",
+     "published": "2026-12-19T03:09:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 51,
-   "stories": 5,
+   "strength": 54,
+   "stories": 6,
    "evidence": [
     {
      "title": "واشنطن توافق على توسيع نطاق رد الرسوم الجمركية لصالح صغار المستوردين",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 29,
+   "stories": 30,
    "evidence": [
     {
      "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",
@@ -222,10 +222,10 @@
    "channel": "Gulf investment and deposits → FDI and reserves",
    "region": "gulf",
    "why": "Gulf states are Egypt's biggest source of foreign direct investment and central bank deposits (for example the Ras El-Hekma deal with the UAE). New deals bring dollars quickly.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 30,
-   "stories": 4,
+   "direction": "positive",
+   "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
+   "strength": 50,
+   "stories": 5,
    "evidence": [
     {
      "title": "للمغتربين.. كم تحصل أسرتك فى مصر مقابل تحويل 5 آلاف ريال سعودى؟",
@@ -234,6 +234,14 @@
      "lang": "ar",
      "published": "2026-12-18T05:30:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "مساهمو «دبي الإسلامي» يُقرّون مقترح الاستحواذ على «الإمارات الإسلامي»",
+     "link": "https://www.albayan.ae/economy/1573020",
+     "source": "البيان",
+     "lang": "ar",
+     "published": "2026-12-18T20:22:00+00:00",
+     "signal": "good"
     },
     {
      "title": "قبل تحويل راتبك من الإمارات.. قارن أسعار شراء الدرهم في البنوك",
@@ -249,14 +257,6 @@
      "source": "المصري اليوم",
      "lang": "ar",
      "published": "2026-12-18T07:29:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "قبل السفر إلى قطر.. سعر الريال القطري فى البنوك المصرية الجمعة 18 ديسمبر",
-     "link": "https://www.youm7.com/story/2026/12/18/%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%81%D8%B1-%D8%A5%D9%84%D9%89-%D9%82%D8%B7%D8%B1-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/7659674",
-     "source": "اليوم السابع",
-     "lang": "ar",
-     "published": "2026-12-18T03:31:00+00:00",
      "signal": "neutral"
     }
    ]

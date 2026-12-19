@@ -1,0 +1,256 @@
+{
+ "updated": "2026-12-19T17:45:55.645605+00:00",
+ "source": "TradingView",
+ "rows": [
+  {
+   "symbol": "ECONOMICS:EGINTR",
+   "label": "Interest rate (CBE overnight deposit)",
+   "unit": "%",
+   "group": "Egypt",
+   "value": 20,
+   "previous": 20.0,
+   "change_pct": 0,
+   "description": "Egypt Interest Rate"
+  },
+  {
+   "symbol": "ECONOMICS:EGIRYY",
+   "label": "Inflation rate (annual)",
+   "unit": "%",
+   "group": "Egypt",
+   "value": 14.3,
+   "previous": 12.699999999999998,
+   "change_pct": 12.598425196850405,
+   "description": "Egypt Inflation Rate YoY"
+  },
+  {
+   "symbol": "ECONOMICS:EGCIR",
+   "label": "Core inflation (annual)",
+   "unit": "%",
+   "group": "Egypt",
+   "value": 14.3,
+   "previous": 13.1,
+   "change_pct": 9.160305343511459,
+   "description": "Egypt Core Inflation Rate YoY"
+  },
+  {
+   "symbol": "ECONOMICS:EGIRMM",
+   "label": "Inflation rate (monthly)",
+   "unit": "%",
+   "group": "Egypt",
+   "value": 0.7,
+   "previous": 1.2999999999999998,
+   "change_pct": -46.15384615384615,
+   "description": "Egypt Inflation Rate MoM"
+  },
+  {
+   "symbol": "ECONOMICS:EGGDPYY",
+   "label": "GDP growth (annual)",
+   "unit": "%",
+   "group": "Egypt",
+   "value": 4.73,
+   "previous": 5.0,
+   "change_pct": -5.3999999999999915,
+   "description": "Egypt GDP YoY"
+  },
+  {
+   "symbol": "ECONOMICS:EGGDP",
+   "label": "GDP",
+   "unit": "usd",
+   "group": "Egypt",
+   "value": 365254631390.544,
+   "previous": 389059911003.566,
+   "change_pct": -6.118666801628859,
+   "description": "Egypt GDP"
+  },
+  {
+   "symbol": "ECONOMICS:EGUR",
+   "label": "Unemployment rate",
+   "unit": "%",
+   "group": "Egypt",
+   "value": 6.78,
+   "previous": 6.82,
+   "change_pct": -0.5865102639296192,
+   "description": "Egypt Unemployment Rate"
+  },
+  {
+   "symbol": "ECONOMICS:EGFER",
+   "label": "Foreign exchange reserves",
+   "unit": "usd",
+   "group": "Egypt",
+   "value": 57570000000,
+   "previous": 57500000000.0,
+   "change_pct": 0.1217391304347826,
+   "description": "Egypt Foreign Exchange Reserves"
+  },
+  {
+   "symbol": "ECONOMICS:EGCA",
+   "label": "Current account",
+   "unit": "usd",
+   "group": "Egypt",
+   "value": -7884316307.11669,
+   "previous": -17171904788.537863,
+   "change_pct": -54.08595374707982,
+   "description": "Egypt Current Account"
+  },
+  {
+   "symbol": "ECONOMICS:EGBOT",
+   "label": "Balance of trade",
+   "unit": "usd",
+   "group": "Egypt",
+   "value": -6374000000,
+   "previous": -5279494643.592913,
+   "change_pct": 20.731252331799528,
+   "description": "Egypt Balance Of Trade"
+  },
+  {
+   "symbol": "ECONOMICS:EGEXP",
+   "label": "Exports",
+   "unit": "usd",
+   "group": "Egypt",
+   "value": 3770263889,
+   "previous": 4031070153.0,
+   "change_pct": -6.469901393452629,
+   "description": "Egypt Exports"
+  },
+  {
+   "symbol": "ECONOMICS:EGIMP",
+   "label": "Imports",
+   "unit": "usd",
+   "group": "Egypt",
+   "value": 11946000000,
+   "previous": 12484000000.0,
+   "change_pct": -4.30951618071131,
+   "description": "Egypt Imports"
+  },
+  {
+   "symbol": "ECONOMICS:EGGDG",
+   "label": "Government debt to GDP",
+   "unit": "%",
+   "group": "Egypt",
+   "value": 86.83,
+   "previous": 90.93,
+   "change_pct": -4.5089629385241485,
+   "description": "Egypt Government Debt To GDP"
+  },
+  {
+   "symbol": "ECONOMICS:EGM2",
+   "label": "Money supply M2",
+   "unit": "egp",
+   "group": "Egypt",
+   "value": 16334516393130.8,
+   "previous": 15969221160913.398,
+   "change_pct": 2.287495605054958,
+   "description": "Egypt Money Supply M2"
+  },
+  {
+   "symbol": "ECONOMICS:EGFDI",
+   "label": "Foreign direct investment",
+   "unit": "usd",
+   "group": "Egypt",
+   "value": 7367900000,
+   "previous": 10648800000.0,
+   "change_pct": -30.81004432424311,
+   "description": "Egypt Foreign Direct Investment"
+  },
+  {
+   "symbol": "ECONOMICS:EGTA",
+   "label": "Tourist arrivals",
+   "unit": "num",
+   "group": "Egypt",
+   "value": 885000,
+   "previous": 861000.0,
+   "change_pct": 2.7874564459930316,
+   "description": "Egypt Tourist Arrivals"
+  },
+  {
+   "symbol": "ECONOMICS:USINTR",
+   "label": "US Fed interest rate",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": 4.25,
+   "previous": 4.0,
+   "change_pct": 6.25,
+   "description": "United States Interest Rate"
+  },
+  {
+   "symbol": "ECONOMICS:USIRYY",
+   "label": "US inflation rate (annual)",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": 3.7,
+   "previous": 3.7,
+   "change_pct": 0,
+   "description": "United States Inflation Rate YoY"
+  },
+  {
+   "symbol": "ECONOMICS:USGDPYY",
+   "label": "US GDP growth (annual)",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": 2.29,
+   "previous": 2.19,
+   "change_pct": 4.566210045662104,
+   "description": "United States Real GDP YoY"
+  },
+  {
+   "symbol": "ECONOMICS:USUR",
+   "label": "US unemployment rate",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": 4,
+   "previous": 4.1,
+   "change_pct": -2.439024390243894,
+   "description": "United States Unemployment Rate"
+  },
+  {
+   "symbol": "ECONOMICS:SAINTR",
+   "label": "Saudi interest rate",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": 4.5,
+   "previous": 4.25,
+   "change_pct": 5.88235294117647,
+   "description": "Saudi Arabia Interest Rate"
+  },
+  {
+   "symbol": "ECONOMICS:SAIRYY",
+   "label": "Saudi inflation rate",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": 1.7,
+   "previous": 1.8700000000000003,
+   "change_pct": -9.090909090909099,
+   "description": "Saudi Arabia Inflation Rate YoY"
+  },
+  {
+   "symbol": "ECONOMICS:SAGDPYY",
+   "label": "Saudi GDP growth",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": -3.2,
+   "previous": -2.4258064516129036,
+   "change_pct": 31.914893617021274,
+   "description": "Saudi Arabia GDP YoY"
+  },
+  {
+   "symbol": "ECONOMICS:AEINTR",
+   "label": "UAE interest rate",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": 3.9,
+   "previous": 3.65,
+   "change_pct": 6.8493150684931505,
+   "description": "United Arab Emirates Interest Rate"
+  },
+  {
+   "symbol": "ECONOMICS:AEIRYY",
+   "label": "UAE inflation rate",
+   "unit": "%",
+   "group": "US & Gulf",
+   "value": 6.51,
+   "previous": 6.03,
+   "change_pct": 7.960199004975116,
+   "description": "United Arab Emirates Inflation Rate YoY"
+  }
+ ]
+}

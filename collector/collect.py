@@ -26,6 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
 import regions  # noqa: E402
+import verify  # noqa: E402
 
 for _k, _v in regions.EXTRA_SOURCES.items():
     config.SOURCES.setdefault(_k, _v)
@@ -77,6 +78,44 @@ def match_source(url: str):
     return None
 
 
+SOURCE_BY_NAME = {}
+
+
+def match_source_name(name: str):
+    if not SOURCE_BY_NAME:
+        for key, (n, tier) in list(config.SOURCES.items()) + list(config.RUMOR_SOURCES.items()):
+            SOURCE_BY_NAME.setdefault(n.lower(), (key, n, tier) if key in config.SOURCES else (key, n, tier, "rumor_only"))
+        SOURCE_BY_NAME.update({"reuters": ("reuters.com", "Reuters", 1.25), "asharq al-awsat": ("aawsat.com", "الشرق الأوسط", 1.05),
+                               "the national": ("thenationalnews.com", "The National", 1.10), "bloomberg": ("bloomberg.com", "Bloomberg", 1.25),
+                               "enterpriseam": ("enterprise.press", "Enterprise", 1.20), "zawya": ("zawya.com", "Zawya (LSEG)", 1.15)})
+    src = SOURCE_BY_NAME.get(re.sub(r"\s+on msn$", "", name.strip().lower()))
+    return src if src and src[2] > 0 else None
+
+
+def parse_bing(raw: bytes, lang_hint: str):
+    """Bing News RSS: real article URL is in the link's url= parameter."""
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        return []
+    out = []
+    for it in root.iter("item"):
+        title = clean(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        url = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url", [link])[0]
+        name = next((c.text or "" for c in it if c.tag.lower().endswith("source")), "")
+        src = match_source(url)
+        if not src and domain_of(url).endswith("msn.com"):
+            src = match_source_name(name)
+        published = parse_date(it.findtext("pubDate"))
+        if not src or not title or not url.startswith("http") or not published:
+            continue
+        out.append({"title": title, "link": url, "url": url, "summary": clean(it.findtext("description"))[:300],
+                    "source": src[1], "domain": src[0], "tier": src[2], "rumor_only": len(src) > 3,
+                    "lang": "ar" if AR_CHARS.search(title) else "en", "published": published.isoformat()})
+    return out
+
+
 def parse_date(text: str | None) -> datetime | None:
     if not text:
         return None
@@ -118,10 +157,13 @@ def parse_rss(raw: bytes, lang_hint: str, fixed_source: str | None = None):
         # Google News titles end with " - Source Name"; strip it.
         if src_el is not None and src_el.text and title.endswith(" - " + src_el.text.strip()):
             title = title[: -len(src_el.text.strip()) - 3].strip()
-        published = parse_date(it.findtext("pubDate")) or datetime.now(timezone.utc)
+        published = parse_date(it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date"))
+        if not published:
+            continue  # no date, no entry
         out.append({
             "title": title,
             "link": link,
+            "url": link,
             "summary": clean(it.findtext("description"))[:400] if fixed_source else "",
             "source": src[1],
             "domain": src[0],
@@ -151,25 +193,33 @@ def parse_atom_social(raw: bytes):
         if not title or not link or not published:
             continue
         name, tier = config.SOURCES["reddit.com"]
-        out.append({"title": title, "link": link, "summary": clean(e.findtext(ATOM + "content"))[:300],
+        out.append({"title": title, "link": link, "url": link, "summary": clean(e.findtext(ATOM + "content"))[:300],
                     "source": name, "domain": "reddit.com", "tier": tier, "social": True,
                     "lang": "ar" if AR_CHARS.search(title) else "en", "published": published.isoformat()})
     return out
 
 
 def collect_raw():
+    """One pool of entries for every tab: Bing News searches + publishers' own feeds."""
+    q_en = config.QUERIES_EN + config.RUMOR_QUERIES_EN
+    q_ar = config.QUERIES_AR + config.RUMOR_QUERIES_AR
+    for r in regions.REGIONS.values():
+        q_en += r["queries_en"]
+        q_ar += r["queries_ar"]
+    jobs = [(config.SEARCH_EN.format(q=urllib.parse.quote_plus(q)), "en", None) for q in dict.fromkeys(q_en)]
+    jobs += [(config.SEARCH_AR.format(q=urllib.parse.quote_plus(q)), "ar", None) for q in dict.fromkeys(q_ar)]
     items = []
-    jobs = [(config.GOOGLE_NEWS_EN.format(q=urllib.parse.quote_plus(q)), "en", None) for q in config.QUERIES_EN]
-    jobs += [(config.GOOGLE_NEWS_AR.format(q=urllib.parse.quote_plus(q)), "ar", None) for q in config.QUERIES_AR]
-    jobs += [(config.GOOGLE_NEWS_EN.format(q=urllib.parse.quote_plus(q)), "en", None) for q in config.RUMOR_QUERIES_EN]
-    jobs += [(config.GOOGLE_NEWS_AR.format(q=urllib.parse.quote_plus(q)), "ar", None) for q in config.RUMOR_QUERIES_AR]
-    jobs += [(u, lang, dom) for (u, dom, lang) in config.DIRECT_FEEDS]
-    for url, lang, dom in jobs:
+    for url, lang, _ in jobs:
         raw = fetch(url)
         if raw:
-            got = parse_rss(raw, lang, dom)
-            items.extend(got)
-        time.sleep(0.7)  # be polite to Google News
+            items.extend(parse_bing(raw, lang))
+        time.sleep(0.6)
+    print(f"search entries from reliable sources: {len(items)} ({len(jobs)} searches)")
+    for url, dom, lang in config.DIRECT_FEEDS:
+        raw = fetch(url, tries=2)
+        got = parse_rss(raw, lang, dom) if raw else []
+        print(f"  feed {dom}: {len(got)} entries")
+        items.extend(got)
     social = 0
     feeds = [] if os.environ.get("SKIP_SOCIAL") else config.SOCIAL_FEEDS
     for feed in feeds:
@@ -182,8 +232,24 @@ def collect_raw():
             items.extend(got)
             time.sleep(1.5)
     print(f"social media posts fetched: {social}")
-    print(f"fetched {len(items)} whitelisted entries from {len(jobs)} feeds")
-    return items
+    # drop exact duplicates, keep the earliest-seen
+    seen, uniq = set(), []
+    for it in items:
+        if it["url"] not in seen:
+            seen.add(it["url"])
+            uniq.append(it)
+    # quick date screen before opening any article
+    now = datetime.now(timezone.utc)
+    uniq = [i for i in uniq if now - datetime.fromisoformat(i["published"]) <= timedelta(hours=config.MAX_AGE_HOURS)
+            and not stale_title(i["title"])]
+    print(f"entries to verify: {len(uniq)}")
+    V = verify.Verifier(DATA / "verified.json", config.MAX_AGE_HOURS)
+    if os.environ.get("SKIP_VERIFY"):  # local testing only: never set on GitHub
+        return uniq
+    kept = V.filter(uniq)
+    V.save()
+    print(f"freshness check: {V.stats}")
+    return kept
 
 
 # ---------------------------------------------------------------- ranking
@@ -391,6 +457,7 @@ def score_clusters(clusters, now):
             "topics": lead["topics"],
             "published": first,
             "sources": sources,
+            "verified": all(m.get("verified") for m in c["members"]),
             "also": [{"source": m["source"], "link": m["link"]} for m in c["members"] if m is not lead][:6],
             "raw": round(raw, 2),
             "rumor": next((m["rumor"] for m in c["members"] if m.get("rumor") == "Denied by officials"), lead.get("rumor")),
@@ -445,7 +512,7 @@ def merge_store(path: Path, fresh, now, keep_days=None):
     stories = []
     for s in old.values():
         pub = datetime.fromisoformat(s["published"])
-        if pub < cutoff or stale_title(s["title"]):
+        if pub < cutoff or stale_title(s["title"]) or not (s.get("verified") or os.environ.get("SKIP_VERIFY")):
             continue
         s["importance"] = to_score(s["base"])          # importance of the event itself
         age_h = max(0.0, (now - pub).total_seconds() / 3600)
@@ -483,16 +550,8 @@ def analyse_region(item, R):
     return item
 
 
-def run_region(key, r, now):
+def run_region(key, r, now, items):
     R = compile_region(r)
-    jobs = [(config.GOOGLE_NEWS_EN.format(q=urllib.parse.quote_plus(q)), "en") for q in r["queries_en"]]
-    jobs += [(config.GOOGLE_NEWS_AR.format(q=urllib.parse.quote_plus(q)), "ar") for q in r["queries_ar"]]
-    items = []
-    for url, lang in jobs:
-        raw = fetch(url)
-        if raw:
-            items.extend(parse_rss(raw, lang))
-        time.sleep(0.7)
     seen, uniq = set(), []
     for a in (analyse_region(dict(i), R) for i in items):
         if a and a["link"] not in seen:
@@ -602,7 +661,7 @@ def main():
     save_json(ARCHIVE / "index.json", {"days": days})
     print(f"saved {len(stories)} stories; archive days: {len(days)}")
 
-    region_stories = {key: run_region(key, r, now) for key, r in regions.REGIONS.items()}
+    region_stories = {key: run_region(key, r, now, raw_items) for key, r in regions.REGIONS.items()}
     impact_sheet(region_stories, now)
 
 

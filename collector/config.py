@@ -42,6 +42,7 @@ SOURCES = {
     "semafor.com": ("Semafor", 1.05),
     # Egyptian English-language
     "enterprise.press": ("Enterprise", 1.20),
+    "enterpriseam.com": ("Enterprise", 1.20),
     "english.ahram.org.eg": ("Ahram Online", 1.10),
     "dailynewsegypt.com": ("Daily News Egypt", 1.10),
     "egypttoday.com": ("Egypt Today", 1.05),
@@ -131,13 +132,30 @@ QUERIES_AR = [
     "البنك الأهلي المصري بنك مصر",
 ]
 
-GOOGLE_NEWS_EN = "https://news.google.com/rss/search?q={q}+when:1d&hl=en-US&gl=US&ceid=US:en"
-GOOGLE_NEWS_AR = "https://news.google.com/rss/search?q={q}+when:1d&hl=ar&gl=EG&ceid=EG:ar"
+# Bing News RSS gives the real article link (Google News hides it), so every article's date can be checked.
+SEARCH_EN = "https://www.bing.com/news/search?q={q}&format=rss&mkt=en-US&qft=interval%3d%227%22&count=50"
+SEARCH_AR = "https://www.bing.com/news/search?q={q}&format=rss&mkt=ar-XA&qft=interval%3d%227%22&count=50"
 
 # Direct RSS feeds from reliable sources (optional extras; failures are ignored).
 DIRECT_FEEDS = [
-    ("https://www.dailynewsegypt.com/category/business/feed/", "dailynewsegypt.com", "en"),
-    ("https://www.imf.org/en/News/rss?language=eng&series=Country%20News&country=EGY", "imf.org", "en"),
+    # (feed url, source domain, language). Publishers' own feeds carry the true publish date.
+    # A feed that fails is skipped; the run log lists how many items each feed gave.
+    ("https://www.dailynewsegypt.com/feed/", "dailynewsegypt.com", "en"),
+    ("https://www.egyptindependent.com/feed/", "egyptindependent.com", "en"),
+    ("https://www.madamasr.com/en/feed/", "madamasr.com", "en"),
+    ("https://enterprise.press/feed/", "enterprise.press", "en"),
+    ("https://almalnews.com/feed/", "almalnews.com", "ar"),
+    ("https://alborsanews.com/feed/", "alborsanews.com", "ar"),
+    ("https://amwalalghad.com/feed/", "amwalalghad.com", "ar"),
+    ("https://www.cnbc.com/id/20910258/device/rss/rss.html", "cnbc.com", "en"),
+    ("https://feeds.bloomberg.com/economics/news.rss", "bloomberg.com", "en"),
+    ("https://feeds.bloomberg.com/markets/news.rss", "bloomberg.com", "en"),
+    ("https://www.ft.com/global-economy?format=rss", "ft.com", "en"),
+    ("https://www.ft.com/middle-east?format=rss", "ft.com", "en"),
+    ("https://feeds.a.dj.com/rss/RSSWorldNews.xml", "wsj.com", "en"),
+    ("https://www.federalreserve.gov/feeds/press_all.xml", "federalreserve.gov", "en"),
+    ("https://www.arabnews.com/cat/3/rss.xml", "arabnews.com", "en"),
+    ("https://www.agbi.com/feed/", "agbi.com", "en"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -281,7 +299,7 @@ ROUTINE_TERMS = {
     "آخر سعر": 8, "خلال أسبوع": 4,
 }
 
-KEEP_DAYS = 14          # how many days of stories to keep in the dashboard data
+KEEP_DAYS = 7           # how many days of stories to keep in the dashboard data
 MAX_ITEMS = 600         # hard cap on stored stories
 
 # ---------------------------------------------------------------------------

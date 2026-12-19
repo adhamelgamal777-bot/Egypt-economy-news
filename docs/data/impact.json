@@ -1,0 +1,260 @@
+{
+ "updated": "2026-12-19T08:07:14.035820+00:00",
+ "net": -55,
+ "overall": "Overall, outside news is putting pressure on Egypt's economy.",
+ "channels": [
+  {
+   "channel": "US interest rates → hot money and the pound",
+   "region": "us",
+   "why": "Foreign investors hold large amounts of Egyptian treasury bills. Lower US rates make Egypt's high yields more attractive, bringing dollar inflows that support the pound and reserves. Higher US rates pull that money back to the US.",
+   "direction": "negative",
+   "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
+   "strength": 100,
+   "stories": 15,
+   "evidence": [
+    {
+     "title": "Festive cheer? Or time for a lie-down?",
+     "link": "https://www.reuters.com/business/take-five/global-markets-themes-2026-12-18/",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-18T21:33:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "الدولار يضغط على أسعار العملات عالميًا مع توقع رفع سعر الفائدة يناير المقبل",
+     "link": "https://www.almasryalyoum.com/news/details/4441829",
+     "source": "المصري اليوم",
+     "lang": "ar",
+     "published": "2026-12-18T12:43:00+00:00",
+     "signal": "bad"
+    },
+    {
+     "title": "Popular Treasuries Trade Sees 10-Year Yield Under 4% Soon",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-18T12:47:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "أسعار الذهب العالمية تتجه لتسجيل ثاني تراجع أسبوعي مع توقعات رفع الفائدة الأمريكية",
+     "link": "https://www.almasryalyoum.com/news/details/4441484",
+     "source": "المصري اليوم",
+     "lang": "ar",
+     "published": "2026-12-18T04:43:00+00:00",
+     "signal": "bad"
+    }
+   ]
+  },
+  {
+   "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
+   "region": "us",
+   "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "strength": 45,
+   "stories": 9,
+   "evidence": [
+    {
+     "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-18T22:19:41+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "الدولار يضغط على أسعار العملات عالميًا مع توقع رفع سعر الفائدة يناير المقبل",
+     "link": "https://www.almasryalyoum.com/news/details/4441829",
+     "source": "المصري اليوم",
+     "lang": "ar",
+     "published": "2026-12-18T12:43:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Popular Treasuries Trade Sees 10-Year Yield Under 4% Soon",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-18T12:47:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "سندات الخزانة الأمريكية تسجل أسوأ أداء مقابل النقد منذ 1981",
+     "link": "https://alborsaanews.com/2026/12/18/2014544",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-18T16:07:10+00:00",
+     "signal": "neutral"
+    }
+   ]
+  },
+  {
+   "channel": "US inflation → path of US rates",
+   "region": "us",
+   "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "strength": 26,
+   "stories": 3,
+   "evidence": [
+    {
+     "title": "أسعار الذهب العالمية تتجه لتسجيل ثاني تراجع أسبوعي مع توقعات رفع الفائدة الأمريكية",
+     "link": "https://www.almasryalyoum.com/news/details/4441484",
+     "source": "المصري اليوم",
+     "lang": "ar",
+     "published": "2026-12-18T04:43:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-17T15:09:51+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "تحسن ثقة المستهلك الأمريكي للشهر الثاني مع تراجع توقعات التضخم",
+     "link": "https://alborsaanews.com/2026/12/18/2014546",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-18T15:42:29+00:00",
+     "signal": "neutral"
+    }
+   ]
+  },
+  {
+   "channel": "US trade policy and tariffs → Egypt's exports",
+   "region": "us",
+   "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "strength": 21,
+   "stories": 2,
+   "evidence": [
+    {
+     "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",
+     "link": "https://alborsaanews.com/2026/12/19/2014559",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-19T07:20:09+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "أمريكا تفرض عقوبات جديدة تستهدف نفط وبتروكيماويات إيران",
+     "link": "https://www.okaz.com.sa/economy/na/2281386",
+     "source": "عكاظ",
+     "lang": "ar",
+     "published": "2026-12-18T14:24:00+00:00",
+     "signal": "neutral"
+    }
+   ]
+  },
+  {
+   "channel": "Oil prices → Egypt's import bill and fuel subsidies",
+   "region": "both",
+   "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
+   "direction": "negative",
+   "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
+   "strength": 69,
+   "stories": 11,
+   "evidence": [
+    {
+     "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",
+     "link": "https://alborsaanews.com/2026/12/19/2014559",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-19T07:20:09+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Festive cheer? Or time for a lie-down?",
+     "link": "https://www.reuters.com/business/take-five/global-markets-themes-2026-12-18/",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-18T21:33:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "سندات الخزانة الأمريكية تسجل أسوأ أداء مقابل النقد منذ 1981",
+     "link": "https://alborsaanews.com/2026/12/18/2014544",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-18T16:07:10+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "أمريكا تفرض عقوبات جديدة تستهدف نفط وبتروكيماويات إيران",
+     "link": "https://www.okaz.com.sa/economy/na/2281386",
+     "source": "عكاظ",
+     "lang": "ar",
+     "published": "2026-12-18T14:24:00+00:00",
+     "signal": "neutral"
+    }
+   ]
+  },
+  {
+   "channel": "Gulf investment and deposits → FDI and reserves",
+   "region": "gulf",
+   "why": "Gulf states are Egypt's biggest source of foreign direct investment and central bank deposits (for example the Ras El-Hekma deal with the UAE). New deals bring dollars quickly.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "strength": 30,
+   "stories": 4,
+   "evidence": [
+    {
+     "title": "للمغتربين.. كم تحصل أسرتك فى مصر مقابل تحويل 5 آلاف ريال سعودى؟",
+     "link": "https://www.youm7.com/story/2026/12/18/%D9%84%D9%84%D9%85%D8%BA%D8%AA%D8%B1%D8%A8%D9%8A%D9%86-%D9%83%D9%85-%D8%AA%D8%AD%D8%B5%D9%84-%D8%A3%D8%B3%D8%B1%D8%AA%D9%83-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-5-%D8%A2%D9%84%D8%A7%D9%81/7659666",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-18T05:30:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "قبل تحويل راتبك من الإمارات.. قارن أسعار شراء الدرهم في البنوك",
+     "link": "https://www.youm7.com/story/2026/12/18/%D9%82%D8%A8%D9%84-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%B1%D8%A7%D8%AA%D8%A8%D9%83-%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%82%D8%A7%D8%B1%D9%86-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D8%B1%D9%87%D9%85-%D9%81%D9%8A/7659658",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-18T05:30:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "سعر الريال السعودي اليوم الجمعة 18 ديسمبر 2026 في البنوك المصرية.. تحديث لحظي للبيع والشراء",
+     "link": "https://www.almasryalyoum.com/news/details/4441614",
+     "source": "المصري اليوم",
+     "lang": "ar",
+     "published": "2026-12-18T07:29:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "قبل السفر إلى قطر.. سعر الريال القطري فى البنوك المصرية الجمعة 18 ديسمبر",
+     "link": "https://www.youm7.com/story/2026/12/18/%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%81%D8%B1-%D8%A5%D9%84%D9%89-%D9%82%D8%B7%D8%B1-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/7659674",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-18T03:31:00+00:00",
+     "signal": "neutral"
+    }
+   ]
+  },
+  {
+   "channel": "Gulf economy and jobs → remittances from Egyptians abroad",
+   "region": "gulf",
+   "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "strength": 15,
+   "stories": 1,
+   "evidence": [
+    {
+     "title": "للمغتربين.. كم تحصل أسرتك فى مصر مقابل تحويل 5 آلاف ريال سعودى؟",
+     "link": "https://www.youm7.com/story/2026/12/18/%D9%84%D9%84%D9%85%D8%BA%D8%AA%D8%B1%D8%A8%D9%8A%D9%86-%D9%83%D9%85-%D8%AA%D8%AD%D8%B5%D9%84-%D8%A3%D8%B3%D8%B1%D8%AA%D9%83-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-5-%D8%A2%D9%84%D8%A7%D9%81/7659666",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-18T05:30:00+00:00",
+     "signal": "neutral"
+    }
+   ]
+  }
+ ]
+}

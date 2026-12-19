@@ -69,6 +69,8 @@
   .fx td.cur small{display:block;font-weight:400;color:var(--ink-3);font-size:11.5px}
   .fx td.px{font-weight:700;color:var(--ink)}
   .fx .spark{width:90px;height:26px}
+  .fxgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px;margin-top:8px}
+  @media (max-width:900px){.fxgrid{grid-template-columns:minmax(0,1fr)}}
   .fx .head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
   .viz{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,.9fr);gap:16px;padding-top:22px}
   .viz .panel{margin:0}
@@ -188,7 +190,131 @@
 
 <div class="wrap">
   <section class="imp" id="impactView" hidden></section>
-  <div class="panel fx" id="fxView"><div class="head"><h2>Exchange rates against the Egyptian pound</h2><span class="note" id="fxNote"></span></div><div class="scroll" id="fxTable"><p class="note">Loading rates…</p></div></div>
+  <div class="panel fx" id="fxView">
+    <div class="head"><h2>Exchange rates against the Egyptian pound (live, by TradingView)</h2><span class="note">Prices update live while the page is open. Pick a currency and a period (1 day to 5 years) on the chart.</span></div>
+    <div class="fxgrid">
+      <div><div class="tradingview-widget-container" style="height:470px"><div class="tradingview-widget-container__widget" style="height:100%"></div><script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
+{
+ "width": "100%",
+ "height": "100%",
+ "symbolsGroups": [
+  {
+   "name": "Against the Egyptian pound",
+   "symbols": [
+    {
+     "name": "FX_IDC:USDEGP",
+     "displayName": "USD to EGP"
+    },
+    {
+     "name": "FX_IDC:EUREGP",
+     "displayName": "EUR to EGP"
+    },
+    {
+     "name": "FX_IDC:SAREGP",
+     "displayName": "SAR to EGP"
+    },
+    {
+     "name": "FX_IDC:GBPEGP",
+     "displayName": "GBP to EGP"
+    },
+    {
+     "name": "FX_IDC:JPYEGP",
+     "displayName": "JPY to EGP"
+    },
+    {
+     "name": "FX_IDC:CHFEGP",
+     "displayName": "CHF to EGP"
+    },
+    {
+     "name": "FX_IDC:CNYEGP",
+     "displayName": "CNY to EGP"
+    },
+    {
+     "name": "FX_IDC:AEDEGP",
+     "displayName": "AED to EGP"
+    },
+    {
+     "name": "FX_IDC:KWDEGP",
+     "displayName": "KWD to EGP"
+    }
+   ]
+  }
+ ],
+ "showSymbolLogo": true,
+ "isTransparent": true,
+ "colorTheme": "light",
+ "locale": "en"
+}
+</script></div></div>
+      <div><div class="tradingview-widget-container" style="height:470px"><div class="tradingview-widget-container__widget" style="height:100%"></div><script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+{
+ "symbols": [
+  [
+   "USD to EGP",
+   "FX_IDC:USDEGP|12M"
+  ],
+  [
+   "EUR to EGP",
+   "FX_IDC:EUREGP|12M"
+  ],
+  [
+   "SAR to EGP",
+   "FX_IDC:SAREGP|12M"
+  ],
+  [
+   "GBP to EGP",
+   "FX_IDC:GBPEGP|12M"
+  ],
+  [
+   "JPY to EGP",
+   "FX_IDC:JPYEGP|12M"
+  ],
+  [
+   "CHF to EGP",
+   "FX_IDC:CHFEGP|12M"
+  ],
+  [
+   "CNY to EGP",
+   "FX_IDC:CNYEGP|12M"
+  ]
+ ],
+ "chartOnly": false,
+ "width": "100%",
+ "height": "100%",
+ "locale": "en",
+ "colorTheme": "light",
+ "autosize": true,
+ "showVolume": false,
+ "showMA": false,
+ "hideDateRanges": false,
+ "hideMarketStatus": false,
+ "hideSymbolLogo": false,
+ "scalePosition": "right",
+ "scaleMode": "Normal",
+ "fontFamily": "Inter, sans-serif",
+ "fontSize": "10",
+ "noTimeScale": false,
+ "valuesTracking": "1",
+ "changeMode": "price-and-percent",
+ "chartType": "area",
+ "lineWidth": 2,
+ "lineType": 0,
+ "lineColor": "#006a4a",
+ "topColor": "rgba(0, 106, 74, 0.28)",
+ "bottomColor": "rgba(0, 106, 74, 0)",
+ "dateRanges": [
+  "1d|1",
+  "1w|15",
+  "1m|30",
+  "3m|60",
+  "12m|1D",
+  "60m|1W",
+  "all|1M"
+ ]
+}
+</script></div></div>
+    </div>
+  </div>
   <div class="viz" id="viz">
     <div class="panel"><h2 id="v1t">News volume, last 14 days</h2><div id="v1"></div></div>
     <div class="panel"><h2 id="v2t">Topic heat, last 7 days</h2><div id="v2"></div></div>
@@ -249,8 +375,7 @@ async function load(){
   S.news = d.stories || [];
   for (const k of ["rumors", "us", "gulf"]) S[k] = ((await getJSON(k + ".json")) || {}).stories || [];
   S.impact = await getJSON("impact.json");
-  S.fx = await getJSON("fx.json");
-  renderFx();
+
   S.updated = d.updated;
   stampHeader();
   $("srcs").innerHTML = (d.sources || []).map(s => `<span>${esc(s)}</span>`).join("");
@@ -431,34 +556,6 @@ document.addEventListener("mousemove", e => {
   tip.textContent = t.dataset.tip; tip.style.display = "block";
   tip.style.left = Math.min(innerWidth - 250, e.clientX + 12) + "px"; tip.style.top = (e.clientY + 14) + "px";
 });
-
-// Diverging scale for % change of each currency against the pound: green up, red down, grey at zero.
-function fxCell(v, max){
-  if (v == null) return `<td style="color:var(--ink-3)">–</td>`;
-  const t = Math.min(1, Math.abs(v) / (max || 1));
-  const base = v >= 0 ? "#1e8e4e" : "#d64545";
-  const pct = Math.round(10 + t * 80);
-  const bg = Math.abs(v) < 0.005 ? "#eef1f0" : `color-mix(in srgb, ${base} ${pct}%, white)`;
-  const ink = pct > 55 ? "#fff" : "var(--ink)";
-  return `<td style="background:${bg};color:${ink}" title="${v > 0 ? "+" : ""}${v}%">${v > 0 ? "+" : ""}${v.toFixed(2)}%</td>`;
-}
-function spark(vals){
-  if (!vals || vals.length < 2) return "";
-  const mn = Math.min(...vals), mx = Math.max(...vals), w = 90, h = 26;
-  const pts = vals.map((v, i) => `${(i / (vals.length - 1) * w).toFixed(1)},${(h - 3 - (v - mn) / ((mx - mn) || 1) * (h - 6)).toFixed(1)}`).join(" ");
-  const col = vals[vals.length - 1] >= vals[0] ? "#1e8e4e" : "#d64545";
-  return `<svg class="spark" viewBox="0 0 ${w} ${h}"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/></svg>`;
-}
-function renderFx(){
-  const d = S.fx;
-  if (!d || !d.rows || !d.rows.length){ $("fxTable").innerHTML = `<p class="note">Rates will appear after the next automatic update.</p>`; return; }
-  const P = ["today", "week", "month", "6 months", "year", "5 years"];
-  const max = Object.fromEntries(P.map(p => [p, Math.max(...d.rows.map(r => Math.abs(r.changes[p] || 0)))]));
-  $("fxNote").textContent = `Source: ${d.source} · prices refreshed ${cairo(d.updated)} Cairo · updates automatically`;
-  $("fxTable").innerHTML = `<table><thead><tr><th>Currency</th><th>Price (EGP)</th>${P.map(p => `<th>${p[0].toUpperCase() + p.slice(1)}</th>`).join("")}<th>Last 30 days</th></tr></thead><tbody>
-    ${d.rows.map(r => `<tr><td class="cur">${esc(r.code)} to EGP<small>${esc(r.name)}</small></td><td class="px">${r.price.toFixed(r.price < 1 ? 4 : 4)}</td>${P.map(p => fxCell(r.changes[p], max[p])).join("")}<td>${spark(r.spark)}</td></tr>`).join("")}
-  </tbody></table><p class="note">Change of each currency against the Egyptian pound. Green means the currency rose (the pound weakened); red means it fell (the pound strengthened). Colour strength shows the size of the move within each column.</p>`;
-}
 
 function renderImpact(){
   const d = S.impact;

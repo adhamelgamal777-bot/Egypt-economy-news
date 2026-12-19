@@ -142,4 +142,5 @@ class Verifier:
     def save(self):
         cutoff = (datetime.now(timezone.utc) - timedelta(days=10)).isoformat()
         self.cache = {k: v for k, v in self.cache.items() if v.get("checked", "") >= cutoff}
+        self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(self.cache, ensure_ascii=False), encoding="utf-8")

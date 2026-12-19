@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T18:08:34.778463+00:00",
+ "updated": "2026-12-19T18:11:58.036977+00:00",
  "window_days": 30,
- "stories_read": 91,
+ "stories_read": 92,
  "items": [
   {
    "key": "interest",
@@ -10,17 +10,17 @@
    "unit": "%",
    "latest": 20,
    "previous": 20.0,
-   "forecast": 21.0,
-   "low": 21.0,
-   "high": 22.0,
-   "call": "Hike",
-   "signal": 0.259,
+   "forecast": 20.0,
+   "low": 19.0,
+   "high": 20,
+   "call": "Hold",
+   "signal": 0.109,
    "confidence": "Low to medium",
    "stories": 6,
    "reasoning": [
-    "Current rate 20%. Expected: hike of 100 basis points.",
+    "Current rate 20%. Expected: hold.",
     "Inflation's last move was up, which makes a cut less likely.",
-    "News in the last 30 days: 0 stories point up, 1 down, 5 steady (weighted by importance and age). Net signal +0.26 on a -1 to +1 scale."
+    "News in the last 30 days: 0 stories point up, 1 down, 5 steady (weighted by importance and age). Net signal +0.11 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -37,7 +37,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T17:34:00+00:00",
      "dir": "steady",
-     "weight": 0.578
+     "weight": 0.577
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 15.079540813823682,
-   "low": 14.08772448829421,
-   "high": 16.071357139353154,
+   "forecast": 15.079542764741177,
+   "low": 14.087725658844708,
+   "high": 16.071359870637647,
    "call": "Up",
    "signal": -0.02,
    "confidence": "Low to medium",
@@ -156,9 +156,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.509030330297296,
-   "low": 4.243418198178378,
-   "high": 4.774642462416215,
+   "forecast": 4.50904033132601,
+   "low": 4.243424198795607,
+   "high": 4.774656463856413,
    "call": "Down",
    "signal": -0.287,
    "confidence": "Low",
@@ -174,7 +174,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.603
+     "weight": 0.602
     }
    ],
    "imf": null

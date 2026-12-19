@@ -1,0 +1,179 @@
+{
+ "updated": "2026-12-19T18:11:57.189804+00:00",
+ "indicators": [
+  {
+   "key": "interest",
+   "label": "Interest rate",
+   "unit": "%",
+   "source": "Central Bank of Egypt",
+   "note": "CBE overnight deposit rate, year-end; latest is today",
+   "history": [
+    {
+     "year": 2015,
+     "value": 9.25
+    },
+    {
+     "year": 2016,
+     "value": 14.75
+    },
+    {
+     "year": 2017,
+     "value": 18.75
+    },
+    {
+     "year": 2018,
+     "value": 16.75
+    },
+    {
+     "year": 2019,
+     "value": 12.25
+    },
+    {
+     "year": 2020,
+     "value": 8.25
+    },
+    {
+     "year": 2021,
+     "value": 8.25
+    },
+    {
+     "year": 2022,
+     "value": 16.25
+    },
+    {
+     "year": 2023,
+     "value": 19.25
+    },
+    {
+     "year": 2024,
+     "value": 27.25
+    },
+    {
+     "year": 2025,
+     "value": 20.0
+    }
+   ],
+   "imf_projection": [],
+   "latest": {
+    "value": 20,
+    "previous": 20.0,
+    "date": "2026-12-19",
+    "source": "TradingView"
+   }
+  },
+  {
+   "key": "reserves",
+   "label": "Total reserves",
+   "unit": "usd",
+   "source": "World Bank",
+   "note": "Incl. gold, year-end (World Bank)",
+   "history": [
+    {
+     "year": 2000,
+     "value": 13785040867.624
+    },
+    {
+     "year": 2001,
+     "value": 13598234040.4968
+    },
+    {
+     "year": 2002,
+     "value": 14076054422.9979
+    },
+    {
+     "year": 2003,
+     "value": 14603576021.3741
+    },
+    {
+     "year": 2004,
+     "value": 15338514716.8957
+    },
+    {
+     "year": 2005,
+     "value": 21856784928.5555
+    },
+    {
+     "year": 2006,
+     "value": 26006845068.1543
+    },
+    {
+     "year": 2007,
+     "value": 32214421786.3476
+    },
+    {
+     "year": 2008,
+     "value": 34330505048.3925
+    },
+    {
+     "year": 2009,
+     "value": 34896678266.342
+    },
+    {
+     "year": 2010,
+     "value": 37028506134.5559
+    },
+    {
+     "year": 2011,
+     "value": 18637541110.4777
+    },
+    {
+     "year": 2012,
+     "value": 15672467970.7727
+    },
+    {
+     "year": 2013,
+     "value": 16536236826.4074
+    },
+    {
+     "year": 2014,
+     "value": 14926998051.7397
+    },
+    {
+     "year": 2015,
+     "value": 15858887325.7755
+    },
+    {
+     "year": 2016,
+     "value": 23642691705.9677
+    },
+    {
+     "year": 2017,
+     "value": 36400242555.8255
+    },
+    {
+     "year": 2018,
+     "value": 41839242990.7097
+    },
+    {
+     "year": 2019,
+     "value": 44568837112.0669
+    },
+    {
+     "year": 2020,
+     "value": 38972812936.6707
+    },
+    {
+     "year": 2021,
+     "value": 39824388217.3615
+    },
+    {
+     "year": 2022,
+     "value": 32143926008.4606
+    },
+    {
+     "year": 2023,
+     "value": 33070180836.1374
+    },
+    {
+     "year": 2024,
+     "value": 44921341018.4659
+    },
+    {
+     "year": 2025,
+     "value": 48875494539.2689
+    }
+   ],
+   "imf_projection": []
+  }
+ ]
+}

@@ -68,6 +68,10 @@
   .fx td.cur{text-align:left;font-weight:600;white-space:nowrap}
   .fx td.cur small{display:block;font-weight:400;color:var(--ink-3);font-size:11.5px}
   .fx td.px{font-weight:700;color:var(--ink)}
+  .fx tbody tr{cursor:pointer}
+  .fx tbody tr:hover td.cur{color:var(--green-700)}
+  .fx tbody tr.sel td.cur{color:var(--green-700);box-shadow:inset 3px 0 0 var(--gold)}
+  .fx th.grp{text-align:left;color:var(--green-800);font-size:13px;padding-top:14px}
   .fx .spark{width:90px;height:26px}
   .fxgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px;margin-top:8px}
   @media (max-width:900px){.fxgrid{grid-template-columns:minmax(0,1fr)}}
@@ -155,7 +159,7 @@
       <div class="kpi"><div class="l">Sources reporting</div><div class="v" id="k3">–</div></div>
       <div class="kpi"><div class="l">Top topic</div><div class="v small" id="k4">–</div></div>
     </div>
-    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#impact" data-m="impact">Impact on Egypt</a></nav>
+    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#impact" data-m="impact">Impact on Egypt</a></nav>
   </div>
 </header>
 
@@ -191,130 +195,20 @@
 <div class="wrap">
   <section class="imp" id="impactView" hidden></section>
   <div class="panel fx" id="fxView">
-    <div class="head"><h2>Exchange rates against the Egyptian pound (live, by TradingView)</h2><span class="note">Prices update live while the page is open. Pick a currency and a period (1 day to 5 years) on the chart.</span></div>
-    <div class="fxgrid">
-      <div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div><script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
-{
- "width": "100%",
- "height": 460,
- "symbolsGroups": [
-  {
-   "name": "Against the Egyptian pound",
-   "symbols": [
-    {
-     "name": "FX_IDC:USDEGP",
-     "displayName": "USD to EGP"
-    },
-    {
-     "name": "FX_IDC:EUREGP",
-     "displayName": "EUR to EGP"
-    },
-    {
-     "name": "FX_IDC:USDEGP/FX_IDC:USDSAR",
-     "displayName": "SAR to EGP"
-    },
-    {
-     "name": "FX_IDC:GBPEGP",
-     "displayName": "GBP to EGP"
-    },
-    {
-     "name": "FX_IDC:JPYEGP",
-     "displayName": "JPY to EGP"
-    },
-    {
-     "name": "FX_IDC:CHFEGP",
-     "displayName": "CHF to EGP"
-    },
-    {
-     "name": "FX_IDC:CNYEGP",
-     "displayName": "CNY to EGP"
-    },
-    {
-     "name": "FX_IDC:USDEGP/FX_IDC:USDAED",
-     "displayName": "AED to EGP"
-    },
-    {
-     "name": "FX_IDC:USDEGP/FX_IDC:USDKWD",
-     "displayName": "KWD to EGP"
-    }
-   ]
-  }
- ],
- "showSymbolLogo": true,
- "isTransparent": true,
- "colorTheme": "light",
- "locale": "en"
-}
-</script></div></div>
-      <div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div><script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
-{
- "symbols": [
-  [
-   "USD to EGP",
-   "FX_IDC:USDEGP|12M"
-  ],
-  [
-   "EUR to EGP",
-   "FX_IDC:EUREGP|12M"
-  ],
-  [
-   "SAR to EGP",
-   "FX_IDC:USDEGP/FX_IDC:USDSAR|12M"
-  ],
-  [
-   "GBP to EGP",
-   "FX_IDC:GBPEGP|12M"
-  ],
-  [
-   "JPY to EGP",
-   "FX_IDC:JPYEGP|12M"
-  ],
-  [
-   "CHF to EGP",
-   "FX_IDC:CHFEGP|12M"
-  ],
-  [
-   "CNY to EGP",
-   "FX_IDC:CNYEGP|12M"
-  ]
- ],
- "chartOnly": false,
- "width": "100%",
- "height": 460,
- "locale": "en",
- "colorTheme": "light",
- "autosize": false,
- "showVolume": false,
- "showMA": false,
- "hideDateRanges": false,
- "hideMarketStatus": false,
- "hideSymbolLogo": false,
- "scalePosition": "right",
- "scaleMode": "Normal",
- "fontFamily": "Inter, sans-serif",
- "fontSize": "10",
- "noTimeScale": false,
- "valuesTracking": "1",
- "changeMode": "price-and-percent",
- "chartType": "area",
- "lineWidth": 2,
- "lineType": 0,
- "lineColor": "#006a4a",
- "topColor": "rgba(0, 106, 74, 0.28)",
- "bottomColor": "rgba(0, 106, 74, 0)",
- "dateRanges": [
-  "1d|1",
-  "1w|15",
-  "1m|30",
-  "3m|60",
-  "12m|1D",
-  "60m|1W",
-  "all|1M"
- ]
-}
-</script></div></div>
-    </div>
+    <div class="head"><h2>Forex and currencies against the Egyptian pound</h2><span class="note" id="fxNote"></span></div>
+    <div class="scroll" id="fxTable"><p class="note">Loading rates…</p></div>
+    <div id="fxChart" style="margin-top:14px"></div>
   </div>
+  <section id="econView" hidden>
+    <div class="panel fx">
+      <div class="head"><h2>Economic indicators</h2><span class="note" id="econNote"></span></div>
+      <div class="scroll" id="econTable"><p class="note">Loading indicators…</p></div>
+    </div>
+    <div class="fxgrid" style="margin-top:16px">
+      <div class="panel" style="margin:0"><h2>Egypt indicators over time</h2><div id="econChart"></div></div>
+      <div class="panel" style="margin:0"><h2>Economic calendar: Egypt, US, Saudi Arabia, UAE</h2><div id="econCal"></div></div>
+    </div>
+  </section>
   <div class="viz" id="viz">
     <div class="panel"><h2 id="v1t">News volume, last 14 days</h2><div id="v1"></div></div>
     <div class="panel"><h2 id="v2t">Topic heat, last 7 days</h2><div id="v2"></div></div>
@@ -375,6 +269,9 @@ async function load(){
   S.news = d.stories || [];
   for (const k of ["rumors", "us", "gulf"]) S[k] = ((await getJSON(k + ".json")) || {}).stories || [];
   S.impact = await getJSON("impact.json");
+  S.fx = await getJSON("fx.json");
+  S.econ = await getJSON("econ.json");
+  renderFx();
 
   S.updated = d.updated;
   stampHeader();
@@ -436,11 +333,13 @@ function label(p, kind){
 
 let lastMode = null;
 function render(){
-  const R = S.mode === "rumors", I = S.mode === "impact";
+  const R = S.mode === "rumors", E = S.mode === "econ", I = S.mode === "impact" || E;
   document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.m === S.mode));
   document.querySelector(".kpis").hidden = I;
   $("fxView").hidden = S.mode !== "news";
   $("impactView").hidden = !I; $("viz").hidden = I; $("mainView").hidden = I; $("filters").hidden = I;
+  $("econView").hidden = !E;
+  if (E){ $("impactView").hidden = true; renderEcon(); return; }
   if (I){ renderImpact(); return; }
   S.all = S[S.mode] || [];
   if (lastMode !== S.mode){
@@ -557,6 +456,67 @@ document.addEventListener("mousemove", e => {
   tip.style.left = Math.min(innerWidth - 250, e.clientX + 12) + "px"; tip.style.top = (e.clientY + 14) + "px";
 });
 
+function tvWidget(el, file, cfg){
+  el.innerHTML = '<div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>';
+  const sc = document.createElement("script");
+  sc.src = "https://s3.tradingview.com/external-embedding/" + file;
+  sc.async = true;
+  sc.innerHTML = JSON.stringify(cfg);
+  el.firstChild.appendChild(sc);
+}
+function tvChart(el, symbols, h){
+  tvWidget(el, "embed-widget-symbol-overview.js", {symbols, chartOnly: false, width: "100%", height: h || 380, locale: "en",
+    colorTheme: "light", autosize: false, showVolume: false, hideDateRanges: false, scalePosition: "right", scaleMode: "Normal",
+    fontFamily: "Inter, sans-serif", valuesTracking: "1", changeMode: "price-and-percent", chartType: "area", lineWidth: 2,
+    lineColor: "#006a4a", topColor: "rgba(0,106,74,0.28)", bottomColor: "rgba(0,106,74,0)",
+    dateRanges: ["1d|1", "1w|15", "1m|30", "3m|60", "12m|1D", "60m|1W", "all|1M"]});
+}
+// Same look as TradingView's forex heat map: green = up, red = down, stronger colour = bigger move in that column.
+function heat(v, max){
+  if (v == null) return `<td style="color:var(--ink-3)">–</td>`;
+  const t = Math.min(1, Math.abs(v) / (max || 1)), pct = Math.round(18 + t * 72);
+  const bg = Math.abs(v) < 0.005 ? "#f1f3f2" : `color-mix(in srgb, ${v > 0 ? "#1b7a3d" : "#e03b3b"} ${pct}%, white)`;
+  return `<td style="background:${bg};color:${pct > 55 ? "#fff" : "var(--ink)"};font-weight:600">${v > 0 ? "+" : ""}${v.toFixed(2)}%</td>`;
+}
+let fxSel = 0;
+function renderFx(){
+  const d = S.fx;
+  if (!d || !d.rows || !d.rows.length){ $("fxTable").innerHTML = `<p class="note">Rates will appear after the next automatic update.</p>`; return; }
+  const P = ["today", "week", "month", "6 months", "year", "5 years"];
+  const max = Object.fromEntries(P.map(p => [p, Math.max(...d.rows.map(r => Math.abs(r.changes[p] || 0)))]));
+  $("fxNote").textContent = `Source: TradingView · refreshed ${cairo(d.updated)} Cairo, automatically every hour · click a row for its chart`;
+  $("fxTable").innerHTML = `<table><thead><tr><th></th><th>Price</th>${P.map(p => `<th>${p[0].toUpperCase() + p.slice(1)}</th>`).join("")}</tr></thead><tbody>
+    ${d.rows.map((r, i) => `<tr data-i="${i}" class="${i === fxSel ? "sel" : ""}"><td class="cur">${esc(r.code)} to EGP<small>${esc(r.name)}</small></td><td class="px">${r.price.toFixed(4)}</td>${P.map(p => heat(r.changes[p], max[p])).join("")}</tr>`).join("")}
+  </tbody></table>`;
+  document.querySelectorAll("#fxTable tbody tr").forEach(tr => tr.onclick = () => { fxSel = +tr.dataset.i; renderFx(); });
+  const r = d.rows[fxSel] || d.rows[0];
+  if ($("fxChart").dataset.sym !== r.symbol){ $("fxChart").dataset.sym = r.symbol; tvChart($("fxChart"), [[`${r.code} to EGP`, r.symbol + "|12M"]], 360); }
+}
+const fmtVal = (v, u) => v == null ? "–" : u === "%" ? v.toFixed(2) + "%" :
+  (u === "usd" || u === "egp") ? (Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(2) + " bn" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + " m" : v.toFixed(0)) + (u === "usd" ? " USD" : " EGP") :
+  v >= 1e6 ? (v / 1e6).toFixed(2) + " m" : (+v.toFixed(2)).toLocaleString("en");
+let econDone = false;
+function renderEcon(){
+  const d = S.econ;
+  if (!d || !d.rows){ $("econTable").innerHTML = `<p class="note">Indicators will appear after the next automatic update.</p>`; }
+  else {
+    $("econNote").textContent = `Source: TradingView · latest official figures · checked ${cairo(d.updated)} Cairo`;
+    const groups = [...new Set(d.rows.map(r => r.group))];
+    const max = Math.max(...d.rows.map(r => Math.abs(r.change_pct || 0)).filter(x => x < 200));
+    $("econTable").innerHTML = `<table><thead><tr><th>Indicator</th><th>Latest</th><th>Previous</th><th>Change</th></tr></thead><tbody>
+      ${groups.map(g => `<tr><th class="grp" colspan="4">${esc(g)}</th></tr>` + d.rows.filter(r => r.group === g).map(r =>
+        `<tr title="${esc(r.description || "")}"><td class="cur">${esc(r.label)}</td><td class="px">${fmtVal(r.value, r.unit)}</td><td>${fmtVal(r.previous, r.unit)}</td>${heat(r.change_pct, max)}</tr>`).join("")).join("")}
+    </tbody></table><p class="note">Change is the percentage change from the previous official reading. Green means the figure went up, red means it went down; whether that is good depends on the indicator (higher inflation is bad, higher reserves are good).</p>`;
+  }
+  if (!econDone){
+    econDone = true;
+    tvChart($("econChart"), [["Interest rate", "ECONOMICS:EGINTR|60M"], ["Inflation", "ECONOMICS:EGIRYY|60M"], ["GDP growth", "ECONOMICS:EGGDPYY|60M"],
+      ["Unemployment", "ECONOMICS:EGUR|60M"], ["FX reserves", "ECONOMICS:EGFER|60M"], ["Debt to GDP", "ECONOMICS:EGGDG|60M"]], 440);
+    tvWidget($("econCal"), "embed-widget-events.js", {colorTheme: "light", isTransparent: true, width: "100%", height: 480, locale: "en",
+      importanceFilter: "0,1", countryFilter: "eg,us,sa,ae"});
+  }
+}
+
 function renderImpact(){
   const d = S.impact;
   if (!d){ $("impactView").innerHTML = `<div class="empty">The impact sheet will appear after the next automatic update.</div>`; return; }
@@ -590,7 +550,7 @@ function rumorScore(s){
   return `<div class="score" title="Plausibility (0-100)"><div class="n" style="color:${col}">${s.plausibility}</div><div class="lbl">Plausibility</div><div class="meter"><i style="width:${s.plausibility}%;background:${col}"></i></div></div>`;
 }
 
-const MODES = ["news", "us", "gulf", "rumors", "impact"];
+const MODES = ["news", "us", "gulf", "rumors", "econ", "impact"];
 const modeFromHash = () => { const h = location.hash.slice(1); return MODES.includes(h) ? h : "news"; };
 function route(){ S.mode = modeFromHash(); S.shown = 30; render(); }
 addEventListener("hashchange", route);

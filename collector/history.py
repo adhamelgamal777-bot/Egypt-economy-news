@@ -99,7 +99,7 @@ def build():
             actual = []  # too out of date to chart
         item["history"] = actual
         r = econ.get(tv) if tv else None
-        if r and actual and abs(r.get("value", 0) - actual[-1]["value"]) < 1e-6 * max(1, abs(actual[-1]["value"])):
+        if key == "gdp" and r and actual and abs(r.get("value", 0) - actual[-1]["value"]) < 1e-6 * max(1, abs(actual[-1]["value"])):
             r = None  # the "latest" reading is just last year's figure again
         if r and r.get("value") is not None:
             item["latest"] = {"value": r["value"], "previous": r.get("previous"), "date": now.date().isoformat(),

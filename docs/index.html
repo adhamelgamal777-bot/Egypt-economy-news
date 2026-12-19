@@ -587,7 +587,9 @@ function drawKey(ind){
   let v0 = Math.min(...vs), v1 = Math.max(...vs); const pad = (v1 - v0) * 0.12 || Math.abs(v1) * 0.1 || 1; v0 -= pad; v1 += pad;
   if (v0 > 0 && v0 < (v1 - v0) * 0.6) v0 = 0;
   const X = x => m.l + (x - x0) / (x1 - x0) * (W - m.l - m.r), Y = v => m.t + (1 - (v - v0) / (v1 - v0)) * (H - m.t - m.b);
-  const ticks = [...Array(5)].map((_, i) => v0 + (v1 - v0) * i / 4);
+  const raw = (v1 - v0) / 4, mag = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => k >= raw);
+  v0 = Math.floor(v0 / st) * st; v1 = Math.ceil(v1 / st) * st;
+  const ticks = []; for (let t = v0; t <= v1 + st / 2; t += st) ticks.push(t);
   const years = []; for (let y = Math.ceil(x0); y <= x1; y += Math.max(1, Math.ceil((x1 - x0) / 10))) years.push(y);
   const path = arr => arr.map((p, i) => {
     if (!i) return `M${X(p.x)},${Y(p.v)}`;

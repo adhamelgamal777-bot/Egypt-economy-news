@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T16:06:20.102498+00:00",
+ "updated": "2026-12-19T16:44:22.099484+00:00",
  "title": "US economy",
- "count": 92,
+ "count": 95,
  "stories": [
   {
    "id": "74a96b1d717e",
@@ -24,7 +24,7 @@
    "base": 27.75,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 72,
-   "rank": 23.26
+   "rank": 22.84
   },
   {
    "id": "eb5bd1e943e4",
@@ -46,7 +46,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 58,
-   "rank": 18.34
+   "rank": 18.01
   },
   {
    "id": "8d3af5f4d44a",
@@ -69,7 +69,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 62,
-   "rank": 15.87
+   "rank": 15.58
   },
   {
    "id": "e875a593fe4c",
@@ -91,7 +91,29 @@
    "base": 18.95,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 58,
-   "rank": 15.55
+   "rank": 15.26
+  },
+  {
+   "id": "f1b90b6d8b17",
+   "title": "أميركا تنفي خطط استبدال المراقبين الجويين بالذكاء الاصطناعي",
+   "link": "https://www.skynewsarabia.com/technology/1912372-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D9%86%D9%81%D9%8A-%D8%AE%D8%B7%D8%B7-%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+   "summary": "نفت إدارة الطيران الفيدرالية الأميركية، السبت، وجود خطط لاستبدال مراقبي الحركة الجوية بالذكاء الاصطناعي، ردا على تقرير نشرته صحيفة \"نيويورك تايمز\" بشأن مساع لإسناد بعض مهام المراقبة الجوية إلى هذه التكنولوجيا.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-19T16:41:58+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-19T16:44:22.099484+00:00",
+   "importance": 48,
+   "rank": 14.48
   },
   {
    "id": "59aa2599951c",
@@ -114,7 +136,7 @@
    "base": 18.57,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 14.41
+   "rank": 14.15
   },
   {
    "id": "d569d43f6b3d",
@@ -136,7 +158,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 14.36
+   "rank": 14.1
   },
   {
    "id": "4b4c783ee9f8",
@@ -160,7 +182,7 @@
    "base": 24.62,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 67,
-   "rank": 14.08
+   "rank": 13.82
   },
   {
    "id": "d5a32ca0f707",
@@ -184,7 +206,29 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 14.04
+   "rank": 13.79
+  },
+  {
+   "id": "283a3cb40243",
+   "title": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-playing-fire-rate-hikes-132035283.html",
+   "summary": "Key TakeawaysMoody’s Analytics chief economist Mark Zandi warned that the Fed is “playing with fire” with more rate hikes after its Dec. 9 increase.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-19T05:20:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.0,
+   "first_seen": "2026-12-19T16:44:22.099484+00:00",
+   "importance": 58,
+   "rank": 13.67
   },
   {
    "id": "660440d74810",
@@ -207,7 +251,7 @@
    "base": 30.01,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 74,
-   "rank": 13.61
+   "rank": 13.36
   },
   {
    "id": "e5a76c3a0e53",
@@ -230,7 +274,7 @@
    "base": 22.38,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 64,
-   "rank": 13.45
+   "rank": 13.21
   },
   {
    "id": "b5649e8512d4",
@@ -253,7 +297,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 55,
-   "rank": 13.29
+   "rank": 13.05
   },
   {
    "id": "346c5c4baee8",
@@ -275,7 +319,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 56,
-   "rank": 12.42
+   "rank": 12.19
   },
   {
    "id": "de026b6a6d30",
@@ -297,7 +341,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 44,
-   "rank": 12.38
+   "rank": 12.15
   },
   {
    "id": "9b1cfb632cbd",
@@ -319,7 +363,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 44,
-   "rank": 12.33
+   "rank": 12.11
   },
   {
    "id": "d653c9c264f5",
@@ -341,7 +385,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 44,
-   "rank": 11.67
+   "rank": 11.46
   },
   {
    "id": "4934f33a9846",
@@ -363,7 +407,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 48,
-   "rank": 11.42
+   "rank": 11.21
   },
   {
    "id": "0488e6c5b394",
@@ -385,7 +429,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 41,
-   "rank": 10.83
+   "rank": 10.63
   },
   {
    "id": "ffd3db7a9d54",
@@ -407,7 +451,7 @@
    "base": 20.5,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 61,
-   "rank": 10.52
+   "rank": 10.33
   },
   {
    "id": "4b23be3e8137",
@@ -429,7 +473,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 52,
-   "rank": 10.28
+   "rank": 10.1
   },
   {
    "id": "74b53b27fa8b",
@@ -453,7 +497,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 56,
-   "rank": 10.18
+   "rank": 9.99
   },
   {
    "id": "964f7fd2e53c",
@@ -475,7 +519,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 48,
-   "rank": 9.97
+   "rank": 9.79
   },
   {
    "id": "6d826534776b",
@@ -498,7 +542,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 62,
-   "rank": 9.77
+   "rank": 9.59
   },
   {
    "id": "b3ba9d6b03c1",
@@ -520,7 +564,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 37,
-   "rank": 9.65
+   "rank": 9.47
   },
   {
    "id": "172f0ccc5c66",
@@ -543,7 +587,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 9.3
+   "rank": 9.14
   },
   {
    "id": "161c2ab4fd99",
@@ -565,30 +609,7 @@
    "base": 18.46,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 57,
-   "rank": 9.27
-  },
-  {
-   "id": "655058423e97",
-   "title": "أسعار الذهب العالمية تتجه لتسجيل ثاني تراجع أسبوعي مع توقعات رفع الفائدة الأمريكية",
-   "link": "https://www.almasryalyoum.com/news/details/4441484",
-   "summary": "تراجعت أسعار الذهب اليوم الجمعة عالميًا، متجهًة نحو تسجيل انخفاض للأسبوع الثاني على التوالي، في ظل استمرار التضخم عند مستويات مرتفعة وتصريحات مسؤولي البنك ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Fed & interest rates",
-    "US inflation"
-   ],
-   "published": "2026-12-18T04:43:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 25.4,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 68,
-   "rank": 9.14
+   "rank": 9.1
   },
   {
    "id": "e258593bc3dc",
@@ -611,7 +632,30 @@
    "base": 18.34,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 57,
-   "rank": 9.14
+   "rank": 8.98
+  },
+  {
+   "id": "655058423e97",
+   "title": "أسعار الذهب العالمية تتجه لتسجيل ثاني تراجع أسبوعي مع توقعات رفع الفائدة الأمريكية",
+   "link": "https://www.almasryalyoum.com/news/details/4441484",
+   "summary": "تراجعت أسعار الذهب اليوم الجمعة عالميًا، متجهًة نحو تسجيل انخفاض للأسبوع الثاني على التوالي، في ظل استمرار التضخم عند مستويات مرتفعة وتصريحات مسؤولي البنك ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates",
+    "US inflation"
+   ],
+   "published": "2026-12-18T04:43:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 25.4,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 68,
+   "rank": 8.97
   },
   {
    "id": "b9dd61480ff1",
@@ -634,7 +678,7 @@
    "base": 18.37,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 9.01
+   "rank": 8.85
   },
   {
    "id": "a120a973dae3",
@@ -656,7 +700,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 8.72
+   "rank": 8.57
   },
   {
    "id": "d9d7076d19ac",
@@ -679,7 +723,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 8.61
+   "rank": 8.46
   },
   {
    "id": "7b4e4324056b",
@@ -702,7 +746,7 @@
    "base": 22.6,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 64,
-   "rank": 8.57
+   "rank": 8.42
   },
   {
    "id": "224c0f83dd14",
@@ -724,7 +768,7 @@
    "base": 20.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 8.53
+   "rank": 8.38
   },
   {
    "id": "21292422fb29",
@@ -746,7 +790,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 8.44
+   "rank": 8.28
   },
   {
    "id": "c9272bd09edc",
@@ -768,7 +812,29 @@
    "base": 11.7,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 41,
-   "rank": 8.35
+   "rank": 8.2
+  },
+  {
+   "id": "f76f80f1d612",
+   "title": "Global central banks enter 2027 at different hike speeds",
+   "link": "https://www.msn.com/en-us/money/companies/global-central-banks-enter-2027-at-different-hike-speeds/ar-AA2jRtUS",
+   "summary": "By Howard Schneider, William Schomberg and Balazs Koranyi WASHINGTON/LONDON/FRANKFURT, Dec 18 (Reuters) - The world's top central banks head into 2027 with the US Federal Reserve and Bank of Japan ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T16:00:00+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.5,
+   "first_seen": "2026-12-19T16:06:20.102498+00:00",
+   "importance": 53,
+   "rank": 8.08
   },
   {
    "id": "be050efd918c",
@@ -791,29 +857,7 @@
    "base": 17.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 8.22
-  },
-  {
-   "id": "f76f80f1d612",
-   "title": "Global central banks enter 2027 at different hike speeds",
-   "link": "https://www.msn.com/en-us/money/companies/global-central-banks-enter-2027-at-different-hike-speeds/ar-AA2jRtUS",
-   "summary": "By Howard Schneider, William Schomberg and Balazs Koranyi WASHINGTON/LONDON/FRANKFURT, Dec 18 (Reuters) - The world's top central banks head into 2027 with the US Federal Reserve and Bank of Japan ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T16:00:00+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.5,
-   "first_seen": "2026-12-19T16:06:20.102498+00:00",
-   "importance": 53,
-   "rank": 8.22
+   "rank": 8.07
   },
   {
    "id": "69d489cc9504",
@@ -836,7 +880,7 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 8.11
+   "rank": 7.97
   },
   {
    "id": "97dae669e674",
@@ -859,7 +903,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 8.09
+   "rank": 7.94
   },
   {
    "id": "260f44115925",
@@ -881,7 +925,7 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 8.0
+   "rank": 7.86
   },
   {
    "id": "b176ba5e8757",
@@ -904,7 +948,7 @@
    "base": 20.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 7.78
+   "rank": 7.64
   },
   {
    "id": "fc27eac17ee4",
@@ -927,7 +971,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 7.77
+   "rank": 7.63
   },
   {
    "id": "8841525a9e21",
@@ -949,7 +993,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 7.75
+   "rank": 7.61
   },
   {
    "id": "cb929155a0c7",
@@ -971,7 +1015,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 7.7
+   "rank": 7.56
   },
   {
    "id": "f4f8b32fb5af",
@@ -993,7 +1037,7 @@
    "base": 22.6,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 64,
-   "rank": 7.5
+   "rank": 7.36
   },
   {
    "id": "ba70a96d4f43",
@@ -1016,7 +1060,7 @@
    "base": 22.44,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 64,
-   "rank": 7.47
+   "rank": 7.33
   },
   {
    "id": "f2161d6e4655",
@@ -1038,7 +1082,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 52,
-   "rank": 7.41
+   "rank": 7.28
   },
   {
    "id": "69d01eb7b19a",
@@ -1060,7 +1104,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 7.23
+   "rank": 7.1
   },
   {
    "id": "6aa74ac70fb5",
@@ -1082,7 +1126,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 7.04
+   "rank": 6.91
   },
   {
    "id": "7769a3a86e69",
@@ -1104,7 +1148,7 @@
    "base": 19.4,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 7.02
+   "rank": 6.89
   },
   {
    "id": "ba97c8dd3691",
@@ -1126,7 +1170,7 @@
    "base": 16.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 53,
-   "rank": 6.97
+   "rank": 6.84
   },
   {
    "id": "b271fdeb85e5",
@@ -1148,7 +1192,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 6.93
+   "rank": 6.8
   },
   {
    "id": "6086373dba9a",
@@ -1171,7 +1215,29 @@
    "base": 16.82,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 53,
-   "rank": 6.82
+   "rank": 6.69
+  },
+  {
+   "id": "690f8903c18b",
+   "title": "المخاطر الجيوسياسية ترفع أسعار النفط",
+   "link": "https://www.albayan.ae/economy/1573059",
+   "summary": "أنهت أسعار النفط تعاملات الأسبوع على موجة صعود مع عودة علاوة المخاطر الجيوسياسية بقوة إلى واجهة التسعير، بعدما أثارت سلس ...",
+   "source": "البيان",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T22:18:00+00:00",
+   "sources": [
+    "البيان"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-19T16:44:22.099484+00:00",
+   "importance": 40,
+   "rank": 6.66
   },
   {
    "id": "9e05fb51eaef",
@@ -1193,7 +1259,7 @@
    "base": 19.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 6.75
+   "rank": 6.63
   },
   {
    "id": "79fa75d08862",
@@ -1215,7 +1281,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 6.73
+   "rank": 6.61
   },
   {
    "id": "e5c5d97e0447",
@@ -1237,7 +1303,7 @@
    "base": 9.0,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 6.55
+   "rank": 6.43
   },
   {
    "id": "c0498a1e888b",
@@ -1259,7 +1325,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 6.48
+   "rank": 6.36
   },
   {
    "id": "b8a621d08f19",
@@ -1281,7 +1347,7 @@
    "base": 13.2,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 45,
-   "rank": 6.43
+   "rank": 6.31
   },
   {
    "id": "fea01fd6c438",
@@ -1304,12 +1370,12 @@
    "base": 17.46,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 6.41
+   "rank": 6.29
   },
   {
    "id": "39a41d02cef6",
    "title": "انتعاشة التكنولوجيا تقود أسواق العالم..«ناسداك» يقفز 5.5%",
-   "link": "https://www.alkhaleej.ae/2026-12-19/اقتصاد/أسواق-عربية-وعالمية/انتعاشة-التكنولوجيا-تقود-أسواق-العالمناسداك-يقفز-55",
+   "link": "https://www.alkhaleej.ae/2026-12-19/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%86%D8%AA%D8%B9%D8%A7%D8%B4%D8%A9-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D9%88%D8%AF-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%AF%D8%A7%D9%83-%D9%8A%D9%82%D9%81%D8%B2-55",
    "summary": "اختتمت مؤشرات الأسهم الأمريكية الرئيسية الأسبوع على ارتفاع، إذ ساهم انتعاش قوي لاحق لأسهم قطاع التكنولوجيا والذكاء الاصطناعي في تعويض جانب من الخسائر التي سُجلت مطلعه. وجاء التحول مدفوعاً بعودة الطلب ...",
    "source": "الخليج",
    "lang": "ar",
@@ -1326,7 +1392,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 43,
-   "rank": 6.35
+   "rank": 6.23
   },
   {
    "id": "69802899683f",
@@ -1349,7 +1415,7 @@
    "base": 22.2,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 64,
-   "rank": 6.3
+   "rank": 6.19
   },
   {
    "id": "8b8b3af012c6",
@@ -1371,7 +1437,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 6.3
+   "rank": 6.18
   },
   {
    "id": "ba6567609c10",
@@ -1394,7 +1460,7 @@
    "base": 25.85,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 69,
-   "rank": 6.29
+   "rank": 6.18
   },
   {
    "id": "204614f89fac",
@@ -1416,7 +1482,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 48,
-   "rank": 6.29
+   "rank": 6.17
   },
   {
    "id": "cab7d5360fd9",
@@ -1438,7 +1504,7 @@
    "base": 11.0,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 39,
-   "rank": 6.26
+   "rank": 6.15
   },
   {
    "id": "a4b2d2c41a0f",
@@ -1460,7 +1526,7 @@
    "base": 12.05,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 42,
-   "rank": 6.04
+   "rank": 5.93
   },
   {
    "id": "1d02d4143fae",
@@ -1482,7 +1548,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 44,
-   "rank": 6.0
+   "rank": 5.9
   },
   {
    "id": "0f7fe1657f07",
@@ -1510,7 +1576,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 54,
-   "rank": 5.8
+   "rank": 5.69
   },
   {
    "id": "f7cb8334d2dd",
@@ -1532,7 +1598,7 @@
    "base": 15.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 49,
-   "rank": 5.59
+   "rank": 5.49
   },
   {
    "id": "4306955dd1ea",
@@ -1554,7 +1620,7 @@
    "base": 16.71,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 53,
-   "rank": 5.58
+   "rank": 5.48
   },
   {
    "id": "4598befee3b4",
@@ -1576,13 +1642,13 @@
    "base": 11.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 5.52
+   "rank": 5.42
   },
   {
    "id": "11a42f138d5b",
-   "title": "Middle East Supply Concerns Underpin Crude Oil Prices",
-   "link": "https://finance.yahoo.com/energy/articles/middle-east-supply-concerns-underpin-163932997.html",
-   "summary": "January WTI crude oil (CLF27 ) is up +0.22 (+0.27%) today, and January RBOB gasoline (RBF27 ) is up +0.0004 (+0.02%). Crude oil and gasoline prices are moving higher today and posted 1-week highs.",
+   "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
+   "link": "https://finance.yahoo.com/energy/articles/crude-prices-slip-middle-east-201538682.html",
+   "summary": "January WTI crude oil (CLF27 ) closed down -0.26 (-0.32%) on Friday, and January RBOB gasoline (RBF27 ) closed down -0.0095 (-0.39%). Crude oil and gasoline prices fell from 1-week highs on Friday and ...",
    "source": "Yahoo Finance",
    "lang": "en",
    "topics": [
@@ -1593,17 +1659,12 @@
     "Yahoo Finance"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/crude-prices-slip-middle-east-201538682.html"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 13.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 46,
-   "rank": 5.44
+   "rank": 5.34
   },
   {
    "id": "b2002b533d26",
@@ -1625,7 +1686,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 43,
-   "rank": 5.4
+   "rank": 5.3
   },
   {
    "id": "21e7357762ba",
@@ -1647,7 +1708,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 42,
-   "rank": 5.24
+   "rank": 5.14
   },
   {
    "id": "676bd64bc8dd",
@@ -1669,7 +1730,7 @@
    "base": 20.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 5.12
+   "rank": 5.03
   },
   {
    "id": "1c58f92ecc90",
@@ -1691,7 +1752,7 @@
    "base": 19.6,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 59,
-   "rank": 4.89
+   "rank": 4.8
   },
   {
    "id": "5606ebafeb8f",
@@ -1713,7 +1774,7 @@
    "base": 9.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 36,
-   "rank": 4.82
+   "rank": 4.73
   },
   {
    "id": "ab620ccb7b41",
@@ -1735,7 +1796,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 41,
-   "rank": 4.72
+   "rank": 4.63
   },
   {
    "id": "7bbfd53917bf",
@@ -1757,7 +1818,7 @@
    "base": 11.7,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 41,
-   "rank": 4.59
+   "rank": 4.51
   },
   {
    "id": "724f8913cbe7",
@@ -1793,7 +1854,7 @@
    "base": 11.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 4.37
+   "rank": 4.29
   },
   {
    "id": "700f803f212e",
@@ -1820,7 +1881,7 @@
    "base": 11.75,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 41,
-   "rank": 4.37
+   "rank": 4.29
   },
   {
    "id": "45596d1f5555",
@@ -1842,7 +1903,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 44,
-   "rank": 4.25
+   "rank": 4.18
   },
   {
    "id": "341a889283a8",
@@ -1869,7 +1930,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 43,
-   "rank": 4.25
+   "rank": 4.18
   },
   {
    "id": "00ea32942d4a",
@@ -1891,7 +1952,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 54,
-   "rank": 4.24
+   "rank": 4.16
   },
   {
    "id": "ba727f88cabb",
@@ -1913,7 +1974,7 @@
    "base": 9.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 34,
-   "rank": 4.13
+   "rank": 4.06
   },
   {
    "id": "f7886dbfa8dc",
@@ -1935,7 +1996,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 41,
-   "rank": 3.92
+   "rank": 3.85
   },
   {
    "id": "92dd95fea168",
@@ -1957,7 +2018,7 @@
    "base": 10.7,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 39,
-   "rank": 3.87
+   "rank": 3.8
   },
   {
    "id": "dfe6acde56fa",
@@ -1979,7 +2040,7 @@
    "base": 7.65,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 29,
-   "rank": 3.67
+   "rank": 3.6
   },
   {
    "id": "a5e2583174b0",
@@ -2001,7 +2062,7 @@
    "base": 14.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 47,
-   "rank": 3.01
+   "rank": 2.95
   },
   {
    "id": "3024c2fe89f1",
@@ -2023,7 +2084,7 @@
    "base": 6.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 26,
-   "rank": 2.7
+   "rank": 2.65
   },
   {
    "id": "b1e1f3f040fe",
@@ -2045,7 +2106,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 44,
-   "rank": 2.68
+   "rank": 2.63
   },
   {
    "id": "7abc07eff132",
@@ -2067,7 +2128,7 @@
    "base": 5.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 21,
-   "rank": 2.39
+   "rank": 2.35
   },
   {
    "id": "26abfde14839",
@@ -2089,7 +2150,7 @@
    "base": 5.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 20,
-   "rank": 2.22
+   "rank": 2.18
   }
  ]
 }

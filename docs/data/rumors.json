@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:36:58.036712+00:00",
+ "updated": "2026-12-19T11:10:07.804786+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 9,
+ "count": 10,
  "stories": [
   {
    "id": "52c384d79314",
@@ -116,7 +116,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 17.4
+   "rank": 17.13
   },
   {
    "id": "eb0dc5fc0973",
@@ -148,7 +148,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 14.35
+   "rank": 14.12
   },
   {
    "id": "b9a0c7eab7c3",
@@ -178,7 +178,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 14.25
+   "rank": 14.03
   },
   {
    "id": "d0d7a92f61da",
@@ -207,7 +207,43 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 13.01
+   "rank": 12.81
+  },
+  {
+   "id": "d1ca7680dfe7",
+   "title": "الذهب في مصر يخسر 135 جنيهًا خلال أسبوع.. والطلب الصيني يقفز 71%",
+   "link": "https://www.cairo24.com/2550383",
+   "summary": "تراجعت أسعار الذهب في السوق المصرية خلال الأسبوع الممتد من 12 إلى 19 ديسمبر 2026، ليفقد جرام الذهب عيار 21 نحو 135 جنيهًا، متأثرًا بضغوط ارتفاع الدولار الأمريكي وتوقعات استمرار السياسة النقدية المتشدد ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Currency (EGP)",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T14:46:00+00:00",
+   "sources": [
+    "القاهرة 24",
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "مصراوي",
+     "link": "https://www.masrawy.com/news/news_economy/details/2026/12/19/3096212/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AE%D8%B3%D8%B1-135-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-2-2-"
+    }
+   ],
+   "rumor": "Analyst forecast",
+   "base": 15.14,
+   "plausibility": 58,
+   "why": [
+    "Analyst forecast: base 50",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-19T11:10:07.804786+00:00",
+   "importance": 50,
+   "rank": 8.4
   },
   {
    "id": "2c153b1792f8",
@@ -235,7 +271,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 8.51
+   "rank": 8.38
   },
   {
    "id": "9e05fb51eaef",
@@ -263,7 +299,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 7.91
+   "rank": 7.78
   },
   {
    "id": "657b13c6b5b4",
@@ -296,7 +332,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 7.33
+   "rank": 7.21
   },
   {
    "id": "4b84b6ca32c6",
@@ -325,7 +361,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 5.25
+   "rank": 5.17
   },
   {
    "id": "9cfd3df40bf5",
@@ -354,7 +390,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 4.27
+   "rank": 4.21
   }
  ]
 }

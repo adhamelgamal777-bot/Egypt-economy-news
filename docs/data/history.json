@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T18:14:33.476481+00:00",
+ "updated": "2026-12-19T18:16:55.631053+00:00",
  "indicators": [
   {
    "key": "gdp",
    "label": "GDP",
    "unit": "usd",
    "source": "World Bank",
-   "note": "Current US dollars, yearly (IMF)",
+   "note": "Current US dollars, yearly",
    "history": [
     {
      "year": 2000,
@@ -113,20 +113,14 @@
      "value": 365254631390.544
     }
    ],
-   "imf_projection": [],
-   "latest": {
-    "value": 365254631390.544,
-    "previous": 389059911003.566,
-    "date": "2026-12-19",
-    "source": "TradingView"
-   }
+   "imf_projection": []
   },
   {
    "key": "gdp_growth",
    "label": "Real GDP growth",
    "unit": "%",
    "source": "World Bank",
-   "note": "Yearly % change (IMF); latest is the newest quarter",
+   "note": "Yearly % change; latest is the newest quarter",
    "history": [
     {
      "year": 2000,
@@ -293,20 +287,14 @@
      "value": 20.0
     }
    ],
-   "imf_projection": [],
-   "latest": {
-    "value": 20,
-    "previous": 20.0,
-    "date": "2026-12-19",
-    "source": "TradingView"
-   }
+   "imf_projection": []
   },
   {
    "key": "inflation",
    "label": "Inflation rate",
    "unit": "%",
    "source": "World Bank",
-   "note": "Yearly average (IMF); latest is the newest monthly reading",
+   "note": "Yearly average; latest is the newest monthly reading",
    "history": [
     {
      "year": 2000,
@@ -426,7 +414,7 @@
    "label": "Unemployment rate",
    "unit": "%",
    "source": "World Bank",
-   "note": "Yearly (IMF); latest is the newest quarter",
+   "note": "Yearly; latest is the newest quarter",
    "history": [
     {
      "year": 2000,
@@ -660,13 +648,8 @@
    "label": "Government debt to GDP",
    "unit": "%",
    "source": "World Bank",
-   "note": "Yearly (IMF)",
-   "history": [
-    {
-     "year": 2007,
-     "value": 85.7885338345865
-    }
-   ],
+   "note": "Yearly",
+   "history": [],
    "imf_projection": [],
    "latest": {
     "value": 86.83,
@@ -680,7 +663,7 @@
    "label": "Current account (% of GDP)",
    "unit": "%",
    "source": "World Bank",
-   "note": "Yearly (IMF)",
+   "note": "Yearly",
    "history": [
     {
      "year": 2000,

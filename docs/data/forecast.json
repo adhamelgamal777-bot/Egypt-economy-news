@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:40:20.403698+00:00",
+ "updated": "2026-12-19T23:33:47.173966+00:00",
  "window_days": 30,
  "stories_read": 119,
  "items": [
@@ -29,7 +29,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.61
+     "weight": 0.609
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -37,7 +37,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.584
+     "weight": 0.583
     },
     {
      "title": "بعد تثبيت الفائدة.. اعرف أرباح شهادات بنك مصر",
@@ -45,7 +45,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.565
+     "weight": 0.564
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -53,7 +53,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "steady",
-     "weight": 0.168
+     "weight": 0.167
     },
     {
      "title": "«مصرفيون»: سعى «المركزى» لاحتواء التضخم فى 2027 وراء «تثبيت الفائدة»",
@@ -61,7 +61,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T18:07:00+00:00",
      "dir": "steady",
-     "weight": 0.166
+     "weight": 0.165
     },
     {
      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 15.018139481983162,
-   "low": 14.050883689189899,
-   "high": 15.985395274776426,
+   "forecast": 15.018255509127039,
+   "low": 14.050953305476224,
+   "high": 15.985557712777855,
    "call": "Up",
    "signal": -0.082,
    "confidence": "Low to medium",
@@ -99,7 +99,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.61
+     "weight": 0.609
     },
     {
      "title": "“إى إف جى هيرميس” تتوقع نمو الاقتصاد المصرى 4.7% فى 2027",
@@ -115,7 +115,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "down",
-     "weight": 0.168
+     "weight": 0.167
     },
     {
      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
@@ -164,11 +164,11 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.509830406712985,
-   "low": 4.2438982440277915,
-   "high": 4.775762569398179,
+   "forecast": 4.5099872251124875,
+   "low": 4.243992335067492,
+   "high": 4.775982115157483,
    "call": "Down",
-   "signal": -0.284,
+   "signal": -0.283,
    "confidence": "Low",
    "stories": 1,
    "reasoning": [
@@ -182,7 +182,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.595
+     "weight": 0.593
     }
    ],
    "imf": null
@@ -212,15 +212,15 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.531
+     "weight": 0.529
     },
     {
-     "title": "الآن في 6 بنوك.. سعر الدولار مقابل الجنيه المصري اليوم السبت 19-12-2026",
-     "link": "https://www.almasryalyoum.com/news/details/4442108",
+     "title": "سعر الدولار مقابل الجنيه المصري اليوم السبت 19-12-2026 قبل عودة عمل البنوك",
+     "link": "https://www.msn.com/ar-eg/money/economy/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-12-2026-%D9%82%D8%A8%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/ar-AA2jUThJ",
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.453
+     "weight": 0.452
     }
    ],
    "imf": null

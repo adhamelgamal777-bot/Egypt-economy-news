@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T13:43:13.224845+00:00",
- "net": -48,
+ "updated": "2026-12-19T14:37:15.863266+00:00",
+ "net": -47,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 25,
+   "stories": 26,
    "evidence": [
     {
      "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
@@ -19,6 +19,14 @@
      "lang": "en",
      "published": "2026-12-19T10:00:00+00:00",
      "signal": "bad"
+    },
+    {
+     "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
+     "link": "https://finance.yahoo.com/economy/policy/articles/goldman-sachs-cuts-2027-us-133500285.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-19T05:35:00+00:00",
+     "signal": "neutral"
     },
     {
      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-18T21:33:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "الدولار يضغط على أسعار العملات عالميًا مع توقع رفع سعر الفائدة يناير المقبل",
-     "link": "https://www.almasryalyoum.com/news/details/4441829",
-     "source": "المصري اليوم",
-     "lang": "ar",
-     "published": "2026-12-18T12:43:00+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -52,8 +52,8 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 65,
-   "stories": 19,
+   "strength": 67,
+   "stories": 20,
    "evidence": [
     {
      "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
@@ -81,7 +81,7 @@
     },
     {
      "title": "سعر الذهب فى مصر يسجل أول انخفاض أسبوعى خلال ديسمبر 2026",
-     "link": "https://www.youm7.com/story/2026/12/19/سعر-الذهب-فى-مصر-يسجل-أول-انخفاض-أسبوعى-خلال-ديسمبر/7658046",
+     "link": "https://www.youm7.com/story/2026/12/19/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B3%D8%AC%D9%84-%D8%A3%D9%88%D9%84-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%89-%D8%AE%D9%84%D8%A7%D9%84-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/7658046",
      "source": "اليوم السابع",
      "lang": "ar",
      "published": "2026-12-18T17:00:00+00:00",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 37,
-   "stories": 6,
+   "strength": 40,
+   "stories": 7,
    "evidence": [
     {
      "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 30,
+   "stories": 31,
    "evidence": [
     {
      "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",

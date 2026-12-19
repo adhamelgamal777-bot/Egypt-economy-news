@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:44:22.099484+00:00",
+ "updated": "2026-12-19T17:24:48.561216+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,8 +85,33 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 67,
+ "count": 71,
  "stories": [
+  {
+   "id": "dc41ad6e8979",
+   "title": "Suez Canal Bank offers small enterprises financing of up to EGP 15m through digital platform",
+   "link": "https://dailynewsegypt.com/2026/12/19/suez-canal-bank-offers-small-enterprises-financing-of-up-to-egp-15m-through-digital-platform/",
+   "summary": "Suez Canal Bank has introduced a range of new features on its digital platform dedicated to financing small enterprises, enabling eligible customers to obtain financing of up to EGP 15m at competitive interest rates. Customers can receive financing approval within just four days, with applications requiring only five essential documents, simplifying procedures and saving business […] The post Suez",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Monetary policy",
+    "IMF & financing",
+    "Banking sector",
+    "External sector"
+   ],
+   "published": "2026-12-19T16:51:27+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 23.8,
+   "first_seen": "2026-12-19T17:24:48.561216+00:00",
+   "importance": 66,
+   "rank": 23.42
+  },
   {
    "id": "1a713233bc37",
    "title": "يحيى العنانى: البنك الزراعى المصرى يوفر جميع التمويلات والقروض للشركات",
@@ -109,7 +134,7 @@
    "base": 21.25,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 62,
-   "rank": 20.04
+   "rank": 19.65
   },
   {
    "id": "da9a1cc90d4b",
@@ -132,7 +157,7 @@
    "base": 20.67,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 61,
-   "rank": 19.02
+   "rank": 18.66
   },
   {
    "id": "fae7411dc044",
@@ -155,7 +180,7 @@
    "base": 17.12,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 54,
-   "rank": 16.06
+   "rank": 15.75
   },
   {
    "id": "47d69461fb3f",
@@ -178,7 +203,30 @@
    "base": 20.1,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 60,
-   "rank": 15.42
+   "rank": 15.12
+  },
+  {
+   "id": "4dbdbacc3d8e",
+   "title": "Hospitality leads international investor interest in Egypt: EBRD",
+   "link": "https://dailynewsegypt.com/2026/12/19/hospitality-leads-international-investor-interest-in-egypt-ebrd/",
+   "summary": "George Maltezos, Associate Director and Regional Head of Southern and Eastern Mediterranean (SEMED) Real Estate at the European Bank for Reconstruction and Development (EBRD), described Egypt’s investment climate as “quite positive”, citing growing foreign direct investment (FDI), particularly from Gulf Cooperation Council (GCC) countries, and increasing international interest in the hospitality s",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-19T16:29:33+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.0,
+   "first_seen": "2026-12-19T17:24:48.561216+00:00",
+   "importance": 49,
+   "rank": 14.61
   },
   {
    "id": "9fc51a83c8d7",
@@ -200,7 +248,7 @@
    "base": 14.35,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 48,
-   "rank": 13.81
+   "rank": 13.54
   },
   {
    "id": "0785955d055a",
@@ -223,7 +271,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 54,
-   "rank": 13.79
+   "rank": 13.52
   },
   {
    "id": "cf9060b963a8",
@@ -247,7 +295,7 @@
    "base": 26.34,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 70,
-   "rank": 13.27
+   "rank": 13.01
   },
   {
    "id": "d7eb9c674e13",
@@ -269,7 +317,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 51,
-   "rank": 12.83
+   "rank": 12.58
   },
   {
    "id": "f6df7308fecb",
@@ -292,7 +340,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 54,
-   "rank": 12.73
+   "rank": 12.48
   },
   {
    "id": "b941e6a79ecc",
@@ -315,7 +363,7 @@
    "base": 13.77,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 47,
-   "rank": 12.72
+   "rank": 12.48
   },
   {
    "id": "4934f33a9846",
@@ -338,7 +386,7 @@
    "base": 16.08,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 52,
-   "rank": 12.43
+   "rank": 12.19
   },
   {
    "id": "abc3d43b7e83",
@@ -361,7 +409,7 @@
    "base": 17.8,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 55,
-   "rank": 11.81
+   "rank": 11.58
   },
   {
    "id": "ef099a220b78",
@@ -383,7 +431,7 @@
    "base": 12.05,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 42,
-   "rank": 11.46
+   "rank": 11.24
   },
   {
    "id": "0829c7c26222",
@@ -406,7 +454,7 @@
    "base": 17.2,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 54,
-   "rank": 11.08
+   "rank": 10.86
   },
   {
    "id": "4ce53ec8dadb",
@@ -430,7 +478,7 @@
    "base": 20.5,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 61,
-   "rank": 10.94
+   "rank": 10.73
   },
   {
    "id": "9fc63ea7103a",
@@ -454,7 +502,7 @@
    "base": 21.32,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 62,
-   "rank": 10.92
+   "rank": 10.71
   },
   {
    "id": "c11c5e563760",
@@ -478,7 +526,29 @@
    "base": 25.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 68,
-   "rank": 10.64
+   "rank": 10.44
+  },
+  {
+   "id": "d38752edf2c5",
+   "title": "Hisham Talaat Moustafa: Noor investment reached EGP 240bn in four years",
+   "link": "https://dailynewsegypt.com/2026/12/19/hisham-talaat-moustafa-noor-investment-reached-egp-240bn-in-four-years/",
+   "summary": "Hisham Talaat Moustafa, CEO and managing director of Talaat Moustafa Group Holding, said investment in Noor reached EGP 240bn over four years. He spoke at a press conference after Prime Minister Mostafa Madbouly opened the city in Capital Gardens, a partnership between the state and the private sector. He said the project has created 50,000 […] The post Hisham Talaat Moustafa: Noor investment reac",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-19T16:14:13+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-19T17:24:48.561216+00:00",
+   "importance": 38,
+   "rank": 10.25
   },
   {
    "id": "26ce86e15a58",
@@ -501,7 +571,7 @@
    "base": 17.65,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 10.02
+   "rank": 9.83
   },
   {
    "id": "74b53b27fa8b",
@@ -525,7 +595,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 56,
-   "rank": 9.99
+   "rank": 9.8
   },
   {
    "id": "ba1da2537d57",
@@ -547,7 +617,7 @@
    "base": 10.9,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 39,
-   "rank": 9.91
+   "rank": 9.72
   },
   {
    "id": "f7628be4a4f3",
@@ -573,7 +643,7 @@
    "base": 23.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 9.67
+   "rank": 9.49
   },
   {
    "id": "2bcad0e7f2a1",
@@ -595,7 +665,7 @@
    "base": 16.6,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 53,
-   "rank": 9.42
+   "rank": 9.24
   },
   {
    "id": "69d01eb7b19a",
@@ -618,7 +688,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 9.3
+   "rank": 9.12
   },
   {
    "id": "4598befee3b4",
@@ -642,7 +712,7 @@
    "base": 20.15,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 60,
-   "rank": 9.3
+   "rank": 9.12
   },
   {
    "id": "b6c1d5e2fa6d",
@@ -670,7 +740,7 @@
    "base": 20.14,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 60,
-   "rank": 9.13
+   "rank": 8.95
   },
   {
    "id": "fd053ddffffa",
@@ -694,7 +764,7 @@
    "base": 25.53,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 69,
-   "rank": 8.88
+   "rank": 8.71
   },
   {
    "id": "5b81d34165ea",
@@ -716,7 +786,7 @@
    "base": 13.9,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 47,
-   "rank": 8.81
+   "rank": 8.64
   },
   {
    "id": "964f7fd2e53c",
@@ -738,7 +808,7 @@
    "base": 13.0,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 45,
-   "rank": 8.78
+   "rank": 8.61
   },
   {
    "id": "f319c630f2bb",
@@ -760,7 +830,7 @@
    "base": 16.0,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 52,
-   "rank": 8.67
+   "rank": 8.5
   },
   {
    "id": "db1725600765",
@@ -782,7 +852,7 @@
    "base": 16.6,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 53,
-   "rank": 8.35
+   "rank": 8.19
   },
   {
    "id": "78f8659cd213",
@@ -805,7 +875,7 @@
    "base": 21.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 62,
-   "rank": 8.28
+   "rank": 8.12
   },
   {
    "id": "2bfd7c7a61e1",
@@ -829,7 +899,7 @@
    "base": 24.48,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 67,
-   "rank": 8.25
+   "rank": 8.09
   },
   {
    "id": "6c687bcbe9e2",
@@ -847,12 +917,40 @@
     "مصراوي"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "مصراوي",
+     "link": "https://www.masrawy.com/news/news_economy/details/2026/12/19/3096212/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AE%D8%B3%D8%B1-135-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-2-2-"
+    }
+   ],
    "rumor": null,
    "base": 11.45,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 41,
-   "rank": 7.64
+   "rank": 7.5
+  },
+  {
+   "id": "d552d8b21cee",
+   "title": "Opinion | Beyond the tap: Building a seamless, secure digital economy in Egypt",
+   "link": "https://dailynewsegypt.com/2026/12/19/opinion-beyond-the-tap-building-a-seamless-secure-digital-economy-in-egypt/",
+   "summary": "Digital transformation is often discussed in terms of infrastructure, regulation and investment, but its success is ultimately measured in a much simpler setting: the checkout counter. True transformation happens when digital payments stop being an occasional alternative and become the natural way people pay. That is the significance of the recent introduction of Android Issuer […] The post Opinio",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Regulation",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-19T16:04:28+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.3,
+   "first_seen": "2026-12-19T17:24:48.561216+00:00",
+   "importance": 28,
+   "rank": 7.02
   },
   {
    "id": "36783a6d30b0",
@@ -874,7 +972,7 @@
    "base": 15.0,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 49,
-   "rank": 7.13
+   "rank": 7.0
   },
   {
    "id": "78054160257d",
@@ -896,7 +994,7 @@
    "base": 10.6,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 38,
-   "rank": 7.12
+   "rank": 6.98
   },
   {
    "id": "ea697385e01a",
@@ -920,7 +1018,7 @@
    "base": 19.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 7.05
+   "rank": 6.91
   },
   {
    "id": "cab7d5360fd9",
@@ -942,7 +1040,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 42,
-   "rank": 6.7
+   "rank": 6.58
   },
   {
    "id": "8ba290305178",
@@ -965,7 +1063,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 6.61
+   "rank": 6.48
   },
   {
    "id": "749f728addf9",
@@ -987,7 +1085,7 @@
    "base": 16.6,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 53,
-   "rank": 6.16
+   "rank": 6.04
   },
   {
    "id": "fb4bb3251b92",
@@ -1010,7 +1108,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 6.05
+   "rank": 5.94
   },
   {
    "id": "510ed009b457",
@@ -1032,7 +1130,7 @@
    "base": 11.35,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 40,
-   "rank": 5.92
+   "rank": 5.81
   },
   {
    "id": "5c484f3f96b8",
@@ -1054,7 +1152,7 @@
    "base": 13.45,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 46,
-   "rank": 5.87
+   "rank": 5.76
   },
   {
    "id": "724f8913cbe7",
@@ -1076,7 +1174,7 @@
    "also": [
     {
      "source": "المصري اليوم",
-     "link": "https://www.msn.com/ar-eg/money/economy/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-12-2026-%D9%82%D8%A8%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/ar-AA2jUThJ"
+     "link": "https://www.msn.com/ar-eg/news/other/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-12-2026-%D9%82%D8%A8%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/ar-AA2jUThJ"
     },
     {
      "source": "المصري اليوم",
@@ -1087,7 +1185,7 @@
    "base": 15.82,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 5.77
+   "rank": 5.66
   },
   {
    "id": "0f5edb0e3ceb",
@@ -1109,7 +1207,7 @@
    "base": 11.46,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 5.61
+   "rank": 5.5
   },
   {
    "id": "341a889283a8",
@@ -1137,7 +1235,7 @@
    "base": 16.6,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 53,
-   "rank": 5.59
+   "rank": 5.48
   },
   {
    "id": "5107fc3874e5",
@@ -1160,7 +1258,7 @@
    "base": 13.38,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 46,
-   "rank": 5.48
+   "rank": 5.37
   },
   {
    "id": "5eb3355ab275",
@@ -1183,7 +1281,7 @@
    "base": 10.58,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 38,
-   "rank": 5.46
+   "rank": 5.36
   },
   {
    "id": "a9ff49bb9e2d",
@@ -1206,7 +1304,7 @@
    "base": 11.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 39,
-   "rank": 5.38
+   "rank": 5.28
   },
   {
    "id": "5e051340de12",
@@ -1228,6 +1326,10 @@
    "also": [
     {
      "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4442033"
+    },
+    {
+     "source": "المصري اليوم",
      "link": "https://www.almasryalyoum.com/news/details/4442167"
     }
    ],
@@ -1235,7 +1337,7 @@
    "base": 10.15,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 37,
-   "rank": 5.29
+   "rank": 5.19
   },
   {
    "id": "2d6c9db68dbb",
@@ -1257,7 +1359,7 @@
    "base": 10.8,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 39,
-   "rank": 5.29
+   "rank": 5.18
   },
   {
    "id": "c012aadf1481",
@@ -1279,13 +1381,39 @@
     {
      "source": "المصري اليوم",
      "link": "https://www.almasryalyoum.com/news/details/4442221"
+    },
+    {
+     "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/19/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84/7658047"
     }
    ],
    "rumor": null,
    "base": 11.51,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 41,
-   "rank": 5.27
+   "rank": 5.16
+  },
+  {
+   "id": "e2d12d2e7574",
+   "title": "الذهب يفقد 135 جنيهًا في أسبوع.. سعر عيار 21 الآن بالصاغة",
+   "link": "https://www.almasryalyoum.com/news/details/4442346",
+   "summary": "تراجعت أسعار الذهب في مصر خلال تعاملات الأسبوع الممتد من 12 إلى 19 ديسمبر 2026، ليفقد جرام الذهب عيار 21 نحو 135 جنيهًا، منخفضًا من 5935 جنيهًا إلى 5800 جنيه، بنسبة تراجع بلغت 2.27%.جاء ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T15:33:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.85,
+   "first_seen": "2026-12-19T12:05:08.229514+00:00",
+   "importance": 39,
+   "rank": 5.14
   },
   {
    "id": "4d8602a938c8",
@@ -1308,29 +1436,7 @@
    "base": 13.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 46,
-   "rank": 4.98
-  },
-  {
-   "id": "e2d12d2e7574",
-   "title": "الذهب يفقد 135 جنيهًا في أسبوع.. سعر عيار 21 الآن بالصاغة",
-   "link": "https://www.almasryalyoum.com/news/details/4442346",
-   "summary": "تراجعت أسعار الذهب في مصر خلال تعاملات الأسبوع الممتد من 12 إلى 19 ديسمبر 2026، ليفقد جرام الذهب عيار 21 نحو 135 جنيهًا، منخفضًا من 5935 جنيهًا إلى 5800 جنيه، بنسبة تراجع بلغت 2.27%.جاء ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T15:33:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.05,
-   "first_seen": "2026-12-19T12:05:08.229514+00:00",
-   "importance": 37,
-   "rank": 4.86
+   "rank": 4.89
   },
   {
    "id": "26abfde14839",
@@ -1353,7 +1459,7 @@
    "base": 11.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 39,
-   "rank": 4.8
+   "rank": 4.7
   },
   {
    "id": "659f2fba8530",
@@ -1375,7 +1481,7 @@
    "base": 13.45,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 46,
-   "rank": 4.68
+   "rank": 4.59
   },
   {
    "id": "f6b4cc8e72ba",
@@ -1397,7 +1503,7 @@
    "base": 11.51,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 4.41
+   "rank": 4.32
   },
   {
    "id": "ff59a6b2b724",
@@ -1419,7 +1525,7 @@
    "base": 10.3,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 37,
-   "rank": 4.14
+   "rank": 4.06
   },
   {
    "id": "9303aad796d9",
@@ -1441,7 +1547,7 @@
    "base": 10.3,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 3.98
+   "rank": 3.9
   },
   {
    "id": "5219e0277863",
@@ -1463,7 +1569,7 @@
    "base": 11.35,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 40,
-   "rank": 3.97
+   "rank": 3.89
   },
   {
    "id": "aed6471f3136",
@@ -1486,7 +1592,7 @@
    "base": 10.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 38,
-   "rank": 3.79
+   "rank": 3.72
   },
   {
    "id": "700f803f212e",
@@ -1514,7 +1620,7 @@
    "base": 10.18,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 37,
-   "rank": 3.72
+   "rank": 3.64
   },
   {
    "id": "09d44bafc40a",
@@ -1536,7 +1642,7 @@
    "base": 7.45,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 29,
-   "rank": 3.58
+   "rank": 3.51
   },
   {
    "id": "d6fc73e89cbb",
@@ -1559,7 +1665,7 @@
    "base": 6.62,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 26,
-   "rank": 3.57
+   "rank": 3.5
   },
   {
    "id": "54049786a021",
@@ -1581,7 +1687,7 @@
    "base": 10.3,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 3.56
+   "rank": 3.49
   },
   {
    "id": "5a5f53cfd2cc",
@@ -1604,7 +1710,7 @@
    "base": 10.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 3.41
+   "rank": 3.35
   },
   {
    "id": "2f39e6c9c835",
@@ -1626,7 +1732,7 @@
    "base": 10.6,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 38,
-   "rank": 2.32
+   "rank": 2.28
   },
   {
    "id": "eef979d60083",
@@ -1648,7 +1754,7 @@
    "base": 5.05,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 21,
-   "rank": 2.26
+   "rank": 2.21
   }
  ]
 }

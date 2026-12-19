@@ -493,8 +493,16 @@ function renderFx(){
   if ($("fxChart").dataset.sym !== r.symbol){ $("fxChart").dataset.sym = r.symbol; tvChart($("fxChart"), [[`${r.code} to EGP`, r.symbol + "|12M"]], 360); }
 }
 const fmtVal = (v, u) => v == null ? "–" : u === "%" ? v.toFixed(2) + "%" :
-  (u === "usd" || u === "egp") ? (Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(2) + " bn" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + " m" : v.toFixed(0)) + (u === "usd" ? " USD" : " EGP") :
+  (u === "usd" || u === "egp") ? (Math.abs(v) >= 1e12 ? (v / 1e12).toFixed(2) + " tn" : Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(2) + " bn" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + " m" : v.toFixed(0)) + (u === "usd" ? " USD" : " EGP") :
   v >= 1e6 ? (v / 1e6).toFixed(2) + " m" : (+v.toFixed(2)).toLocaleString("en");
+function econChange(r, max){
+  if (r.previous == null) return `<td style="color:var(--ink-3)">–</td>`;
+  const diff = r.value - r.previous;
+  const txt = r.unit === "%" ? `${diff > 0 ? "+" : ""}${diff.toFixed(2)} pts` : `${diff > 0 ? "+" : ""}${fmtVal(diff, r.unit)}`;
+  const t = Math.min(1, Math.abs(r.change_pct || 0) / (max || 1)), pct = Math.round(18 + Math.sqrt(t) * 62);
+  const bg = Math.abs(diff) < 1e-9 ? "#f1f3f2" : `color-mix(in srgb, ${diff > 0 ? "#1b7a3d" : "#e03b3b"} ${pct}%, white)`;
+  return `<td style="background:${bg};color:${pct > 55 ? "#fff" : "var(--ink)"};font-weight:600">${Math.abs(diff) < 1e-9 ? "0" : txt}</td>`;
+}
 let econDone = false;
 function renderEcon(){
   const d = S.econ;
@@ -505,8 +513,8 @@ function renderEcon(){
     const max = Math.max(...d.rows.map(r => Math.abs(r.change_pct || 0)).filter(x => x < 200));
     $("econTable").innerHTML = `<table><thead><tr><th>Indicator</th><th>Latest</th><th>Previous</th><th>Change</th></tr></thead><tbody>
       ${groups.map(g => `<tr><th class="grp" colspan="4">${esc(g)}</th></tr>` + d.rows.filter(r => r.group === g).map(r =>
-        `<tr title="${esc(r.description || "")}"><td class="cur">${esc(r.label)}</td><td class="px">${fmtVal(r.value, r.unit)}</td><td>${fmtVal(r.previous, r.unit)}</td>${heat(r.change_pct, max)}</tr>`).join("")).join("")}
-    </tbody></table><p class="note">Change is the percentage change from the previous official reading. Green means the figure went up, red means it went down; whether that is good depends on the indicator (higher inflation is bad, higher reserves are good).</p>`;
+        `<tr title="${esc(r.description || "")}"><td class="cur">${esc(r.label)}</td><td class="px">${fmtVal(r.value, r.unit)}</td><td>${fmtVal(r.previous, r.unit)}</td>${econChange(r, max)}</tr>`).join("")).join("")}
+    </tbody></table><p class="note">Change is the move from the previous official reading: in percentage points for rates, and in value for amounts. Green means the figure went up, red means it went down; whether that is good depends on the indicator (higher inflation is bad, higher reserves are good).</p>`;
   }
   if (!econDone){
     econDone = true;

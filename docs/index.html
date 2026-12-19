@@ -549,9 +549,8 @@ function econChange(r, max){
 const KEYS = ["gdp", "gdp_growth", "interest", "inflation", "unemployment", "reserves", "debt", "current_account"];
 const K = {sel: "interest", range: "10Y", style: "line"};
 const fmtK = (v, u) => v == null ? "–" : u === "egp_rate" ? v.toFixed(2) + " EGP" : fmtVal(v, u);
-const KSYM = ["ECONOMICS:EGGDP", "ECONOMICS:EGGDPYY", "ECONOMICS:EGINTR", "ECONOMICS:EGIRYY", "ECONOMICS:EGCIR", "ECONOMICS:EGUR",
-  "ECONOMICS:EGFER", "ECONOMICS:EGGDG", "ECONOMICS:EGCA", "ECONOMICS:EGBOT", "ECONOMICS:EGEXP", "ECONOMICS:EGIMP", "ECONOMICS:EGM2",
-  "ECONOMICS:EGFDI", "ECONOMICS:EGTA"];
+const KSYM = ["ECONOMICS:EGGDP", "ECONOMICS:EGINTR", "ECONOMICS:EGIRYY", "ECONOMICS:EGCIR", "ECONOMICS:EGUR",
+  "ECONOMICS:EGFER", "ECONOMICS:EGGDG", "ECONOMICS:EGCA", "ECONOMICS:EGEXP", "ECONOMICS:EGIMP", "ECONOMICS:EGM2"];
 let kSym = "ECONOMICS:EGINTR";
 function renderKeys(){
   const d = S.econ;
@@ -608,7 +607,7 @@ function renderEcon(){
   }
   if (!econDone){
     econDone = true;
-    tvChart($("econChart"), [["Interest rate", "ECONOMICS:EGINTR|60M"], ["Inflation", "ECONOMICS:EGIRYY|60M"], ["GDP growth", "ECONOMICS:EGGDPYY|60M"],
+    tvChart($("econChart"), [["Interest rate", "ECONOMICS:EGINTR|60M"], ["Inflation", "ECONOMICS:EGIRYY|60M"],
       ["Unemployment", "ECONOMICS:EGUR|60M"], ["FX reserves", "ECONOMICS:EGFER|60M"], ["Debt to GDP", "ECONOMICS:EGGDG|60M"]], 440);
     tvWidget($("econCal"), "embed-widget-events.js", {colorTheme: "light", isTransparent: true, width: "100%", height: 480, locale: "en",
       importanceFilter: "0,1", countryFilter: "eg,us,sa,ae"});

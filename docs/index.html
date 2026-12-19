@@ -260,9 +260,13 @@ function stampHeader(){
   if (!S.updated) return;
   $("updated").textContent = cairo(S.updated);
   const mins = (Date.now() - new Date(S.updated)) / 60000;
-  const next = new Date(new Date(S.updated).getTime() + 30 * 60000);
-  $("nextup").innerHTML = mins > 90 ? `<span class="late">Last update was ${Math.round(mins / 60)} h ago — GitHub may be delayed</span>` :
-    `Next automatic update around ${next.toLocaleTimeString("en-GB", {timeZone: "Africa/Cairo", hour: "2-digit", minute: "2-digit"})}`;
+  // GitHub's free scheduler starts runs at :07 and :37 past the hour, often up to ~30-60 minutes late.
+  const now = new Date(), slot = new Date(now);
+  slot.setUTCSeconds(0, 0);
+  slot.setUTCMinutes(now.getUTCMinutes() < 7 ? 7 : now.getUTCMinutes() < 37 ? 37 : 67);
+  const t = d => d.toLocaleTimeString("en-GB", {timeZone: "Africa/Cairo", hour: "2-digit", minute: "2-digit"});
+  $("nextup").innerHTML = mins > 90 ? `<span class="late">No update for ${Math.round(mins)} min — GitHub is running late</span>` :
+    `Updated ${Math.round(mins)} min ago · next check scheduled ${t(slot)} (GitHub may start it a little late)`;
 }
 const hm = d => { const t = new Date(d); const same = cairoDay(t) === cairoDay(Date.now());
   return t.toLocaleString("en-GB", {timeZone: "Africa/Cairo", ...(same ? {} : {day: "numeric", month: "short"}), hour: "2-digit", minute: "2-digit"}); };

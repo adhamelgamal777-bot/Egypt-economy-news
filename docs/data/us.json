@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T15:10:58.363541+00:00",
+ "updated": "2026-12-19T16:06:20.102498+00:00",
  "title": "US economy",
- "count": 89,
+ "count": 92,
  "stories": [
   {
    "id": "74a96b1d717e",
@@ -24,7 +24,7 @@
    "base": 27.75,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 72,
-   "rank": 23.89
+   "rank": 23.26
   },
   {
    "id": "eb5bd1e943e4",
@@ -46,7 +46,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 58,
-   "rank": 18.84
+   "rank": 18.34
   },
   {
    "id": "8d3af5f4d44a",
@@ -69,7 +69,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 62,
-   "rank": 16.29
+   "rank": 15.87
   },
   {
    "id": "e875a593fe4c",
@@ -91,30 +91,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 58,
-   "rank": 15.97
-  },
-  {
-   "id": "e5a76c3a0e53",
-   "title": "الحرب والعقوبات تعمّقان أزمة إيران.. الاقتصاد ينكمش 10.8%",
-   "link": "https://www.alarabiya.net/iran/2026/12/19/الحرب-والعقوبات-تعم-قان-ازمة-ايران-الاقتصاد-ينكمش-108",
-   "summary": "تتسع دائرة التراجع الاقتصادي في إيران، مع امتداد تداعيات الحرب وتشديد القيود التجارية والنفطية إلى قطاعات الإنتاج والاستثمار والاستهلاك، وسط ضغوط معيشية ...",
-   "source": "العربية",
-   "lang": "ar",
-   "topics": [
-    "Trade & tariffs",
-    "Oil & energy"
-   ],
-   "published": "2026-12-19T03:05:00+00:00",
-   "sources": [
-    "العربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 22.38,
-   "first_seen": "2026-12-19T15:10:58.363541+00:00",
-   "importance": 64,
-   "rank": 15.78
+   "rank": 15.55
   },
   {
    "id": "59aa2599951c",
@@ -137,7 +114,7 @@
    "base": 18.57,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 14.8
+   "rank": 14.41
   },
   {
    "id": "d569d43f6b3d",
@@ -159,7 +136,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 14.75
+   "rank": 14.36
   },
   {
    "id": "4b4c783ee9f8",
@@ -183,7 +160,7 @@
    "base": 24.62,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 67,
-   "rank": 14.46
+   "rank": 14.08
   },
   {
    "id": "d5a32ca0f707",
@@ -207,7 +184,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 14.42
+   "rank": 14.04
   },
   {
    "id": "660440d74810",
@@ -230,7 +207,53 @@
    "base": 30.01,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 74,
-   "rank": 13.97
+   "rank": 13.61
+  },
+  {
+   "id": "e5a76c3a0e53",
+   "title": "الحرب والعقوبات تعمّقان أزمة إيران.. الاقتصاد ينكمش 10.8%",
+   "link": "https://www.alarabiya.net/iran/2026/12/19/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B9%D9%85-%D9%82%D8%A7%D9%86-%D8%A7%D8%B2%D9%85%D8%A9-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%8A%D9%86%D9%83%D9%85%D8%B4-108",
+   "summary": "تتسع دائرة التراجع الاقتصادي في إيران، مع امتداد تداعيات الحرب وتشديد القيود التجارية والنفطية إلى قطاعات الإنتاج والاستثمار والاستهلاك، وسط ضغوط معيشية ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Trade & tariffs",
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T22:29:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 22.38,
+   "first_seen": "2026-12-19T15:10:58.363541+00:00",
+   "importance": 64,
+   "rank": 13.45
+  },
+  {
+   "id": "b5649e8512d4",
+   "title": "Warren Buffett's \"American Tailwind\" Just Got a 4.9% Productivity Boost",
+   "link": "https://finance.yahoo.com/economy/articles/warren-buffetts-american-tailwind-just-143501062.html",
+   "summary": "The late investor's favorite growth engine just picked up speed, and it might matter more than the Fed's next move.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "Jobs & growth"
+   ],
+   "published": "2026-12-19T06:35:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.5,
+   "first_seen": "2026-12-19T16:06:20.102498+00:00",
+   "importance": 55,
+   "rank": 13.29
   },
   {
    "id": "346c5c4baee8",
@@ -252,7 +275,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 56,
-   "rank": 12.75
+   "rank": 12.42
   },
   {
    "id": "de026b6a6d30",
@@ -274,7 +297,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 44,
-   "rank": 12.71
+   "rank": 12.38
   },
   {
    "id": "9b1cfb632cbd",
@@ -296,7 +319,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 44,
-   "rank": 12.66
+   "rank": 12.33
   },
   {
    "id": "d653c9c264f5",
@@ -318,7 +341,29 @@
    "base": 12.75,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 44,
-   "rank": 11.99
+   "rank": 11.67
+  },
+  {
+   "id": "4934f33a9846",
+   "title": "قلق في ليبيا عقب تعليق أميركا التعاملات مع «المصرف المركزي»",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5354604-%D9%82%D9%84%D9%82-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B9%D9%82%D8%A8-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A",
+   "summary": "يعيش الليبيون على وقع ارتباك وقلق واسع بعد الكشف عن تعليق مجلس الاحتياطي الفيدرالي الأميركي التعاملات المالية مع مصرف ليبيا المركزي.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-19T07:50:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-19T16:06:20.102498+00:00",
+   "importance": 48,
+   "rank": 11.42
   },
   {
    "id": "0488e6c5b394",
@@ -340,7 +385,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 41,
-   "rank": 11.12
+   "rank": 10.83
   },
   {
    "id": "ffd3db7a9d54",
@@ -362,7 +407,7 @@
    "base": 20.5,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 61,
-   "rank": 10.8
+   "rank": 10.52
   },
   {
    "id": "4b23be3e8137",
@@ -384,7 +429,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 52,
-   "rank": 10.56
+   "rank": 10.28
   },
   {
    "id": "74b53b27fa8b",
@@ -408,7 +453,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 56,
-   "rank": 10.45
+   "rank": 10.18
   },
   {
    "id": "964f7fd2e53c",
@@ -430,7 +475,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 48,
-   "rank": 10.24
+   "rank": 9.97
   },
   {
    "id": "6d826534776b",
@@ -453,7 +498,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 62,
-   "rank": 10.03
+   "rank": 9.77
   },
   {
    "id": "b3ba9d6b03c1",
@@ -475,7 +520,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 37,
-   "rank": 9.91
+   "rank": 9.65
   },
   {
    "id": "172f0ccc5c66",
@@ -498,7 +543,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 9.56
+   "rank": 9.3
   },
   {
    "id": "161c2ab4fd99",
@@ -520,7 +565,7 @@
    "base": 18.46,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 57,
-   "rank": 9.52
+   "rank": 9.27
   },
   {
    "id": "655058423e97",
@@ -543,7 +588,7 @@
    "base": 25.4,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 68,
-   "rank": 9.39
+   "rank": 9.14
   },
   {
    "id": "e258593bc3dc",
@@ -566,7 +611,7 @@
    "base": 18.34,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 57,
-   "rank": 9.39
+   "rank": 9.14
   },
   {
    "id": "b9dd61480ff1",
@@ -589,7 +634,7 @@
    "base": 18.37,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 9.26
+   "rank": 9.01
   },
   {
    "id": "a120a973dae3",
@@ -611,7 +656,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 8.96
+   "rank": 8.72
   },
   {
    "id": "d9d7076d19ac",
@@ -634,7 +679,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 8.85
+   "rank": 8.61
   },
   {
    "id": "7b4e4324056b",
@@ -657,7 +702,7 @@
    "base": 22.6,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 64,
-   "rank": 8.8
+   "rank": 8.57
   },
   {
    "id": "224c0f83dd14",
@@ -679,7 +724,7 @@
    "base": 20.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 8.76
+   "rank": 8.53
   },
   {
    "id": "21292422fb29",
@@ -701,7 +746,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 8.67
+   "rank": 8.44
   },
   {
    "id": "c9272bd09edc",
@@ -723,7 +768,7 @@
    "base": 11.7,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 41,
-   "rank": 8.58
+   "rank": 8.35
   },
   {
    "id": "be050efd918c",
@@ -746,7 +791,29 @@
    "base": 17.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 8.44
+   "rank": 8.22
+  },
+  {
+   "id": "f76f80f1d612",
+   "title": "Global central banks enter 2027 at different hike speeds",
+   "link": "https://www.msn.com/en-us/money/companies/global-central-banks-enter-2027-at-different-hike-speeds/ar-AA2jRtUS",
+   "summary": "By Howard Schneider, William Schomberg and Balazs Koranyi WASHINGTON/LONDON/FRANKFURT, Dec 18 (Reuters) - The world's top central banks head into 2027 with the US Federal Reserve and Bank of Japan ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T16:00:00+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.5,
+   "first_seen": "2026-12-19T16:06:20.102498+00:00",
+   "importance": 53,
+   "rank": 8.22
   },
   {
    "id": "69d489cc9504",
@@ -769,7 +836,7 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 8.33
+   "rank": 8.11
   },
   {
    "id": "97dae669e674",
@@ -792,7 +859,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 8.31
+   "rank": 8.09
   },
   {
    "id": "260f44115925",
@@ -814,7 +881,7 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 8.22
+   "rank": 8.0
   },
   {
    "id": "b176ba5e8757",
@@ -837,7 +904,7 @@
    "base": 20.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 7.99
+   "rank": 7.78
   },
   {
    "id": "fc27eac17ee4",
@@ -860,7 +927,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 7.98
+   "rank": 7.77
   },
   {
    "id": "8841525a9e21",
@@ -882,7 +949,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 7.96
+   "rank": 7.75
   },
   {
    "id": "cb929155a0c7",
@@ -904,7 +971,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 7.91
+   "rank": 7.7
   },
   {
    "id": "f4f8b32fb5af",
@@ -926,7 +993,7 @@
    "base": 22.6,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 64,
-   "rank": 7.7
+   "rank": 7.5
   },
   {
    "id": "ba70a96d4f43",
@@ -949,7 +1016,7 @@
    "base": 22.44,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 64,
-   "rank": 7.67
+   "rank": 7.47
   },
   {
    "id": "f2161d6e4655",
@@ -971,7 +1038,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 52,
-   "rank": 7.61
+   "rank": 7.41
   },
   {
    "id": "69d01eb7b19a",
@@ -993,7 +1060,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 7.42
+   "rank": 7.23
   },
   {
    "id": "6aa74ac70fb5",
@@ -1015,7 +1082,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 7.23
+   "rank": 7.04
   },
   {
    "id": "7769a3a86e69",
@@ -1037,7 +1104,7 @@
    "base": 19.4,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 7.21
+   "rank": 7.02
   },
   {
    "id": "ba97c8dd3691",
@@ -1059,7 +1126,7 @@
    "base": 16.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 53,
-   "rank": 7.16
+   "rank": 6.97
   },
   {
    "id": "b271fdeb85e5",
@@ -1081,7 +1148,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 7.12
+   "rank": 6.93
   },
   {
    "id": "6086373dba9a",
@@ -1104,7 +1171,7 @@
    "base": 16.82,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 53,
-   "rank": 7.0
+   "rank": 6.82
   },
   {
    "id": "9e05fb51eaef",
@@ -1126,7 +1193,7 @@
    "base": 19.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 6.93
+   "rank": 6.75
   },
   {
    "id": "79fa75d08862",
@@ -1148,7 +1215,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 6.91
+   "rank": 6.73
   },
   {
    "id": "e5c5d97e0447",
@@ -1170,7 +1237,7 @@
    "base": 9.0,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 6.73
+   "rank": 6.55
   },
   {
    "id": "c0498a1e888b",
@@ -1192,7 +1259,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 6.65
+   "rank": 6.48
   },
   {
    "id": "b8a621d08f19",
@@ -1214,7 +1281,7 @@
    "base": 13.2,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 45,
-   "rank": 6.61
+   "rank": 6.43
   },
   {
    "id": "fea01fd6c438",
@@ -1237,7 +1304,7 @@
    "base": 17.46,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 6.58
+   "rank": 6.41
   },
   {
    "id": "39a41d02cef6",
@@ -1259,7 +1326,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 43,
-   "rank": 6.52
+   "rank": 6.35
   },
   {
    "id": "69802899683f",
@@ -1282,7 +1349,7 @@
    "base": 22.2,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 64,
-   "rank": 6.47
+   "rank": 6.3
   },
   {
    "id": "8b8b3af012c6",
@@ -1304,7 +1371,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 6.47
+   "rank": 6.3
   },
   {
    "id": "ba6567609c10",
@@ -1327,7 +1394,7 @@
    "base": 25.85,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 69,
-   "rank": 6.46
+   "rank": 6.29
   },
   {
    "id": "204614f89fac",
@@ -1349,7 +1416,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 48,
-   "rank": 6.45
+   "rank": 6.29
   },
   {
    "id": "cab7d5360fd9",
@@ -1371,7 +1438,7 @@
    "base": 11.0,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 39,
-   "rank": 6.43
+   "rank": 6.26
   },
   {
    "id": "a4b2d2c41a0f",
@@ -1393,7 +1460,7 @@
    "base": 12.05,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 42,
-   "rank": 6.2
+   "rank": 6.04
   },
   {
    "id": "1d02d4143fae",
@@ -1415,7 +1482,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 44,
-   "rank": 6.17
+   "rank": 6.0
   },
   {
    "id": "0f7fe1657f07",
@@ -1443,7 +1510,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 54,
-   "rank": 5.95
+   "rank": 5.8
   },
   {
    "id": "f7cb8334d2dd",
@@ -1465,7 +1532,7 @@
    "base": 15.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 49,
-   "rank": 5.74
+   "rank": 5.59
   },
   {
    "id": "4306955dd1ea",
@@ -1487,7 +1554,7 @@
    "base": 16.71,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 53,
-   "rank": 5.73
+   "rank": 5.58
   },
   {
    "id": "4598befee3b4",
@@ -1509,7 +1576,7 @@
    "base": 11.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 5.67
+   "rank": 5.52
   },
   {
    "id": "11a42f138d5b",
@@ -1536,7 +1603,7 @@
    "base": 13.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 46,
-   "rank": 5.59
+   "rank": 5.44
   },
   {
    "id": "b2002b533d26",
@@ -1558,7 +1625,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 43,
-   "rank": 5.55
+   "rank": 5.4
   },
   {
    "id": "21e7357762ba",
@@ -1580,7 +1647,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 42,
-   "rank": 5.38
+   "rank": 5.24
   },
   {
    "id": "676bd64bc8dd",
@@ -1602,7 +1669,7 @@
    "base": 20.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 5.26
+   "rank": 5.12
   },
   {
    "id": "1c58f92ecc90",
@@ -1624,7 +1691,7 @@
    "base": 19.6,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 59,
-   "rank": 5.02
+   "rank": 4.89
   },
   {
    "id": "5606ebafeb8f",
@@ -1646,7 +1713,7 @@
    "base": 9.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 36,
-   "rank": 4.95
+   "rank": 4.82
   },
   {
    "id": "ab620ccb7b41",
@@ -1668,7 +1735,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 41,
-   "rank": 4.84
+   "rank": 4.72
   },
   {
    "id": "7bbfd53917bf",
@@ -1690,7 +1757,7 @@
    "base": 11.7,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 41,
-   "rank": 4.71
+   "rank": 4.59
   },
   {
    "id": "724f8913cbe7",
@@ -1726,7 +1793,7 @@
    "base": 11.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 4.49
+   "rank": 4.37
   },
   {
    "id": "700f803f212e",
@@ -1753,7 +1820,7 @@
    "base": 11.75,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 41,
-   "rank": 4.49
+   "rank": 4.37
   },
   {
    "id": "45596d1f5555",
@@ -1775,7 +1842,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 44,
-   "rank": 4.37
+   "rank": 4.25
   },
   {
    "id": "341a889283a8",
@@ -1802,7 +1869,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 43,
-   "rank": 4.37
+   "rank": 4.25
   },
   {
    "id": "00ea32942d4a",
@@ -1824,7 +1891,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 54,
-   "rank": 4.35
+   "rank": 4.24
   },
   {
    "id": "ba727f88cabb",
@@ -1846,7 +1913,7 @@
    "base": 9.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 34,
-   "rank": 4.25
+   "rank": 4.13
   },
   {
    "id": "f7886dbfa8dc",
@@ -1868,7 +1935,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 41,
-   "rank": 4.03
+   "rank": 3.92
   },
   {
    "id": "92dd95fea168",
@@ -1890,7 +1957,7 @@
    "base": 10.7,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 39,
-   "rank": 3.98
+   "rank": 3.87
   },
   {
    "id": "dfe6acde56fa",
@@ -1912,7 +1979,7 @@
    "base": 7.65,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 29,
-   "rank": 3.77
+   "rank": 3.67
   },
   {
    "id": "a5e2583174b0",
@@ -1934,7 +2001,7 @@
    "base": 14.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 47,
-   "rank": 3.09
+   "rank": 3.01
   },
   {
    "id": "3024c2fe89f1",
@@ -1956,7 +2023,7 @@
    "base": 6.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 26,
-   "rank": 2.77
+   "rank": 2.7
   },
   {
    "id": "b1e1f3f040fe",
@@ -1978,7 +2045,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 44,
-   "rank": 2.75
+   "rank": 2.68
   },
   {
    "id": "7abc07eff132",
@@ -2000,7 +2067,7 @@
    "base": 5.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 21,
-   "rank": 2.46
+   "rank": 2.39
   },
   {
    "id": "26abfde14839",
@@ -2022,7 +2089,7 @@
    "base": 5.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 20,
-   "rank": 2.28
+   "rank": 2.22
   }
  ]
 }

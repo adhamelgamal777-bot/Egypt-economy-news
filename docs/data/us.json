@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T00:59:53.439812+00:00",
+ "updated": "2026-12-19T01:55:41.019987+00:00",
  "title": "US economy",
- "count": 96,
+ "count": 101,
  "stories": [
   {
    "id": "0af786486759",
@@ -23,7 +23,49 @@
    "base": 20.8,
    "first_seen": "2026-12-18T23:33:15.019940+00:00",
    "importance": 61,
-   "rank": 19.77
+   "rank": 19.24
+  },
+  {
+   "id": "172f0ccc5c66",
+   "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
+   "summary": "",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T22:54:46+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 20.46,
+   "first_seen": "2026-12-18T23:33:15.019940+00:00",
+   "importance": 61,
+   "rank": 18.75
+  },
+  {
+   "id": "161c2ab4fd99",
+   "title": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1yZEx1M05kX0ZkcGtFWHQ2c2dsVWx0RXRBS1BNbk1RYVlnLXRIUzY0dDMwT3A2eFVNelphMmZ2NE9wX3VUMDg1b2M1ZW1SNU9iaktEeUxNT243TXZQZEdiSDctenRRVkZGbV9lTFVDazNaTVpRTURMQ0o0ZV9ndGFITjRjeFZFZ0txUQ?oc=5",
+   "summary": "",
+   "source": "Politico",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-19T00:15:00+00:00",
+   "sources": [
+    "Politico"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 19.5,
+   "first_seen": "2026-12-19T01:55:41.019987+00:00",
+   "importance": 59,
+   "rank": 18.58
   },
   {
    "id": "5cd5ca70e463",
@@ -46,7 +88,7 @@
    "base": 25.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 69,
-   "rank": 19.0
+   "rank": 18.5
   },
   {
    "id": "7b4e4324056b",
@@ -84,7 +126,7 @@
    "base": 25.39,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 68,
-   "rank": 18.4
+   "rank": 17.91
   },
   {
    "id": "a0d59b243463",
@@ -105,28 +147,7 @@
    "base": 20.15,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 60,
-   "rank": 18.17
-  },
-  {
-   "id": "172f0ccc5c66",
-   "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
-   "summary": "",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T22:54:46+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 19.0,
-   "first_seen": "2026-12-18T23:33:15.019940+00:00",
-   "importance": 58,
-   "rank": 17.89
+   "rank": 17.69
   },
   {
    "id": "655058423e97",
@@ -147,7 +168,28 @@
    "base": 26.85,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 70,
-   "rank": 17.77
+   "rank": 17.3
+  },
+  {
+   "id": "21c89a3c2a49",
+   "title": "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWg2ekpRcXkxdEVLeGJLRDB6ZHNEWVk2c0liN3RlZFNSNlFSenhTcXFiX2w3dGlCLWxhS0tkSjgxUG5oMmpVOHNQNnllRmZ2OUxiaXc1T3NWaFdUXzd6ZUw1SHFvRll0TnhGUFBPRmp1Skt5NXNMdEJwdUpjNHgxcmdlanlwMGJlam9MVnd0bnIxeVJ4THZBeFlOcWI0UQ?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T16:14:21+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 21.5,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 62,
+   "rank": 16.25
   },
   {
    "id": "266cf929e715",
@@ -168,7 +210,7 @@
    "base": 22.3,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 64,
-   "rank": 16.66
+   "rank": 16.22
   },
   {
    "id": "db1c71828667",
@@ -189,7 +231,7 @@
    "base": 19.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 59,
-   "rank": 16.31
+   "rank": 15.87
   },
   {
    "id": "c9421b97e6f3",
@@ -210,7 +252,7 @@
    "base": 19.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 16.15
+   "rank": 15.72
   },
   {
    "id": "b336c32cb52c",
@@ -232,7 +274,7 @@
    "base": 20.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 16.05
+   "rank": 15.62
   },
   {
    "id": "69b18aed1b33",
@@ -254,7 +296,7 @@
    "base": 24.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 66,
-   "rank": 16.02
+   "rank": 15.6
   },
   {
    "id": "69d489cc9504",
@@ -275,7 +317,7 @@
    "base": 17.86,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 56,
-   "rank": 15.81
+   "rank": 15.39
   },
   {
    "id": "21292422fb29",
@@ -296,7 +338,7 @@
    "base": 20.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 15.67
+   "rank": 15.26
   },
   {
    "id": "c2e81fe6cd32",
@@ -318,7 +360,7 @@
    "base": 19.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 59,
-   "rank": 15.44
+   "rank": 15.03
   },
   {
    "id": "d8b86c66859d",
@@ -339,28 +381,28 @@
    "base": 25.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 69,
-   "rank": 15.24
+   "rank": 14.84
   },
   {
-   "id": "21c89a3c2a49",
-   "title": "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWg2ekpRcXkxdEVLeGJLRDB6ZHNEWVk2c0liN3RlZFNSNlFSenhTcXFiX2w3dGlCLWxhS0tkSjgxUG5oMmpVOHNQNnllRmZ2OUxiaXc1T3NWaFdUXzd6ZUw1SHFvRll0TnhGUFBPRmp1Skt5NXNMdEJwdUpjNHgxcmdlanlwMGJlam9MVnd0bnIxeVJ4THZBeFlOcWI0UQ?oc=5",
+   "id": "89f99ceda670",
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
    "summary": "",
-   "source": "Yahoo Finance",
+   "source": "CNBC",
    "lang": "en",
    "topics": [
     "Fed & interest rates"
    ],
-   "published": "2026-12-18T16:14:21+00:00",
+   "published": "2026-12-18T15:02:49+00:00",
    "sources": [
-    "Yahoo Finance"
+    "CNBC"
    ],
    "also": [],
    "rumor": null,
-   "base": 19.0,
-   "first_seen": "2026-12-18T22:37:57.362813+00:00",
-   "importance": 58,
-   "rank": 14.75
+   "base": 19.46,
+   "first_seen": "2026-12-18T21:00:56.152892+00:00",
+   "importance": 59,
+   "rank": 14.21
   },
   {
    "id": "9da4104345e7",
@@ -381,7 +423,7 @@
    "base": 16.95,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 54,
-   "rank": 14.03
+   "rank": 13.65
   },
   {
    "id": "1d02d4143fae",
@@ -402,7 +444,7 @@
    "base": 15.25,
    "first_seen": "2026-12-19T00:05:22.153618+00:00",
    "importance": 50,
-   "rank": 14.0
+   "rank": 13.63
   },
   {
    "id": "6aa74ac70fb5",
@@ -423,28 +465,7 @@
    "base": 17.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 55,
-   "rank": 13.73
-  },
-  {
-   "id": "89f99ceda670",
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
-   "summary": "",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T15:02:49+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 18.0,
-   "first_seen": "2026-12-18T21:00:56.152892+00:00",
-   "importance": 56,
-   "rank": 13.5
+   "rank": 13.36
   },
   {
    "id": "f4f8b32fb5af",
@@ -465,7 +486,7 @@
    "base": 20.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 13.26
+   "rank": 12.91
   },
   {
    "id": "64c31dd72dff",
@@ -487,7 +508,7 @@
    "base": 22.34,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 64,
-   "rank": 13.06
+   "rank": 12.72
   },
   {
    "id": "eeccaf02cc85",
@@ -508,7 +529,7 @@
    "base": 19.21,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 12.9
+   "rank": 12.55
   },
   {
    "id": "cddd6f235356",
@@ -530,7 +551,7 @@
    "base": 18.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 12.89
+   "rank": 12.55
   },
   {
    "id": "43f91e8a0589",
@@ -551,7 +572,7 @@
    "base": 17.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 55,
-   "rank": 12.88
+   "rank": 12.53
   },
   {
    "id": "3984480ee22b",
@@ -573,7 +594,28 @@
    "base": 27.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 72,
-   "rank": 12.85
+   "rank": 12.51
+  },
+  {
+   "id": "768b76dc5153",
+   "title": "جلسة استماع برلمانية لوزير الطاقة السوري لمناقشة رفع أسعار النفط",
+   "link": "https://news.google.com/rss/articles/CBMioAVBVV95cUxPMUlXMW9YcnJwUm8yU1pCOU85dVdIYXk4aVJ2UXoxaDJacVpIRDRjOXF2MHRnNlhfREdGVmZiemV4bk5ZdjBjSTdUSDlRMl8zMGpFLTNyemMxNVdQcmpkeVgwSWhVRUhUX0EwaERlMHp3bzJqRUxJNGN6M0FzMmdBWmFmdGVTM05LSVpDMjNxTHAzM2RRTUlGb1p5endlUGE0dVc1UEk0eUZpYk9CdnZKejk1UTQ2WldFb083VHNmREpBLW1DcEUwNnNidm4zbTlRUkZuRGhrSHQwS1drem5XRlBaTU1JYUlsVHRjOWNuclE3cVNIemYycGVLNlNmM0hiSnhPd19EaFpxVXBoTGRWVEcyMFJtaGpyNUVMVG1pLTBRb1c3a0JnOFJEeTFRNEFXOVNxSXgwaERhMEpYeDhVTzllMy0zcGRja0ViQjJVbkJNYkR6d0tQUnBUaEJISUkzVDB2T2ZSTzJXZTNoeTZCaF9kSERqbFVIMFM4a3VlZE1wRXRYazRyZWZsY3dEZ0hZcmYzcnVsMG9UMEdrY0FRMlFPLXlKNUpqVzJrdW9fZXBqWFhEdDR2Zi1PaVIxN0RQM0hDZDJ2YTV2OS15RkYyWlB0OG0wSFh0ckVZemZublRnWjNGRlFRS0FfYXlFNXdlQ2J2S1JkQzQzUkpsbEVTUWVxUUdpVE83bmhha3o4QnFMaFBLWTQxVE90ZzZsRUJyX3JGQ2Y0Y2JuaFMzNDZ6dnVnMHpLaFVfajlpQ2t1ZTNpRzlGbmRFSzdmTWJRYXZ6eUd0bGc5V01ETWhmUDg4NVk3VWg0VDRtSEFpdmo4ZHFFM29RODc2WEp4T1ZVb0kza2M5bl9BaFFsREFta2Z3VjZFWWRHRTRBNEo4a2IwbzE?oc=5",
+   "summary": "",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T18:01:35+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-19T01:55:41.019987+00:00",
+   "importance": 51,
+   "rank": 12.38
   },
   {
    "id": "260f44115925",
@@ -594,7 +636,7 @@
    "base": 14.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 48,
-   "rank": 12.67
+   "rank": 12.33
   },
   {
    "id": "bc65f2550fff",
@@ -615,7 +657,7 @@
    "base": 14.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 48,
-   "rank": 12.38
+   "rank": 12.05
   },
   {
    "id": "d708f3b9ec4c",
@@ -636,7 +678,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 12.35
+   "rank": 12.02
   },
   {
    "id": "db6da0995a68",
@@ -657,7 +699,7 @@
    "base": 18.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 12.34
+   "rank": 12.02
   },
   {
    "id": "92dd95fea168",
@@ -678,7 +720,7 @@
    "base": 18.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 12.29
+   "rank": 11.96
   },
   {
    "id": "190a7927734c",
@@ -699,7 +741,7 @@
    "base": 13.15,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 45,
-   "rank": 12.16
+   "rank": 11.84
   },
   {
    "id": "7c641fb930be",
@@ -720,7 +762,28 @@
    "base": 18.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 12.12
+   "rank": 11.8
+  },
+  {
+   "id": "7d2dd37dddbf",
+   "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak To Eight Weeks",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalVIN0FabHNSbkdRNVUwM2J0dl9FLUUzaWVybllLUE1La3Z5UWhvdEcyekxJZVlHRDNhZlJRT0xPbVJLZWxoeUVIQ3pYWmQ4ZUJmN0tmcFdUYndhMGdvZWl5MGZGMUh1S2dobHhmdENfMkRIejRWOXdOQlF6bjZKdkl3OHZGVGJIeDJHUWdLRTA?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-19T00:18:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 12.0,
+   "first_seen": "2026-12-19T01:55:41.019987+00:00",
+   "importance": 42,
+   "rank": 11.45
   },
   {
    "id": "9e05fb51eaef",
@@ -741,7 +804,7 @@
    "base": 17.96,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 11.44
+   "rank": 11.13
   },
   {
    "id": "ab620ccb7b41",
@@ -762,7 +825,34 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 11.2
+   "rank": 10.9
+  },
+  {
+   "id": "e0fec1e92dbc",
+   "title": "5 % ارتفاع لأسعار النفط.. برنت يتداول قرب 90 دولاراً",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Dem1NUVVKOUp6WTFuNTd6ZXYzb2g3b0U4SnJlZlBFeDJSLUFTdG91VWtYbXFHS3phQTNjb1A5NHN3RlZNY09iZjk0emtGTkUtM0YyYtIBVEFVX3lxTFB3RTU2ckIzWmNyRlM5RDR6aW1BcER0SE5QVHJBZHFqR2swMTV4TjlwWVZ1NFNLeGZCZDV3SmkzN3VwRFJCRVBDV2ZMLWNuMko3ZWRwNQ?oc=5",
+   "summary": "",
+   "source": "عكاظ",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T11:43:00+00:00",
+   "sources": [
+    "البيان",
+    "عكاظ"
+   ],
+   "also": [
+    {
+     "source": "البيان",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYYWdEZklHM1V4MkdQZUlDTFlNRF9YUkVENHpXN2hQZWtrZXdyenJyaUtqZGk3Ym1odE9LWVNWZ3NpNy1yc21LUFNPS0o0V0RIelBOb0toWGdFb3l6X2ZQXzVqVXloLXdXdC1ZWl93?oc=5"
+    }
+   ],
+   "rumor": null,
+   "base": 16.34,
+   "first_seen": "2026-12-19T01:55:41.019987+00:00",
+   "importance": 52,
+   "rank": 10.84
   },
   {
    "id": "ae139043a1a6",
@@ -783,7 +873,7 @@
    "base": 14.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 11.1
+   "rank": 10.81
   },
   {
    "id": "3ae5a205ec25",
@@ -809,7 +899,7 @@
    "base": 15.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 50,
-   "rank": 10.94
+   "rank": 10.65
   },
   {
    "id": "f8d87df6af05",
@@ -830,7 +920,7 @@
    "base": 20.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 60,
-   "rank": 10.83
+   "rank": 10.55
   },
   {
    "id": "d2e067b6f886",
@@ -851,7 +941,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 10.73
+   "rank": 10.45
   },
   {
    "id": "efeae71cda79",
@@ -872,7 +962,7 @@
    "base": 16.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 10.72
+   "rank": 10.43
   },
   {
    "id": "833b57c1be57",
@@ -893,7 +983,7 @@
    "base": 14.96,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 10.62
+   "rank": 10.34
   },
   {
    "id": "6d90678d0307",
@@ -914,7 +1004,7 @@
    "base": 16.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 10.43
+   "rank": 10.15
   },
   {
    "id": "cc8cd7010a34",
@@ -935,7 +1025,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 10.42
+   "rank": 10.14
   },
   {
    "id": "b48334e09a3d",
@@ -956,7 +1046,7 @@
    "base": 18.51,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 10.25
+   "rank": 9.98
   },
   {
    "id": "f8e7427c2454",
@@ -977,7 +1067,7 @@
    "base": 13.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 10.17
+   "rank": 9.9
   },
   {
    "id": "744cea35da90",
@@ -999,7 +1089,7 @@
    "base": 22.7,
    "first_seen": "2026-12-18T21:05:24.959539+00:00",
    "importance": 64,
-   "rank": 10.16
+   "rank": 9.89
   },
   {
    "id": "1fbcfce6e441",
@@ -1020,7 +1110,7 @@
    "base": 12.4,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 43,
-   "rank": 10.08
+   "rank": 9.81
   },
   {
    "id": "fea01fd6c438",
@@ -1041,7 +1131,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 10.02
+   "rank": 9.75
   },
   {
    "id": "a61fbf13daf3",
@@ -1062,7 +1152,28 @@
    "base": 13.85,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 9.92
+   "rank": 9.66
+  },
+  {
+   "id": "6775523d7a66",
+   "title": "Wall Street needs you to think Anthropic stock is the next Amazon",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnJ0QTBkTktSa2RoRE9Od0l6TmVzanV5czhBLXlCTDJNSzI0T3AzOXlOYVhBTXhQSDJub2JhMy0xd2VQOFRCWGlLaWZyeFdUZlo0WXMtOWdTQTBjcWh6TnhGdG04a2h6V0JoUEFKRko4Zmw0WTdZSkV2RmFRdEY2OE5QVUwxQUxOMEpTTVR4QnNFdkoteXk0Uks1SVJ5Zw?oc=5",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T15:37:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 12.96,
+   "first_seen": "2026-12-19T01:55:41.019987+00:00",
+   "importance": 45,
+   "rank": 9.62
   },
   {
    "id": "6ea556d5d286",
@@ -1079,17 +1190,12 @@
     "CNBC",
     "Reuters"
    ],
-   "also": [
-    {
-     "source": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QMUJKaVdOeEdpYVdBaGRhWjdKN2dsa0RQYTZhaFVBZ1NVSUlPTEJ0SnJUbmRveXBjRTdGTktsYjZaZWRjVUhlNEJRdnZrSHBleXFtLUZNUGxUai0tczBOVWxSUy1sQU1UVkJjazR2RUpIVjdrQTJuWdIBfkFVX3lxTE5WazFOd1AxZXpLMUtRRDZSS2tzaGx4bWJTaTZmNV85dTNLWV9OdWVFVGZWamRHTllwYnZlTmhNem9Ed2VnNWwyWk1SQTBqZnVqTEVKbUVIX3JNU3JxY1A3eE5EbFJlb2N1T3ZvZThEN2VFVzBKRGpZZjlmSjVGQQ?oc=5"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 19.05,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 9.86
+   "rank": 9.6
   },
   {
    "id": "f2dec2960965",
@@ -1111,7 +1217,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 9.85
+   "rank": 9.59
   },
   {
    "id": "692df3abe4cf",
@@ -1132,7 +1238,7 @@
    "base": 13.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 9.85
+   "rank": 9.59
   },
   {
    "id": "0b24b0a68249",
@@ -1154,7 +1260,7 @@
    "base": 13.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 9.59
+   "rank": 9.34
   },
   {
    "id": "22f65d881591",
@@ -1172,25 +1278,12 @@
     "Bloomberg",
     "Yahoo Finance"
    ],
-   "also": [
-    {
-     "source": "Barron's",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTZ1YWdRYzV5R205cXdzcFEwTzEtUlpZdVRobURXLVFNeEliVkdRX1Q5YmppR0x1bnRlU1pkZHBuYmVUUXNOLWpuY2x2cFNWWmpfWXBPV1RfX0gtNlJiSHVFd2ZWcFljMUJhb2tJODg0b2VPdk1VZjJtVUU2UGtxb25hanpabkM1bGxrUVhyTEJtUmRMNHl1NzBR?oc=5"
-    },
-    {
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5"
-    },
-    {
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXVYeE1ESDl2ZWZoOERRRnBKMU5LMHBFZUZsTG9YMlNSVE5pejRGeFhfdlRELWlqMXBUcU5OQnh6QTF3UDg3NXhkLXNwVWNPS3hVMDhQcXdaMHpWTmpweTJMQzJ1U2RsZEs3b1B2aEZ0RzZIUlV3dnljdDhtN1ZlaW1iVnNWNmhm?oc=5"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 18.21,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 9.56
+   "rank": 9.31
   },
   {
    "id": "134a2afcccc2",
@@ -1211,7 +1304,7 @@
    "base": 11.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 9.53
+   "rank": 9.28
   },
   {
    "id": "86469112e16a",
@@ -1232,7 +1325,7 @@
    "base": 15.66,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 51,
-   "rank": 9.51
+   "rank": 9.26
   },
   {
    "id": "4f6149297332",
@@ -1253,7 +1346,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 9.42
+   "rank": 9.17
   },
   {
    "id": "4124e815d988",
@@ -1274,7 +1367,7 @@
    "base": 10.25,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 37,
-   "rank": 9.24
+   "rank": 8.99
   },
   {
    "id": "1d2396eda45f",
@@ -1306,7 +1399,7 @@
    "base": 18.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 9.23
+   "rank": 8.99
   },
   {
    "id": "5b9fa7709162",
@@ -1327,7 +1420,7 @@
    "base": 15.31,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 50,
-   "rank": 9.21
+   "rank": 8.96
   },
   {
    "id": "7cf24cbf410c",
@@ -1348,7 +1441,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 9.14
+   "rank": 8.9
   },
   {
    "id": "5760c9908932",
@@ -1369,7 +1462,7 @@
    "base": 13.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 8.81
+   "rank": 8.58
   },
   {
    "id": "d85a6e012ae4",
@@ -1390,7 +1483,7 @@
    "base": 15.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 8.7
+   "rank": 8.47
   },
   {
    "id": "87a0255d5b63",
@@ -1412,7 +1505,7 @@
    "base": 18.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 8.59
+   "rank": 8.36
   },
   {
    "id": "972863099705",
@@ -1433,7 +1526,7 @@
    "base": 9.5,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 35,
-   "rank": 8.56
+   "rank": 8.33
   },
   {
    "id": "4fa3057f5513",
@@ -1454,7 +1547,7 @@
    "base": 16.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 8.49
+   "rank": 8.27
   },
   {
    "id": "1c8322cf089f",
@@ -1475,7 +1568,7 @@
    "base": 13.15,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 45,
-   "rank": 8.46
+   "rank": 8.24
   },
   {
    "id": "a187180571a0",
@@ -1496,7 +1589,7 @@
    "base": 14.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 48,
-   "rank": 8.43
+   "rank": 8.21
   },
   {
    "id": "26656531579b",
@@ -1517,7 +1610,7 @@
    "base": 12.75,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 44,
-   "rank": 8.39
+   "rank": 8.16
   },
   {
    "id": "ded510c7f4d7",
@@ -1538,7 +1631,7 @@
    "base": 11.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 8.35
+   "rank": 8.13
   },
   {
    "id": "e767c940c585",
@@ -1559,7 +1652,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 52,
-   "rank": 8.23
+   "rank": 8.02
   },
   {
    "id": "b8eaff6b7f9f",
@@ -1580,7 +1673,7 @@
    "base": 15.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 51,
-   "rank": 7.96
+   "rank": 7.75
   },
   {
    "id": "eb4b6e614884",
@@ -1601,7 +1694,7 @@
    "base": 10.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 37,
-   "rank": 7.86
+   "rank": 7.65
   },
   {
    "id": "5a0099a3a0ec",
@@ -1622,7 +1715,7 @@
    "base": 11.35,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 7.81
+   "rank": 7.6
   },
   {
    "id": "4464835417c2",
@@ -1643,7 +1736,7 @@
    "base": 13.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 45,
-   "rank": 7.68
+   "rank": 7.48
   },
   {
    "id": "a68b213d10fc",
@@ -1664,7 +1757,7 @@
    "base": 11.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 39,
-   "rank": 7.6
+   "rank": 7.4
   },
   {
    "id": "639f1c9d3304",
@@ -1685,7 +1778,7 @@
    "base": 11.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 39,
-   "rank": 7.56
+   "rank": 7.36
   },
   {
    "id": "165ae19a6404",
@@ -1721,7 +1814,7 @@
    "base": 14.25,
    "first_seen": "2026-12-19T00:05:22.153618+00:00",
    "importance": 48,
-   "rank": 7.48
+   "rank": 7.29
   },
   {
    "id": "576470748568",
@@ -1742,7 +1835,7 @@
    "base": 11.56,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 7.43
+   "rank": 7.23
   },
   {
    "id": "9633fc98f67b",
@@ -1763,7 +1856,7 @@
    "base": 12.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 42,
-   "rank": 7.26
+   "rank": 7.06
   },
   {
    "id": "3d575a588fbe",
@@ -1784,7 +1877,7 @@
    "base": 14.75,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 7.01
+   "rank": 6.83
   },
   {
    "id": "c4feb9c256c7",
@@ -1805,7 +1898,7 @@
    "base": 12.4,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 43,
-   "rank": 6.91
+   "rank": 6.72
   },
   {
    "id": "e9395d67dc76",
@@ -1831,7 +1924,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 47,
-   "rank": 6.84
+   "rank": 6.66
   },
   {
    "id": "135579bca66e",
@@ -1852,7 +1945,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 6.78
+   "rank": 6.6
   },
   {
    "id": "5d8d785775fc",
@@ -1873,7 +1966,7 @@
    "base": 14.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 6.76
+   "rank": 6.58
   },
   {
    "id": "585696282e37",
@@ -1894,7 +1987,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 6.67
+   "rank": 6.5
   },
   {
    "id": "f3a73d5f18c7",
@@ -1915,7 +2008,7 @@
    "base": 11.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 6.43
+   "rank": 6.26
   },
   {
    "id": "28a554775937",
@@ -1936,7 +2029,7 @@
    "base": 7.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 27,
-   "rank": 6.42
+   "rank": 6.25
   },
   {
    "id": "1aaeaf011317",
@@ -1957,7 +2050,7 @@
    "base": 11.35,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 6.32
+   "rank": 6.15
   },
   {
    "id": "d49b74efe65a",
@@ -1978,7 +2071,7 @@
    "base": 13.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 6.11
+   "rank": 5.95
   },
   {
    "id": "2a428de7a226",
@@ -1999,7 +2092,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 6.07
+   "rank": 5.91
   },
   {
    "id": "ca90701cfbb7",
@@ -2020,7 +2113,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 5.89
+   "rank": 5.73
   },
   {
    "id": "2d0cf9c19210",
@@ -2041,7 +2134,7 @@
    "base": 8.2,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 31,
-   "rank": 5.58
+   "rank": 5.43
   },
   {
    "id": "2430f02a098a",
@@ -2062,7 +2155,7 @@
    "base": 6.2,
    "first_seen": "2026-12-18T21:05:24.959539+00:00",
    "importance": 25,
-   "rank": 4.93
+   "rank": 4.8
   },
   {
    "id": "8c234d519e92",
@@ -2083,7 +2176,7 @@
    "base": 10.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 37,
-   "rank": 4.77
+   "rank": 4.64
   },
   {
    "id": "a8c78d259614",
@@ -2104,7 +2197,7 @@
    "base": 6.2,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 25,
-   "rank": 4.17
+   "rank": 4.06
   }
  ]
 }

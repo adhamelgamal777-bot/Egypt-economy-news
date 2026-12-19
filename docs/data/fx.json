@@ -1,0 +1,132 @@
+{
+ "updated": "2026-12-19T17:42:09.926269+00:00",
+ "source": "TradingView",
+ "rows": [
+  {
+   "code": "USD",
+   "name": "US dollar",
+   "price": 54.09,
+   "changes": {
+    "today": -0.018484288354894657,
+    "week": -0.18453589223102845,
+    "month": 0.7262569832402245,
+    "6 months": 8.516400842612107,
+    "year": 13.921651221566991,
+    "5 years": 244.08396946564886
+   },
+   "symbol": "FX_IDC:USDEGP"
+  },
+  {
+   "code": "EUR",
+   "name": "Euro",
+   "price": 57.7423,
+   "changes": {
+    "today": -0.5756190961592086,
+    "week": -1.06995757862346,
+    "month": -2.1051471585514743,
+    "6 months": 0.9576078860591716,
+    "year": 3.660651452699302,
+    "5 years": 223.75107931417296
+   },
+   "symbol": "FX_IDC:EUREGP"
+  },
+  {
+   "code": "JPY",
+   "name": "Japanese yen",
+   "price": 0.33439,
+   "changes": {
+    "today": -0.1820895522388058,
+    "week": -0.28032087794113153,
+    "month": -0.7862568241158276,
+    "6 months": 8.276398018327244,
+    "year": 9.503225595179634,
+    "5 years": 141.94341943419437
+   },
+   "symbol": "FX_IDC:JPYEGP"
+  },
+  {
+   "code": "GBP",
+   "name": "British pound",
+   "price": 69.1393,
+   "changes": {
+    "today": -0.17513564710671128,
+    "week": -1.2443847708557825,
+    "month": -2.1403650311741336,
+    "6 months": 4.708920187793434,
+    "year": 8.725318756801304,
+    "5 years": 229.68533185830165
+   },
+   "symbol": "FX_IDC:GBPEGP"
+  },
+  {
+   "code": "CHF",
+   "name": "Swiss franc",
+   "price": 62.2806,
+   "changes": {
+    "today": -0.27061822653787526,
+    "week": -0.6470323611895437,
+    "month": -2.256951256067683,
+    "6 months": 0.8346137219886359,
+    "year": 4.120302260264808,
+    "5 years": 263.8225535096738
+   },
+   "symbol": "FX_IDC:CHFEGP"
+  },
+  {
+   "code": "CNY",
+   "name": "Chinese yuan",
+   "price": 8.067524,
+   "changes": {
+    "today": 0.015050252221907373,
+    "week": -0.4847767757138801,
+    "month": 0.17551617089403407,
+    "6 months": 9.745194657536842,
+    "year": 19.67471715018522,
+    "5 years": 226.9423172937889
+   },
+   "symbol": "FX_IDC:CNYEGP"
+  },
+  {
+   "code": "SAR",
+   "name": "Saudi riyal",
+   "price": 14.419693318262281,
+   "changes": {
+    "today": -0.05,
+    "week": -0.12,
+    "month": 0.7,
+    "6 months": 8.58,
+    "year": 13.9,
+    "5 years": 244.11
+   },
+   "symbol": "FX_IDC:USDEGP/FX_IDC:USDSAR"
+  },
+  {
+   "code": "AED",
+   "name": "UAE dirham",
+   "price": 14.727985623264173,
+   "changes": {
+    "today": -0.04,
+    "week": -0.18,
+    "month": 0.73,
+    "6 months": 8.53,
+    "year": 13.92,
+    "5 years": 244.08
+   },
+   "symbol": "FX_IDC:USDEGP/FX_IDC:USDAED"
+  },
+  {
+   "code": "KWD",
+   "name": "Kuwaiti dinar",
+   "price": 174.4276039987101,
+   "changes": {
+    "today": -0.02,
+    "week": -0.41,
+    "month": 0.93,
+    "6 months": 7.5,
+    "year": 12.67,
+    "5 years": 235.98
+   },
+   "symbol": "FX_IDC:USDEGP/FX_IDC:USDKWD"
+  }
+ ]
+}

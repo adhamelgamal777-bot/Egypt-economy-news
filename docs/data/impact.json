@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:10:22.937290+00:00",
+ "updated": "2026-12-19T08:42:35.838833+00:00",
  "net": -64,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 23,
+   "stories": 24,
    "evidence": [
     {
      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
@@ -52,8 +52,8 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 56,
-   "stories": 14,
+   "strength": 58,
+   "stories": 15,
    "evidence": [
     {
      "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 30,
-   "stories": 4,
+   "strength": 34,
+   "stories": 5,
    "evidence": [
     {
      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+     "link": "https://www.msn.com/en-us/money/economy/new-york-fed-president-williams-says-ai-driven-inflation-likely-will-require-higher-interest-rates/ar-AA2jRKCi",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-18T06:32:22+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-17T15:09:51+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "تحسن ثقة المستهلك الأمريكي للشهر الثاني مع تراجع توقعات التضخم",
-     "link": "https://alborsaanews.com/2026/12/18/2014546",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-18T15:42:29+00:00",
      "signal": "neutral"
     }
    ]
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 44,
-   "stories": 3,
+   "strength": 48,
+   "stories": 4,
    "evidence": [
     {
      "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",
@@ -158,6 +158,14 @@
      "signal": "neutral"
     },
     {
+     "title": "اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/18/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%8a%d9%86%d9%83%d9%85%d8%b4-10-8-%d9%81%d9%8a-%d8%a7%d9%84%d9%86%d8%b5%d9%81-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%85%d9%86",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-18T08:50:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "China signals extension of US trade war truce",
      "link": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
      "source": "Financial Times",
@@ -173,8 +181,8 @@
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
-   "strength": 86,
-   "stories": 20,
+   "strength": 96,
+   "stories": 26,
    "evidence": [
     {
      "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",
@@ -193,19 +201,19 @@
      "signal": "neutral"
     },
     {
+     "title": "النفط الكويتي يرتفع إلى 74.99 دولار للبرميل",
+     "link": "https://alborsaanews.com/2026/12/19/2014571",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-19T08:18:03+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "سندات الخزانة الأمريكية تسجل أسوأ أداء مقابل النقد منذ 1981",
      "link": "https://alborsaanews.com/2026/12/18/2014544",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-18T16:07:10+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
-     "link": "https://www.msn.com/en-ca/money/mergers-and-acquisitions/canadian-oil-and-gas-m-a-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/ar-AA2jSAHy",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-18T10:10:50+00:00",
      "signal": "neutral"
     }
    ]

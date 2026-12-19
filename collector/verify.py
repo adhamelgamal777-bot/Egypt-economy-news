@@ -29,7 +29,9 @@ DATE_PATTERNS = [
     r'"datePublished"\s*:\s*"([^"]+)"',
     r'name=["\'](?:pubdate|publishdate|publish-date|date|dc\.date|sailthru\.date|parsely-pub-date)["\'][^>]*content=["\']([^"\']+)',
     r'property=["\']og:published_time["\'][^>]*content=["\']([^"\']+)',
+    r'"dateCreated"\s*:\s*"([^"]+)"',
     r'<time[^>]*datetime=["\']([^"\']+)',
+    r'property=["\'](?:og:updated_time|article:modified_time)["\'][^>]*content=["\']([^"\']+)',
 ]
 DATE_RE = [re.compile(p, re.I) for p in DATE_PATTERNS]
 
@@ -106,6 +108,8 @@ class Verifier:
         now = datetime.now(timezone.utc)
         todo = []
         for it in items:
+            if it.get("trusted_date"):  # publisher's own feed date, or a fresh syndication copy
+                continue
             ud, uy = url_date(it["url"])
             if (ud and now - ud > self.max_age + timedelta(days=1)) or (uy and uy < now.year - (1 if now.month == 1 else 0)):
                 it["_verdict"] = "old"
@@ -120,8 +124,11 @@ class Verifier:
             if it.get("_verdict") == "old":
                 self.stats["old"] += 1
                 continue
-            res = self.cache.get(it["url"], {})
-            d = datetime.fromisoformat(res["date"]) if res.get("date") else None
+            if it.get("trusted_date"):
+                d = datetime.fromisoformat(it["published"])
+            else:
+                res = self.cache.get(it["url"], {})
+                d = datetime.fromisoformat(res["date"]) if res.get("date") else None
             ud, _ = url_date(it["url"])
             real = d or ud
             if real is None:

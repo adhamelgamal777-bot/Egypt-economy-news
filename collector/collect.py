@@ -110,7 +110,9 @@ def parse_bing(raw: bytes, lang_hint: str):
         published = parse_date(it.findtext("pubDate"))
         if not src or not title or not url.startswith("http") or not published:
             continue
+        msn_fresh = domain_of(url).endswith("msn.com") and datetime.now(timezone.utc) - published < timedelta(hours=36)
         out.append({"title": title, "link": url, "url": url, "summary": clean(it.findtext("description"))[:300],
+                    "trusted_date": msn_fresh,
                     "source": src[1], "domain": src[0], "tier": src[2], "rumor_only": len(src) > 3,
                     "lang": "ar" if AR_CHARS.search(title) else "en", "published": published.isoformat()})
     return out
@@ -171,6 +173,7 @@ def parse_rss(raw: bytes, lang_hint: str, fixed_source: str | None = None):
             "lang": "ar" if AR_CHARS.search(title) else "en",
             "published": published.isoformat(),
             "rumor_only": rumor_only,
+            "trusted_date": bool(fixed_source),  # publisher's own feed: its date is the real one
         })
     return out
 
@@ -199,6 +202,33 @@ def parse_atom_social(raw: bytes):
     return out
 
 
+FEED_LINK = re.compile(r'<link[^>]+type=["\']application/(?:rss|atom)\+xml["\'][^>]*>', re.I)
+HREF = re.compile(r'href=["\']([^"\']+)', re.I)
+
+
+def discover_feeds():
+    """Find each FEED_SITES homepage's own RSS feeds (cached for a week in docs/data/feeds.json)."""
+    path = DATA / "feeds.json"
+    cache = load_json(path, {})
+    now = datetime.now(timezone.utc)
+    out = []
+    for home, dom, lang in config.FEED_SITES:
+        entry = cache.get(home)
+        if not entry or now - datetime.fromisoformat(entry["checked"]) > timedelta(days=7):
+            raw = fetch(home, tries=1)
+            feeds = []
+            if raw:
+                for tag in FEED_LINK.findall(raw.decode("utf-8", "ignore")):
+                    h = HREF.search(tag)
+                    if h:
+                        feeds.append(urllib.parse.urljoin(home, html.unescape(h[1])))
+            entry = {"checked": now.isoformat(), "feeds": list(dict.fromkeys(feeds))[:3]}
+            cache[home] = entry
+        out += [(f, dom, lang) for f in entry["feeds"]]
+    save_json(path, cache)
+    return out
+
+
 def collect_raw():
     """One pool of entries for every tab: Bing News searches + publishers' own feeds."""
     q_en = config.QUERIES_EN + config.RUMOR_QUERIES_EN
@@ -215,7 +245,7 @@ def collect_raw():
             items.extend(parse_bing(raw, lang))
         time.sleep(0.6)
     print(f"search entries from reliable sources: {len(items)} ({len(jobs)} searches)")
-    for url, dom, lang in config.DIRECT_FEEDS:
+    for url, dom, lang in config.DIRECT_FEEDS + discover_feeds():
         raw = fetch(url, tries=2)
         got = parse_rss(raw, lang, dom) if raw else []
         print(f"  feed {dom}: {len(got)} entries")

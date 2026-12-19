@@ -158,6 +158,33 @@ DIRECT_FEEDS = [
     ("https://www.agbi.com/feed/", "agbi.com", "en"),
 ]
 
+# Sites whose RSS feeds are found automatically from their homepage.
+FEED_SITES = [
+    ("https://www.youm7.com/", "youm7.com", "ar"),
+    ("https://www.almasryalyoum.com/", "almasryalyoum.com", "ar"),
+    ("https://www.shorouknews.com/", "shorouknews.com", "ar"),
+    ("https://www.masrawy.com/", "masrawy.com", "ar"),
+    ("https://www.elwatannews.com/", "elwatannews.com", "ar"),
+    ("https://gate.ahram.org.eg/", "gate.ahram.org.eg", "ar"),
+    ("https://english.ahram.org.eg/", "english.ahram.org.eg", "en"),
+    ("https://www.akhbarelyom.com/", "akhbarelyom.com", "ar"),
+    ("https://www.almalnews.com/", "almalnews.com", "ar"),
+    ("https://www.cnbcarabia.com/", "cnbcarabia.com", "ar"),
+    ("https://asharqbusiness.com/", "asharqbusiness.com", "ar"),
+    ("https://www.skynewsarabia.com/", "skynewsarabia.com", "ar"),
+    ("https://www.independentarabia.com/", "independentarabia.com", "ar"),
+    ("https://www.egypttoday.com/", "egypttoday.com", "en"),
+    ("https://www.zawya.com/", "zawya.com", "en"),
+    ("https://www.thenationalnews.com/", "thenationalnews.com", "en"),
+    ("https://www.aleqt.com/", "aleqt.com", "ar"),
+    ("https://www.mubasher.info/", "mubasher.info", "ar"),
+    ("https://www.alarabiya.net/", "alarabiya.net", "ar"),
+    ("https://english.aawsat.com/", "aawsat.com", "en"),
+    ("https://aawsat.com/", "aawsat.com", "ar"),
+    ("https://www.dostor.org/", "dostor.org", "ar"),
+    ("https://www.elbalad.news/", "elbalad.news", "ar"),
+]
+
 # ---------------------------------------------------------------------------
 # 3. Egypt relevance. A story must mention at least one of these.
 # ---------------------------------------------------------------------------

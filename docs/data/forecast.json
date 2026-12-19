@@ -1,0 +1,221 @@
+{
+ "updated": "2026-12-19T18:08:34.778463+00:00",
+ "window_days": 30,
+ "stories_read": 91,
+ "items": [
+  {
+   "key": "interest",
+   "label": "Interest rate",
+   "target": "Next CBE rate decision",
+   "unit": "%",
+   "latest": 20,
+   "previous": 20.0,
+   "forecast": 21.0,
+   "low": 21.0,
+   "high": 22.0,
+   "call": "Hike",
+   "signal": 0.259,
+   "confidence": "Low to medium",
+   "stories": 6,
+   "reasoning": [
+    "Current rate 20%. Expected: hike of 100 basis points.",
+    "Inflation's last move was up, which makes a cut less likely.",
+    "News in the last 30 days: 0 stories point up, 1 down, 5 steady (weighted by importance and age). Net signal +0.26 on a -1 to +1 scale."
+   ],
+   "evidence": [
+    {
+     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
+     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
+     "source": "Egypt Independent",
+     "published": "2026-12-18T04:11:31+00:00",
+     "dir": "steady",
+     "weight": 0.618
+    },
+    {
+     "title": "بعد تثبيت الفائدة.. اعرف أرباح شهادات بنك مصر",
+     "link": "https://www.almasryalyoum.com/news/details/4442019",
+     "source": "المصري اليوم",
+     "published": "2026-12-18T17:34:00+00:00",
+     "dir": "steady",
+     "weight": 0.578
+    },
+    {
+     "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5354238-%D9%85%D8%A7-%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1%D8%9F",
+     "source": "الشرق الأوسط",
+     "published": "2026-12-18T08:06:00+00:00",
+     "dir": "steady",
+     "weight": 0.17
+    },
+    {
+     "title": "«مصرفيون»: سعى «المركزى» لاحتواء التضخم فى 2027 وراء «تثبيت الفائدة»",
+     "link": "https://www.almasryalyoum.com/news/details/4442028",
+     "source": "المصري اليوم",
+     "published": "2026-12-18T18:07:00+00:00",
+     "dir": "steady",
+     "weight": 0.168
+    },
+    {
+     "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
+     "link": "https://dailynewsegypt.com/2026/12/19/cbe-explains-decision-to-keep-interest-rates-unchanged-amid-inflation-risks/",
+     "source": "Daily News Egypt",
+     "published": "2026-12-19T16:33:48+00:00",
+     "dir": "steady",
+     "weight": 0.159
+    },
+    {
+     "title": "«إنتيسا سان باولو» يتوقع بدء خفض الفائدة في مصر بالربع الأول من 2027",
+     "link": "https://www.elaosboa.com/3059870/",
+     "source": "الأسبوع",
+     "published": "2026-12-19T05:09:00+00:00",
+     "dir": "down",
+     "weight": 0.135
+    }
+   ],
+   "imf": null
+  },
+  {
+   "key": "inflation",
+   "label": "Inflation rate",
+   "target": "Next monthly inflation reading (annual %)",
+   "unit": "%",
+   "latest": 14.3,
+   "previous": 12.699999999999998,
+   "forecast": 15.079540813823682,
+   "low": 14.08772448829421,
+   "high": 16.071357139353154,
+   "call": "Up",
+   "signal": -0.02,
+   "confidence": "Low to medium",
+   "stories": 4,
+   "reasoning": [
+    "Last move was +1.60 pts; half of it is carried forward as momentum.",
+    "News in the last 30 days: 1 stories point up, 1 down, 2 steady (weighted by importance and age). Net signal -0.02 on a -1 to +1 scale."
+   ],
+   "evidence": [
+    {
+     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
+     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
+     "source": "Egypt Independent",
+     "published": "2026-12-18T04:11:31+00:00",
+     "dir": "steady",
+     "weight": 0.618
+    },
+    {
+     "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5354238-%D9%85%D8%A7-%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1%D8%9F",
+     "source": "الشرق الأوسط",
+     "published": "2026-12-18T08:06:00+00:00",
+     "dir": "down",
+     "weight": 0.17
+    },
+    {
+     "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
+     "link": "https://dailynewsegypt.com/2026/12/19/cbe-explains-decision-to-keep-interest-rates-unchanged-amid-inflation-risks/",
+     "source": "Daily News Egypt",
+     "published": "2026-12-19T16:33:48+00:00",
+     "dir": "steady",
+     "weight": 0.159
+    },
+    {
+     "title": "المركزي الألماني يتوقع تعافياً اقتصادياً وسط تضخم مرتفع",
+     "link": "https://www.skynewsarabia.com/business/1912218-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B6%D8%AE%D9%85-%D9%85%D8%B1%D8%AA%D9%81%D8%B9",
+     "source": "سكاي نيوز عربية",
+     "published": "2026-12-18T13:45:17+00:00",
+     "dir": "up",
+     "weight": 0.117
+    }
+   ],
+   "imf": null
+  },
+  {
+   "key": "reserves",
+   "label": "Foreign exchange reserves",
+   "target": "Next monthly reserves reading",
+   "unit": "usd",
+   "latest": 57570000000,
+   "previous": 57500000000.0,
+   "forecast": 57605000000.0,
+   "low": 57005000000.0,
+   "high": 58205000000.0,
+   "call": "Steady",
+   "signal": 0.0,
+   "confidence": "Low",
+   "stories": 0,
+   "reasoning": [
+    "Last move was +0.07 bn USD; half of it is carried forward as momentum.",
+    "News in the last 30 days: 0 stories point up, 0 down, 0 steady (weighted by importance and age). Net signal +0.00 on a -1 to +1 scale."
+   ],
+   "evidence": [],
+   "imf": null
+  },
+  {
+   "key": "gdp_growth",
+   "label": "Real GDP growth",
+   "target": "Next quarterly GDP growth reading",
+   "unit": "%",
+   "latest": 4.73,
+   "previous": 5.0,
+   "forecast": 4.509030330297296,
+   "low": 4.243418198178378,
+   "high": 4.774642462416215,
+   "call": "Down",
+   "signal": -0.287,
+   "confidence": "Low",
+   "stories": 1,
+   "reasoning": [
+    "Last move was -0.27 pts; half of it is carried forward as momentum.",
+    "News in the last 30 days: 0 stories point up, 1 down, 0 steady (weighted by importance and age). Net signal -0.29 on a -1 to +1 scale."
+   ],
+   "evidence": [
+    {
+     "title": "“عمر مهنا”: القطاع الخاص يوفر 80% من فرص العمل",
+     "link": "https://alborsaanews.com/2026/12/19/2014638",
+     "source": "البورصة",
+     "published": "2026-12-19T13:51:46+00:00",
+     "dir": "down",
+     "weight": 0.603
+    }
+   ],
+   "imf": null
+  },
+  {
+   "key": "usd_egp",
+   "label": "USD to EGP",
+   "target": "Exchange rate in about one month",
+   "unit": "egp_rate",
+   "latest": 54.09,
+   "previous": 53.7,
+   "forecast": 54.285000000000004,
+   "low": 53.473650000000006,
+   "high": 55.09635,
+   "call": "Up",
+   "signal": 0.0,
+   "confidence": "Low",
+   "stories": 2,
+   "reasoning": [
+    "Last move was +0.39 EGP; half of it is carried forward as momentum.",
+    "News in the last 30 days: 0 stories point up, 0 down, 2 steady (weighted by importance and age). Net signal +0.00 on a -1 to +1 scale."
+   ],
+   "evidence": [
+    {
+     "title": "استقرار سعر الدولار في بنوك الأهلي ومصر وCIB والإسكندرية عند 54.1 جنيه",
+     "link": "https://www.youm7.com/story/2026/12/19/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D9%85%D8%B5%D8%B1-%D9%88CIB-%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%B9%D9%86%D8%AF/7659646",
+     "source": "اليوم السابع",
+     "published": "2026-12-18T16:00:00+00:00",
+     "dir": "steady",
+     "weight": 0.538
+    },
+    {
+     "title": "الآن في 6 بنوك.. سعر الدولار مقابل الجنيه المصري اليوم السبت 19-12-2026",
+     "link": "https://www.almasryalyoum.com/news/details/4442108",
+     "source": "المصري اليوم",
+     "published": "2026-12-18T05:50:17+00:00",
+     "dir": "steady",
+     "weight": 0.459
+    }
+   ],
+   "imf": null
+  }
+ ]
+}

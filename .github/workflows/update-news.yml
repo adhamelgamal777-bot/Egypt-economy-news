@@ -26,6 +26,11 @@ jobs:
       - name: Update exchange rates and economic indicators (TradingView)
         continue-on-error: true
         run: python collector/tradingview.py
+      - name: Update indicator history (IMF, World Bank) and forecasts
+        continue-on-error: true
+        run: |
+          python collector/history.py
+          python collector/forecast.py
       - name: Save results
         run: |
           git config user.name "news-bot"

@@ -73,6 +73,34 @@
   .fx tbody tr.sel td.cur{color:var(--green-700);box-shadow:inset 3px 0 0 var(--gold)}
   .fx th.grp{text-align:left;color:var(--green-800);font-size:13px;padding-top:14px}
   .fx .spark{width:90px;height:26px}
+  .kcards{display:flex;gap:10px;overflow-x:auto;scroll-behavior:smooth;padding:2px 2px 8px;scrollbar-width:thin}
+  .kcard{flex:0 0 172px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font:inherit;color:inherit}
+  .kcard:hover{border-color:var(--green-600)}
+  .kcard.sel{border-color:var(--green-700);box-shadow:inset 0 -3px 0 var(--gold);background:var(--green-50)}
+  .kcard .kl{font-size:12px;color:var(--ink-2);font-weight:600}
+  .kcard .kv{font-size:20px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+  .kcard .kd{font-size:11.5px;color:var(--ink-3)}
+  .krow{display:flex;align-items:center;gap:6px}
+  .karrow{flex:0 0 30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:16px;color:var(--green-800)}
+  .ctools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:12px 0 6px}
+  .ctools button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 10px;font:inherit;font-size:12.5px;cursor:pointer;color:var(--ink-2)}
+  .ctools button.on{background:var(--green-700);border-color:var(--green-700);color:#fff}
+  .ctools .sp{flex:1}
+  .klegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin-top:4px}
+  .klegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+  #kchart{position:relative}
+  #kchart svg{display:block;width:100%}
+  .ktip{position:absolute;pointer-events:none;background:var(--green-900);color:#fff;border-radius:6px;padding:5px 9px;font-size:12px;white-space:nowrap;transform:translate(-50%,-115%)}
+  .fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+  .fcard{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff}
+  .fcard h3{margin:0;font-size:14px}.fcard .tg{font-size:12px;color:var(--ink-3)}
+  .fnum{display:flex;align-items:baseline;gap:10px;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+  .fnum b{font-size:24px}.fnum span{color:var(--ink-3);font-size:12.5px}
+  .call{display:inline-block;border-radius:4px;padding:1px 8px;font-size:12px;font-weight:700}
+  .call.up{background:#fbe9e9;color:#9b1c1c}.call.down{background:var(--green-100);color:var(--green-800)}.call.flat{background:#eef1f0;color:var(--ink-2)}
+  .fcard details{margin-top:8px;font-size:12.5px;color:var(--ink-2)}.fcard summary{cursor:pointer;color:var(--green-700);font-weight:600}
+  .fcard ul{margin:6px 0 0;padding-left:18px}.fcard li{margin:3px 0}
+  .fcard .evd{font-size:11px;font-weight:700;text-transform:uppercase;margin-right:4px}
   .fxgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px;margin-top:8px}
   @media (max-width:900px){.fxgrid{grid-template-columns:minmax(0,1fr)}}
   .fx .head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
@@ -201,6 +229,19 @@
   </div>
   <section id="econView" hidden>
     <div class="panel fx">
+      <div class="head"><h2>Key economic indicators: Egypt</h2><span class="note" id="kNote"></span></div>
+      <div class="krow"><button class="karrow" id="kPrev" aria-label="Previous indicators">‹</button><div class="kcards" id="kCards"></div><button class="karrow" id="kNext" aria-label="More indicators">›</button></div>
+      <div class="ctools" id="kTools"></div>
+      <div id="kchart"></div>
+      <div class="klegend" id="kLegend"></div>
+      <p class="note" id="kSrc"></p>
+    </div>
+    <div class="panel fx">
+      <div class="head"><h2>Forecast: the next readings</h2><span class="note" id="fNote"></span></div>
+      <div class="fc" id="fCards"><p class="note">Loading forecasts…</p></div>
+      <p class="note">How it works: each forecast starts from the latest official reading, carries forward half of the last move, then adds the direction of Egypt news from the last 30 days on this dashboard (each story weighted by its importance score, older stories count less). The interest rate call also considers inflation's last move. This is a simple rule-based estimate to support discussion, not investment advice. The IMF's projection is shown for comparison.</p>
+    </div>
+    <div class="panel fx">
       <div class="head"><h2>Economic indicators</h2><span class="note" id="econNote"></span></div>
       <div class="scroll" id="econTable"><p class="note">Loading indicators…</p></div>
     </div>
@@ -271,6 +312,8 @@ async function load(){
   S.impact = await getJSON("impact.json");
   S.fx = await getJSON("fx.json");
   S.econ = await getJSON("econ.json");
+  S.hist = await getJSON("history.json");
+  S.fc = await getJSON("forecast.json");
   renderFx();
 
   S.updated = d.updated;
@@ -503,8 +546,102 @@ function econChange(r, max){
   const bg = Math.abs(diff) < 1e-9 ? "#f1f3f2" : `color-mix(in srgb, ${diff > 0 ? "#1b7a3d" : "#e03b3b"} ${pct}%, white)`;
   return `<td style="background:${bg};color:${pct > 55 ? "#fff" : "var(--ink)"};font-weight:600">${Math.abs(diff) < 1e-9 ? "0" : txt}</td>`;
 }
+const KEYS = ["gdp", "gdp_growth", "interest", "inflation", "unemployment", "reserves", "debt", "current_account"];
+const K = {sel: "interest", range: "10Y", style: "line"};
+const fmtK = (v, u) => v == null ? "–" : u === "egp_rate" ? v.toFixed(2) + " EGP" : fmtVal(v, u);
+function renderKeys(){
+  const h = S.hist;
+  if (!h || !h.indicators){ $("kCards").innerHTML = `<p class="note">Charts will appear after the next automatic update.</p>`; return; }
+  const ind = KEYS.map(k => h.indicators.find(i => i.key === k)).filter(Boolean);
+  if (!ind.find(i => i.key === K.sel)) K.sel = ind[0].key;
+  $("kNote").textContent = `Updated ${cairo(h.updated)} Cairo`;
+  $("kCards").innerHTML = ind.map(i => {
+    const last = i.latest || (i.history.length ? {value: i.history.at(-1).value} : null);
+    const when = i.latest ? "Latest reading" : i.history.length ? `Year ${i.history.at(-1).year}` : "";
+    return `<button class="kcard${i.key === K.sel ? " sel" : ""}" data-k="${i.key}"><div class="kl">${esc(i.label)}</div><div class="kv">${last ? fmtK(last.value, i.unit) : "–"}</div><div class="kd">${when}</div></button>`;
+  }).join("");
+  document.querySelectorAll(".kcard").forEach(b => b.onclick = () => { K.sel = b.dataset.k; renderKeys(); });
+  $("kPrev").onclick = () => $("kCards").scrollBy({left: -360}); $("kNext").onclick = () => $("kCards").scrollBy({left: 360});
+  $("kTools").innerHTML = ["1Y", "5Y", "10Y", "All"].map(r => `<button data-r="${r}" class="${K.range === r ? "on" : ""}">${r}</button>`).join("") +
+    `<span class="sp"></span>` + [["line", "Line"], ["step", "Steps"]].map(([v, t]) => `<button data-s="${v}" class="${K.style === v ? "on" : ""}">${t}</button>`).join("");
+  document.querySelectorAll("#kTools [data-r]").forEach(b => b.onclick = () => { K.range = b.dataset.r; renderKeys(); });
+  document.querySelectorAll("#kTools [data-s]").forEach(b => b.onclick = () => { K.style = b.dataset.s; renderKeys(); });
+  drawKey(ind.find(i => i.key === K.sel));
+}
+function drawKey(ind){
+  const el = $("kchart"), W = Math.max(320, el.clientWidth || 800), H = 300, m = {l: 64, r: 18, t: 16, b: 30};
+  const yr = d => new Date(d).getFullYear() + (new Date(d) - new Date(new Date(d).getFullYear(), 0, 1)) / 31536e6;
+  let pts = ind.history.map(p => ({x: p.year + 0.95, v: p.value, kind: "h", lab: `${p.year}`}));
+  const cut = {"1Y": 1.5, "5Y": 5.5, "10Y": 10.5, "All": 999}[K.range];
+  const now = yr(new Date());
+  pts = pts.filter(p => p.x >= now - cut);
+  const extra = [];
+  if (ind.latest) extra.push({x: yr(ind.latest.date), v: ind.latest.value, kind: "l", lab: `Latest reading, ${new Date(ind.latest.date).toLocaleDateString("en-GB", {day: "2-digit", month: "short", year: "numeric"})}`});
+  const f = (S.fc && S.fc.items || []).find(x => x.key === ind.key);
+  if (f && ind.latest && ["interest", "inflation", "gdp_growth"].includes(ind.key)) extra.push({x: now + (ind.key === "gdp_growth" ? 0.25 : 0.09), v: f.forecast, lo: f.low, hi: f.high, kind: "f", lab: `Our forecast: ${f.target.toLowerCase()}`});
+  const proj = K.range === "1Y" ? [] : (ind.imf_projection || []).map(p => ({x: p.year + 0.95, v: p.value, kind: "p", lab: `IMF projection ${p.year}`}));
+  const all = pts.concat(extra, proj);
+  if (!all.length){ el.innerHTML = `<p class="note">No data yet.</p>`; return; }
+  const xs = all.map(p => p.x), vs = all.flatMap(p => [p.v, p.lo ?? p.v, p.hi ?? p.v]);
+  let x0 = Math.min(...xs), x1 = Math.max(...xs); if (x1 - x0 < 1){ x0 -= 0.5; x1 += 0.5; }
+  let v0 = Math.min(...vs), v1 = Math.max(...vs); const pad = (v1 - v0) * 0.12 || Math.abs(v1) * 0.1 || 1; v0 -= pad; v1 += pad;
+  if (v0 > 0 && v0 < (v1 - v0) * 0.6) v0 = 0;
+  const X = x => m.l + (x - x0) / (x1 - x0) * (W - m.l - m.r), Y = v => m.t + (1 - (v - v0) / (v1 - v0)) * (H - m.t - m.b);
+  const ticks = [...Array(5)].map((_, i) => v0 + (v1 - v0) * i / 4);
+  const years = []; for (let y = Math.ceil(x0); y <= x1; y += Math.max(1, Math.ceil((x1 - x0) / 10))) years.push(y);
+  const path = arr => arr.map((p, i) => {
+    if (!i) return `M${X(p.x)},${Y(p.v)}`;
+    return K.style === "step" ? `H${X(p.x)}V${Y(p.v)}` : `L${X(p.x)},${Y(p.v)}`;
+  }).join("");
+  const solid = pts.concat(extra.filter(p => p.kind === "l"));
+  const lastSolid = solid.at(-1);
+  const fpt = extra.find(p => p.kind === "f");
+  const dot = (p, i) => {
+    const c = p.kind === "l" ? "var(--gold)" : p.kind === "f" ? "#fff" : p.kind === "p" ? "#fff" : "var(--green-700)";
+    const s = p.kind === "f" ? "var(--green-700)" : p.kind === "p" ? "#9aa7a1" : "#fff";
+    return `<circle cx="${X(p.x)}" cy="${Y(p.v)}" r="${p.kind === "h" ? 4.5 : 6}" fill="${c}" stroke="${s}" stroke-width="2"/>`;
+  };
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(ind.label)} over time">
+    ${ticks.map(t => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#eef1f0"/><text x="${m.l - 8}" y="${Y(t) + 4}" text-anchor="end" font-size="11" fill="#7c8a84">${fmtK(t, ind.unit)}</text>`).join("")}
+    ${years.map(y => `<text x="${X(y + 0.5)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#7c8a84">${y}</text>`).join("")}
+    ${proj.length && lastSolid ? `<path d="${path([lastSolid].concat(proj))}" fill="none" stroke="#9aa7a1" stroke-width="2" stroke-dasharray="5 5"/>` : ""}
+    ${fpt && lastSolid ? `<line x1="${X(fpt.x)}" x2="${X(fpt.x)}" y1="${Y(fpt.lo)}" y2="${Y(fpt.hi)}" stroke="var(--green-600)" stroke-width="6" stroke-linecap="round" opacity=".25"/><path d="M${X(lastSolid.x)},${Y(lastSolid.v)}L${X(fpt.x)},${Y(fpt.v)}" stroke="var(--green-700)" stroke-width="2" stroke-dasharray="3 4" fill="none"/>` : ""}
+    <path d="${path(solid)}" fill="none" stroke="var(--green-700)" stroke-width="2"/>
+    ${all.map(dot).join("")}
+    <rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H - m.b}" fill="transparent" id="khit"/>
+  </svg><div class="ktip" id="ktip" hidden></div>`;
+  const tip = $("ktip");
+  $("khit").onmousemove = e => {
+    const r = el.getBoundingClientRect(), mx = (e.clientX - r.left) * W / r.width;
+    const p = all.reduce((a, b) => Math.abs(X(b.x) - mx) < Math.abs(X(a.x) - mx) ? b : a);
+    tip.hidden = false; tip.style.left = (X(p.x) * r.width / W) + "px"; tip.style.top = (Y(p.v) * r.width / W) + "px";
+    tip.innerHTML = `<b>${fmtK(p.v, ind.unit)}</b>${p.lo != null ? ` (range ${fmtK(p.lo, ind.unit)} to ${fmtK(p.hi, ind.unit)})` : ""} · ${esc(p.lab)}`;
+  };
+  $("khit").onmouseleave = () => tip.hidden = true;
+  $("kLegend").innerHTML = `<span><i style="background:var(--green-700)"></i>Yearly figure</span>` +
+    (ind.latest ? `<span><i style="background:var(--gold)"></i>Latest reading (TradingView)</span>` : "") +
+    (fpt ? `<span><i style="border:2px solid var(--green-700);background:#fff"></i>Our forecast (shaded: likely range)</span>` : "") +
+    (proj.length ? `<span><i style="border:2px solid #9aa7a1;background:#fff"></i>IMF projection</span>` : "");
+  $("kSrc").textContent = `${ind.label}: ${ind.note}. Source: ${ind.source}${ind.latest ? " and TradingView" : ""}.`;
+}
+function renderForecast(){
+  const d = S.fc;
+  if (!d || !d.items){ $("fCards").innerHTML = `<p class="note">Forecasts will appear after the next automatic update.</p>`; return; }
+  $("fNote").textContent = `Based on ${d.stories_read} stories from the last ${d.window_days} days · updated ${cairo(d.updated)} Cairo`;
+  $("fCards").innerHTML = d.items.map(f => {
+    const cls = /cut|down/i.test(f.call) ? "down" : /hike|up/i.test(f.call) ? "up" : "flat";
+    const imf = f.imf ? `<div class="tg">IMF projection for ${f.imf.year} (yearly): ${fmtK(f.imf.value, f.unit)}</div>` : "";
+    return `<div class="fcard"><h3>${esc(f.label)}</h3><div class="tg">${esc(f.target)}</div>
+      <div class="fnum"><b>${fmtK(f.forecast, f.unit)}</b><span class="call ${cls}">${esc(f.call)}</span><span>now ${fmtK(f.latest, f.unit)}</span></div>
+      <div class="tg">Likely range ${fmtK(f.low, f.unit)} to ${fmtK(f.high, f.unit)} · confidence: ${esc(f.confidence)} · ${f.stories} related stories</div>${imf}
+      <details><summary>Why this forecast</summary><ul>${f.reasoning.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+      ${f.evidence.length ? `<ul>${f.evidence.map(e => `<li><span class="evd" style="color:${e.dir === "up" ? "#9b1c1c" : e.dir === "down" ? "var(--green-700)" : "var(--ink-3)"}">${esc(e.dir)}</span><a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.title)}</a> <span class="tg">${esc(e.source || "")}</span></li>`).join("")}</ul>` : ""}</details></div>`;
+  }).join("");
+}
+window.addEventListener("resize", () => { if (!$("econView").hidden && S.hist) renderKeys(); });
 let econDone = false;
 function renderEcon(){
+  renderKeys(); renderForecast();
   const d = S.econ;
   if (!d || !d.rows){ $("econTable").innerHTML = `<p class="note">Indicators will appear after the next automatic update.</p>`; }
   else {

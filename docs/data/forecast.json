@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T20:39:59.932984+00:00",
+ "updated": "2026-12-19T21:36:36.427578+00:00",
  "window_days": 30,
- "stories_read": 108,
+ "stories_read": 112,
  "items": [
   {
    "key": "interest",
@@ -29,7 +29,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.614
+     "weight": 0.612
     },
     {
      "title": "بعد تثبيت الفائدة.. اعرف أرباح شهادات بنك مصر",
@@ -37,7 +37,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.569
+     "weight": 0.567
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -45,7 +45,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "steady",
-     "weight": 0.169
+     "weight": 0.168
     },
     {
      "title": "«مصرفيون»: سعى «المركزى» لاحتواء التضخم فى 2027 وراء «تثبيت الفائدة»",
@@ -53,7 +53,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T18:07:00+00:00",
      "dir": "steady",
-     "weight": 0.167
+     "weight": 0.166
     },
     {
      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 15.017878120468197,
-   "low": 14.050726872280919,
-   "high": 15.985029368655475,
+   "forecast": 15.018001083353377,
+   "low": 14.050800650012027,
+   "high": 15.985201516694728,
    "call": "Up",
    "signal": -0.082,
    "confidence": "Low to medium",
@@ -99,7 +99,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.614
+     "weight": 0.612
     },
     {
      "title": "“إى إف جى هيرميس” تتوقع نمو الاقتصاد المصرى 4.7% فى 2027",
@@ -115,7 +115,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "down",
-     "weight": 0.169
+     "weight": 0.168
     },
     {
      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
@@ -131,7 +131,7 @@
      "source": "سكاي نيوز عربية",
      "published": "2026-12-18T13:45:17+00:00",
      "dir": "up",
-     "weight": 0.117
+     "weight": 0.116
     }
    ],
    "imf": null
@@ -164,16 +164,16 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.5094766708658565,
-   "low": 4.243686002519514,
-   "high": 4.775267339212199,
+   "forecast": 4.509643177491301,
+   "low": 4.2437859064947805,
+   "high": 4.775500448487822,
    "call": "Down",
    "signal": -0.285,
    "confidence": "Low",
    "stories": 1,
    "reasoning": [
     "Last move was -0.27 pts; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 1 down, 0 steady (weighted by importance and age). Net signal -0.29 on a -1 to +1 scale."
+    "News in the last 30 days: 0 stories point up, 1 down, 0 steady (weighted by importance and age). Net signal -0.28 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -182,7 +182,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.598
+     "weight": 0.597
     }
    ],
    "imf": null
@@ -212,7 +212,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.534
+     "weight": 0.532
     },
     {
      "title": "الآن في 6 بنوك.. سعر الدولار مقابل الجنيه المصري اليوم السبت 19-12-2026",
@@ -220,7 +220,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.456
+     "weight": 0.455
     }
    ],
    "imf": null

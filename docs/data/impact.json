@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T20:38:06.923492+00:00",
- "net": -32,
+ "updated": "2026-12-19T21:34:44.600632+00:00",
+ "net": -20,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 34,
+   "stories": 35,
    "evidence": [
+    {
+     "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-19T21:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-19T16:41:58+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-     "link": "https://www.msn.com/en-us/news/other/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/ar-AA2jTmJi",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-19T01:59:00+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -95,9 +95,17 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 40,
-   "stories": 7,
+   "strength": 42,
+   "stories": 8,
    "evidence": [
+    {
+     "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-19T21:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
@@ -120,14 +128,6 @@
      "source": "المصري اليوم",
      "lang": "ar",
      "published": "2026-12-18T04:43:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-     "link": "https://www.msn.com/en-us/money/economy/new-york-fed-president-williams-says-ai-driven-inflation-likely-will-require-higher-interest-rates/ar-AA2jRKCi",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-18T06:32:22+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,8 +225,16 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 13,
+   "stories": 14,
    "evidence": [
+    {
+     "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
+     "link": "https://alborsaanews.com/2026/12/19/2014626",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-19T20:54:03+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "نمو القروض والودائع يعكس توازن إدارة الموارد فى «قطر الوطنى ـ مصر»",
      "link": "https://alborsaanews.com/2026/12/19/2014618",
@@ -250,14 +258,6 @@
      "lang": "en",
      "published": "2026-12-19T14:56:56+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Hospitality leads international investor interest in Egypt: EBRD",
-     "link": "https://dailynewsegypt.com/2026/12/19/hospitality-leads-international-investor-interest-in-egypt-ebrd/",
-     "source": "Daily News Egypt",
-     "lang": "en",
-     "published": "2026-12-19T16:29:33+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -265,11 +265,19 @@
    "channel": "Gulf economy and jobs → remittances from Egyptians abroad",
    "region": "gulf",
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 21,
-   "stories": 2,
+   "direction": "positive",
+   "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
+   "strength": 52,
+   "stories": 3,
    "evidence": [
+    {
+     "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
+     "link": "https://alborsaanews.com/2026/12/19/2014626",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-19T20:54:03+00:00",
+     "signal": "good"
+    },
     {
      "title": "“أبوظبى الإسلامى – مصر” يواصل إدارة الميزانية العمومية بكفاءة خلال 2027",
      "link": "https://alborsaanews.com/2026/12/19/2014657",

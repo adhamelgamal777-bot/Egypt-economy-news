@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:37:15.863266+00:00",
+ "updated": "2026-12-19T15:10:58.363541+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 13,
+ "count": 14,
  "stories": [
   {
    "id": "52c384d79314",
@@ -116,7 +116,35 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 15.5
+   "rank": 15.25
+  },
+  {
+   "id": "b46dbe3960e4",
+   "title": "“إيديتا”.. توسعات مرتقبة تدفع النمو",
+   "link": "https://alborsaanews.com/2026/12/19/2014665",
+   "summary": "تعتزم شركة «إيديتا للصناعات الغذائية» تشغيل مصنعها الجديد بمدينة السادس من أكتوبر بنهاية الربع الأول من 2027، ويضم 4 خطوط إنتاج، بما يرفع الطاقة الإنتاجية الإجمالية بنحو 10%. كما بدأت الشركة التصنيع فى العراق، وتخطط لإضافة 7 إلى 8 خطوط إنتاج جديدة عبر أسواقها الثلاثة مصر والعراق والمغرب خلال 2027. ارتفع سهم شركة «إيديتا للصناعات […] المقال “إيديتا”.. توسعات مرتقبة تدفع النمو تم كتابته في جريدة الب",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Growth & data"
+   ],
+   "published": "2026-12-19T15:07:08+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 14.35,
+   "plausibility": 65,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-19T15:10:58.363541+00:00",
+   "importance": 48,
+   "rank": 14.32
   },
   {
    "id": "f53d9684d831",
@@ -145,7 +173,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 13.69
+   "rank": 13.47
   },
   {
    "id": "eb0dc5fc0973",
@@ -177,7 +205,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 12.78
+   "rank": 12.58
   },
   {
    "id": "b9a0c7eab7c3",
@@ -207,7 +235,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 12.69
+   "rank": 12.49
   },
   {
    "id": "d0d7a92f61da",
@@ -236,7 +264,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 11.59
+   "rank": 11.41
   },
   {
    "id": "248d94f10662",
@@ -264,7 +292,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 9.09
+   "rank": 8.94
   },
   {
    "id": "d1ca7680dfe7",
@@ -295,7 +323,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 55,
-   "rank": 8.94
+   "rank": 8.79
   },
   {
    "id": "2c153b1792f8",
@@ -323,7 +351,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 7.58
+   "rank": 7.46
   },
   {
    "id": "9e05fb51eaef",
@@ -351,7 +379,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 7.04
+   "rank": 6.93
   },
   {
    "id": "657b13c6b5b4",
@@ -379,7 +407,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 6.53
+   "rank": 6.43
   },
   {
    "id": "4b84b6ca32c6",
@@ -408,7 +436,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 4.68
+   "rank": 4.6
   },
   {
    "id": "af4e4e8945de",
@@ -437,7 +465,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 4.37
+   "rank": 4.3
   },
   {
    "id": "9cfd3df40bf5",
@@ -466,7 +494,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 3.81
+   "rank": 3.75
   }
  ]
 }

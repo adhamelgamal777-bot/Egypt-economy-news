@@ -549,82 +549,34 @@ function econChange(r, max){
 const KEYS = ["gdp", "gdp_growth", "interest", "inflation", "unemployment", "reserves", "debt", "current_account"];
 const K = {sel: "interest", range: "10Y", style: "line"};
 const fmtK = (v, u) => v == null ? "–" : u === "egp_rate" ? v.toFixed(2) + " EGP" : fmtVal(v, u);
+const KSYM = ["ECONOMICS:EGGDP", "ECONOMICS:EGGDPYY", "ECONOMICS:EGINTR", "ECONOMICS:EGIRYY", "ECONOMICS:EGCIR", "ECONOMICS:EGUR",
+  "ECONOMICS:EGFER", "ECONOMICS:EGGDG", "ECONOMICS:EGCA", "ECONOMICS:EGBOT", "ECONOMICS:EGEXP", "ECONOMICS:EGIMP", "ECONOMICS:EGM2",
+  "ECONOMICS:EGFDI", "ECONOMICS:EGTA"];
+let kSym = "ECONOMICS:EGINTR";
 function renderKeys(){
-  const h = S.hist;
-  if (!h || !h.indicators){ $("kCards").innerHTML = `<p class="note">Charts will appear after the next automatic update.</p>`; return; }
-  const ind = KEYS.map(k => h.indicators.find(i => i.key === k)).filter(Boolean);
-  if (!ind.find(i => i.key === K.sel)) K.sel = ind[0].key;
-  $("kNote").textContent = `Updated ${cairo(h.updated)} Cairo`;
-  $("kCards").innerHTML = ind.map(i => {
-    const last = i.latest || (i.history.length ? {value: i.history.at(-1).value} : null);
-    const when = i.latest ? "Latest reading" : i.history.length ? `Year ${i.history.at(-1).year}` : "";
-    return `<button class="kcard${i.key === K.sel ? " sel" : ""}" data-k="${i.key}"><div class="kl">${esc(i.label)}</div><div class="kv">${last ? fmtK(last.value, i.unit) : "–"}</div><div class="kd">${when}</div></button>`;
+  const d = S.econ;
+  if (!d || !d.rows){ $("kCards").innerHTML = `<p class="note">Indicators will appear after the next automatic update.</p>`; return; }
+  const rows = KSYM.map(s => d.rows.find(r => r.symbol === s)).filter(Boolean);
+  if (!rows.find(r => r.symbol === kSym)) kSym = rows[0].symbol;
+  $("kNote").textContent = `Live from TradingView · figures checked ${cairo(d.updated)} Cairo`;
+  $("kCards").innerHTML = rows.map(r => {
+    const diff = r.previous == null ? null : r.value - r.previous;
+    const ch = diff == null || Math.abs(diff) < 1e-9 ? "No change from previous" :
+      `${diff > 0 ? "▲" : "▼"} ${r.unit === "%" ? Math.abs(diff).toFixed(2) + " pts" : fmtVal(Math.abs(diff), r.unit)} vs previous`;
+    return `<button class="kcard${r.symbol === kSym ? " sel" : ""}" data-s="${r.symbol}"><div class="kl">${esc(r.label.replace(/ \(.*\)/, ""))}</div><div class="kv">${fmtVal(r.value, r.unit)}</div><div class="kd">${ch}</div></button>`;
   }).join("");
-  document.querySelectorAll(".kcard").forEach(b => b.onclick = () => { K.sel = b.dataset.k; renderKeys(); });
+  document.querySelectorAll(".kcard").forEach(b => b.onclick = () => { kSym = b.dataset.s; renderKeys(); });
   $("kPrev").onclick = () => $("kCards").scrollBy({left: -360}); $("kNext").onclick = () => $("kCards").scrollBy({left: 360});
-  $("kTools").innerHTML = ["1Y", "5Y", "10Y", "All"].map(r => `<button data-r="${r}" class="${K.range === r ? "on" : ""}">${r}</button>`).join("") +
-    `<span class="sp"></span>` + [["line", "Line"], ["step", "Steps"]].map(([v, t]) => `<button data-s="${v}" class="${K.style === v ? "on" : ""}">${t}</button>`).join("");
-  document.querySelectorAll("#kTools [data-r]").forEach(b => b.onclick = () => { K.range = b.dataset.r; renderKeys(); });
-  document.querySelectorAll("#kTools [data-s]").forEach(b => b.onclick = () => { K.style = b.dataset.s; renderKeys(); });
-  drawKey(ind.find(i => i.key === K.sel));
-}
-function drawKey(ind){
-  const el = $("kchart"), W = Math.max(320, el.clientWidth || 800), H = 300, m = {l: 64, r: 18, t: 16, b: 30};
-  const yr = d => new Date(d).getFullYear() + (new Date(d) - new Date(new Date(d).getFullYear(), 0, 1)) / 31536e6;
-  let pts = ind.history.map(p => ({x: p.year + 0.95, v: p.value, kind: "h", lab: `${p.year}`}));
-  const cut = {"1Y": 1.5, "5Y": 5.5, "10Y": 10.5, "All": 999}[K.range];
-  const now = yr(new Date());
-  pts = pts.filter(p => p.x >= now - cut);
-  const extra = [];
-  if (ind.latest) extra.push({x: yr(ind.latest.date), v: ind.latest.value, kind: "l", lab: `Latest reading, ${new Date(ind.latest.date).toLocaleDateString("en-GB", {day: "2-digit", month: "short", year: "numeric"})}`});
-  const f = (S.fc && S.fc.items || []).find(x => x.key === ind.key);
-  if (f && ind.latest && ["interest", "inflation", "gdp_growth"].includes(ind.key)) extra.push({x: now + (ind.key === "gdp_growth" ? 0.25 : 0.09), v: f.forecast, lo: f.low, hi: f.high, kind: "f", lab: `Our forecast: ${f.target.toLowerCase()}`});
-  const proj = K.range === "1Y" ? [] : (ind.imf_projection || []).map(p => ({x: p.year + 0.95, v: p.value, kind: "p", lab: `IMF projection ${p.year}`}));
-  const all = pts.concat(extra, proj);
-  if (!all.length){ el.innerHTML = `<p class="note">No data yet.</p>`; return; }
-  const xs = all.map(p => p.x), vs = all.flatMap(p => [p.v, p.lo ?? p.v, p.hi ?? p.v]);
-  let x0 = Math.min(...xs), x1 = Math.max(...xs); if (x1 - x0 < 1){ x0 -= 0.5; x1 += 0.5; }
-  let v0 = Math.min(...vs), v1 = Math.max(...vs); const pad = (v1 - v0) * 0.12 || Math.abs(v1) * 0.1 || 1; v0 -= pad; v1 += pad;
-  if (v0 > 0 && v0 < (v1 - v0) * 0.6) v0 = 0;
-  const X = x => m.l + (x - x0) / (x1 - x0) * (W - m.l - m.r), Y = v => m.t + (1 - (v - v0) / (v1 - v0)) * (H - m.t - m.b);
-  const raw = (v1 - v0) / 4, mag = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => k >= raw);
-  v0 = Math.floor(v0 / st) * st; v1 = Math.ceil(v1 / st) * st;
-  const ticks = []; for (let t = v0; t <= v1 + st / 2; t += st) ticks.push(t);
-  const years = []; for (let y = Math.ceil(x0); y <= x1; y += Math.max(1, Math.ceil((x1 - x0) / 10))) years.push(y);
-  const path = arr => arr.map((p, i) => {
-    if (!i) return `M${X(p.x)},${Y(p.v)}`;
-    return K.style === "step" ? `H${X(p.x)}V${Y(p.v)}` : `L${X(p.x)},${Y(p.v)}`;
-  }).join("");
-  const solid = pts.concat(extra.filter(p => p.kind === "l"));
-  const lastSolid = solid.at(-1);
-  const fpt = extra.find(p => p.kind === "f");
-  const dot = (p, i) => {
-    const c = p.kind === "l" ? "var(--gold)" : p.kind === "f" ? "#fff" : p.kind === "p" ? "#fff" : "var(--green-700)";
-    const s = p.kind === "f" ? "var(--green-700)" : p.kind === "p" ? "#9aa7a1" : "#fff";
-    return `<circle cx="${X(p.x)}" cy="${Y(p.v)}" r="${p.kind === "h" ? 4.5 : 6}" fill="${c}" stroke="${s}" stroke-width="2"/>`;
-  };
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(ind.label)} over time">
-    ${ticks.map(t => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#eef1f0"/><text x="${m.l - 8}" y="${Y(t) + 4}" text-anchor="end" font-size="11" fill="#7c8a84">${fmtK(t, ind.unit)}</text>`).join("")}
-    ${years.map(y => `<text x="${X(y + 0.5)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#7c8a84">${y}</text>`).join("")}
-    ${proj.length && lastSolid ? `<path d="${path([lastSolid].concat(proj))}" fill="none" stroke="#9aa7a1" stroke-width="2" stroke-dasharray="5 5"/>` : ""}
-    ${fpt && lastSolid ? `<line x1="${X(fpt.x)}" x2="${X(fpt.x)}" y1="${Y(fpt.lo)}" y2="${Y(fpt.hi)}" stroke="var(--green-600)" stroke-width="6" stroke-linecap="round" opacity=".25"/><path d="M${X(lastSolid.x)},${Y(lastSolid.v)}L${X(fpt.x)},${Y(fpt.v)}" stroke="var(--green-700)" stroke-width="2" stroke-dasharray="3 4" fill="none"/>` : ""}
-    <path d="${path(solid)}" fill="none" stroke="var(--green-700)" stroke-width="2"/>
-    ${all.map(dot).join("")}
-    <rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H - m.b}" fill="transparent" id="khit"/>
-  </svg><div class="ktip" id="ktip" hidden></div>`;
-  const tip = $("ktip");
-  $("khit").onmousemove = e => {
-    const r = el.getBoundingClientRect(), mx = (e.clientX - r.left) * W / r.width;
-    const p = all.reduce((a, b) => Math.abs(X(b.x) - mx) < Math.abs(X(a.x) - mx) ? b : a);
-    tip.hidden = false; tip.style.left = (X(p.x) * r.width / W) + "px"; tip.style.top = (Y(p.v) * r.width / W) + "px";
-    tip.innerHTML = `<b>${fmtK(p.v, ind.unit)}</b>${p.lo != null ? ` (range ${fmtK(p.lo, ind.unit)} to ${fmtK(p.hi, ind.unit)})` : ""} · ${esc(p.lab)}`;
-  };
-  $("khit").onmouseleave = () => tip.hidden = true;
-  $("kLegend").innerHTML = `<span><i style="background:var(--green-700)"></i>Yearly figure</span>` +
-    (ind.latest ? `<span><i style="background:var(--gold)"></i>Latest reading (TradingView)</span>` : "") +
-    (fpt ? `<span><i style="border:2px solid var(--green-700);background:#fff"></i>Our forecast (shaded: likely range)</span>` : "") +
-    (proj.length ? `<span><i style="border:2px solid #9aa7a1;background:#fff"></i>IMF projection</span>` : "");
-  $("kSrc").textContent = `${ind.label}: ${ind.note}. Source: ${ind.source}${ind.latest ? " and TradingView" : ""}.`;
+  $("kTools").innerHTML = ""; $("kLegend").innerHTML = "";
+  const r = rows.find(x => x.symbol === kSym);
+  if ($("kchart").dataset.sym !== kSym){
+    $("kchart").dataset.sym = kSym;
+    tvWidget($("kchart"), "embed-widget-symbol-overview.js", {symbols: [[r.label, kSym + "|60M"]], chartOnly: false, width: "100%", height: 420,
+      locale: "en", colorTheme: "light", autosize: false, showVolume: false, hideDateRanges: false, scalePosition: "right", scaleMode: "Normal",
+      fontFamily: "Inter, sans-serif", valuesTracking: "1", changeMode: "price-and-percent", chartType: "line", lineWidth: 2, lineType: 0,
+      color: "#006a4a", lineColor: "#006a4a", dateRanges: ["12m|1D", "60m|1W", "all|1M"]});
+  }
+  $("kSrc").textContent = `Chart and figures: TradingView (${r.description || r.label}). Use 1Y, 5Y or All on the chart to change the period.`;
 }
 function renderForecast(){
   const d = S.fc;
@@ -640,7 +592,6 @@ function renderForecast(){
       ${f.evidence.length ? `<ul>${f.evidence.map(e => `<li><span class="evd" style="color:${e.dir === "up" ? "#9b1c1c" : e.dir === "down" ? "var(--green-700)" : "var(--ink-3)"}">${esc(e.dir)}</span><a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.title)}</a> <span class="tg">${esc(e.source || "")}</span></li>`).join("")}</ul>` : ""}</details></div>`;
   }).join("");
 }
-window.addEventListener("resize", () => { if (!$("econView").hidden && S.hist) renderKeys(); });
 let econDone = false;
 function renderEcon(){
   renderKeys(); renderForecast();

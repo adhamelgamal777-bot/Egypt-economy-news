@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T08:07:14.035820+00:00",
+ "updated": "2026-12-19T08:10:22.937290+00:00",
  "title": "US economy",
- "count": 35,
+ "count": 57,
  "stories": [
   {
    "id": "59aa2599951c",
@@ -24,7 +24,7 @@
    "base": 18.57,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 18.15
+   "rank": 18.13
   },
   {
    "id": "d569d43f6b3d",
@@ -46,7 +46,31 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 18.09
+   "rank": 18.06
+  },
+  {
+   "id": "4b4c783ee9f8",
+   "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+   "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+   "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+   "source": "Financial Times",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "US inflation",
+    "Markets"
+   ],
+   "published": "2026-12-18T20:44:52+00:00",
+   "sources": [
+    "Financial Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 24.62,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 67,
+   "rank": 17.7
   },
   {
    "id": "d5a32ca0f707",
@@ -70,7 +94,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 17.69
+   "rank": 17.66
   },
   {
    "id": "660440d74810",
@@ -93,7 +117,7 @@
    "base": 28.55,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 73,
-   "rank": 16.3
+   "rank": 16.28
   },
   {
    "id": "6d826534776b",
@@ -116,7 +140,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 62,
-   "rank": 12.3
+   "rank": 12.28
   },
   {
    "id": "655058423e97",
@@ -139,7 +163,7 @@
    "base": 25.4,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 68,
-   "rank": 11.51
+   "rank": 11.49
   },
   {
    "id": "b9dd61480ff1",
@@ -162,7 +186,29 @@
    "base": 18.37,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 11.35
+   "rank": 11.34
+  },
+  {
+   "id": "172f0ccc5c66",
+   "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+   "link": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
+   "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T16:00:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 18.0,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 56,
+   "rank": 11.28
   },
   {
    "id": "a120a973dae3",
@@ -184,7 +230,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 10.99
+   "rank": 10.97
   },
   {
    "id": "d9d7076d19ac",
@@ -207,7 +253,51 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 10.85
+   "rank": 10.83
+  },
+  {
+   "id": "224c0f83dd14",
+   "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+   "link": "https://www.msn.com/en-ca/money/mergers-and-acquisitions/canadian-oil-and-gas-m-a-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/ar-AA2jSAHy",
+   "summary": "By Amanda Stephenson and Nivedita Balu CALGARY/TORONTO, Dec 16 (Reuters) - Canadian oil and gas deals surged in 2026, as high crude prices, new federal policies and a big Shell acquisition drove ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T10:10:50+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 20.25,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 60,
+   "rank": 10.73
+  },
+  {
+   "id": "161c2ab4fd99",
+   "title": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates",
+   "link": "https://www.msn.com/en-us/news/other/trump-suggests-he-wants-to-try-again-to-fire-fed-s-cook-citing-interest-rates/ar-AA2jTttk",
+   "summary": "If the president follows through with his threats, it will be the second time he’s tried to oust her, and it will set off a legal case that could define the scope of the Fed’s autonomy.",
+   "source": "Politico",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T16:15:08+00:00",
+   "sources": [
+    "Politico"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 54,
+   "rank": 10.73
   },
   {
    "id": "21292422fb29",
@@ -229,7 +319,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 10.63
+   "rank": 10.61
   },
   {
    "id": "be050efd918c",
@@ -252,7 +342,29 @@
    "base": 17.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 10.35
+   "rank": 10.33
+  },
+  {
+   "id": "69d489cc9504",
+   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "link": "https://www.msn.com/en-us/money/top-stocks/perella-weinberg-s-stock-plunge-exposes-wall-street-s-increasing-run-on-the-rainmaker-risk/ar-AA2jTxtG",
+   "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+   "source": "MarketWatch",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T12:47:00+00:00",
+   "sources": [
+    "MarketWatch"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.86,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 56,
+   "rank": 10.2
   },
   {
    "id": "97dae669e674",
@@ -275,7 +387,29 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 10.19
+   "rank": 10.17
+  },
+  {
+   "id": "260f44115925",
+   "title": "Anthropic’s furious stock rally is outrunning Wall Street’s bulls",
+   "link": "https://www.msn.com/en-us/money/top-stocks/anthropic-s-furious-stock-rally-is-outrunning-wall-street-s-bulls/ar-AA2jT86C",
+   "summary": "Anthropic stock hit a record high of $146.84 on Friday, surging 77% from its initial public offering price of $83.",
+   "source": "Barron's",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T12:19:00+00:00",
+   "sources": [
+    "Barron's"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.86,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 56,
+   "rank": 10.07
   },
   {
    "id": "6aa74ac70fb5",
@@ -297,7 +431,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 10.03
+   "rank": 10.01
   },
   {
    "id": "fc27eac17ee4",
@@ -320,7 +454,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 9.79
+   "rank": 9.77
   },
   {
    "id": "8841525a9e21",
@@ -342,29 +476,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 9.76
-  },
-  {
-   "id": "172f0ccc5c66",
-   "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-   "link": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-   "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T16:00:00+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 51,
-   "rank": 9.73
+   "rank": 9.75
   },
   {
    "id": "cb929155a0c7",
@@ -386,7 +498,29 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 9.7
+   "rank": 9.68
+  },
+  {
+   "id": "f4f8b32fb5af",
+   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "link": "https://www.msn.com/en-us/money/markets/brent-oil-holds-near-90-as-iranian-tanker-attacks-spread-beyond-strait-of-hormuz/ar-AA2jQJxv",
+   "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T01:54:53+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 22.6,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 64,
+   "rank": 9.43
   },
   {
    "id": "ba70a96d4f43",
@@ -415,7 +549,7 @@
    "base": 22.44,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 64,
-   "rank": 9.4
+   "rank": 9.39
   },
   {
    "id": "7769a3a86e69",
@@ -437,7 +571,7 @@
    "base": 19.4,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 8.84
+   "rank": 8.83
   },
   {
    "id": "ba97c8dd3691",
@@ -459,7 +593,52 @@
    "base": 16.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 53,
-   "rank": 8.78
+   "rank": 8.76
+  },
+  {
+   "id": "b271fdeb85e5",
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the 'dot plot'?",
+   "link": "https://www.msn.com/en-us/money/economy/the-fed-is-rethinking-how-it-signals-interest-rates-what-could-replace-the-dot-plot/ar-AA2jSuci",
+   "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T07:02:49+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 18.0,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 56,
+   "rank": 8.71
+  },
+  {
+   "id": "b176ba5e8757",
+   "title": "Fed’s Williams Says Markets Are Not Signaling Recession Risks, Expects AI Investment To Be ‘Very Strong’ In 2027",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-williams-says-markets-not-152538614.html",
+   "summary": "Speaking to CNBC on Friday, Williams maintained his forecast of about 2.5% gross domestic product growth in 2027.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "Jobs & growth"
+   ],
+   "published": "2026-12-18T07:25:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.5,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 55,
+   "rank": 8.56
   },
   {
    "id": "9e05fb51eaef",
@@ -481,7 +660,7 @@
    "base": 19.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 8.5
+   "rank": 8.49
   },
   {
    "id": "79fa75d08862",
@@ -503,7 +682,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 8.48
+   "rank": 8.46
   },
   {
    "id": "c0498a1e888b",
@@ -525,7 +704,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 8.16
+   "rank": 8.15
   },
   {
    "id": "b8a621d08f19",
@@ -547,7 +726,30 @@
    "base": 13.2,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 45,
-   "rank": 8.1
+   "rank": 8.09
+  },
+  {
+   "id": "fea01fd6c438",
+   "title": "Why Wall Street Loves This 1 Lesser-Known Cybersecurity Stock for 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-loves-1-132418972.html",
+   "summary": "Jefferies sees Rubrik as a standout cybersecurity play for 2027, backed by resilient demand, solid growth, and expanding opportunities.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Jobs & growth",
+    "Markets"
+   ],
+   "published": "2026-12-18T05:24:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.46,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 55,
+   "rank": 8.06
   },
   {
    "id": "8b8b3af012c6",
@@ -569,7 +771,30 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 7.93
+   "rank": 7.92
+  },
+  {
+   "id": "69802899683f",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "source": "Federal Reserve",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "Dollar & yields"
+   ],
+   "published": "2026-12-17T20:30:00+00:00",
+   "sources": [
+    "Federal Reserve"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 22.2,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 64,
+   "rank": 7.92
   },
   {
    "id": "ba6567609c10",
@@ -592,7 +817,51 @@
    "base": 25.85,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 69,
-   "rank": 7.92
+   "rank": 7.91
+  },
+  {
+   "id": "204614f89fac",
+   "title": "قانون جديد يفتح الباب أمام كشف المزيد من أسرار إبستين",
+   "link": "https://www.skynewsarabia.com/world/1912176-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D8%A7%D9%85-%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86",
+   "summary": "قد يكشف قانون جديد يلزم وزارة العدل الأميركية بالإفراج عن مزيد من الملفات المتعلقة بجيفري إبستين، عن مقابلات إضافية أجراها مكتب التحقيقات الفيدرالي، ومراسلات داخلية، ووثائق مرتبطة بتحقيقات حكومية أخرى بشأن رجل الأعمال الراحل المدان بجرائم جنسية بحق قاصرين.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T11:09:38+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 48,
+   "rank": 7.9
+  },
+  {
+   "id": "11a42f138d5b",
+   "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
+   "link": "https://finance.yahoo.com/energy/articles/crude-prices-slip-middle-east-201538682.html",
+   "summary": "January WTI crude oil (CLF27 ) closed down -0.26 (-0.32%) on Friday, and January RBOB gasoline (RBF27 ) closed down -0.0095 (-0.39%). Crude oil and gasoline prices fell from 1-week highs on Friday and ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T12:15:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.5,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 46,
+   "rank": 7.59
   },
   {
    "id": "69d01eb7b19a",
@@ -614,52 +883,123 @@
    "base": 12.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 42,
-   "rank": 7.53
+   "rank": 7.52
   },
   {
-   "id": "fea01fd6c438",
-   "title": "Why Wall Street Loves This 1 Lesser-Known Cybersecurity Stock for 2027",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-loves-1-132418972.html",
-   "summary": "Jefferies sees Rubrik as a standout cybersecurity play for 2027, backed by resilient demand, solid growth, and expanding opportunities.",
-   "source": "Yahoo Finance",
+   "id": "0f7fe1657f07",
+   "title": "Treasury yields are little changed as 10-year hovers under 5%",
+   "link": "https://www.msn.com/en-us/money/markets/treasury-yields-are-little-changed-as-10-year-hovers-under-5/ar-AA2jQkfm",
+   "summary": "Treasury yields were broadly flat on Friday morning after rising for two consecutive days, as investors took stock of gains in equities and oil prices.",
+   "source": "CNBC",
    "lang": "en",
    "topics": [
-    "Jobs & growth",
-    "Markets"
+    "Dollar & yields",
+    "Oil & energy"
    ],
-   "published": "2026-12-18T05:24:00+00:00",
+   "published": "2026-12-18T02:24:07+00:00",
    "sources": [
-    "Yahoo Finance"
+    "CNBC"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "CNBC",
+     "link": "https://www.msn.com/en-us/money/economy/treasury-yields-extend-3-day-rise-as-10-year-hovers-just-under-5/ar-AA2jQkfm"
+    }
+   ],
    "rumor": null,
-   "base": 13.5,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 46,
-   "rank": 6.24
+   "base": 17.22,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 54,
+   "rank": 7.29
   },
   {
-   "id": "11a42f138d5b",
-   "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
-   "link": "https://finance.yahoo.com/energy/articles/crude-prices-slip-middle-east-201538682.html",
-   "summary": "January WTI crude oil (CLF27 ) closed down -0.26 (-0.32%) on Friday, and January RBOB gasoline (RBF27 ) closed down -0.0095 (-0.39%). Crude oil and gasoline prices fell from 1-week highs on Friday and ...",
-   "source": "Yahoo Finance",
+   "id": "4306955dd1ea",
+   "title": "Oil prices pull back after gains on Middle East tanker attacks",
+   "link": "https://www.msn.com/en-us/money/economy/oil-prices-pull-back-after-gains-on-middle-east-tanker-attacks/ar-AA2jQCxh",
+   "summary": "By Shadia Nasralla LONDON, Dec 18 (Reuters) - Oil prices dipped on Friday after ticking up this week on escalating attacks by Iran on tankers in the Middle East. Brent futures were down $1.19, or 1.3% ...",
+   "source": "Reuters",
    "lang": "en",
    "topics": [
     "Oil & energy"
    ],
-   "published": "2026-12-18T12:15:00+00:00",
+   "published": "2026-12-18T02:09:02+00:00",
    "sources": [
-    "Yahoo Finance"
+    "Reuters"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 39,
-   "rank": 6.2
+   "base": 16.71,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 53,
+   "rank": 7.02
+  },
+  {
+   "id": "b2002b533d26",
+   "title": "كيف تصل التكنولوجيا الأميركية إلى بكين؟",
+   "link": "https://www.skynewsarabia.com/business/1912190-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D9%83%D9%8A%D9%86",
+   "summary": "كشفت تحقيقات أميركية عن اتساع نطاق عمليات تهريب رقائق الذكاء الاصطناعي المتطورة من شركة إنفيديا إلى الصين، رغم القيود المفروضة على تصدير هذه التكنولوجيا، عبر شبكة تجارية معقدة تمر في معظمها بدول جنوب شرق آسيا، وتحولت إلى نشاط يدر مليارات الدولارات.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-18T11:20:07+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.4,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 43,
+   "rank": 6.79
+  },
+  {
+   "id": "676bd64bc8dd",
+   "title": "Bank of England holds rates steady at 4%",
+   "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+   "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
+   "source": "Financial Times",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-17T16:30:36+00:00",
+   "sources": [
+    "Financial Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 20.25,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 60,
+   "rank": 6.44
+  },
+  {
+   "id": "1c58f92ecc90",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "source": "Federal Reserve",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-17T16:00:00+00:00",
+   "sources": [
+    "Federal Reserve"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.6,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 59,
+   "rank": 6.14
   },
   {
    "id": "5606ebafeb8f",
@@ -681,7 +1021,7 @@
    "base": 9.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 36,
-   "rank": 6.07
+   "rank": 6.06
   },
   {
    "id": "4598befee3b4",
@@ -703,7 +1043,78 @@
    "base": 9.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 34,
-   "rank": 5.47
+   "rank": 5.46
+  },
+  {
+   "id": "45596d1f5555",
+   "title": "Exclusive-Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+   "link": "https://www.msn.com/en-us/money/economy/exclusive-chinese-indian-refiners-seek-to-loosen-terms-in-gulf-oil-contracts/ar-AA2jReym",
+   "summary": "By Nidhi Verma, Chen Aizhu and Florence Tan NEW DELHI/SINGAPORE, Dec 18 (Reuters) - Refiners in top crude importers China and India are demanding better terms from Middle East producers in 2027 oil ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T02:06:20+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 44,
+   "rank": 5.35
+  },
+  {
+   "id": "341a889283a8",
+   "title": "Egyptian expat remittances yield growing economic, social benefits",
+   "link": "https://www.msn.com/en-ae/news/other/egyptian-expat-remittances-yield-growing-economic-social-benefits/ar-AA2jQSJU",
+   "summary": "Cairo: As the US dollar continues to fluctuate against the Egyptian pound, remittances from Egyptians working abroad have emerged as an important source of foreign currency supporting the economy, ...",
+   "source": "الشرق الأوسط",
+   "lang": "en",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-18T03:02:52+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "الشرق الأوسط",
+     "link": "https://www.msn.com/en-ae/money/economy/egyptian-expat-remittances-yield-growing-economic-social-benefits/ar-AA2jQSJU"
+    }
+   ],
+   "rumor": null,
+   "base": 12.4,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 43,
+   "rank": 5.35
+  },
+  {
+   "id": "00ea32942d4a",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "source": "Federal Reserve",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-17T16:00:00+00:00",
+   "sources": [
+    "Federal Reserve"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 54,
+   "rank": 5.33
   },
   {
    "id": "724f8913cbe7",
@@ -715,7 +1126,7 @@
    "topics": [
     "Dollar & yields"
    ],
-   "published": "2026-12-18T10:26:00+00:00",
+   "published": "2026-12-18T05:50:17+00:00",
    "sources": [
     "المصري اليوم"
    ],
@@ -723,14 +1134,62 @@
    "also": [
     {
      "source": "المصري اليوم",
-     "link": "https://www.almasryalyoum.com/news/details/4442167"
+     "link": "https://www.msn.com/ar-eg/money/general/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-18-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D8%A7%D9%84%D8%A2%D9%86/ar-AA2jSevr"
+    },
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.msn.com/ar-eg/news/national/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-18-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D8%A7%D9%84%D8%A2%D9%86/ar-AA2jSevr"
     }
    ],
    "rumor": null,
    "base": 9.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 34,
-   "rank": 4.94
+   "rank": 4.32
+  },
+  {
+   "id": "f7886dbfa8dc",
+   "title": "النفط يتراجع بعد مكاسب مدفوعة بمهاجمة الناقلات في الشرق الأوسط",
+   "link": "https://www.msn.com/ar-ae/money/economy/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%B9%D8%AF-%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A9-%D8%A8%D9%85%D9%87%D8%A7%D8%AC%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/ar-AA2jQkx0",
+   "summary": "لندن 18 ديسمبر كانون الأول (رويترز) - تراجعت أسعار النفط اليوم الجمعة بعد تسجيل مكاسب خلال الأسبوع وسط تصاعد الهجمات الإيرانية على الناقلات في الشرق الأوسط. وانخفضت العقود الآجلة لخام برنت 1.19 دولار ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T02:51:34+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 34,
+   "rank": 3.86
+  },
+  {
+   "id": "a5e2583174b0",
+   "title": "FirstFT: Trump vetoes bill to release more Epstein files",
+   "link": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
+   "summary": "Also in today’s newsletter: China confirms trade truce and Burnham’s 10-year plan for Britain",
+   "source": "Financial Times",
+   "lang": "en",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-17T10:51:44+00:00",
+   "sources": [
+    "Financial Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.0,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 47,
+   "rank": 3.78
   },
   {
    "id": "92dd95fea168",
@@ -752,7 +1211,29 @@
    "base": 8.2,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 31,
-   "rank": 3.74
+   "rank": 3.73
+  },
+  {
+   "id": "b1e1f3f040fe",
+   "title": "China signals extension of US trade war truce",
+   "link": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+   "summary": "Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
+   "source": "Financial Times",
+   "lang": "en",
+   "topics": [
+    "Trade & tariffs"
+   ],
+   "published": "2026-12-17T10:04:44+00:00",
+   "sources": [
+    "Financial Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 44,
+   "rank": 3.37
   },
   {
    "id": "dfe6acde56fa",
@@ -777,6 +1258,28 @@
    "rank": 3.23
   },
   {
+   "id": "7abc07eff132",
+   "title": "النفط يتجه لمكاسب أسبوعية إثر استهداف ناقلات بالشرق الأوسط",
+   "link": "https://www.msn.com/ar-ae/money/economy/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D8%A9-%D8%A5%D8%AB%D8%B1-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/ar-AA2jSLuV",
+   "summary": "لندن 18 ديسمبر كانون الأول (رويترز) - استقرت أسعار النفط اليوم الجمعة، متجهة نحو تحقيق مكاسب أسبوعية، وذلك في أعقاب تصاعد الهجمات التي تشنها إيران على ناقلات النفط في منطقة الشرق الأوسط. وسجلت العقود ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T12:54:11+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.25,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 21,
+   "rank": 3.01
+  },
+  {
    "id": "26abfde14839",
    "title": "قبل عودة البنوك للعمل.. آخر سعر للدولار يسجل 54.43 جنيه للبيع",
    "link": "https://www.youm7.com/story/2026/12/19/قبل-عودة-البنوك-للعمل-آخر-سعر-للدولار-يسجل-54-43/7659647",
@@ -796,7 +1299,7 @@
    "base": 5.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 20,
-   "rank": 2.8
+   "rank": 2.79
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:07:14.035820+00:00",
+ "updated": "2026-12-19T08:10:22.937290+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 4,
+ "count": 8,
  "stories": [
   {
    "id": "52c384d79314",
@@ -116,7 +116,96 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 69,
-   "rank": 17.04
+   "rank": 17.01
+  },
+  {
+   "id": "eb0dc5fc0973",
+   "title": "إيران تبحث عن الذهب.. هل تجد في الساحل مخرجا لأزمتها؟",
+   "link": "https://www.skynewsarabia.com/world/1912147-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%AA%D8%AC%D8%AF-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D9%85%D8%AE%D8%B1%D8%AC%D8%A7-%D9%84%D8%A3%D8%B2%D9%85%D8%AA%D9%87%D8%A7",
+   "summary": "تبحث إيران، تحت ضغط أزمة مالية متفاقمة، عن متنفس عبر الذهب، مع تراجع حاد في الصادرات والإنتاج وتصاعد التضخم، فيما يفتح تقاربها الأخير مع دول الساحل الأفريقي المجال أمام تنويع مصادر المعدن النفيس وقنوات التجارة، بعيدا عن القيود المصرفية.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Inflation",
+    "Banking sector",
+    "External sector",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T13:17:10+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 26.57,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (سكاي نيوز عربية): +5",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 70,
+   "rank": 15.4
+  },
+  {
+   "id": "d0d7a92f61da",
+   "title": "البنك المركزي الفرنسي يخفض توقعات النمو",
+   "link": "https://www.skynewsarabia.com/business/1912168-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D9%8A%D8%AE%D9%81%D8%B6-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%85%D9%88",
+   "summary": "خفض البنك المركزي الفرنسي توقعاته للنمو الاقتصادي، في ظل ارتفاع تكاليف الطاقة والتضخم، وحالة الغموض بشأن المالية العامة، والانتخابات المقررة العام المقبل، وهي عوامل تعرقل تعافي البلاد بعد الأداء المخيب للآمال الذي شهده الاقتصاد في عام 2026.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Inflation",
+    "Growth & data"
+   ],
+   "published": "2026-12-18T09:53:59+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 26.57,
+   "plausibility": 55,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (سكاي نيوز عربية): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 70,
+   "rank": 13.96
+  },
+  {
+   "id": "2c153b1792f8",
+   "title": "المركزي الألماني يتوقع تعافياً اقتصادياً وسط تضخم مرتفع",
+   "link": "https://www.skynewsarabia.com/business/1912218-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B6%D8%AE%D9%85-%D9%85%D8%B1%D8%AA%D9%81%D8%B9",
+   "summary": "يتوقع البنك المركزي الألماني استمرار تعافي الاقتصاد في البلاد حتى عام 2029، لكنه يحذر في الوقت نفسه من استمرار ارتفاع معدلات التضخم.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Inflation"
+   ],
+   "published": "2026-12-18T13:45:17+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 15.55,
+   "plausibility": 55,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (سكاي نيوز عربية): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 51,
+   "rank": 9.14
   },
   {
    "id": "9e05fb51eaef",
@@ -144,7 +233,35 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 8.5
+   "rank": 8.49
+  },
+  {
+   "id": "657b13c6b5b4",
+   "title": "بفارق 20 جنيهًا بين البيع والشراء.. «الشعبة» تكشف سبب الفجوة بين سعر الذهب في مصر مقارنة بالعالمي",
+   "link": "https://www.msn.com/ar-eg/news/national/%D8%A8%D9%81%D8%A7%D8%B1%D9%82-20-%D8%AC%D9%86%D9%8A%D9%87%D9%8B%D8%A7-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%81%D8%AC%D9%88%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D8%A8%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A/ar-AA2jSo5E",
+   "summary": "تراجعت أسعار الذهب محليًا وعالميًا، خلال الأسبوع الجاري، فيما يسجل سعر الذهب في مصر فجوة ارتفاعًا مقارنة بالسعر العالمي. وانخفضت أسعار الذهب عالميًا، بأكثر من 1% اليوم الجمعة، وتتجه لتسجيل انخفاض للأس ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T12:03:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 12.4,
+   "plausibility": 50,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (المصري اليوم): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 43,
+   "rank": 6.93
   },
   {
    "id": "4b84b6ca32c6",
@@ -180,7 +297,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 40,
-   "rank": 5.17
+   "rank": 5.16
   },
   {
    "id": "9cfd3df40bf5",

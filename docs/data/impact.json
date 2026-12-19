@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T08:42:35.838833+00:00",
- "net": -64,
+ "updated": "2026-12-19T09:40:08.267618+00:00",
+ "net": -65,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -138,9 +138,17 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 48,
-   "stories": 4,
+   "strength": 51,
+   "stories": 5,
    "evidence": [
+    {
+     "title": "واشنطن توافق على توسيع نطاق رد الرسوم الجمركية لصالح صغار المستوردين",
+     "link": "https://alborsaanews.com/2026/12/19/2014581",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-19T09:15:04+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",
      "link": "https://alborsaanews.com/2026/12/19/2014559",
@@ -164,14 +172,6 @@
      "lang": "ar",
      "published": "2026-12-18T08:50:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "China signals extension of US trade war truce",
-     "link": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "lang": "en",
-     "published": "2026-12-17T10:04:44+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -181,8 +181,8 @@
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
-   "strength": 96,
-   "stories": 26,
+   "strength": 99,
+   "stories": 28,
    "evidence": [
     {
      "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",
@@ -201,19 +201,19 @@
      "signal": "neutral"
     },
     {
+     "title": "ما وراء هرمز.. هجمات إيران تهدد تعافي صادرات النفط",
+     "link": "https://www.aljazeera.net/news/2026/12/19/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d9%87%d8%b1%d9%85%d8%b2-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d9%87%d8%af%d8%af-%d8%aa%d8%b9%d8%a7%d9%81%d9%8a",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-19T00:03:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "النفط الكويتي يرتفع إلى 74.99 دولار للبرميل",
      "link": "https://alborsaanews.com/2026/12/19/2014571",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-19T08:18:03+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "سندات الخزانة الأمريكية تسجل أسوأ أداء مقابل النقد منذ 1981",
-     "link": "https://alborsaanews.com/2026/12/18/2014544",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-18T16:07:10+00:00",
      "signal": "neutral"
     }
    ]

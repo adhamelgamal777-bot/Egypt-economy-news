@@ -27,14 +27,14 @@ CBE_RATE_YEAR_END = {2015: 9.25, 2016: 14.75, 2017: 18.75, 2018: 16.75, 2019: 12
 
 # key, label, unit, source spec, TradingView symbol for the live "latest" point, short note
 INDICATORS = [
-    ("gdp", "GDP", "usd", ("imf", "NGDPD", 1e9), "ECONOMICS:EGGDP", "Current US dollars, yearly (IMF)"),
-    ("gdp_growth", "Real GDP growth", "%", ("imf", "NGDP_RPCH", 1), "ECONOMICS:EGGDPYY", "Yearly % change (IMF); latest is the newest quarter"),
+    ("gdp", "GDP", "usd", ("imf", "NGDPD", 1e9), "ECONOMICS:EGGDP", "Current US dollars, yearly"),
+    ("gdp_growth", "Real GDP growth", "%", ("imf", "NGDP_RPCH", 1), "ECONOMICS:EGGDPYY", "Yearly % change; latest is the newest quarter"),
     ("interest", "Interest rate", "%", ("cbe", None, 1), "ECONOMICS:EGINTR", "CBE overnight deposit rate, year-end; latest is today"),
-    ("inflation", "Inflation rate", "%", ("imf", "PCPIPCH", 1), "ECONOMICS:EGIRYY", "Yearly average (IMF); latest is the newest monthly reading"),
-    ("unemployment", "Unemployment rate", "%", ("imf", "LUR", 1), "ECONOMICS:EGUR", "Yearly (IMF); latest is the newest quarter"),
+    ("inflation", "Inflation rate", "%", ("imf", "PCPIPCH", 1), "ECONOMICS:EGIRYY", "Yearly average; latest is the newest monthly reading"),
+    ("unemployment", "Unemployment rate", "%", ("imf", "LUR", 1), "ECONOMICS:EGUR", "Yearly; latest is the newest quarter"),
     ("reserves", "Total reserves", "usd", ("wb", "FI.RES.TOTL.CD", 1), None, "Incl. gold, year-end (World Bank)"),
-    ("debt", "Government debt to GDP", "%", ("imf", "GGXWDG_NGDP", 1), "ECONOMICS:EGGDG", "Yearly (IMF)"),
-    ("current_account", "Current account (% of GDP)", "%", ("imf", "BCA_NGDPD", 1), None, "Yearly (IMF)"),
+    ("debt", "Government debt to GDP", "%", ("imf", "GGXWDG_NGDP", 1), "ECONOMICS:EGGDG", "Yearly"),
+    ("current_account", "Current account (% of GDP)", "%", ("imf", "BCA_NGDPD", 1), None, "Yearly"),
 ]
 
 
@@ -95,7 +95,12 @@ def build():
         proj = [{"year": y, "value": v * mult} for y, v in sorted(series.items()) if src == "imf" and this_year <= y <= this_year + 3]
         item = {"key": key, "label": label, "unit": unit, "source": source, "note": note,
                 "history": actual, "imf_projection": proj}
+        if actual and actual[-1]["year"] < this_year - 6:
+            actual = []  # too out of date to chart
+        item["history"] = actual
         r = econ.get(tv) if tv else None
+        if r and actual and abs(r.get("value", 0) - actual[-1]["value"]) < 1e-6 * max(1, abs(actual[-1]["value"])):
+            r = None  # the "latest" reading is just last year's figure again
         if r and r.get("value") is not None:
             item["latest"] = {"value": r["value"], "previous": r.get("previous"), "date": now.date().isoformat(),
                               "source": "TradingView"}

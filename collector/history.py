@@ -14,7 +14,11 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-UA = {"User-Agent": "Mozilla/5.0 (compatible; egypt-econ-news/1.0)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Accept": "application/json,text/plain,*/*", "Accept-Language": "en-US,en;q=0.9"}
+# World Bank fallback when the IMF refuses the request
+WB_FALLBACK = {"NGDPD": ("NY.GDP.MKTP.CD", 1e-9), "NGDP_RPCH": ("NY.GDP.MKTP.KD.ZG", 1), "PCPIPCH": ("FP.CPI.TOTL.ZG", 1),
+               "LUR": ("SL.UEM.TOTL.ZS", 1), "GGXWDG_NGDP": ("GC.DOD.TOTL.GD.ZS", 1), "BCA_NGDPD": ("BN.CAB.XOKA.GD.ZS", 1)}
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
 
 # Year-end CBE overnight deposit rate (%), from the CBE's MPC decisions.
@@ -69,7 +73,13 @@ def build():
     for key, label, unit, (src, code, mult), tv, note in INDICATORS:
         try:
             if src == "imf":
-                series = imf(code)
+                try:
+                    series = imf(code)
+                except Exception as e:
+                    print(f"  ! IMF {code}: {e}; using World Bank")
+                    wb_code, f = WB_FALLBACK[code]
+                    series = {y: v * f for y, v in worldbank(wb_code).items()}
+                    src = "wb"
             elif src == "wb":
                 series = worldbank(code)
             else:

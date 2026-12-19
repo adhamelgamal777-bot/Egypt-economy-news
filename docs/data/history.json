@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:16:55.631053+00:00",
+ "updated": "2026-12-19T18:20:29.461114+00:00",
  "indicators": [
   {
    "key": "gdp",
@@ -287,7 +287,13 @@
      "value": 20.0
     }
    ],
-   "imf_projection": []
+   "imf_projection": [],
+   "latest": {
+    "value": 20,
+    "previous": 20.0,
+    "date": "2026-12-19",
+    "source": "TradingView"
+   }
   },
   {
    "key": "inflation",

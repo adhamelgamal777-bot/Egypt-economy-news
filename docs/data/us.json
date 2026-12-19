@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T23:33:15.019940+00:00",
+ "updated": "2026-12-19T00:05:22.153618+00:00",
  "title": "US economy",
- "count": 94,
+ "count": 96,
  "stories": [
   {
    "id": "0af786486759",
@@ -23,7 +23,7 @@
    "base": 20.8,
    "first_seen": "2026-12-18T23:33:15.019940+00:00",
    "importance": 61,
-   "rank": 20.61
+   "rank": 20.29
   },
   {
    "id": "5cd5ca70e463",
@@ -46,7 +46,7 @@
    "base": 25.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 69,
-   "rank": 19.81
+   "rank": 19.51
   },
   {
    "id": "7b4e4324056b",
@@ -84,7 +84,7 @@
    "base": 25.39,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 68,
-   "rank": 19.18
+   "rank": 18.89
   },
   {
    "id": "a0d59b243463",
@@ -105,7 +105,7 @@
    "base": 20.15,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 60,
-   "rank": 18.94
+   "rank": 18.65
   },
   {
    "id": "172f0ccc5c66",
@@ -126,7 +126,7 @@
    "base": 19.0,
    "first_seen": "2026-12-18T23:33:15.019940+00:00",
    "importance": 58,
-   "rank": 18.65
+   "rank": 18.37
   },
   {
    "id": "655058423e97",
@@ -147,7 +147,7 @@
    "base": 26.85,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 70,
-   "rank": 18.52
+   "rank": 18.24
   },
   {
    "id": "266cf929e715",
@@ -168,7 +168,7 @@
    "base": 22.3,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 64,
-   "rank": 17.37
+   "rank": 17.1
   },
   {
    "id": "db1c71828667",
@@ -189,7 +189,7 @@
    "base": 19.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 59,
-   "rank": 17.0
+   "rank": 16.74
   },
   {
    "id": "c9421b97e6f3",
@@ -210,7 +210,7 @@
    "base": 19.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 16.83
+   "rank": 16.57
   },
   {
    "id": "b336c32cb52c",
@@ -232,7 +232,7 @@
    "base": 20.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 16.73
+   "rank": 16.47
   },
   {
    "id": "69b18aed1b33",
@@ -254,7 +254,7 @@
    "base": 24.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 66,
-   "rank": 16.7
+   "rank": 16.45
   },
   {
    "id": "69d489cc9504",
@@ -275,7 +275,7 @@
    "base": 17.86,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 56,
-   "rank": 16.49
+   "rank": 16.23
   },
   {
    "id": "21292422fb29",
@@ -296,7 +296,7 @@
    "base": 20.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 16.34
+   "rank": 16.09
   },
   {
    "id": "c2e81fe6cd32",
@@ -318,7 +318,7 @@
    "base": 19.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 59,
-   "rank": 16.1
+   "rank": 15.85
   },
   {
    "id": "d8b86c66859d",
@@ -339,7 +339,7 @@
    "base": 25.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 69,
-   "rank": 15.89
+   "rank": 15.65
   },
   {
    "id": "21c89a3c2a49",
@@ -360,7 +360,7 @@
    "base": 19.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 58,
-   "rank": 15.38
+   "rank": 15.15
   },
   {
    "id": "9da4104345e7",
@@ -381,7 +381,49 @@
    "base": 16.95,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 54,
-   "rank": 14.62
+   "rank": 14.4
+  },
+  {
+   "id": "1d02d4143fae",
+   "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
+   "summary": "",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Trade & tariffs"
+   ],
+   "published": "2026-12-18T22:02:06+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-19T00:05:22.153618+00:00",
+   "importance": 50,
+   "rank": 14.37
+  },
+  {
+   "id": "165ae19a6404",
+   "title": "Watch Wall Street Rally Broadens as Consumer & Energy Stocks Lead",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUmxiR1R0eV82bzh4cHpSNkxPWWNuOUMtY002VE0tOGZTTl9ibWtJR09oY2tBNFd0MUY4TDJFUE5zZFIwWjlxa3B2S183QXlzbTVZbHZDZmNEaFQ2cFJjNXRDVVpEZ19aNVJyNUExUDBZNU0zZTl5UDYwWWpVZmhJQQ?oc=5",
+   "summary": "",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T23:49:19+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 14.21,
+   "first_seen": "2026-12-19T00:05:22.153618+00:00",
+   "importance": 48,
+   "rank": 14.1
   },
   {
    "id": "6aa74ac70fb5",
@@ -402,7 +444,7 @@
    "base": 17.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 55,
-   "rank": 14.31
+   "rank": 14.09
   },
   {
    "id": "89f99ceda670",
@@ -423,7 +465,7 @@
    "base": 18.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 14.08
+   "rank": 13.86
   },
   {
    "id": "f4f8b32fb5af",
@@ -444,7 +486,7 @@
    "base": 20.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 61,
-   "rank": 13.83
+   "rank": 13.61
   },
   {
    "id": "64c31dd72dff",
@@ -466,7 +508,7 @@
    "base": 22.34,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 64,
-   "rank": 13.62
+   "rank": 13.41
   },
   {
    "id": "eeccaf02cc85",
@@ -487,7 +529,7 @@
    "base": 19.21,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 13.44
+   "rank": 13.24
   },
   {
    "id": "cddd6f235356",
@@ -509,7 +551,7 @@
    "base": 18.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 13.44
+   "rank": 13.24
   },
   {
    "id": "43f91e8a0589",
@@ -530,7 +572,7 @@
    "base": 17.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 55,
-   "rank": 13.42
+   "rank": 13.22
   },
   {
    "id": "3984480ee22b",
@@ -557,7 +599,7 @@
    "base": 27.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 72,
-   "rank": 13.39
+   "rank": 13.19
   },
   {
    "id": "260f44115925",
@@ -578,7 +620,7 @@
    "base": 14.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 48,
-   "rank": 13.21
+   "rank": 13.0
   },
   {
    "id": "bc65f2550fff",
@@ -599,7 +641,7 @@
    "base": 14.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 48,
-   "rank": 12.91
+   "rank": 12.71
   },
   {
    "id": "d708f3b9ec4c",
@@ -620,7 +662,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 12.87
+   "rank": 12.68
   },
   {
    "id": "db6da0995a68",
@@ -641,7 +683,7 @@
    "base": 18.55,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 12.87
+   "rank": 12.67
   },
   {
    "id": "92dd95fea168",
@@ -662,7 +704,28 @@
    "base": 18.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 12.81
+   "rank": 12.61
+  },
+  {
+   "id": "190a7927734c",
+   "title": "US government to extend Trump tariff refunds to small importers",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+   "summary": "",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topics": [
+    "Trade & tariffs"
+   ],
+   "published": "2026-12-18T22:17:57+00:00",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "also": [],
+   "rumor": null,
+   "base": 13.15,
+   "first_seen": "2026-12-18T22:37:57.362813+00:00",
+   "importance": 45,
+   "rank": 12.49
   },
   {
    "id": "7c641fb930be",
@@ -683,7 +746,7 @@
    "base": 18.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 12.63
+   "rank": 12.44
   },
   {
    "id": "9e05fb51eaef",
@@ -704,7 +767,7 @@
    "base": 17.96,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 11.92
+   "rank": 11.74
   },
   {
    "id": "ab620ccb7b41",
@@ -725,7 +788,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 11.67
+   "rank": 11.49
   },
   {
    "id": "ae139043a1a6",
@@ -746,7 +809,7 @@
    "base": 14.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 11.57
+   "rank": 11.4
   },
   {
    "id": "3ae5a205ec25",
@@ -772,7 +835,7 @@
    "base": 15.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 50,
-   "rank": 11.41
+   "rank": 11.23
   },
   {
    "id": "f8d87df6af05",
@@ -793,7 +856,7 @@
    "base": 20.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 60,
-   "rank": 11.29
+   "rank": 11.12
   },
   {
    "id": "d2e067b6f886",
@@ -814,7 +877,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 11.19
+   "rank": 11.02
   },
   {
    "id": "efeae71cda79",
@@ -835,7 +898,7 @@
    "base": 16.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 11.17
+   "rank": 11.0
   },
   {
    "id": "833b57c1be57",
@@ -856,7 +919,7 @@
    "base": 14.96,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 11.08
+   "rank": 10.91
   },
   {
    "id": "6d90678d0307",
@@ -877,7 +940,7 @@
    "base": 16.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 10.87
+   "rank": 10.71
   },
   {
    "id": "cc8cd7010a34",
@@ -898,7 +961,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 10.86
+   "rank": 10.69
   },
   {
    "id": "b48334e09a3d",
@@ -919,7 +982,7 @@
    "base": 18.51,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 10.69
+   "rank": 10.52
   },
   {
    "id": "f8e7427c2454",
@@ -940,7 +1003,7 @@
    "base": 13.46,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 10.6
+   "rank": 10.44
   },
   {
    "id": "744cea35da90",
@@ -962,7 +1025,7 @@
    "base": 22.7,
    "first_seen": "2026-12-18T21:05:24.959539+00:00",
    "importance": 64,
-   "rank": 10.59
+   "rank": 10.43
   },
   {
    "id": "1fbcfce6e441",
@@ -983,7 +1046,7 @@
    "base": 12.4,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 43,
-   "rank": 10.51
+   "rank": 10.35
   },
   {
    "id": "fea01fd6c438",
@@ -1004,7 +1067,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 10.44
+   "rank": 10.28
   },
   {
    "id": "a61fbf13daf3",
@@ -1025,7 +1088,7 @@
    "base": 13.85,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 10.34
+   "rank": 10.19
   },
   {
    "id": "6ea556d5d286",
@@ -1052,7 +1115,7 @@
    "base": 19.05,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 58,
-   "rank": 10.28
+   "rank": 10.12
   },
   {
    "id": "f2dec2960965",
@@ -1074,7 +1137,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 52,
-   "rank": 10.27
+   "rank": 10.12
   },
   {
    "id": "692df3abe4cf",
@@ -1095,28 +1158,7 @@
    "base": 13.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 10.27
-  },
-  {
-   "id": "190a7927734c",
-   "title": "US government to extend Trump tariff refunds to small importers",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
-   "summary": "",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topics": [
-    "Trade & tariffs"
-   ],
-   "published": "2026-12-18T22:17:57+00:00",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "also": [],
-   "rumor": null,
-   "base": 10.65,
-   "first_seen": "2026-12-18T22:37:57.362813+00:00",
-   "importance": 38,
-   "rank": 10.27
+   "rank": 10.12
   },
   {
    "id": "0b24b0a68249",
@@ -1138,7 +1180,7 @@
    "base": 13.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 10.0
+   "rank": 9.85
   },
   {
    "id": "22f65d881591",
@@ -1174,7 +1216,7 @@
    "base": 18.21,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 9.97
+   "rank": 9.82
   },
   {
    "id": "134a2afcccc2",
@@ -1195,7 +1237,7 @@
    "base": 11.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 9.94
+   "rank": 9.78
   },
   {
    "id": "86469112e16a",
@@ -1216,7 +1258,7 @@
    "base": 15.66,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 51,
-   "rank": 9.92
+   "rank": 9.76
   },
   {
    "id": "4f6149297332",
@@ -1237,7 +1279,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 9.82
+   "rank": 9.67
   },
   {
    "id": "4124e815d988",
@@ -1258,7 +1300,7 @@
    "base": 10.25,
    "first_seen": "2026-12-18T21:42:33.068147+00:00",
    "importance": 37,
-   "rank": 9.63
+   "rank": 9.48
   },
   {
    "id": "1d2396eda45f",
@@ -1290,7 +1332,7 @@
    "base": 18.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 56,
-   "rank": 9.63
+   "rank": 9.48
   },
   {
    "id": "5b9fa7709162",
@@ -1311,7 +1353,7 @@
    "base": 15.31,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 50,
-   "rank": 9.6
+   "rank": 9.45
   },
   {
    "id": "7cf24cbf410c",
@@ -1332,7 +1374,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 47,
-   "rank": 9.53
+   "rank": 9.38
   },
   {
    "id": "5760c9908932",
@@ -1353,7 +1395,7 @@
    "base": 13.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 9.19
+   "rank": 9.05
   },
   {
    "id": "d85a6e012ae4",
@@ -1374,7 +1416,7 @@
    "base": 15.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 9.07
+   "rank": 8.93
   },
   {
    "id": "87a0255d5b63",
@@ -1396,7 +1438,7 @@
    "base": 18.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 57,
-   "rank": 8.96
+   "rank": 8.82
   },
   {
    "id": "972863099705",
@@ -1417,7 +1459,7 @@
    "base": 9.5,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 35,
-   "rank": 8.92
+   "rank": 8.79
   },
   {
    "id": "4fa3057f5513",
@@ -1438,7 +1480,7 @@
    "base": 16.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 53,
-   "rank": 8.85
+   "rank": 8.72
   },
   {
    "id": "1c8322cf089f",
@@ -1459,7 +1501,7 @@
    "base": 13.15,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 45,
-   "rank": 8.82
+   "rank": 8.69
   },
   {
    "id": "a187180571a0",
@@ -1480,7 +1522,7 @@
    "base": 14.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 48,
-   "rank": 8.79
+   "rank": 8.66
   },
   {
    "id": "26656531579b",
@@ -1501,7 +1543,7 @@
    "base": 12.75,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 44,
-   "rank": 8.74
+   "rank": 8.61
   },
   {
    "id": "ded510c7f4d7",
@@ -1522,7 +1564,7 @@
    "base": 11.7,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 8.71
+   "rank": 8.58
   },
   {
    "id": "e767c940c585",
@@ -1543,7 +1585,7 @@
    "base": 16.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 52,
-   "rank": 8.59
+   "rank": 8.45
   },
   {
    "id": "b8eaff6b7f9f",
@@ -1564,7 +1606,7 @@
    "base": 15.5,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 51,
-   "rank": 8.3
+   "rank": 8.17
   },
   {
    "id": "eb4b6e614884",
@@ -1585,7 +1627,7 @@
    "base": 10.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 37,
-   "rank": 8.19
+   "rank": 8.07
   },
   {
    "id": "5a0099a3a0ec",
@@ -1606,7 +1648,7 @@
    "base": 11.35,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 8.14
+   "rank": 8.02
   },
   {
    "id": "4464835417c2",
@@ -1627,7 +1669,7 @@
    "base": 13.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 45,
-   "rank": 8.01
+   "rank": 7.89
   },
   {
    "id": "a68b213d10fc",
@@ -1643,17 +1685,12 @@
    "sources": [
     "Yahoo Finance"
    ],
-   "also": [
-    {
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02SGl2OGp6ZV9ZZFhCMkVSU1BiLUlpcS03WDh3a0g3RHJJM1pJUHhhb1NSMGtDMnkxSFNWV3dMRnlmS1NWeU1ueHd3eGtJZ0JFYTNvLW1tYVVoa0N6ZTN4N25lNXVXSUs3cnM5MFUydmFTQWhBdVBZQW15YURzUQ?oc=5"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 11.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 39,
-   "rank": 7.92
+   "rank": 7.8
   },
   {
    "id": "639f1c9d3304",
@@ -1674,7 +1711,7 @@
    "base": 11.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 39,
-   "rank": 7.88
+   "rank": 7.76
   },
   {
    "id": "576470748568",
@@ -1695,7 +1732,7 @@
    "base": 11.56,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 41,
-   "rank": 7.75
+   "rank": 7.63
   },
   {
    "id": "9633fc98f67b",
@@ -1716,7 +1753,7 @@
    "base": 12.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 42,
-   "rank": 7.56
+   "rank": 7.45
   },
   {
    "id": "3d575a588fbe",
@@ -1737,7 +1774,7 @@
    "base": 14.75,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 7.31
+   "rank": 7.2
   },
   {
    "id": "c4feb9c256c7",
@@ -1758,7 +1795,7 @@
    "base": 12.4,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 43,
-   "rank": 7.2
+   "rank": 7.09
   },
   {
    "id": "e9395d67dc76",
@@ -1784,7 +1821,7 @@
    "base": 14.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 47,
-   "rank": 7.13
+   "rank": 7.02
   },
   {
    "id": "135579bca66e",
@@ -1805,7 +1842,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 7.07
+   "rank": 6.96
   },
   {
    "id": "5d8d785775fc",
@@ -1826,7 +1863,7 @@
    "base": 14.8,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 49,
-   "rank": 7.05
+   "rank": 6.94
   },
   {
    "id": "585696282e37",
@@ -1847,7 +1884,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 6.96
+   "rank": 6.85
   },
   {
    "id": "f3a73d5f18c7",
@@ -1868,7 +1905,7 @@
    "base": 11.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 6.7
+   "rank": 6.6
   },
   {
    "id": "28a554775937",
@@ -1889,7 +1926,7 @@
    "base": 7.0,
    "first_seen": "2026-12-18T22:37:57.362813+00:00",
    "importance": 27,
-   "rank": 6.69
+   "rank": 6.59
   },
   {
    "id": "1aaeaf011317",
@@ -1910,7 +1947,7 @@
    "base": 11.35,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 40,
-   "rank": 6.59
+   "rank": 6.49
   },
   {
    "id": "d49b74efe65a",
@@ -1931,7 +1968,7 @@
    "base": 13.6,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 46,
-   "rank": 6.37
+   "rank": 6.28
   },
   {
    "id": "2a428de7a226",
@@ -1952,7 +1989,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 6.33
+   "rank": 6.24
   },
   {
    "id": "ca90701cfbb7",
@@ -1973,7 +2010,7 @@
    "base": 9.0,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 34,
-   "rank": 6.14
+   "rank": 6.05
   },
   {
    "id": "2d0cf9c19210",
@@ -1994,7 +2031,7 @@
    "base": 8.2,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 31,
-   "rank": 5.82
+   "rank": 5.73
   },
   {
    "id": "2430f02a098a",
@@ -2015,7 +2052,7 @@
    "base": 6.2,
    "first_seen": "2026-12-18T21:05:24.959539+00:00",
    "importance": 25,
-   "rank": 5.14
+   "rank": 5.06
   },
   {
    "id": "8c234d519e92",
@@ -2036,7 +2073,7 @@
    "base": 10.25,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 37,
-   "rank": 4.97
+   "rank": 4.89
   },
   {
    "id": "a8c78d259614",
@@ -2057,7 +2094,7 @@
    "base": 6.2,
    "first_seen": "2026-12-18T21:00:56.152892+00:00",
    "importance": 25,
-   "rank": 4.35
+   "rank": 4.28
   }
  ]
 }

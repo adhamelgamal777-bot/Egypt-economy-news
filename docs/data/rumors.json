@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:40:08.267618+00:00",
+ "updated": "2026-12-19T10:36:58.036712+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 8,
+ "count": 9,
  "stories": [
   {
    "id": "52c384d79314",
@@ -107,7 +107,7 @@
    "verified": true,
    "also": [],
    "rumor": "Analyst forecast",
-   "base": 25.53,
+   "base": 28.03,
    "plausibility": 55,
    "why": [
     "Analyst forecast: base 50",
@@ -115,8 +115,8 @@
    ],
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 69,
-   "rank": 16.29
+   "importance": 72,
+   "rank": 17.4
   },
   {
    "id": "eb0dc5fc0973",
@@ -148,7 +148,37 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 14.75
+   "rank": 14.35
+  },
+  {
+   "id": "b9a0c7eab7c3",
+   "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5354238-%D9%85%D8%A7-%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1%D8%9F",
+   "summary": "أثار قرار «تثبيت» سعر الفائدة في مصر تساؤلات بشأن تأثيره على معدلات التضخم وسط توقعات «البنك المركزي» بتراجع تدريجي لضغوط أسعار السلع.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Inflation",
+    "Regulation"
+   ],
+   "published": "2026-12-18T08:06:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 30.65,
+   "plausibility": 55,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الشرق الأوسط): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-19T10:36:58.036712+00:00",
+   "importance": 75,
+   "rank": 14.25
   },
   {
    "id": "d0d7a92f61da",
@@ -177,7 +207,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 13.37
+   "rank": 13.01
   },
   {
    "id": "2c153b1792f8",
@@ -205,7 +235,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 8.75
+   "rank": 8.51
   },
   {
    "id": "9e05fb51eaef",
@@ -233,7 +263,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 8.13
+   "rank": 7.91
   },
   {
    "id": "657b13c6b5b4",
@@ -266,7 +296,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 7.53
+   "rank": 7.33
   },
   {
    "id": "4b84b6ca32c6",
@@ -295,7 +325,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 5.4
+   "rank": 5.25
   },
   {
    "id": "9cfd3df40bf5",
@@ -324,7 +354,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 4.39
+   "rank": 4.27
   }
  ]
 }

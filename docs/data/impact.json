@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T09:40:08.267618+00:00",
- "net": -65,
+ "updated": "2026-12-19T10:36:58.036712+00:00",
+ "net": -64,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 24,
+   "stories": 25,
    "evidence": [
+    {
+     "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-19T10:00:00+00:00",
+     "signal": "bad"
+    },
     {
      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
      "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-18T12:43:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Popular Treasuries Trade Sees 10-Year Yield Under 4% Soon",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-18T12:47:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,9 +95,17 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 34,
-   "stories": 5,
+   "strength": 37,
+   "stories": 6,
    "evidence": [
+    {
+     "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-19T10:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
      "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
@@ -120,14 +128,6 @@
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-18T06:32:22+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-17T15:09:51+00:00",
      "signal": "neutral"
     }
    ]
@@ -181,8 +181,8 @@
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
-   "strength": 99,
-   "stories": 28,
+   "strength": 100,
+   "stories": 29,
    "evidence": [
     {
      "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",

@@ -1,8 +1,31 @@
 {
- "updated": "2026-12-19T09:40:08.267618+00:00",
+ "updated": "2026-12-19T10:36:58.036712+00:00",
  "title": "US economy",
- "count": 66,
+ "count": 69,
  "stories": [
+  {
+   "id": "74a96b1d717e",
+   "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+   "summary": "The European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve as monetary officials in the world’s top economies aim to curb inflation.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "US inflation"
+   ],
+   "published": "2026-12-19T10:00:00+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 27.75,
+   "first_seen": "2026-12-19T10:36:58.036712+00:00",
+   "importance": 72,
+   "rank": 27.26
+  },
   {
    "id": "e875a593fe4c",
    "title": "واشنطن توافق على توسيع نطاق رد الرسوم الجمركية لصالح صغار المستوردين",
@@ -23,7 +46,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 58,
-   "rank": 18.72
+   "rank": 18.22
   },
   {
    "id": "59aa2599951c",
@@ -46,7 +69,7 @@
    "base": 18.57,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 17.36
+   "rank": 16.89
   },
   {
    "id": "d569d43f6b3d",
@@ -68,7 +91,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 17.3
+   "rank": 16.83
   },
   {
    "id": "4b4c783ee9f8",
@@ -92,7 +115,7 @@
    "base": 24.62,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 67,
-   "rank": 16.95
+   "rank": 16.49
   },
   {
    "id": "d5a32ca0f707",
@@ -116,7 +139,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 16.91
+   "rank": 16.46
   },
   {
    "id": "660440d74810",
@@ -139,7 +162,7 @@
    "base": 28.55,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 73,
-   "rank": 15.59
+   "rank": 15.17
   },
   {
    "id": "4b23be3e8137",
@@ -161,7 +184,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 52,
-   "rank": 12.38
+   "rank": 12.05
   },
   {
    "id": "6d826534776b",
@@ -184,7 +207,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 62,
-   "rank": 11.76
+   "rank": 11.44
   },
   {
    "id": "655058423e97",
@@ -207,7 +230,7 @@
    "base": 25.4,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 68,
-   "rank": 11.01
+   "rank": 10.71
   },
   {
    "id": "b9dd61480ff1",
@@ -230,21 +253,22 @@
    "base": 18.37,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 10.86
+   "rank": 10.56
   },
   {
    "id": "172f0ccc5c66",
    "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-   "link": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-   "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
-   "source": "CNBC",
+   "link": "https://www.msn.com/en-us/news/other/trump-says-he-wants-feds-cook-out-as-hassett-prepares-report/ar-AA2jTFJ3",
+   "summary": "By Susan Heavey and Jasper Ward WASHINGTON, Dec 18 (Reuters) - US President Donald Trump will \"sometime soon\" receive a report containing a recommendation on whether he should remove Federal Reserve G ...",
+   "source": "Reuters",
    "lang": "en",
    "topics": [
     "Fed & interest rates"
    ],
-   "published": "2026-12-18T16:00:00+00:00",
+   "published": "2026-12-18T15:23:00+00:00",
    "sources": [
-    "CNBC"
+    "CNBC",
+    "Reuters"
    ],
    "verified": true,
    "also": [],
@@ -252,7 +276,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 56,
-   "rank": 10.81
+   "rank": 10.33
   },
   {
    "id": "a120a973dae3",
@@ -274,7 +298,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 10.51
+   "rank": 10.22
   },
   {
    "id": "d9d7076d19ac",
@@ -297,7 +321,30 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 10.37
+   "rank": 10.09
+  },
+  {
+   "id": "7b4e4324056b",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "link": "https://www.msn.com/en-us/money/economy/new-york-fed-president-williams-says-ai-driven-inflation-likely-will-require-higher-interest-rates/ar-AA2jRKCi",
+   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "US inflation"
+   ],
+   "published": "2026-12-18T06:32:22+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 22.6,
+   "first_seen": "2026-12-19T08:42:35.838833+00:00",
+   "importance": 64,
+   "rank": 10.04
   },
   {
    "id": "161c2ab4fd99",
@@ -319,12 +366,12 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 54,
-   "rank": 10.28
+   "rank": 10.0
   },
   {
    "id": "224c0f83dd14",
    "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
-   "link": "https://www.msn.com/en-ca/money/mergers-and-acquisitions/canadian-oil-and-gas-m-a-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/ar-AA2jSAHy",
+   "link": "https://www.msn.com/en-ca/news/other/canadian-oil-and-gas-m-a-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/ar-AA2jSAHy",
    "summary": "By Amanda Stephenson and Nivedita Balu CALGARY/TORONTO, Dec 16 (Reuters) - Canadian oil and gas deals surged in 2026, as high crude prices, new federal policies and a big Shell acquisition drove ...",
    "source": "Reuters",
    "lang": "en",
@@ -341,7 +388,7 @@
    "base": 20.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 10.28
+   "rank": 10.0
   },
   {
    "id": "21292422fb29",
@@ -363,7 +410,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 10.16
+   "rank": 9.89
   },
   {
    "id": "be050efd918c",
@@ -386,7 +433,7 @@
    "base": 17.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 9.89
+   "rank": 9.63
   },
   {
    "id": "69d489cc9504",
@@ -408,7 +455,7 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 9.77
+   "rank": 9.51
   },
   {
    "id": "97dae669e674",
@@ -431,7 +478,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 9.74
+   "rank": 9.48
   },
   {
    "id": "260f44115925",
@@ -453,7 +500,30 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 9.64
+   "rank": 9.38
+  },
+  {
+   "id": "b176ba5e8757",
+   "title": "Fed’s Williams Says Markets Are Not Signaling Recession Risks, Expects AI Investment To Be ‘Very Strong’ In 2027",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-williams-says-markets-not-152538614.html",
+   "summary": "Speaking to CNBC on Friday, Williams maintained his forecast of about 2.5% gross domestic product growth in 2027.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "Jobs & growth"
+   ],
+   "published": "2026-12-18T07:25:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 20.0,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 60,
+   "rank": 9.12
   },
   {
    "id": "fc27eac17ee4",
@@ -476,7 +546,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 9.36
+   "rank": 9.11
   },
   {
    "id": "8841525a9e21",
@@ -498,7 +568,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 9.33
+   "rank": 9.08
   },
   {
    "id": "cb929155a0c7",
@@ -520,30 +590,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 9.27
-  },
-  {
-   "id": "7b4e4324056b",
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "link": "https://www.msn.com/en-us/money/economy/new-york-fed-president-williams-says-ai-driven-inflation-likely-will-require-higher-interest-rates/ar-AA2jRKCi",
-   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates",
-    "US inflation"
-   ],
-   "published": "2026-12-18T06:32:22+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 20.1,
-   "first_seen": "2026-12-19T08:42:35.838833+00:00",
-   "importance": 60,
-   "rank": 9.18
+   "rank": 9.02
   },
   {
    "id": "f4f8b32fb5af",
@@ -565,7 +612,7 @@
    "base": 22.6,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 64,
-   "rank": 9.03
+   "rank": 8.79
   },
   {
    "id": "ba70a96d4f43",
@@ -588,7 +635,7 @@
    "base": 22.44,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 64,
-   "rank": 8.99
+   "rank": 8.75
   },
   {
    "id": "f2161d6e4655",
@@ -610,7 +657,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 52,
-   "rank": 8.93
+   "rank": 8.69
   },
   {
    "id": "6aa74ac70fb5",
@@ -632,7 +679,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 8.48
+   "rank": 8.25
   },
   {
    "id": "7769a3a86e69",
@@ -654,7 +701,7 @@
    "base": 19.4,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 8.46
+   "rank": 8.23
   },
   {
    "id": "ba97c8dd3691",
@@ -676,7 +723,7 @@
    "base": 16.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 53,
-   "rank": 8.39
+   "rank": 8.17
   },
   {
    "id": "b271fdeb85e5",
@@ -698,7 +745,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 8.34
+   "rank": 8.12
   },
   {
    "id": "e258593bc3dc",
@@ -720,7 +767,7 @@
    "base": 8.6,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 32,
-   "rank": 8.27
+   "rank": 8.04
   },
   {
    "id": "6086373dba9a",
@@ -743,30 +790,7 @@
    "base": 16.82,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 53,
-   "rank": 8.21
-  },
-  {
-   "id": "b176ba5e8757",
-   "title": "Fed’s Williams Says Markets Are Not Signaling Recession Risks, Expects AI Investment To Be ‘Very Strong’ In 2027",
-   "link": "https://finance.yahoo.com/economy/policy/articles/fed-williams-says-markets-not-152538614.html",
-   "summary": "Speaking to CNBC on Friday, Williams maintained his forecast of about 2.5% gross domestic product growth in 2027.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates",
-    "Jobs & growth"
-   ],
-   "published": "2026-12-18T07:25:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.5,
-   "first_seen": "2026-12-19T08:10:22.937290+00:00",
-   "importance": 55,
-   "rank": 8.2
+   "rank": 7.99
   },
   {
    "id": "9e05fb51eaef",
@@ -788,7 +812,7 @@
    "base": 19.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 8.13
+   "rank": 7.91
   },
   {
    "id": "79fa75d08862",
@@ -810,7 +834,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 8.11
+   "rank": 7.89
   },
   {
    "id": "c0498a1e888b",
@@ -832,7 +856,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 7.8
+   "rank": 7.59
   },
   {
    "id": "b8a621d08f19",
@@ -854,7 +878,7 @@
    "base": 13.2,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 45,
-   "rank": 7.75
+   "rank": 7.54
   },
   {
    "id": "fea01fd6c438",
@@ -877,7 +901,7 @@
    "base": 17.46,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 7.72
+   "rank": 7.51
   },
   {
    "id": "8b8b3af012c6",
@@ -899,7 +923,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 7.59
+   "rank": 7.38
   },
   {
    "id": "69802899683f",
@@ -922,7 +946,7 @@
    "base": 22.2,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 64,
-   "rank": 7.59
+   "rank": 7.38
   },
   {
    "id": "ba6567609c10",
@@ -945,7 +969,7 @@
    "base": 25.85,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 69,
-   "rank": 7.57
+   "rank": 7.37
   },
   {
    "id": "204614f89fac",
@@ -967,29 +991,29 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 48,
-   "rank": 7.57
+   "rank": 7.36
   },
   {
-   "id": "11a42f138d5b",
-   "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
-   "link": "https://finance.yahoo.com/energy/articles/crude-prices-slip-middle-east-201538682.html",
-   "summary": "January WTI crude oil (CLF27 ) closed down -0.26 (-0.32%) on Friday, and January RBOB gasoline (RBF27 ) closed down -0.0095 (-0.39%). Crude oil and gasoline prices fell from 1-week highs on Friday and ...",
-   "source": "Yahoo Finance",
+   "id": "a4b2d2c41a0f",
+   "title": "Six African Oil and Gas Projects Set the Stage for Dealmaking at African Energy Week (AEW) 2027",
+   "link": "https://www.zawya.com/en/press-release/africa-press-releases/six-african-oil-and-gas-projects-set-the-stage-for-dealmaking-at-african-energy-week-aew-2027-3084620",
+   "summary": "The African Energy Chamber’s (AEC) State of African Energy 2027 Outlook projects that Africa’s hydrocarbon production will rise from approximately 11 million barrels of oil equivalent per day in 2027 ...",
+   "source": "Zawya (LSEG)",
    "lang": "en",
    "topics": [
     "Oil & energy"
    ],
-   "published": "2026-12-18T12:15:00+00:00",
+   "published": "2026-12-18T16:11:00+00:00",
    "sources": [
-    "Yahoo Finance"
+    "Zawya (LSEG)"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 13.5,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 46,
-   "rank": 7.27
+   "base": 12.05,
+   "first_seen": "2026-12-19T10:36:58.036712+00:00",
+   "importance": 42,
+   "rank": 7.08
   },
   {
    "id": "69d01eb7b19a",
@@ -1011,7 +1035,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 42,
-   "rank": 7.2
+   "rank": 7.01
   },
   {
    "id": "0f7fe1657f07",
@@ -1039,7 +1063,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 54,
-   "rank": 6.98
+   "rank": 6.79
   },
   {
    "id": "f7cb8334d2dd",
@@ -1061,13 +1085,13 @@
    "base": 15.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 49,
-   "rank": 6.73
+   "rank": 6.55
   },
   {
    "id": "4306955dd1ea",
    "title": "Oil prices pull back after gains on Middle East tanker attacks",
-   "link": "https://www.msn.com/en-us/money/economy/oil-prices-pull-back-after-gains-on-middle-east-tanker-attacks/ar-AA2jQCxh",
-   "summary": "By Shadia Nasralla LONDON, Dec 18 (Reuters) - Oil prices dipped on Friday after ticking up this week on escalating attacks by Iran on tankers in the Middle East. Brent futures were down $1.19, or 1.3% ...",
+   "link": "https://www.msn.com/en-us/money/economy/oil-prices-pull-back-after-gains-on-middle-east-tanker-attacks/ar-AA2jRQSx",
+   "summary": "By Shadia Nasralla LONDON, Dec 18 (Reuters) - Oil prices dipped on Friday after ticking up this week following escalating attacks by Iran on tankers in the Middle East. Brent futures fell 69 cents, or ...",
    "source": "Reuters",
    "lang": "en",
    "topics": [
@@ -1083,7 +1107,7 @@
    "base": 16.71,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 53,
-   "rank": 6.72
+   "rank": 6.54
   },
   {
    "id": "4598befee3b4",
@@ -1105,7 +1129,29 @@
    "base": 11.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 6.65
+   "rank": 6.47
+  },
+  {
+   "id": "11a42f138d5b",
+   "title": "Middle East Supply Concerns Underpin Crude Oil Prices",
+   "link": "https://finance.yahoo.com/energy/articles/middle-east-supply-concerns-underpin-163932997.html",
+   "summary": "January WTI crude oil (CLF27 ) is up +0.22 (+0.27%) today, and January RBOB gasoline (RBF27 ) is up +0.0004 (+0.02%). Crude oil and gasoline prices are moving higher today and posted 1-week highs.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T08:39:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.5,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 46,
+   "rank": 6.38
   },
   {
    "id": "b2002b533d26",
@@ -1127,7 +1173,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 43,
-   "rank": 6.51
+   "rank": 6.33
   },
   {
    "id": "21e7357762ba",
@@ -1149,7 +1195,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 42,
-   "rank": 6.31
+   "rank": 6.14
   },
   {
    "id": "676bd64bc8dd",
@@ -1171,7 +1217,7 @@
    "base": 20.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 6.17
+   "rank": 6.0
   },
   {
    "id": "1c58f92ecc90",
@@ -1193,7 +1239,7 @@
    "base": 19.6,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 59,
-   "rank": 5.88
+   "rank": 5.72
   },
   {
    "id": "5606ebafeb8f",
@@ -1215,7 +1261,29 @@
    "base": 9.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 36,
-   "rank": 5.8
+   "rank": 5.65
+  },
+  {
+   "id": "7bbfd53917bf",
+   "title": "The Biggest Trump Moves That Have Slowed U.S. Population Growth",
+   "link": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
+   "summary": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
+   "source": "New York Times",
+   "lang": "en",
+   "topics": [
+    "Jobs & growth"
+   ],
+   "published": "2026-12-18T07:42:00+00:00",
+   "sources": [
+    "New York Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.7,
+   "first_seen": "2026-12-19T10:36:58.036712+00:00",
+   "importance": 41,
+   "rank": 5.38
   },
   {
    "id": "724f8913cbe7",
@@ -1238,7 +1306,7 @@
    "base": 11.59,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 5.19
+   "rank": 5.05
   },
   {
    "id": "45596d1f5555",
@@ -1260,7 +1328,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 44,
-   "rank": 5.12
+   "rank": 4.99
   },
   {
    "id": "341a889283a8",
@@ -1287,7 +1355,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 43,
-   "rank": 5.12
+   "rank": 4.98
   },
   {
    "id": "00ea32942d4a",
@@ -1309,7 +1377,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 54,
-   "rank": 5.1
+   "rank": 4.96
   },
   {
    "id": "ba727f88cabb",
@@ -1331,7 +1399,7 @@
    "base": 9.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 34,
-   "rank": 4.98
+   "rank": 4.84
   },
   {
    "id": "f7886dbfa8dc",
@@ -1353,7 +1421,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 41,
-   "rank": 4.72
+   "rank": 4.6
   },
   {
    "id": "92dd95fea168",
@@ -1375,7 +1443,7 @@
    "base": 10.7,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 39,
-   "rank": 4.66
+   "rank": 4.54
   },
   {
    "id": "dfe6acde56fa",
@@ -1397,7 +1465,7 @@
    "base": 7.65,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 29,
-   "rank": 4.59
+   "rank": 4.47
   },
   {
    "id": "a5e2583174b0",
@@ -1419,7 +1487,7 @@
    "base": 14.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 47,
-   "rank": 3.62
+   "rank": 3.52
   },
   {
    "id": "b1e1f3f040fe",
@@ -1441,7 +1509,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 44,
-   "rank": 3.23
+   "rank": 3.14
   },
   {
    "id": "7abc07eff132",
@@ -1463,7 +1531,7 @@
    "base": 5.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 21,
-   "rank": 2.88
+   "rank": 2.8
   },
   {
    "id": "26abfde14839",
@@ -1485,7 +1553,7 @@
    "base": 5.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 20,
-   "rank": 2.67
+   "rank": 2.6
   }
  ]
 }

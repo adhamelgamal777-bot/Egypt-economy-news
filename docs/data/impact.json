@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T15:17:11.090724+00:00",
- "net": -2,
+ "updated": "2026-12-20T16:25:00.181310+00:00",
+ "net": -1,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -12,6 +12,14 @@
    "strength": 100,
    "stories": 42,
    "evidence": [
+    {
+     "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-20T15:48:04+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
      "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
@@ -34,14 +42,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-20T13:30:12+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "وفاة أميركي قضى 27 عاما بالسجن رغم علم \"إف بي آي\" ببراءته",
-     "link": "https://www.skynewsarabia.com/world/1912466-%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%82%D8%B6%D9%89-27-%D8%B9%D8%A7%D9%85%D8%A7-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%B1%D8%BA%D9%85-%D8%B9%D9%84%D9%85-%D8%A5%D9%81-%D8%A2%D9%8A-%D8%A8%D8%A8%D8%B1%D8%A7%D8%A1%D8%AA%D9%87",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-20T13:31:29+00:00",
      "signal": "neutral"
     }
    ]
@@ -95,9 +95,17 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 42,
-   "stories": 8,
+   "strength": 47,
+   "stories": 10,
    "evidence": [
+    {
+     "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-20T15:48:04+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "تباطؤ مرتقب للتضخم الأساسي في أمريكا.. و”الفيدرالي” يتمسك برفع الفائدة",
      "link": "https://alborsaanews.com/2026/12/20/2014743",
@@ -107,27 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "HSBC Sees Few Near-Term Drivers for a Sustained Recovery in Equity Market Sentiment",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-few-near-term-153842579.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-20T07:38:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
      "link": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-19T21:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-19T10:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "lang": "en",
-     "published": "2026-12-18T20:44:52+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 62,
+   "stories": 64,
    "evidence": [
     {
      "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
@@ -225,8 +225,24 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 24,
+   "stories": 27,
    "evidence": [
+    {
+     "title": "تابعة لـ«أوراسكوم» توقع اتفاقية تسهيل ائتماني مع «QNB» بقيمة 500 مليون جنيه",
+     "link": "https://alborsaanews.com/2026/12/20/2014895",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T15:28:45+00:00",
+     "signal": "good"
+    },
+    {
+     "title": "«طلعت مصطفى» تستهدف مبيعات تعاقدية بقيمة 340 مليار جنيه بنهاية 2026",
+     "link": "https://alborsaanews.com/2026/12/20/2014944",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T15:38:34+00:00",
+     "signal": "good"
+    },
     {
      "title": "النفط بعد حرب إيران.. من حصد المكاسب ومن دفع الفاتورة؟",
      "link": "https://www.aljazeera.net/ebusiness/2026/12/20/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a8%d8%b9%d8%af-%d8%ad%d8%b1%d8%a8-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d9%86-%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d9%88%d9%85%d9%86",
@@ -242,22 +258,6 @@
      "lang": "ar",
      "published": "2026-12-19T18:46:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
-     "link": "https://alborsaanews.com/2026/12/19/2014626",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-19T20:54:03+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "نمو القروض والودائع يعكس توازن إدارة الموارد فى «قطر الوطنى ـ مصر»",
-     "link": "https://alborsaanews.com/2026/12/19/2014618",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-19T20:20:14+00:00",
-     "signal": "good"
     }
    ]
   },
@@ -267,9 +267,17 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 90,
-   "stories": 8,
+   "strength": 92,
+   "stories": 9,
    "evidence": [
+    {
+     "title": "تابعة لـ«أوراسكوم» توقع اتفاقية تسهيل ائتماني مع «QNB» بقيمة 500 مليون جنيه",
+     "link": "https://alborsaanews.com/2026/12/20/2014895",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T15:28:45+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
      "link": "https://alborsaanews.com/2026/12/19/2014626",
@@ -292,14 +300,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-19T20:04:14+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "أسعار الذهب في السعودية تتراجع مع هبوط الأوقية عالمياً وضغوط الدولار",
-     "link": "https://www.youm7.com/story/2026/12/20/أسعار-الذهب-في-السعودية-تتراجع-مع-هبوط-الأوقية-عالمياً-وضغوط/7661185",
-     "source": "اليوم السابع",
-     "lang": "ar",
-     "published": "2026-12-19T12:00:00+00:00",
      "signal": "neutral"
     }
    ]

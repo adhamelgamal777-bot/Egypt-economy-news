@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:25:00.181310+00:00",
+ "updated": "2026-12-20T17:29:52.561709+00:00",
  "net": -1,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 64,
+   "stories": 63,
    "evidence": [
     {
      "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 27,
+   "stories": 28,
    "evidence": [
     {
      "title": "تابعة لـ«أوراسكوم» توقع اتفاقية تسهيل ائتماني مع «QNB» بقيمة 500 مليون جنيه",
@@ -234,6 +234,14 @@
      "lang": "ar",
      "published": "2026-12-20T15:28:45+00:00",
      "signal": "good"
+    },
+    {
+     "title": "National Bank of Egypt gets nod to start UAE operations after Banq Misr branch takeover",
+     "link": "https://www.msn.com/en-ae/money/news/national-bank-of-egypt-gets-nod-to-start-uae-operations-after-banq-misr-branch-takeover/ar-AA2jZsMY",
+     "source": "Khaleej Times",
+     "lang": "en",
+     "published": "2026-12-20T08:59:55+00:00",
+     "signal": "neutral"
     },
     {
      "title": "«طلعت مصطفى» تستهدف مبيعات تعاقدية بقيمة 340 مليار جنيه بنهاية 2026",
@@ -249,14 +257,6 @@
      "source": "الجزيرة نت",
      "lang": "ar",
      "published": "2026-12-20T03:22:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "“الأهلي المصري” يبدأ إدارة فروع بنك مصر المستحوذ عليها في الإمارات",
-     "link": "https://alborsaanews.com/2026/12/20/2014867",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-19T18:46:00+00:00",
      "signal": "neutral"
     }
    ]

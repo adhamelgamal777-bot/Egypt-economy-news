@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T13:27:09.725586+00:00",
+ "updated": "2026-12-20T14:30:39.414639+00:00",
  "window_days": 30,
- "stories_read": 177,
+ "stories_read": 184,
  "items": [
   {
    "key": "interest",
@@ -29,15 +29,7 @@
      "source": "العربية",
      "published": "2026-12-19T19:46:00+00:00",
      "dir": "steady",
-     "weight": 0.656
-    },
-    {
-     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
-     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
-     "source": "Egypt Independent",
-     "published": "2026-12-18T04:11:31+00:00",
-     "dir": "steady",
-     "weight": 0.585
+     "weight": 0.654
     },
     {
      "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
@@ -45,7 +37,15 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.585
+     "weight": 0.584
+    },
+    {
+     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
+     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
+     "source": "Egypt Independent",
+     "published": "2026-12-18T04:11:31+00:00",
+     "dir": "steady",
+     "weight": 0.583
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -53,7 +53,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.56
+     "weight": 0.558
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -61,7 +61,7 @@
      "source": "Enterprise",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.167
+     "weight": 0.166
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -69,7 +69,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "steady",
-     "weight": 0.161
+     "weight": 0.16
     }
    ],
    "imf": null
@@ -81,11 +81,11 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.873680523351418,
-   "low": 13.964208314010852,
-   "high": 15.783152732691983,
+   "forecast": 14.871690522525162,
+   "low": 13.963014313515098,
+   "high": 15.780366731535226,
    "call": "Up",
-   "signal": -0.226,
+   "signal": -0.228,
    "confidence": "Low to medium",
    "stories": 8,
    "reasoning": [
@@ -99,7 +99,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.585
+     "weight": 0.583
     },
     {
      "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
@@ -107,7 +107,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T17:10:00+00:00",
      "dir": "down",
-     "weight": 0.186
+     "weight": 0.19
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -115,7 +115,7 @@
      "source": "Enterprise",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "down",
-     "weight": 0.167
+     "weight": 0.166
     },
     {
      "title": "“إى إف جى هيرميس” تتوقع نمو الاقتصاد المصرى 4.7% فى 2027",
@@ -123,7 +123,7 @@
      "source": "البورصة",
      "published": "2026-12-19T19:44:46+00:00",
      "dir": "down",
-     "weight": 0.164
+     "weight": 0.163
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -131,7 +131,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "down",
-     "weight": 0.161
+     "weight": 0.16
     },
     {
      "title": "وزير المالية يتوقع تراجع تكلفة التمويل ومعدلات التضخم بعد انتهاء برنامج مصر مع صندوق النقد الدولي",
@@ -139,7 +139,7 @@
      "source": "الأسبوع",
      "published": "2026-12-20T01:48:00+00:00",
      "dir": "down",
-     "weight": 0.152
+     "weight": 0.157
     }
    ],
    "imf": null
@@ -172,11 +172,11 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.532115603205076,
-   "low": 4.257269361923046,
-   "high": 4.806961844487106,
+   "forecast": 4.532247637654497,
+   "low": 4.257348582592699,
+   "high": 4.807146692716295,
    "call": "Down",
-   "signal": -0.21,
+   "signal": -0.209,
    "confidence": "Low",
    "stories": 2,
    "reasoning": [
@@ -190,7 +190,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.57
+     "weight": 0.568
     },
     {
      "title": "“رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خلال 12 شهرًا",
@@ -210,9 +210,9 @@
    "unit": "egp_rate",
    "latest": 54.09,
    "previous": 53.7,
-   "forecast": 54.25513327172326,
-   "low": 53.45572996303396,
-   "high": 55.05453658041256,
+   "forecast": 54.25518724162687,
+   "low": 53.45576234497612,
+   "high": 55.05461213827762,
    "call": "Up",
    "signal": -0.037,
    "confidence": "Low to medium",
@@ -228,7 +228,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.509
+     "weight": 0.507
     },
     {
      "title": "الآن في 5 بنوك.. سعر الدولار مقابل الجنيه المصري اليوم الأحد 20-12-2026",
@@ -236,7 +236,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.434
+     "weight": 0.433
     },
     {
      "title": "هل يصل إلى 50 جنيهًا؟ خبراء يكشفون سيناريوهات سعر الدولار في مصر خلال 2027",

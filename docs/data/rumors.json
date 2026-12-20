@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:25:19.289529+00:00",
+ "updated": "2026-12-20T14:28:43.818916+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 36,
+ "count": 37,
  "stories": [
   {
    "id": "9444cf67b8a0",
@@ -106,7 +106,7 @@
    "verified": true,
    "also": [],
    "rumor": "Analyst forecast",
-   "base": 34.85,
+   "base": 36.31,
    "plausibility": 65,
    "why": [
     "Analyst forecast: base 50",
@@ -115,8 +115,38 @@
    ],
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 79,
-   "rank": 19.42
+   "importance": 81,
+   "rank": 19.62
+  },
+  {
+   "id": "4c61c785653e",
+   "title": "وزير المالية يتوقع تراجع تكلفة التمويل ومعدلات التضخم بعد انتهاء برنامج مصر مع صندوق النقد الدولي",
+   "link": "https://www.elaosboa.com/3060782/",
+   "summary": "توقع وزير المالية، أحمد كجوك، تراجع تكلفة التمويل خلال الفترة المقبلة مدفوعةً بانخفاض معدلات التضخم رغم التحديات الاقتصادية الراهنة، وذلك في إطار رؤيته لآفاق ...",
+   "source": "الأسبوع",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Inflation"
+   ],
+   "published": "2026-12-20T01:48:00+00:00",
+   "sources": [
+    "الأسبوع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 23.16,
+   "plausibility": 40,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الأسبوع): +-20",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 65,
+   "rank": 16.06
   },
   {
    "id": "3f1ff77d3593",
@@ -148,37 +178,7 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 15.52
-  },
-  {
-   "id": "4c61c785653e",
-   "title": "وزير المالية يتوقع تراجع تكلفة التمويل ومعدلات التضخم بعد انتهاء برنامج مصر مع صندوق النقد الدولي",
-   "link": "https://www.elaosboa.com/3060782/",
-   "summary": "توقع وزير المالية، أحمد كجوك، تراجع تكلفة التمويل خلال الفترة المقبلة مدفوعةً بانخفاض معدلات التضخم رغم التحديات الاقتصادية الراهنة، وذلك في إطار رؤيته لآفاق ...",
-   "source": "الأسبوع",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing",
-    "Inflation"
-   ],
-   "published": "2026-12-20T01:48:00+00:00",
-   "sources": [
-    "الأسبوع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 21.7,
-   "plausibility": 40,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (الأسبوع): +-20",
-    "Named bank, rating agency or institution behind it: +10"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T10:37:18.210115+00:00",
-   "importance": 63,
-   "rank": 15.51
+   "rank": 15.05
   },
   {
    "id": "e70e8a9a19b3",
@@ -213,7 +213,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 71,
-   "rank": 14.76
+   "rank": 14.32
   },
   {
    "id": "0333fabf5134",
@@ -241,7 +241,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 45,
-   "rank": 13.09
+   "rank": 12.7
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -270,7 +270,41 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 12.43
+   "rank": 12.05
+  },
+  {
+   "id": "2d13f9103482",
+   "title": "نصف غرام كل شهر.. كيف تواجه المصريات التضخم؟",
+   "link": "https://www.msn.com/ar-ae/money/investment/%D9%86%D8%B5%D9%81-%D8%BA%D8%B1%D8%A7%D9%85-%D9%83%D9%84-%D8%B4%D9%87%D8%B1-%D9%83%D9%8A%D9%81-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85/ar-AA2jZpdb",
+   "summary": "أثار انتشار ما يعرف بـ\"جمعيات الذهب\" جدلا في مصر، مع لجوء ربات بيوت إلى استبدال الاشتراكات النقدية التقليدية بأوزان محددة من المعدن الأصفر، في محاولة لحماية مدخراتهن من التضخم وتراجع القوة الشرائية لل ...",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Inflation",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-20T05:43:54+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "سكاي نيوز عربية",
+     "link": "https://www.skynewsarabia.com/middle-east/1912463-%D9%86%D8%B5%D9%81-%D8%BA%D8%B1%D8%A7%D9%85-%D8%B4%D9%87%D8%B1-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85"
+    }
+   ],
+   "rumor": "Unverified rumor",
+   "base": 15.03,
+   "plausibility": 30,
+   "why": [
+    "Unverified rumor: base 25",
+    "Most trusted outlet reporting it (سكاي نيوز عربية): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 49,
+   "rank": 11.67
   },
   {
    "id": "5265589a2b44",
@@ -299,7 +333,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 41,
-   "rank": 11.64
+   "rank": 11.29
   },
   {
    "id": "48eee7fbd364",
@@ -329,7 +363,7 @@
    "social": false,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 70,
-   "rank": 10.74
+   "rank": 10.42
   },
   {
    "id": "1ff56585a79a",
@@ -358,7 +392,7 @@
    "social": false,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 58,
-   "rank": 9.99
+   "rank": 9.69
   },
   {
    "id": "c6d667b461c4",
@@ -386,7 +420,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 44,
-   "rank": 9.77
+   "rank": 9.48
   },
   {
    "id": "c5f6945e2d14",
@@ -415,7 +449,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 58,
-   "rank": 9.53
+   "rank": 9.24
   },
   {
    "id": "4cd6932f7614",
@@ -443,7 +477,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 9.25
+   "rank": 8.97
   },
   {
    "id": "b952cd33e90f",
@@ -471,7 +505,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 8.13
+   "rank": 7.88
   },
   {
    "id": "52c384d79314",
@@ -502,7 +536,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 8.03
+   "rank": 7.78
   },
   {
    "id": "b46dbe3960e4",
@@ -530,7 +564,7 @@
    "social": false,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 48,
-   "rank": 7.54
+   "rank": 7.31
   },
   {
    "id": "8f11ef9aa5dd",
@@ -561,7 +595,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:33:17.484249+00:00",
    "importance": 64,
-   "rank": 7.18
+   "rank": 6.96
   },
   {
    "id": "8469dc821b31",
@@ -589,7 +623,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 7.12
+   "rank": 6.91
   },
   {
    "id": "50b4c8e14492",
@@ -618,7 +652,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
-   "rank": 7.12
+   "rank": 6.9
   },
   {
    "id": "f53d9684d831",
@@ -647,7 +681,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 7.09
+   "rank": 6.87
   },
   {
    "id": "e9e931b69d9d",
@@ -675,7 +709,7 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 7.02
+   "rank": 6.81
   },
   {
    "id": "16248525a647",
@@ -703,7 +737,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 6.93
+   "rank": 6.72
   },
   {
    "id": "eb0dc5fc0973",
@@ -735,7 +769,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 6.62
+   "rank": 6.42
   },
   {
    "id": "b9a0c7eab7c3",
@@ -765,7 +799,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 6.57
+   "rank": 6.37
   },
   {
    "id": "d5c7b9c08fcb",
@@ -793,7 +827,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 6.07
+   "rank": 5.89
   },
   {
    "id": "d0d7a92f61da",
@@ -822,7 +856,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 6.0
+   "rank": 5.82
   },
   {
    "id": "770f4ac2c496",
@@ -859,7 +893,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 62,
-   "rank": 5.98
+   "rank": 5.8
   },
   {
    "id": "cf61eed20341",
@@ -887,7 +921,7 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 40,
-   "rank": 5.72
+   "rank": 5.55
   },
   {
    "id": "d1ca7680dfe7",
@@ -918,7 +952,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 58,
-   "rank": 5.01
+   "rank": 4.86
   },
   {
    "id": "abb9f5a48280",
@@ -946,7 +980,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 34,
-   "rank": 4.75
+   "rank": 4.6
   },
   {
    "id": "248d94f10662",
@@ -974,7 +1008,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 4.7
+   "rank": 4.56
   },
   {
    "id": "2c153b1792f8",
@@ -1002,7 +1036,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 3.93
+   "rank": 3.81
   },
   {
    "id": "9e05fb51eaef",
@@ -1030,7 +1064,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 3.65
+   "rank": 3.54
   },
   {
    "id": "657b13c6b5b4",
@@ -1058,7 +1092,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 3.38
+   "rank": 3.28
   },
   {
    "id": "4b84b6ca32c6",
@@ -1087,7 +1121,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 2.42
+   "rank": 2.35
   },
   {
    "id": "af4e4e8945de",
@@ -1116,7 +1150,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 2.26
+   "rank": 2.2
   },
   {
    "id": "9cfd3df40bf5",
@@ -1145,7 +1179,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 1.97
+   "rank": 1.91
   }
  ]
 }

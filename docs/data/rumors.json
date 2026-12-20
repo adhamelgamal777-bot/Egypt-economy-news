@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:58:54.309008+00:00",
+ "updated": "2026-12-20T21:50:14.467971+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 48,
+ "count": 50,
  "stories": [
   {
    "id": "9444cf67b8a0",
@@ -116,7 +116,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 81,
-   "rank": 16.26
+   "rank": 15.86
   },
   {
    "id": "4c61c785653e",
@@ -146,7 +146,7 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 65,
-   "rank": 13.31
+   "rank": 12.98
   },
   {
    "id": "4a7dd3de1c20",
@@ -175,7 +175,7 @@
    "social": false,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 47,
-   "rank": 12.82
+   "rank": 12.51
   },
   {
    "id": "3f1ff77d3593",
@@ -207,7 +207,7 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 12.47
+   "rank": 12.17
   },
   {
    "id": "104a09b12e6c",
@@ -236,7 +236,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 48,
-   "rank": 12.37
+   "rank": 12.06
   },
   {
    "id": "e70e8a9a19b3",
@@ -271,7 +271,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 71,
-   "rank": 11.86
+   "rank": 11.57
   },
   {
    "id": "bf542b1334b5",
@@ -299,7 +299,72 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 41,
-   "rank": 11.31
+   "rank": 11.03
+  },
+  {
+   "id": "ef88b088e424",
+   "title": "شركات الطاقة ومكافحة الحريق ترسم خريطة التوسع فى أفريقيا",
+   "link": "https://alborsaanews.com/2026/12/20/2014927",
+   "summary": "تتسارع خطوات الشركات الصناعية المصرية العاملة في قطاعات الطاقة المتجددة، والهندسة الكهربائية، ومعدات مكافحة الحريق، لاقتناص حصص سوقية في القارة الأفريقية مدفوعة بطفرة الطلب على مشروعات البنية التحتية والطاقة. وتتحرك الشركات، عبر مسارين متوازيين يجمعان بين تنمية الصادرات ودراسة إقامة قواعد تصنيعية مباشرة داخل القارة. ورغم تباين جاهزية الشركات بين مباحثات تجارية أولية وخطط طويلة […] المقال شركات الط",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-20T21:32:11+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 10.9,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T21:50:14.467971+00:00",
+   "importance": 39,
+   "rank": 10.81
+  },
+  {
+   "id": "6d91103f355e",
+   "title": "محمد الإتربي يحسم الجدل بشأن طرح حصص من البنك الأهلي وبنك مصر",
+   "link": "https://www.almasryalyoum.com/news/details/4443724",
+   "summary": "استبعد محمد الأتربي، الرئيس التنفيذي للبنك الأهلي المصري، أن تكون الطروحات المرتقبة في القطاع المصرفي متعلقة ببيع حصص من البنك الأهلي أو بنك مصر، مؤكدًا أنه لا يعلم بوجود ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T00:15:00+00:00",
+   "sources": [
+    "القاهرة 24",
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "القاهرة 24",
+     "link": "https://www.cairo24.com/2551292"
+    }
+   ],
+   "rumor": "Denied by officials",
+   "base": 19.34,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (المصري اليوم): +5",
+    "Reported by 2 independent outlets: +8",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T20:58:54.309008+00:00",
+   "importance": 58,
+   "rank": 10.37
   },
   {
    "id": "b3190240afeb",
@@ -328,7 +393,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 57,
-   "rank": 10.56
+   "rank": 10.31
   },
   {
    "id": "0333fabf5134",
@@ -356,7 +421,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 45,
-   "rank": 10.53
+   "rank": 10.27
   },
   {
    "id": "c06d64587c3d",
@@ -386,7 +451,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 57,
-   "rank": 10.35
+   "rank": 10.09
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -415,7 +480,35 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 9.99
+   "rank": 9.75
+  },
+  {
+   "id": "fd9da7bc8886",
+   "title": "شعبة الذهب: ارتفاع الطلب على المشغولات رغم تراجع أسعار «المعدن الأصفر»",
+   "link": "https://www.elaosboa.com/3060858/",
+   "summary": "شهد الطلب على المشغولات الذهبية في السوق المصرية ارتفاعا على غير المتوقع خلال الأسبوع الماضي، وهو ما يعكس استمرار اهتمام المستهلكين بالشراء فضلا عن ...",
+   "source": "الأسبوع",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-20T02:32:00+00:00",
+   "sources": [
+    "الأسبوع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 16.76,
+   "plausibility": 30,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الأسبوع): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T15:17:11.090724+00:00",
+   "importance": 53,
+   "rank": 9.6
   },
   {
    "id": "2d13f9103482",
@@ -449,7 +542,37 @@
    "social": false,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 49,
-   "rank": 9.68
+   "rank": 9.44
+  },
+  {
+   "id": "9e5eda3035f1",
+   "title": "الأتربي: لم أسمع عن أي توجه لطرح حصة من البنك الأهلي أو بنك مصر",
+   "link": "https://www.elbalad.news/7225038",
+   "summary": "نفى محمد الأتربي، الرئيس التنفيذي للبنك الأهلي المصري، علمه بوجود أي توجه حالي لطرح حصة من البنك الأهلي أو بنك مصر، مؤكداً أنه لم يسمع عن أي خطة من هذا النوع، وأنه لا يعتقد أن المفاجآت التي جرى الحديث ...",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T01:46:00+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 16.46,
+   "plausibility": 1,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (صدى البلد): +-15",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T21:50:14.467971+00:00",
+   "importance": 53,
+   "rank": 9.22
   },
   {
    "id": "5265589a2b44",
@@ -478,7 +601,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 41,
-   "rank": 9.36
+   "rank": 9.13
   },
   {
    "id": "5bffb4acaa23",
@@ -507,35 +630,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 58,
-   "rank": 9.04
-  },
-  {
-   "id": "fd9da7bc8886",
-   "title": "شعبة الذهب: ارتفاع الطلب على المشغولات رغم تراجع أسعار «المعدن الأصفر»",
-   "link": "https://www.elaosboa.com/3060858/",
-   "summary": "شهد الطلب على المشغولات الذهبية في السوق المصرية ارتفاعا على غير المتوقع خلال الأسبوع الماضي، وهو ما يعكس استمرار اهتمام المستهلكين بالشراء فضلا عن ...",
-   "source": "الأسبوع",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-20T02:32:00+00:00",
-   "sources": [
-    "الأسبوع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 15.3,
-   "plausibility": 30,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (الأسبوع): +-20"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T15:17:11.090724+00:00",
-   "importance": 50,
-   "rank": 8.98
+   "rank": 8.82
   },
   {
    "id": "0ae0eb79b90e",
@@ -563,7 +658,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 34,
-   "rank": 8.83
+   "rank": 8.62
   },
   {
    "id": "48eee7fbd364",
@@ -593,7 +688,7 @@
    "social": false,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 70,
-   "rank": 8.63
+   "rank": 8.42
   },
   {
    "id": "1ff56585a79a",
@@ -622,36 +717,7 @@
    "social": false,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 58,
-   "rank": 8.03
-  },
-  {
-   "id": "6d91103f355e",
-   "title": "محمد الإتربي يحسم الجدل بشأن طرح حصص من البنك الأهلي وبنك مصر",
-   "link": "https://www.almasryalyoum.com/news/details/4443724",
-   "summary": "استبعد محمد الأتربي، الرئيس التنفيذي للبنك الأهلي المصري، أن تكون الطروحات المرتقبة في القطاع المصرفي متعلقة ببيع حصص من البنك الأهلي أو بنك مصر، مؤكدًا أنه لا يعلم بوجود ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-20T00:15:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 14.5,
-   "plausibility": 55,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (المصري اليوم): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T20:58:54.309008+00:00",
-   "importance": 48,
-   "rank": 7.97
+   "rank": 7.83
   },
   {
    "id": "04e301da14c4",
@@ -679,7 +745,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 34,
-   "rank": 7.93
+   "rank": 7.74
   },
   {
    "id": "c6d667b461c4",
@@ -707,7 +773,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 44,
-   "rank": 7.85
+   "rank": 7.66
   },
   {
    "id": "c5f6945e2d14",
@@ -736,7 +802,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 58,
-   "rank": 7.66
+   "rank": 7.47
   },
   {
    "id": "4cd6932f7614",
@@ -764,7 +830,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 7.44
+   "rank": 7.25
   },
   {
    "id": "0d0635d3f79f",
@@ -794,7 +860,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 46,
-   "rank": 7.31
+   "rank": 7.13
   },
   {
    "id": "b952cd33e90f",
@@ -822,7 +888,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 6.53
+   "rank": 6.37
   },
   {
    "id": "52c384d79314",
@@ -853,7 +919,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 6.45
+   "rank": 6.29
   },
   {
    "id": "b46dbe3960e4",
@@ -881,7 +947,7 @@
    "social": false,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 48,
-   "rank": 6.06
+   "rank": 5.91
   },
   {
    "id": "8f11ef9aa5dd",
@@ -912,7 +978,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:33:17.484249+00:00",
    "importance": 64,
-   "rank": 5.77
+   "rank": 5.63
   },
   {
    "id": "8469dc821b31",
@@ -940,7 +1006,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 5.72
+   "rank": 5.58
   },
   {
    "id": "50b4c8e14492",
@@ -969,7 +1035,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
-   "rank": 5.72
+   "rank": 5.58
   },
   {
    "id": "f53d9684d831",
@@ -998,7 +1064,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 5.7
+   "rank": 5.56
   },
   {
    "id": "e9e931b69d9d",
@@ -1026,7 +1092,7 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 5.64
+   "rank": 5.5
   },
   {
    "id": "16248525a647",
@@ -1054,7 +1120,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 5.57
+   "rank": 5.44
   },
   {
    "id": "eb0dc5fc0973",
@@ -1086,7 +1152,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 5.32
+   "rank": 5.19
   },
   {
    "id": "b9a0c7eab7c3",
@@ -1116,7 +1182,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 5.28
+   "rank": 5.15
   },
   {
    "id": "d5c7b9c08fcb",
@@ -1144,7 +1210,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 4.88
+   "rank": 4.76
   },
   {
    "id": "d0d7a92f61da",
@@ -1173,7 +1239,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 4.82
+   "rank": 4.71
   },
   {
    "id": "770f4ac2c496",
@@ -1210,7 +1276,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 62,
-   "rank": 4.81
+   "rank": 4.69
   },
   {
    "id": "cf61eed20341",
@@ -1238,7 +1304,7 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 40,
-   "rank": 4.6
+   "rank": 4.48
   },
   {
    "id": "d1ca7680dfe7",
@@ -1269,7 +1335,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 58,
-   "rank": 4.02
+   "rank": 3.93
   },
   {
    "id": "abb9f5a48280",
@@ -1297,7 +1363,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 34,
-   "rank": 3.82
+   "rank": 3.72
   },
   {
    "id": "248d94f10662",
@@ -1325,7 +1391,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 3.78
+   "rank": 3.69
   },
   {
    "id": "2c153b1792f8",
@@ -1353,7 +1419,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 3.16
+   "rank": 3.08
   },
   {
    "id": "9e05fb51eaef",
@@ -1381,7 +1447,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 2.93
+   "rank": 2.86
   },
   {
    "id": "657b13c6b5b4",
@@ -1409,7 +1475,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 2.72
+   "rank": 2.65
   },
   {
    "id": "4b84b6ca32c6",
@@ -1438,7 +1504,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 1.95
+   "rank": 1.9
   },
   {
    "id": "af4e4e8945de",
@@ -1467,7 +1533,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 1.82
+   "rank": 1.78
   },
   {
    "id": "9cfd3df40bf5",
@@ -1496,7 +1562,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 1.58
+   "rank": 1.55
   }
  ]
 }

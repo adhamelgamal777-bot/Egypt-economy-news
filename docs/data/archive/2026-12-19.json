@@ -24,7 +24,7 @@
    "base": 29.87,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 74,
-   "rank": 14.71
+   "rank": 14.35
   },
   {
    "id": "4373b8b5defd",
@@ -48,7 +48,7 @@
    "base": 28.6,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 73,
-   "rank": 12.38
+   "rank": 12.08
   },
   {
    "id": "36a41367affa",
@@ -72,7 +72,7 @@
    "base": 25.93,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 69,
-   "rank": 10.82
+   "rank": 10.56
   },
   {
    "id": "4c6a77289ef7",
@@ -98,7 +98,7 @@
    "base": 25.53,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 69,
-   "rank": 12.32
+   "rank": 12.02
   },
   {
    "id": "3faec0ade965",
@@ -122,7 +122,38 @@
    "base": 25.28,
    "first_seen": "2026-12-20T00:56:08.471594+00:00",
    "importance": 68,
-   "rank": 7.83
+   "rank": 7.64
+  },
+  {
+   "id": "9a1706055b4d",
+   "title": "Saib Bank completes inaugural EGP 5bn bond issuance in collaboration with EFG Hermes",
+   "link": "https://dailynewsegypt.com/2026/12/20/saib-bank-completes-inaugural-egp-5bn-bond-issuance-in-collaboration-with-efg-hermes/",
+   "summary": "Saib Bank has successfully completed its inaugural bond issuance, raising EGP 5bn under its EGP 20bn bond issuance programme, in collaboration with EFG Hermes. The transaction marks a further development in financing instruments within Egypt’s banking sector and supports the bank’s efforts to diversify its funding sources and advance its growth plans. The issuance was […] The post Saib Bank comple",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "IMF & financing",
+    "Reserves & debt",
+    "Banking sector",
+    "Growth & data"
+   ],
+   "published": "2026-12-19T21:04:00+00:00",
+   "sources": [
+    "Daily News Egypt",
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "Zawya (LSEG)",
+     "link": "https://www.zawya.com/en/press-release/companies-news/saib-bank-successfully-issues-egp-5bln-bond-issuance-for-the-first-time-in-collaboration-with-efg-hermes-3085175"
+    }
+   ],
+   "rumor": null,
+   "base": 24.49,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 67,
+   "rank": 11.98
   },
   {
    "id": "dc41ad6e8979",
@@ -147,7 +178,7 @@
    "base": 23.8,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 66,
-   "rank": 10.56
+   "rank": 10.31
   },
   {
    "id": "b7dffbc9c7e0",
@@ -170,7 +201,7 @@
    "base": 22.97,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 65,
-   "rank": 11.7
+   "rank": 11.41
   },
   {
    "id": "47d69461fb3f",
@@ -193,7 +224,7 @@
    "base": 22.6,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 64,
-   "rank": 7.67
+   "rank": 7.48
   },
   {
    "id": "2f5487807c7a",
@@ -216,7 +247,7 @@
    "base": 21.82,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 63,
-   "rank": 10.71
+   "rank": 10.45
   },
   {
    "id": "7f294f20325f",
@@ -240,7 +271,7 @@
    "base": 21.82,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 63,
-   "rank": 10.86
+   "rank": 10.59
   },
   {
    "id": "1a713233bc37",
@@ -264,7 +295,7 @@
    "base": 21.25,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 62,
-   "rank": 8.86
+   "rank": 8.65
   },
   {
    "id": "3e25afe43b9f",
@@ -287,7 +318,7 @@
    "base": 21.32,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 62,
-   "rank": 6.16
+   "rank": 6.01
   },
   {
    "id": "da9a1cc90d4b",
@@ -310,30 +341,7 @@
    "base": 20.67,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 61,
-   "rank": 8.41
-  },
-  {
-   "id": "9a1706055b4d",
-   "title": "Saib Bank successfully issues EGP 5bln Bond issuance for the first time, in collaboration with EFG Hermes",
-   "link": "https://www.zawya.com/en/press-release/companies-news/saib-bank-successfully-issues-egp-5bln-bond-issuance-for-the-first-time-in-collaboration-with-efg-hermes-3085175",
-   "summary": "Cairo, In a landmark transaction, saib Bank has successfully completed its inaugural bond issuance, raising EGP 5 billion under its EGP 20 billion bond issuance program, in collaboration with EFG ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Reserves & debt",
-    "Banking sector"
-   ],
-   "published": "2026-12-19T21:04:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 20.67,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 61,
-   "rank": 10.36
+   "rank": 8.21
   },
   {
    "id": "6d9ca386e7dd",
@@ -356,7 +364,7 @@
    "base": 19.52,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 59,
-   "rank": 9.98
+   "rank": 9.73
   },
   {
    "id": "7aa672fda54b",
@@ -382,7 +390,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 58,
-   "rank": 9.45
+   "rank": 9.22
   },
   {
    "id": "6b3c25864e3a",
@@ -404,7 +412,7 @@
    "base": 18.37,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 57,
-   "rank": 9.09
+   "rank": 8.87
   },
   {
    "id": "abc3d43b7e83",
@@ -427,7 +435,7 @@
    "base": 17.8,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 55,
-   "rank": 5.22
+   "rank": 5.1
   },
   {
    "id": "977f54bd362b",
@@ -450,7 +458,7 @@
    "base": 17.65,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 55,
-   "rank": 7.69
+   "rank": 7.5
   },
   {
    "id": "0785955d055a",
@@ -473,7 +481,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 54,
-   "rank": 6.1
+   "rank": 5.95
   },
   {
    "id": "0829c7c26222",
@@ -496,7 +504,7 @@
    "base": 17.2,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 54,
-   "rank": 4.9
+   "rank": 4.78
   },
   {
    "id": "fae7411dc044",
@@ -519,7 +527,7 @@
    "base": 17.12,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 54,
-   "rank": 7.1
+   "rank": 6.93
   },
   {
    "id": "f6df7308fecb",
@@ -542,7 +550,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 54,
-   "rank": 5.63
+   "rank": 5.49
   },
   {
    "id": "da2e8f4da0be",
@@ -565,7 +573,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 54,
-   "rank": 8.39
+   "rank": 8.18
   },
   {
    "id": "3fa82aa5b4fa",
@@ -586,10 +594,6 @@
    "verified": true,
    "also": [
     {
-     "source": "المصري اليوم",
-     "link": "https://www.almasryalyoum.com/news/details/4442961"
-    },
-    {
      "source": "اليوم السابع",
      "link": "https://www.youm7.com/story/2026/12/20/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-20-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/7661203"
     },
@@ -602,7 +606,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 54,
-   "rank": 5.18
+   "rank": 5.05
   },
   {
    "id": "cc91c8206055",
@@ -624,7 +628,7 @@
    "base": 16.6,
    "first_seen": "2026-12-20T02:43:42.766603+00:00",
    "importance": 53,
-   "rank": 7.63
+   "rank": 7.45
   },
   {
    "id": "cf9060b963a8",
@@ -669,7 +673,7 @@
    "base": 16.08,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 52,
-   "rank": 5.5
+   "rank": 5.37
   },
   {
    "id": "cc2f34f18367",
@@ -691,7 +695,7 @@
    "base": 15.96,
    "first_seen": "2026-12-19T17:40:23.761540+00:00",
    "importance": 52,
-   "rank": 5.27
+   "rank": 5.14
   },
   {
    "id": "971bf5e5ab76",
@@ -714,7 +718,7 @@
    "base": 16.0,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 52,
-   "rank": 7.4
+   "rank": 7.22
   },
   {
    "id": "b7679a93e7a5",
@@ -738,7 +742,7 @@
    "base": 16.05,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 52,
-   "rank": 7.53
+   "rank": 7.34
   },
   {
    "id": "d7eb9c674e13",
@@ -760,7 +764,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 51,
-   "rank": 5.67
+   "rank": 5.54
   },
   {
    "id": "cf5803855ab0",
@@ -783,7 +787,7 @@
    "base": 15.5,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 51,
-   "rank": 7.3
+   "rank": 7.13
   },
   {
    "id": "4dbdbacc3d8e",
@@ -806,7 +810,7 @@
    "base": 15.0,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 49,
-   "rank": 6.59
+   "rank": 6.43
   },
   {
    "id": "9fc51a83c8d7",
@@ -828,7 +832,7 @@
    "base": 14.35,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 48,
-   "rank": 6.11
+   "rank": 5.96
   },
   {
    "id": "b6eb216a8388",
@@ -851,7 +855,7 @@
    "base": 14.46,
    "first_seen": "2026-12-19T18:12:41.734063+00:00",
    "importance": 48,
-   "rank": 5.26
+   "rank": 5.14
   },
   {
    "id": "f4fa0af64824",
@@ -876,7 +880,7 @@
    "base": 14.26,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 48,
-   "rank": 4.45
+   "rank": 4.34
   },
   {
    "id": "e0b4b8c5e434",
@@ -898,7 +902,7 @@
    "base": 14.35,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 48,
-   "rank": 7.25
+   "rank": 7.07
   },
   {
    "id": "5b81d34165ea",
@@ -920,7 +924,7 @@
    "base": 13.9,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 47,
-   "rank": 3.9
+   "rank": 3.8
   },
   {
    "id": "b941e6a79ecc",
@@ -943,7 +947,7 @@
    "base": 13.77,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 47,
-   "rank": 5.63
+   "rank": 5.49
   },
   {
    "id": "da2bbc37dd84",
@@ -966,7 +970,7 @@
    "base": 13.9,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 47,
-   "rank": 6.42
+   "rank": 6.27
   },
   {
    "id": "c274a3572071",
@@ -988,7 +992,7 @@
    "base": 13.9,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 47,
-   "rank": 5.22
+   "rank": 5.09
   },
   {
    "id": "6040a8123362",
@@ -1011,7 +1015,7 @@
    "base": 13.97,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 47,
-   "rank": 5.73
+   "rank": 5.59
   },
   {
    "id": "964f7fd2e53c",
@@ -1033,7 +1037,7 @@
    "base": 13.0,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 45,
-   "rank": 3.88
+   "rank": 3.79
   },
   {
    "id": "d33e9790db95",
@@ -1056,7 +1060,7 @@
    "base": 13.0,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 45,
-   "rank": 3.55
+   "rank": 3.46
   },
   {
    "id": "6c687bcbe9e2",
@@ -1079,7 +1083,7 @@
    "base": 12.49,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 43,
-   "rank": 3.69
+   "rank": 3.6
   },
   {
    "id": "ef099a220b78",
@@ -1101,7 +1105,7 @@
    "base": 12.05,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 42,
-   "rank": 5.07
+   "rank": 4.95
   },
   {
    "id": "56bd6953e69e",
@@ -1123,7 +1127,7 @@
    "base": 12.05,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 42,
-   "rank": 5.89
+   "rank": 5.75
   },
   {
    "id": "f6d092fc1c0b",
@@ -1145,7 +1149,7 @@
    "base": 12.05,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 42,
-   "rank": 5.87
+   "rank": 5.73
   },
   {
    "id": "042e7e2f89ad",
@@ -1166,13 +1170,17 @@
     {
      "source": "اليوم السابع",
      "link": "https://www.youm7.com/story/2026/12/20/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-20-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1/7661207"
+    },
+    {
+     "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/20/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D8%B9%D9%86%D8%AF-5790/7662503"
     }
    ],
    "rumor": null,
    "base": 11.46,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 41,
-   "rank": 3.22
+   "rank": 3.14
   },
   {
    "id": "f8b65e84833d",
@@ -1196,7 +1204,7 @@
    "base": 11.64,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 41,
-   "rank": 4.2
+   "rank": 4.1
   },
   {
    "id": "fe21cca227ea",
@@ -1218,7 +1226,7 @@
    "base": 11.35,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 40,
-   "rank": 3.28
+   "rank": 3.2
   },
   {
    "id": "d49d91c085e0",
@@ -1241,7 +1249,7 @@
    "base": 11.35,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 40,
-   "rank": 3.28
+   "rank": 3.2
   },
   {
    "id": "2a883e76fb53",
@@ -1263,7 +1271,7 @@
    "base": 11.2,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 40,
-   "rank": 4.85
+   "rank": 4.73
   },
   {
    "id": "e6a7c2ecb88f",
@@ -1286,7 +1294,7 @@
    "base": 11.2,
    "first_seen": "2026-12-20T08:45:29.979495+00:00",
    "importance": 40,
-   "rank": 5.55
+   "rank": 5.41
   },
   {
    "id": "ba1da2537d57",
@@ -1308,7 +1316,7 @@
    "base": 10.9,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 39,
-   "rank": 4.38
+   "rank": 4.28
   },
   {
    "id": "78054160257d",
@@ -1330,7 +1338,7 @@
    "base": 10.6,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 38,
-   "rank": 3.15
+   "rank": 3.07
   },
   {
    "id": "d38752edf2c5",
@@ -1352,7 +1360,7 @@
    "base": 10.6,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 38,
-   "rank": 4.62
+   "rank": 4.51
   },
   {
    "id": "59c055193d1c",
@@ -1374,7 +1382,7 @@
    "base": 10.6,
    "first_seen": "2026-12-19T18:09:57.131307+00:00",
    "importance": 38,
-   "rank": 4.85
+   "rank": 4.73
   },
   {
    "id": "dfb1267c7cee",
@@ -1397,7 +1405,7 @@
    "base": 10.5,
    "first_seen": "2026-12-20T02:43:42.766603+00:00",
    "importance": 38,
-   "rank": 4.55
+   "rank": 4.44
   }
  ]
 }

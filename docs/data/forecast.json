@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:57:58.792561+00:00",
+ "updated": "2026-12-20T01:51:29.061173+00:00",
  "window_days": 30,
  "stories_read": 121,
  "items": [
@@ -29,7 +29,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.606
+     "weight": 0.605
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -37,7 +37,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.58
+     "weight": 0.579
     },
     {
      "title": "بعد تثبيت الفائدة.. اعرف أرباح شهادات بنك مصر",
@@ -45,7 +45,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.562
+     "weight": 0.56
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -53,7 +53,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "steady",
-     "weight": 0.167
+     "weight": 0.166
     },
     {
      "title": "«مصرفيون»: سعى «المركزى» لاحتواء التضخم فى 2027 وراء «تثبيت الفائدة»",
@@ -61,7 +61,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T18:07:00+00:00",
      "dir": "steady",
-     "weight": 0.165
+     "weight": 0.164
     },
     {
      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
@@ -81,11 +81,11 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 15.018438223764834,
-   "low": 14.051062934258901,
-   "high": 15.985813513270767,
+   "forecast": 15.018554297228812,
+   "low": 14.051132578337288,
+   "high": 15.985976016120336,
    "call": "Up",
-   "signal": -0.082,
+   "signal": -0.081,
    "confidence": "Low to medium",
    "stories": 5,
    "reasoning": [
@@ -99,7 +99,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.606
+     "weight": 0.605
     },
     {
      "title": "“إى إف جى هيرميس” تتوقع نمو الاقتصاد المصرى 4.7% فى 2027",
@@ -107,7 +107,7 @@
      "source": "البورصة",
      "published": "2026-12-19T19:44:46+00:00",
      "dir": "down",
-     "weight": 0.17
+     "weight": 0.169
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -115,7 +115,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "down",
-     "weight": 0.167
+     "weight": 0.166
     },
     {
      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
@@ -164,11 +164,11 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.510233906377103,
-   "low": 4.2441403438262615,
-   "high": 4.776327468927944,
+   "forecast": 4.510390444927389,
+   "low": 4.2442342669564335,
+   "high": 4.776546622898345,
    "call": "Down",
-   "signal": -0.283,
+   "signal": -0.282,
    "confidence": "Low",
    "stories": 1,
    "reasoning": [
@@ -182,7 +182,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.591
+     "weight": 0.589
     }
    ],
    "imf": null
@@ -200,10 +200,10 @@
    "call": "Up",
    "signal": 0.0,
    "confidence": "Low",
-   "stories": 2,
+   "stories": 1,
    "reasoning": [
     "Last move was +0.39 EGP; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 0 down, 2 steady (weighted by importance and age). Net signal +0.00 on a -1 to +1 scale."
+    "News in the last 30 days: 0 stories point up, 0 down, 1 steady (weighted by importance and age). Net signal +0.00 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -212,15 +212,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.527
-    },
-    {
-     "title": "سعر الدولار مقابل الجنيه المصري اليوم السبت 19-12-2026 قبل عودة عمل البنوك",
-     "link": "https://www.msn.com/ar-eg/news/other/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-12-2026-%D9%82%D8%A8%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/ar-AA2jUThJ",
-     "source": "المصري اليوم",
-     "published": "2026-12-18T05:50:17+00:00",
-     "dir": "steady",
-     "weight": 0.45
+     "weight": 0.526
     }
    ],
    "imf": null

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:48:36.881035+00:00",
+ "updated": "2026-12-20T23:43:43.181154+00:00",
  "net": -1,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -182,8 +182,16 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 68,
+   "stories": 70,
    "evidence": [
+    {
+     "title": "Latest Oil Market News and Analysis for Dec. 21",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-20T23:05:12+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
      "link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
@@ -201,19 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "النفط بعد حرب إيران.. من حصد المكاسب ومن دفع الفاتورة؟",
-     "link": "https://www.aljazeera.net/ebusiness/2026/12/20/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a8%d8%b9%d8%af-%d8%ad%d8%b1%d8%a8-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d9%86-%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d9%88%d9%85%d9%86",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-20T03:22:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
-     "link": "https://alborsaanews.com/2026/12/20/2014745",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-20T07:19:33+00:00",
+     "title": "Latest Oil Market News and Analysis for Dec. 21",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-20T23:05:12+00:00",
      "signal": "neutral"
     }
    ]

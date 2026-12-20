@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:43:45.589137+00:00",
+ "updated": "2026-12-20T05:39:26.867446+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 24,
+ "count": 25,
  "stories": [
   {
    "id": "3f1ff77d3593",
@@ -117,7 +117,7 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 19.94
+   "rank": 19.42
   },
   {
    "id": "e70e8a9a19b3",
@@ -152,7 +152,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 71,
-   "rank": 18.97
+   "rank": 18.47
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -181,7 +181,37 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 15.97
+   "rank": 15.55
+  },
+  {
+   "id": "48eee7fbd364",
+   "title": "تباين قرارات الفائدة عالميا وفرنسا تخفض توقعات النمو مع تصاعد ضغوط الطاقة",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/19/%d8%aa%d8%a8%d8%a7%d9%8a%d9%86-%d9%82%d8%b1%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%81%d8%a7%d8%a6%d8%af%d8%a9-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7-%d9%88%d9%81%d8%b1%d9%86%d8%b3%d8%a7",
+   "summary": "رفع بنك اليابان الفائدة إلى 1.5%، وثبتها المركزي الروسي عند 14%، فيما خفض بنك فرنسا توقعاته لنمو الاقتصاد عام 2026 إلى 0.2%، مع ارتفاع تكاليف الطاقة والاقتراض.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Regulation",
+    "Growth & data"
+   ],
+   "published": "2026-12-19T06:23:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 26.32,
+   "plausibility": 45,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الجزيرة نت): +-5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T05:39:26.867446+00:00",
+   "importance": 70,
+   "rank": 13.44
   },
   {
    "id": "4cd6932f7614",
@@ -209,7 +239,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 11.89
+   "rank": 11.58
   },
   {
    "id": "52c384d79314",
@@ -240,7 +270,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 10.32
+   "rank": 10.04
   },
   {
    "id": "b46dbe3960e4",
@@ -268,7 +298,7 @@
    "social": false,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 48,
-   "rank": 9.69
+   "rank": 9.43
   },
   {
    "id": "8f11ef9aa5dd",
@@ -299,7 +329,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:33:17.484249+00:00",
    "importance": 64,
-   "rank": 9.23
+   "rank": 8.98
   },
   {
    "id": "8469dc821b31",
@@ -327,7 +357,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 9.15
+   "rank": 8.91
   },
   {
    "id": "f53d9684d831",
@@ -356,7 +386,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 9.11
+   "rank": 8.87
   },
   {
    "id": "e9e931b69d9d",
@@ -384,7 +414,7 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 9.02
+   "rank": 8.78
   },
   {
    "id": "16248525a647",
@@ -412,7 +442,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 8.91
+   "rank": 8.67
   },
   {
    "id": "eb0dc5fc0973",
@@ -444,7 +474,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 8.5
+   "rank": 8.28
   },
   {
    "id": "b9a0c7eab7c3",
@@ -474,7 +504,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 8.45
+   "rank": 8.22
   },
   {
    "id": "d5c7b9c08fcb",
@@ -502,7 +532,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 7.8
+   "rank": 7.6
   },
   {
    "id": "d0d7a92f61da",
@@ -531,7 +561,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 7.71
+   "rank": 7.51
   },
   {
    "id": "770f4ac2c496",
@@ -562,7 +592,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 62,
-   "rank": 7.69
+   "rank": 7.49
   },
   {
    "id": "d1ca7680dfe7",
@@ -593,7 +623,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 58,
-   "rank": 6.43
+   "rank": 6.26
   },
   {
    "id": "248d94f10662",
@@ -621,7 +651,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 6.05
+   "rank": 5.89
   },
   {
    "id": "2c153b1792f8",
@@ -649,7 +679,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 5.05
+   "rank": 4.91
   },
   {
    "id": "9e05fb51eaef",
@@ -677,7 +707,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 4.69
+   "rank": 4.56
   },
   {
    "id": "657b13c6b5b4",
@@ -705,7 +735,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 4.34
+   "rank": 4.23
   },
   {
    "id": "4b84b6ca32c6",
@@ -734,7 +764,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 3.11
+   "rank": 3.03
   },
   {
    "id": "af4e4e8945de",
@@ -763,7 +793,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 2.91
+   "rank": 2.83
   },
   {
    "id": "9cfd3df40bf5",
@@ -792,7 +822,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 2.53
+   "rank": 2.47
   }
  ]
 }

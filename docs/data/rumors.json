@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:39:09.898713+00:00",
+ "updated": "2026-12-20T10:37:18.210115+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 27,
+ "count": 29,
  "stories": [
   {
    "id": "3f1ff77d3593",
@@ -117,7 +117,7 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 17.3
+   "rank": 16.82
   },
   {
    "id": "e70e8a9a19b3",
@@ -152,7 +152,37 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 71,
-   "rank": 16.46
+   "rank": 16.0
+  },
+  {
+   "id": "4c61c785653e",
+   "title": "وزير المالية يتوقع تراجع تكلفة التمويل ومعدلات التضخم بعد انتهاء برنامج مصر مع صندوق النقد الدولي",
+   "link": "https://www.elaosboa.com/3060782/",
+   "summary": "توقع وزير المالية، أحمد كجوك، تراجع تكلفة التمويل خلال الفترة المقبلة مدفوعةً بانخفاض معدلات التضخم رغم التحديات الاقتصادية الراهنة، وذلك في إطار رؤيته لآفاق ...",
+   "source": "الأسبوع",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Inflation"
+   ],
+   "published": "2026-12-20T01:48:00+00:00",
+   "sources": [
+    "الأسبوع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 19.2,
+   "plausibility": 40,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الأسبوع): +-20",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 58,
+   "rank": 14.88
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -181,7 +211,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 13.86
+   "rank": 13.47
   },
   {
    "id": "48eee7fbd364",
@@ -211,7 +241,7 @@
    "social": false,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 70,
-   "rank": 11.97
+   "rank": 11.64
   },
   {
    "id": "c5f6945e2d14",
@@ -240,7 +270,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 58,
-   "rank": 10.63
+   "rank": 10.33
   },
   {
    "id": "4cd6932f7614",
@@ -268,7 +298,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 10.31
+   "rank": 10.03
   },
   {
    "id": "b952cd33e90f",
@@ -296,7 +326,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 9.06
+   "rank": 8.81
   },
   {
    "id": "52c384d79314",
@@ -327,7 +357,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 8.95
+   "rank": 8.7
   },
   {
    "id": "b46dbe3960e4",
@@ -355,7 +385,7 @@
    "social": false,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 48,
-   "rank": 8.4
+   "rank": 8.17
   },
   {
    "id": "8f11ef9aa5dd",
@@ -386,7 +416,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:33:17.484249+00:00",
    "importance": 64,
-   "rank": 8.01
+   "rank": 7.78
   },
   {
    "id": "8469dc821b31",
@@ -414,7 +444,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 7.94
+   "rank": 7.72
   },
   {
    "id": "f53d9684d831",
@@ -443,7 +473,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 7.9
+   "rank": 7.68
   },
   {
    "id": "e9e931b69d9d",
@@ -471,7 +501,7 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 7.82
+   "rank": 7.61
   },
   {
    "id": "16248525a647",
@@ -499,7 +529,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 7.73
+   "rank": 7.52
   },
   {
    "id": "eb0dc5fc0973",
@@ -531,7 +561,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 7.38
+   "rank": 7.17
   },
   {
    "id": "b9a0c7eab7c3",
@@ -561,7 +591,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 7.33
+   "rank": 7.12
   },
   {
    "id": "d5c7b9c08fcb",
@@ -589,7 +619,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 6.77
+   "rank": 6.58
   },
   {
    "id": "d0d7a92f61da",
@@ -618,7 +648,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 6.69
+   "rank": 6.51
   },
   {
    "id": "770f4ac2c496",
@@ -655,7 +685,35 @@
    "social": false,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 62,
-   "rank": 6.67
+   "rank": 6.49
+  },
+  {
+   "id": "cf61eed20341",
+   "title": "هل يصل إلى 50 جنيهًا؟ خبراء يكشفون سيناريوهات سعر الدولار في مصر خلال 2027",
+   "link": "https://www.almasryalyoum.com/news/details/4443157",
+   "summary": "قال هاني جنينة، الخبير الاقتصادي، إنه يتوقع تراجع سعر صرف الدولار أمام الجنيه المصري إلى مستوى 50 جنيهًا خلال عام 2027، مرجحًا أن يصل إلى هذا المستوى في ظل تراجع الدولار ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-19T13:41:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 11.35,
+   "plausibility": 55,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (المصري اليوم): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 40,
+   "rank": 6.2
   },
   {
    "id": "d1ca7680dfe7",
@@ -686,7 +744,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 58,
-   "rank": 5.58
+   "rank": 5.43
   },
   {
    "id": "248d94f10662",
@@ -714,7 +772,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 5.24
+   "rank": 5.1
   },
   {
    "id": "2c153b1792f8",
@@ -742,7 +800,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 4.38
+   "rank": 4.26
   },
   {
    "id": "9e05fb51eaef",
@@ -770,7 +828,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 4.07
+   "rank": 3.95
   },
   {
    "id": "657b13c6b5b4",
@@ -798,7 +856,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 3.77
+   "rank": 3.66
   },
   {
    "id": "4b84b6ca32c6",
@@ -827,7 +885,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 2.7
+   "rank": 2.63
   },
   {
    "id": "af4e4e8945de",
@@ -856,7 +914,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 2.52
+   "rank": 2.45
   },
   {
    "id": "9cfd3df40bf5",
@@ -885,7 +943,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 2.2
+   "rank": 2.14
   }
  ]
 }

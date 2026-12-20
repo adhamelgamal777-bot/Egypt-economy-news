@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T09:39:09.898713+00:00",
- "net": -19,
- "overall": "Overall, outside news is putting pressure on Egypt's economy.",
+ "updated": "2026-12-20T10:37:18.210115+00:00",
+ "net": -7,
+ "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 37,
+   "stories": 38,
    "evidence": [
     {
      "title": "تباطؤ مرتقب للتضخم الأساسي في أمريكا.. و”الفيدرالي” يتمسك برفع الفائدة",
@@ -18,6 +18,14 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-20T07:02:14+00:00",
+     "signal": "bad"
+    },
+    {
+     "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
+     "link": "https://finance.yahoo.com/economy/policy/articles/president-trump-picked-kevin-warsh-102501885.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-20T02:25:00+00:00",
      "signal": "bad"
     },
     {
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-19T16:00:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-19T10:00:00+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -52,9 +52,17 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 94,
-   "stories": 39,
+   "strength": 96,
+   "stories": 41,
    "evidence": [
+    {
+     "title": "انخفاض أسعار الذهب في مصر يرفع الطلب على المشغولات",
+     "link": "https://alborsaanews.com/2026/12/20/2014813",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T10:00:08+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "معارضة تسليح إسرائيل تصل إلى قيادة الكونغرس المقبل",
      "link": "https://www.skynewsarabia.com/world/1912440-%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%AA%D8%B3%D9%84%D9%8A%D8%AD-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B5%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
@@ -77,14 +85,6 @@
      "source": "اليوم السابع",
      "lang": "ar",
      "published": "2026-12-19T12:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-18T22:19:41+00:00",
      "signal": "neutral"
     }
    ]
@@ -136,10 +136,10 @@
    "channel": "US trade policy and tariffs → Egypt's exports",
    "region": "us",
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
-   "direction": "negative",
-   "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 70,
-   "stories": 12,
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "strength": 50,
+   "stories": 11,
    "evidence": [
     {
      "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 47,
+   "stories": 48,
    "evidence": [
     {
      "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 19,
+   "stories": 20,
    "evidence": [
     {
      "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",

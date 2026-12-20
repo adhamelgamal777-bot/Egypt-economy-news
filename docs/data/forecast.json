@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T12:11:26.640484+00:00",
+ "updated": "2026-12-20T13:27:09.725586+00:00",
  "window_days": 30,
- "stories_read": 164,
+ "stories_read": 177,
  "items": [
   {
    "key": "interest",
@@ -14,22 +14,22 @@
    "low": 19.0,
    "high": 20,
    "call": "Hold",
-   "signal": 0.118,
+   "signal": 0.123,
    "confidence": "Low to medium",
-   "stories": 8,
+   "stories": 9,
    "reasoning": [
     "Current rate 20%. Expected: hold.",
     "Inflation's last move was up, which makes a cut less likely.",
-    "News in the last 30 days: 0 stories point up, 1 down, 7 steady (weighted by importance and age). Net signal +0.12 on a -1 to +1 scale."
+    "News in the last 30 days: 0 stories point up, 1 down, 8 steady (weighted by importance and age). Net signal +0.12 on a -1 to +1 scale."
    ],
    "evidence": [
     {
-     "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
-     "link": "https://www.almasryalyoum.com/news/details/4443081",
-     "source": "المصري اليوم",
-     "published": "2026-12-18T14:46:00+00:00",
+     "title": "\"كايرو كابيتال\": البورصة المصرية ستستفيد من تثبيت سعر الفائدة",
+     "link": "https://www.alarabiya.net/aswaq/videos/2026/12/20/%D9%83%D8%A7%D9%8A%D8%B1%D9%88-%D9%83%D8%A7%D8%A8%D9%8A%D8%AA%D8%A7%D9%84-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%B3%D8%AA%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D9%85%D9%86-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9",
+     "source": "العربية",
+     "published": "2026-12-19T19:46:00+00:00",
      "dir": "steady",
-     "weight": 0.588
+     "weight": 0.656
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -37,7 +37,15 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.587
+     "weight": 0.585
+    },
+    {
+     "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
+     "link": "https://www.almasryalyoum.com/news/details/4443081",
+     "source": "المصري اليوم",
+     "published": "2026-12-18T14:46:00+00:00",
+     "dir": "steady",
+     "weight": 0.585
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -45,7 +53,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.562
+     "weight": 0.56
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -62,14 +70,6 @@
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "steady",
      "weight": 0.161
-    },
-    {
-     "title": "«مصرفيون»: سعى «المركزى» لاحتواء التضخم فى 2027 وراء «تثبيت الفائدة»",
-     "link": "https://www.almasryalyoum.com/news/details/4442028",
-     "source": "المصري اليوم",
-     "published": "2026-12-18T18:07:00+00:00",
-     "dir": "steady",
-     "weight": 0.159
     }
    ],
    "imf": null
@@ -81,16 +81,16 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.924886396586647,
-   "low": 13.99493183795199,
-   "high": 15.854840955221304,
+   "forecast": 14.873680523351418,
+   "low": 13.964208314010852,
+   "high": 15.783152732691983,
    "call": "Up",
-   "signal": -0.175,
+   "signal": -0.226,
    "confidence": "Low to medium",
-   "stories": 7,
+   "stories": 8,
    "reasoning": [
     "Last move was +1.60 pts; half of it is carried forward as momentum.",
-    "News in the last 30 days: 1 stories point up, 4 down, 2 steady (weighted by importance and age). Net signal -0.18 on a -1 to +1 scale."
+    "News in the last 30 days: 1 stories point up, 5 down, 2 steady (weighted by importance and age). Net signal -0.23 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -99,7 +99,15 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.587
+     "weight": 0.585
+    },
+    {
+     "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
+     "link": "https://www.almasryalyoum.com/news/details/4443341",
+     "source": "المصري اليوم",
+     "published": "2026-12-19T17:10:00+00:00",
+     "dir": "down",
+     "weight": 0.186
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -126,20 +134,12 @@
      "weight": 0.161
     },
     {
-     "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
-     "link": "https://dailynewsegypt.com/2026/12/19/cbe-explains-decision-to-keep-interest-rates-unchanged-amid-inflation-risks/",
-     "source": "Daily News Egypt",
-     "published": "2026-12-19T16:33:48+00:00",
-     "dir": "steady",
-     "weight": 0.151
-    },
-    {
      "title": "وزير المالية يتوقع تراجع تكلفة التمويل ومعدلات التضخم بعد انتهاء برنامج مصر مع صندوق النقد الدولي",
      "link": "https://www.elaosboa.com/3060782/",
      "source": "الأسبوع",
      "published": "2026-12-20T01:48:00+00:00",
      "dir": "down",
-     "weight": 0.141
+     "weight": 0.152
     }
    ],
    "imf": null
@@ -172,16 +172,16 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.512191401375773,
-   "low": 4.245314840825464,
-   "high": 4.779067961926082,
+   "forecast": 4.532115603205076,
+   "low": 4.257269361923046,
+   "high": 4.806961844487106,
    "call": "Down",
-   "signal": -0.276,
+   "signal": -0.21,
    "confidence": "Low",
-   "stories": 1,
+   "stories": 2,
    "reasoning": [
     "Last move was -0.27 pts; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 1 down, 0 steady (weighted by importance and age). Net signal -0.28 on a -1 to +1 scale."
+    "News in the last 30 days: 1 stories point up, 1 down, 0 steady (weighted by importance and age). Net signal -0.21 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -190,7 +190,15 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.572
+     "weight": 0.57
+    },
+    {
+     "title": "“رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خلال 12 شهرًا",
+     "link": "https://alborsaanews.com/2026/12/20/2014862",
+     "source": "البورصة",
+     "published": "2026-12-20T13:08:26+00:00",
+     "dir": "up",
+     "weight": 0.112
     }
    ],
    "imf": null
@@ -202,9 +210,9 @@
    "unit": "egp_rate",
    "latest": 54.09,
    "previous": 53.7,
-   "forecast": 54.25506887276299,
-   "low": 53.455691323657796,
-   "high": 55.054446421868185,
+   "forecast": 54.25513327172326,
+   "low": 53.45572996303396,
+   "high": 55.05453658041256,
    "call": "Up",
    "signal": -0.037,
    "confidence": "Low to medium",
@@ -220,7 +228,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.511
+     "weight": 0.509
     },
     {
      "title": "الآن في 5 بنوك.. سعر الدولار مقابل الجنيه المصري اليوم الأحد 20-12-2026",
@@ -228,7 +236,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.436
+     "weight": 0.434
     },
     {
      "title": "هل يصل إلى 50 جنيهًا؟ خبراء يكشفون سيناريوهات سعر الدولار في مصر خلال 2027",
@@ -236,7 +244,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T13:41:00+00:00",
      "dir": "down",
-     "weight": 0.094
+     "weight": 0.093
     }
    ],
    "imf": null

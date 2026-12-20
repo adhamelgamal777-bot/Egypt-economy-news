@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:09:36.040752+00:00",
+ "updated": "2026-12-20T13:25:19.289529+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,8 +85,39 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 32,
+ "count": 36,
  "stories": [
+  {
+   "id": "9444cf67b8a0",
+   "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
+   "link": "https://www.almasryalyoum.com/news/details/4443341",
+   "summary": "توقع وزير المالية، أحمد كجوك، تراجع تكلفة التمويل خلال الفترة المقبلة، مدفوعة بالانخفاض المرتقب في معدلات التضخم، رغم التحديات الاقتصادية الراهنة، مشيراً إلى أن ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Inflation",
+    "Reserves & debt"
+   ],
+   "published": "2026-12-19T17:10:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 34.85,
+   "plausibility": 65,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (المصري اليوم): +5",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 79,
+   "rank": 19.42
+  },
   {
    "id": "3f1ff77d3593",
    "title": "“إى إف جى هيرميس” تتوقع نمو الاقتصاد المصرى 4.7% فى 2027",
@@ -117,7 +148,37 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 16.09
+   "rank": 15.52
+  },
+  {
+   "id": "4c61c785653e",
+   "title": "وزير المالية يتوقع تراجع تكلفة التمويل ومعدلات التضخم بعد انتهاء برنامج مصر مع صندوق النقد الدولي",
+   "link": "https://www.elaosboa.com/3060782/",
+   "summary": "توقع وزير المالية، أحمد كجوك، تراجع تكلفة التمويل خلال الفترة المقبلة مدفوعةً بانخفاض معدلات التضخم رغم التحديات الاقتصادية الراهنة، وذلك في إطار رؤيته لآفاق ...",
+   "source": "الأسبوع",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Inflation"
+   ],
+   "published": "2026-12-20T01:48:00+00:00",
+   "sources": [
+    "الأسبوع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 21.7,
+   "plausibility": 40,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الأسبوع): +-20",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 63,
+   "rank": 15.51
   },
   {
    "id": "e70e8a9a19b3",
@@ -152,37 +213,35 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 71,
-   "rank": 15.31
+   "rank": 14.76
   },
   {
-   "id": "4c61c785653e",
-   "title": "وزير المالية يتوقع تراجع تكلفة التمويل ومعدلات التضخم بعد انتهاء برنامج مصر مع صندوق النقد الدولي",
-   "link": "https://www.elaosboa.com/3060782/",
-   "summary": "توقع وزير المالية، أحمد كجوك، تراجع تكلفة التمويل خلال الفترة المقبلة مدفوعةً بانخفاض معدلات التضخم رغم التحديات الاقتصادية الراهنة، وذلك في إطار رؤيته لآفاق ...",
-   "source": "الأسبوع",
+   "id": "0333fabf5134",
+   "title": "“رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خلال 12 شهرًا",
+   "link": "https://alborsaanews.com/2026/12/20/2014862",
+   "summary": "توقعت شركة رامبل للأبحاث، التابعة لمنصة ثاندر، ارتفاع سهم شركة القاهرة للدواجن بنسبةٍ تصل إلى 48% خلال 12 شهرًا، محددةً سعرًا مستهدفًا عند 9.1 جنيهٍ للسهم، مقارنةً بسعر 6.16 جنيهٍ المسجل في 14 ديسمبر 2026. وأوضح التقرير البحثي، أن الشركة تدخل مرحلةً جديدةً من النمو، مدعومةً بإعادة هيكلة المجموعة، والتوسع في الطاقات الإنتاجية، وتحسين كفاءة […] المقال “رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خ",
+   "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "IMF & financing",
-    "Inflation"
+    "Growth & data"
    ],
-   "published": "2026-12-20T01:48:00+00:00",
+   "published": "2026-12-20T13:08:26+00:00",
    "sources": [
-    "الأسبوع"
+    "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": "Analyst forecast",
-   "base": 19.2,
-   "plausibility": 40,
+   "base": 13.2,
+   "plausibility": 65,
    "why": [
     "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (الأسبوع): +-20",
-    "Named bank, rating agency or institution behind it: +10"
+    "Most trusted outlet reporting it (البورصة): +15"
    ],
    "social": false,
-   "first_seen": "2026-12-20T10:37:18.210115+00:00",
-   "importance": 58,
-   "rank": 14.23
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 45,
+   "rank": 13.09
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -211,7 +270,36 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 12.89
+   "rank": 12.43
+  },
+  {
+   "id": "5265589a2b44",
+   "title": "تسهيلات للمستثمرين.. تعديلات مرتقبة تعيد رسم خريطة الجمارك في مصر",
+   "link": "https://www.elbalad.news/7223439",
+   "summary": "يقدم موقع «صدى البلد» تفاصيل مشروع قانون مقدم من الحكومة لتعديل بعض أحكام قانون الجمارك رقم 207 لسنة 2020، والمقرر مناقشته أمام لجنة الخطة والموازنة بمجلس النواب، الاثنين المقبل. صدى البلد : المصدر تسهيلات للمستثمرين.. تعديلات مرتقبة تعيد رسم خريطة الجمارك في مصر",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Regulation",
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-20T13:23:15+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 11.65,
+   "plausibility": 35,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 41,
+   "rank": 11.64
   },
   {
    "id": "48eee7fbd364",
@@ -241,7 +329,7 @@
    "social": false,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 70,
-   "rank": 11.14
+   "rank": 10.74
   },
   {
    "id": "1ff56585a79a",
@@ -270,7 +358,35 @@
    "social": false,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 58,
-   "rank": 10.36
+   "rank": 9.99
+  },
+  {
+   "id": "c6d667b461c4",
+   "title": "إتش سي تتوقع 3.07 مليار دولار متوسط ترسيات أوراسكوم كونستراكشون سنوياً",
+   "link": "https://www.mubasher.info/news/21593868/%D8%A5%D8%AA%D8%B4-%D8%B3%D9%8A-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-3-07-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D8%B3%D9%8A%D8%A7%D8%AA-%D8%A3%D9%88%D8%B1%D8%A7%D8%B3%D9%83%D9%88%D9%85-%D9%83%D9%88%D9%86%D8%B3%D8%AA%D8%B1%D8%A7%D9%83%D8%B4%D9%88%D9%86-%D8%B3%D9%86%D9%88%D9%8A%D8%A7",
+   "summary": "أصدرت اتش سي لتداول الأوراق المالية تقريراً بحثياً يسلط الضوء على فرص النمو في قطاع التشييد بمصر والأسواق الإقليمية، خاصة في مشروعات البنية التحتية ...",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Growth & data"
+   ],
+   "published": "2026-12-20T04:04:00+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 12.8,
+   "plausibility": 60,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (مباشر): +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 44,
+   "rank": 9.77
   },
   {
    "id": "c5f6945e2d14",
@@ -299,7 +415,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 58,
-   "rank": 9.88
+   "rank": 9.53
   },
   {
    "id": "4cd6932f7614",
@@ -327,7 +443,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 9.59
+   "rank": 9.25
   },
   {
    "id": "b952cd33e90f",
@@ -355,7 +471,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 8.43
+   "rank": 8.13
   },
   {
    "id": "52c384d79314",
@@ -386,7 +502,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 8.32
+   "rank": 8.03
   },
   {
    "id": "b46dbe3960e4",
@@ -414,7 +530,7 @@
    "social": false,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 48,
-   "rank": 7.82
+   "rank": 7.54
   },
   {
    "id": "8f11ef9aa5dd",
@@ -445,7 +561,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:33:17.484249+00:00",
    "importance": 64,
-   "rank": 7.45
+   "rank": 7.18
   },
   {
    "id": "8469dc821b31",
@@ -473,7 +589,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 7.39
+   "rank": 7.12
   },
   {
    "id": "50b4c8e14492",
@@ -502,7 +618,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
-   "rank": 7.38
+   "rank": 7.12
   },
   {
    "id": "f53d9684d831",
@@ -531,7 +647,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 7.35
+   "rank": 7.09
   },
   {
    "id": "e9e931b69d9d",
@@ -559,7 +675,7 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 7.28
+   "rank": 7.02
   },
   {
    "id": "16248525a647",
@@ -587,7 +703,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 7.19
+   "rank": 6.93
   },
   {
    "id": "eb0dc5fc0973",
@@ -619,7 +735,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 6.86
+   "rank": 6.62
   },
   {
    "id": "b9a0c7eab7c3",
@@ -649,7 +765,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 6.81
+   "rank": 6.57
   },
   {
    "id": "d5c7b9c08fcb",
@@ -677,7 +793,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 6.3
+   "rank": 6.07
   },
   {
    "id": "d0d7a92f61da",
@@ -706,7 +822,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 6.22
+   "rank": 6.0
   },
   {
    "id": "770f4ac2c496",
@@ -743,7 +859,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 62,
-   "rank": 6.2
+   "rank": 5.98
   },
   {
    "id": "cf61eed20341",
@@ -771,7 +887,7 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 40,
-   "rank": 5.93
+   "rank": 5.72
   },
   {
    "id": "d1ca7680dfe7",
@@ -802,7 +918,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 58,
-   "rank": 5.19
+   "rank": 5.01
   },
   {
    "id": "abb9f5a48280",
@@ -830,7 +946,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 34,
-   "rank": 4.92
+   "rank": 4.75
   },
   {
    "id": "248d94f10662",
@@ -858,7 +974,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 4.88
+   "rank": 4.7
   },
   {
    "id": "2c153b1792f8",
@@ -886,7 +1002,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 4.07
+   "rank": 3.93
   },
   {
    "id": "9e05fb51eaef",
@@ -914,7 +1030,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 3.78
+   "rank": 3.65
   },
   {
    "id": "657b13c6b5b4",
@@ -942,7 +1058,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 3.51
+   "rank": 3.38
   },
   {
    "id": "4b84b6ca32c6",
@@ -971,7 +1087,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 2.51
+   "rank": 2.42
   },
   {
    "id": "af4e4e8945de",
@@ -1000,7 +1116,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 2.35
+   "rank": 2.26
   },
   {
    "id": "9cfd3df40bf5",
@@ -1029,7 +1145,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 2.04
+   "rank": 1.97
   }
  ]
 }

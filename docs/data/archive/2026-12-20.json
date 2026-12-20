@@ -39,7 +39,7 @@
    "base": 35.16,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 80,
-   "rank": 22.2
+   "rank": 21.69
   },
   {
    "id": "15de485a5695",
@@ -64,7 +64,7 @@
    "base": 29.23,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 74,
-   "rank": 27.57
+   "rank": 26.93
   },
   {
    "id": "08f50651d34c",
@@ -88,7 +88,7 @@
    "base": 26.85,
    "first_seen": "2026-12-20T17:29:52.561709+00:00",
    "importance": 70,
-   "rank": 19.98
+   "rank": 19.51
   },
   {
    "id": "95029591c410",
@@ -111,7 +111,7 @@
    "base": 22.14,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 63,
-   "rank": 15.87
+   "rank": 15.5
   },
   {
    "id": "5bb5e2229fbd",
@@ -133,7 +133,7 @@
    "base": 20.1,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 60,
-   "rank": 16.04
+   "rank": 15.67
   },
   {
    "id": "d3e8561c5a44",
@@ -153,10 +153,10 @@
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 18.57,
+   "base": 20.03,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
-   "importance": 57,
-   "rank": 13.32
+   "importance": 60,
+   "rank": 14.03
   },
   {
    "id": "893ade959a14",
@@ -179,7 +179,7 @@
    "base": 18.31,
    "first_seen": "2026-12-20T08:45:29.979495+00:00",
    "importance": 56,
-   "rank": 11.09
+   "rank": 10.83
   },
   {
    "id": "34425ba43c94",
@@ -201,7 +201,7 @@
    "base": 17.8,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 55,
-   "rank": 15.04
+   "rank": 14.69
   },
   {
    "id": "c28175f28b5a",
@@ -224,7 +224,7 @@
    "base": 16.6,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 53,
-   "rank": 10.27
+   "rank": 10.03
   },
   {
    "id": "c5de087f0972",
@@ -247,7 +247,7 @@
    "base": 16.65,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 53,
-   "rank": 12.33
+   "rank": 12.04
   },
   {
    "id": "8308ad76ebe8",
@@ -270,7 +270,7 @@
    "base": 15.5,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 51,
-   "rank": 11.69
+   "rank": 11.42
   },
   {
    "id": "9ddea3d759cb",
@@ -292,7 +292,7 @@
    "base": 14.8,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 49,
-   "rank": 10.42
+   "rank": 10.17
   },
   {
    "id": "ba8cef1bc0c9",
@@ -314,7 +314,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 48,
-   "rank": 10.27
+   "rank": 10.03
   },
   {
    "id": "c2422e0a88f5",
@@ -336,7 +336,7 @@
    "base": 14.35,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 48,
-   "rank": 12.76
+   "rank": 12.46
   },
   {
    "id": "b7679a93e7a5",
@@ -387,7 +387,7 @@
    "base": 13.77,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 47,
-   "rank": 10.84
+   "rank": 10.58
   },
   {
    "id": "a81608f1b79a",
@@ -410,7 +410,7 @@
    "base": 13.77,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 47,
-   "rank": 13.01
+   "rank": 12.71
   },
   {
    "id": "7460e5447f22",
@@ -432,7 +432,7 @@
    "base": 13.45,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
-   "rank": 11.03
+   "rank": 10.77
   },
   {
    "id": "f50d22997920",
@@ -454,7 +454,7 @@
    "base": 12.8,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 44,
-   "rank": 8.92
+   "rank": 8.71
   },
   {
    "id": "13c12db3c1a9",
@@ -477,7 +477,7 @@
    "base": 11.98,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 42,
-   "rank": 8.59
+   "rank": 8.39
   },
   {
    "id": "75502eed4c16",
@@ -494,12 +494,17 @@
     "Khaleej Times"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "Khaleej Times",
+     "link": "https://www.msn.com/en-ae/news/other/national-bank-of-egypt-gets-nod-to-start-uae-operations-after-banq-misr-branch-takeover/ar-AA2jZsMY"
+    }
+   ],
    "rumor": null,
    "base": 11.35,
    "first_seen": "2026-12-20T17:29:52.561709+00:00",
    "importance": 40,
-   "rank": 8.88
+   "rank": 8.67
   },
   {
    "id": "ee7a3111fa5c",
@@ -521,7 +526,7 @@
    "base": 10.9,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 39,
-   "rank": 8.81
+   "rank": 8.61
   },
   {
    "id": "93e723286769",
@@ -543,7 +548,29 @@
    "base": 10.9,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 39,
-   "rank": 9.71
+   "rank": 9.48
+  },
+  {
+   "id": "8e17e62d4510",
+   "title": "«هوندا الفطيم» تطرح سيارة «HR-V» الجديدة في مصر بسعر 1.5 مليون جنيه",
+   "link": "https://alborsaanews.com/2026/12/20/2014973",
+   "summary": "طرحت شركة «هوندا الفطيم»، الوكيل المحلي لعلامة «هوندا» التجارية في مصر، الطراز الجديد من السيارة «HR-V» بالسوق المحلية، بسعر 1.5 مليون جنيه، من خلال فئة واحدة من التجهيزات. قال محمد أبو النور، الرئيس التنفيذي للشركة، إن «هوندا HR-V» الجديدة تمتلك مقومات تنافسية في السوق المصرية، مدعومة بتصميمها العصري وتجهيزاتها التكنولوجية ومستويات الأمان والراحة، إلى جانب […] المقال «هوندا الفطيم» تطرح سيارة «HR",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T17:40:52+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.9,
+   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "importance": 39,
+   "rank": 10.7
   },
   {
    "id": "21374e02c68a",
@@ -565,7 +592,7 @@
    "base": 10.6,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 38,
-   "rank": 7.05
+   "rank": 6.89
   },
   {
    "id": "9db6dd586ab7",
@@ -587,7 +614,29 @@
    "base": 10.6,
    "first_seen": "2026-12-20T17:29:52.561709+00:00",
    "importance": 38,
-   "rank": 8.31
+   "rank": 8.12
+  },
+  {
+   "id": "dad4b8b73162",
+   "title": "Egypt’s leading developers offer zero-down-payment deals, discounts of up to 50%",
+   "link": "https://dailynewsegypt.com/2026/12/20/egypts-leading-developers-offer-zero-down-payment-deals-discounts-of-up-to-50/",
+   "summary": "Six leading real estate developers in Egypt have launched year-end promotional campaigns offering down payments as low as zero, instalment plans of up to 16 years and cash discounts of up to 50%, alongside cashback incentives and gifts, as companies seek to stimulate demand without reducing advertised property prices. Launched in the fourth quarter of […] The post Egypt’s leading developers offer ",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T18:00:44+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "importance": 38,
+   "rank": 10.51
   },
   {
    "id": "009ac9f74daf",
@@ -631,7 +680,7 @@
    "base": 9.75,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 36,
-   "rank": 7.73
+   "rank": 7.55
   },
   {
    "id": "cb95d9825032",
@@ -653,7 +702,29 @@
    "base": 9.75,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 36,
-   "rank": 9.11
+   "rank": 8.9
+  },
+  {
+   "id": "7f41ce8bdeeb",
+   "title": "«إليفيت هوسبيتال» تخطط لإضافة مستشفى ثالث للأورام 2027",
+   "link": "https://alborsaanews.com/2026/12/20/2014953",
+   "summary": "تستهدف مجموعة «إليفيت هوسبيتال» إضافة مستشفى ثالث إلى محفظتها خلال النصف الثاني من 2027، ضمن خطتها للتوسع في قطاع الرعاية الصحية، حسبما قال عمر عبدالقادر، الرئيس التنفيذي للمجموعة. أضاف عبدالقادر، لـ”البورصة”، أن المستشفى الجديد يأتي بالتوازي مع استكمال تجهيزات مستشفى «جوستاف روسي إنترناشونال إيجيبت» بمنطقة مصر القديمة في القاهرة، وزيادة معدلات الإشغال بمستشفى «نيو جيزة […] المقال «إليفيت هوسبيتال",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T16:27:10+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "importance": 36,
+   "rank": 9.24
   },
   {
    "id": "87c46956720a",
@@ -675,7 +746,7 @@
    "base": 6.2,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 25,
-   "rank": 4.34
+   "rank": 4.23
   },
   {
    "id": "d518c11a5b5f",
@@ -697,7 +768,7 @@
    "base": 5.15,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 21,
-   "rank": 4.08
+   "rank": 3.98
   },
   {
    "id": "c64caf609dbf",
@@ -719,7 +790,7 @@
    "base": 5.15,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 21,
-   "rank": 4.03
+   "rank": 3.93
   },
   {
    "id": "558510e881b6",
@@ -741,7 +812,7 @@
    "base": 5.15,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 21,
-   "rank": 4.12
+   "rank": 4.03
   },
   {
    "id": "97692ea9431f",
@@ -763,7 +834,7 @@
    "base": 5.1,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 21,
-   "rank": 3.58
+   "rank": 3.5
   }
  ]
 }

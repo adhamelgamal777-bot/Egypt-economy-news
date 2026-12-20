@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T19:23:29.166325+00:00",
+ "updated": "2026-12-20T20:07:21.826617+00:00",
  "window_days": 30,
- "stories_read": 206,
+ "stories_read": 212,
  "items": [
   {
    "key": "interest",
@@ -29,15 +29,7 @@
      "source": "العربية",
      "published": "2026-12-19T19:46:00+00:00",
      "dir": "steady",
-     "weight": 0.644
-    },
-    {
-     "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
-     "link": "https://www.almasryalyoum.com/news/details/4443081",
-     "source": "المصري اليوم",
-     "published": "2026-12-18T14:46:00+00:00",
-     "dir": "steady",
-     "weight": 0.576
+     "weight": 0.643
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -45,7 +37,15 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.575
+     "weight": 0.574
+    },
+    {
+     "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
+     "link": "https://www.almasryalyoum.com/news/details/4443081",
+     "source": "المصري اليوم",
+     "published": "2026-12-18T14:46:00+00:00",
+     "dir": "steady",
+     "weight": 0.574
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -53,7 +53,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.55
+     "weight": 0.549
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.873208622983071,
-   "low": 13.963925173789843,
-   "high": 15.7824920721763,
+   "forecast": 14.873436191509676,
+   "low": 13.964061714905807,
+   "high": 15.782810668113544,
    "call": "Up",
    "signal": -0.227,
    "confidence": "Low to medium",
@@ -99,7 +99,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.575
+     "weight": 0.574
     },
     {
      "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
@@ -107,7 +107,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T17:10:00+00:00",
      "dir": "down",
-     "weight": 0.188
+     "weight": 0.187
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.487492888197916,
-   "low": 4.23049573291875,
-   "high": 4.744490043477081,
+   "forecast": 4.487619857722141,
+   "low": 4.230571914633285,
+   "high": 4.744667800810997,
    "call": "Down",
    "signal": -0.358,
    "confidence": "Low to medium",
@@ -190,7 +190,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.56
+     "weight": 0.559
     },
     {
      "title": "المالية المصرية: تراجع دين أجهزة الموازنة من 96% إلى أقل من 82% من الناتج المحلي",
@@ -198,7 +198,7 @@
      "source": "مباشر",
      "published": "2026-12-20T07:06:00+00:00",
      "dir": "down",
-     "weight": 0.512
+     "weight": 0.51
     },
     {
      "title": "“رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خلال 12 شهرًا",
@@ -218,9 +218,9 @@
    "unit": "egp_rate",
    "latest": 54.09,
    "previous": 53.7,
-   "forecast": 54.25973986517866,
-   "low": 53.4584939191072,
-   "high": 55.06098581125012,
+   "forecast": 54.25976701176609,
+   "low": 53.45851020705965,
+   "high": 55.06102381647252,
    "call": "Up",
    "signal": -0.031,
    "confidence": "Low to medium",
@@ -236,7 +236,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.5
+     "weight": 0.499
     },
     {
      "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",
@@ -244,7 +244,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T04:38:00+00:00",
      "dir": "steady",
-     "weight": 0.429
+     "weight": 0.428
     },
     {
      "title": "سعر الدولار مقابل الجنيه المصري اليوم الأحد 20-12-2026.. وصل كام داخل البنك المركزي؟",
@@ -252,7 +252,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.427
+     "weight": 0.426
     },
     {
      "title": "هل يصل إلى 50 جنيهًا؟ خبراء يكشفون سيناريوهات سعر الدولار في مصر خلال 2027",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:43:50.017264+00:00",
+ "updated": "2026-12-20T04:43:45.589137+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 21,
+ "count": 24,
  "stories": [
   {
    "id": "3f1ff77d3593",
@@ -117,7 +117,42 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 20.53
+   "rank": 19.94
+  },
+  {
+   "id": "e70e8a9a19b3",
+   "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
+   "link": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/",
+   "summary": "The CBE expects December inflation to pick up before easing from 1Q 2027. Most local analysts we polled had expected another 100 bps ...",
+   "source": "Enterprise",
+   "lang": "en",
+   "topics": [
+    "Monetary policy",
+    "Inflation",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-19T16:00:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "Enterprise",
+     "link": "https://enterpriseam.com/egypt/issues/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight/"
+    }
+   ],
+   "rumor": "Analyst forecast",
+   "base": 27.4,
+   "plausibility": 70,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (Enterprise): +20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T04:43:45.589137+00:00",
+   "importance": 71,
+   "rank": 18.97
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -146,7 +181,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 16.44
+   "rank": 15.97
   },
   {
    "id": "4cd6932f7614",
@@ -174,7 +209,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 12.24
+   "rank": 11.89
   },
   {
    "id": "52c384d79314",
@@ -205,7 +240,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 10.62
+   "rank": 10.32
   },
   {
    "id": "b46dbe3960e4",
@@ -233,7 +268,7 @@
    "social": false,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 48,
-   "rank": 9.97
+   "rank": 9.69
   },
   {
    "id": "8f11ef9aa5dd",
@@ -264,7 +299,35 @@
    "social": false,
    "first_seen": "2026-12-19T17:33:17.484249+00:00",
    "importance": 64,
-   "rank": 9.5
+   "rank": 9.23
+  },
+  {
+   "id": "8469dc821b31",
+   "title": "أيام قرطاج السينمائية.. \"التانيت الذهبي\" لـ\"خروج آمن\" من مصر",
+   "link": "https://www.skynewsarabia.com/varieties/1912416-%D8%A3%D9%8A%D8%A7%D9%85-%D9%82%D8%B1%D8%B7%D8%A7%D8%AC-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A%D8%AA-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A-%D9%84-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A2%D9%85%D9%86-%D9%85%D8%B5%D8%B1",
+   "summary": "فاز الفيلم المصري \"خروج آمن\" للمخرج محمد حماد بجائزة \"التانيت الذهبي\" في مسابقة الأفلام الروائية الطويلة بالدورة السابعة والثلاثين لأيام قرطاج السينمائية التي اختتمت يوم السبت في تونس، كما حصد الفيلم جائزة أفضل سيناريو، وتقاسمت بطلته نهى فؤاد جائزة أفضل ممثلة مع الفلسطينية هيام عباس عن دورها في الفيلم الجزائري \"العربي\".",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-20T04:21:52+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 9.25,
+   "plausibility": 55,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (سكاي نيوز عربية): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T04:43:45.589137+00:00",
+   "importance": 34,
+   "rank": 9.15
   },
   {
    "id": "f53d9684d831",
@@ -293,7 +356,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 9.38
+   "rank": 9.11
   },
   {
    "id": "e9e931b69d9d",
@@ -321,7 +384,35 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 9.28
+   "rank": 9.02
+  },
+  {
+   "id": "16248525a647",
+   "title": "مفاجأة في المريكاتو الشتوي.. بيراميدز يقترب من ضم أحمد حسن كوكا | تفاصيل المفاوضات",
+   "link": "https://www.elbalad.news/7223774",
+   "summary": "كشف الإعلامي أحمد عبد الباسط عن وجود احتمالية لإتمام صفقة خلال الساعات المقبلة لصالح نادي بيراميدز، تتمثل في التعاقد مع أحمد حسن كوكا، مهاجم منتخب مصر. صدى البلد : المصدر مفاجأة في المريكاتو الشتوي.. بيراميدز يقترب من ضم أحمد حسن كوكا | تفاصيل المفاوضات",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T04:00:00+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 9.1,
+   "plausibility": 30,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T04:43:45.589137+00:00",
+   "importance": 34,
+   "rank": 8.91
   },
   {
    "id": "eb0dc5fc0973",
@@ -353,7 +444,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 8.75
+   "rank": 8.5
   },
   {
    "id": "b9a0c7eab7c3",
@@ -383,7 +474,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 8.69
+   "rank": 8.45
   },
   {
    "id": "d5c7b9c08fcb",
@@ -411,7 +502,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 8.03
+   "rank": 7.8
   },
   {
    "id": "d0d7a92f61da",
@@ -440,7 +531,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 7.94
+   "rank": 7.71
   },
   {
    "id": "770f4ac2c496",
@@ -471,7 +562,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 62,
-   "rank": 7.91
+   "rank": 7.69
   },
   {
    "id": "d1ca7680dfe7",
@@ -502,7 +593,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 58,
-   "rank": 6.62
+   "rank": 6.43
   },
   {
    "id": "248d94f10662",
@@ -530,7 +621,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 6.22
+   "rank": 6.05
   },
   {
    "id": "2c153b1792f8",
@@ -558,7 +649,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 5.19
+   "rank": 5.05
   },
   {
    "id": "9e05fb51eaef",
@@ -586,7 +677,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 4.82
+   "rank": 4.69
   },
   {
    "id": "657b13c6b5b4",
@@ -614,7 +705,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 4.47
+   "rank": 4.34
   },
   {
    "id": "4b84b6ca32c6",
@@ -643,7 +734,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 3.2
+   "rank": 3.11
   },
   {
    "id": "af4e4e8945de",
@@ -672,7 +763,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 3.0
+   "rank": 2.91
   },
   {
    "id": "9cfd3df40bf5",
@@ -701,7 +792,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 2.61
+   "rank": 2.53
   }
  ]
 }

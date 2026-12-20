@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T14:30:39.414639+00:00",
+ "updated": "2026-12-20T15:19:12.282417+00:00",
  "window_days": 30,
- "stories_read": 184,
+ "stories_read": 190,
  "items": [
   {
    "key": "interest",
@@ -29,15 +29,7 @@
      "source": "العربية",
      "published": "2026-12-19T19:46:00+00:00",
      "dir": "steady",
-     "weight": 0.654
-    },
-    {
-     "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
-     "link": "https://www.almasryalyoum.com/news/details/4443081",
-     "source": "المصري اليوم",
-     "published": "2026-12-18T14:46:00+00:00",
-     "dir": "steady",
-     "weight": 0.584
+     "weight": 0.652
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -45,7 +37,15 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.583
+     "weight": 0.582
+    },
+    {
+     "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
+     "link": "https://www.almasryalyoum.com/news/details/4443081",
+     "source": "المصري اليوم",
+     "published": "2026-12-18T14:46:00+00:00",
+     "dir": "steady",
+     "weight": 0.582
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -53,7 +53,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.558
+     "weight": 0.557
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.871690522525162,
-   "low": 13.963014313515098,
-   "high": 15.780366731535226,
+   "forecast": 14.87194212642074,
+   "low": 13.963165275852445,
+   "high": 15.780718976989034,
    "call": "Up",
    "signal": -0.228,
    "confidence": "Low to medium",
@@ -99,7 +99,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.583
+     "weight": 0.582
     },
     {
      "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
@@ -139,7 +139,7 @@
      "source": "الأسبوع",
      "published": "2026-12-20T01:48:00+00:00",
      "dir": "down",
-     "weight": 0.157
+     "weight": 0.156
     }
    ],
    "imf": null
@@ -172,16 +172,16 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.532247637654497,
-   "low": 4.257348582592699,
-   "high": 4.807146692716295,
+   "forecast": 4.4867854336807325,
+   "low": 4.230071260208439,
+   "high": 4.7434996071530255,
    "call": "Down",
-   "signal": -0.209,
-   "confidence": "Low",
-   "stories": 2,
+   "signal": -0.361,
+   "confidence": "Low to medium",
+   "stories": 3,
    "reasoning": [
     "Last move was -0.27 pts; half of it is carried forward as momentum.",
-    "News in the last 30 days: 1 stories point up, 1 down, 0 steady (weighted by importance and age). Net signal -0.21 on a -1 to +1 scale."
+    "News in the last 30 days: 1 stories point up, 2 down, 0 steady (weighted by importance and age). Net signal -0.36 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -190,7 +190,15 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.568
+     "weight": 0.567
+    },
+    {
+     "title": "المالية المصرية: تراجع دين أجهزة الموازنة من 96% إلى أقل من 82% من الناتج المحلي",
+     "link": "https://www.mubasher.info/news/21593924/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%AF%D9%8A%D9%86-%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%85%D9%86-96-%D8%A5%D9%84%D9%89-%D8%A3%D9%82%D9%84-%D9%85%D9%86-82-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D8%AA%D8%AC-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A",
+     "source": "مباشر",
+     "published": "2026-12-20T07:06:00+00:00",
+     "dir": "down",
+     "weight": 0.518
     },
     {
      "title": "“رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خلال 12 شهرًا",
@@ -210,9 +218,9 @@
    "unit": "egp_rate",
    "latest": 54.09,
    "previous": 53.7,
-   "forecast": 54.25518724162687,
-   "low": 53.45576234497612,
-   "high": 55.05461213827762,
+   "forecast": 54.255228486236525,
+   "low": 53.45578709174192,
+   "high": 55.05466988073113,
    "call": "Up",
    "signal": -0.037,
    "confidence": "Low to medium",
@@ -228,7 +236,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.507
+     "weight": 0.506
     },
     {
      "title": "الآن في 5 بنوك.. سعر الدولار مقابل الجنيه المصري اليوم الأحد 20-12-2026",
@@ -236,7 +244,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.433
+     "weight": 0.432
     },
     {
      "title": "هل يصل إلى 50 جنيهًا؟ خبراء يكشفون سيناريوهات سعر الدولار في مصر خلال 2027",

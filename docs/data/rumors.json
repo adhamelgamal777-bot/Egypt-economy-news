@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:50:14.467971+00:00",
+ "updated": "2026-12-20T22:48:36.881035+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -116,7 +116,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 81,
-   "rank": 15.86
+   "rank": 15.42
   },
   {
    "id": "4c61c785653e",
@@ -146,7 +146,7 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 65,
-   "rank": 12.98
+   "rank": 12.62
   },
   {
    "id": "4a7dd3de1c20",
@@ -175,7 +175,41 @@
    "social": false,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 47,
-   "rank": 12.51
+   "rank": 12.16
+  },
+  {
+   "id": "6d91103f355e",
+   "title": "محمد الأتربي يوضح حقيقة طرح حصص محدودة من البنك الأهلي وبنك مصر في البورصة",
+   "link": "https://www.cairo24.com/2551292",
+   "summary": "نفى محمد الأتربي، الرئيس التنفيذي للبنك الأهلي المصري، علمه بوجود أي توجه حالي لطرح حصة من البنك الأهلي أو بنك مصر في البورصة، مؤكداً أنه لم يسمع عن أي خطة من هذا النوع، وأنه لا يعتقد أن المفاجآت التي ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI",
+    "Markets"
+   ],
+   "published": "2026-12-20T00:15:00+00:00",
+   "sources": [
+    "القاهرة 24",
+    "المال",
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 23.21,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (المصري اليوم): +5",
+    "Reported by 2 independent outlets: +8",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-20T20:58:54.309008+00:00",
+   "importance": 65,
+   "rank": 12.1
   },
   {
    "id": "3f1ff77d3593",
@@ -207,7 +241,7 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 12.17
+   "rank": 11.83
   },
   {
    "id": "104a09b12e6c",
@@ -236,7 +270,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 48,
-   "rank": 12.06
+   "rank": 11.73
   },
   {
    "id": "e70e8a9a19b3",
@@ -271,7 +305,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 71,
-   "rank": 11.57
+   "rank": 11.25
   },
   {
    "id": "bf542b1334b5",
@@ -299,7 +333,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 41,
-   "rank": 11.03
+   "rank": 10.72
   },
   {
    "id": "ef88b088e424",
@@ -327,44 +361,7 @@
    "social": false,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 39,
-   "rank": 10.81
-  },
-  {
-   "id": "6d91103f355e",
-   "title": "محمد الإتربي يحسم الجدل بشأن طرح حصص من البنك الأهلي وبنك مصر",
-   "link": "https://www.almasryalyoum.com/news/details/4443724",
-   "summary": "استبعد محمد الأتربي، الرئيس التنفيذي للبنك الأهلي المصري، أن تكون الطروحات المرتقبة في القطاع المصرفي متعلقة ببيع حصص من البنك الأهلي أو بنك مصر، مؤكدًا أنه لا يعلم بوجود ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-20T00:15:00+00:00",
-   "sources": [
-    "القاهرة 24",
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [
-    {
-     "source": "القاهرة 24",
-     "link": "https://www.cairo24.com/2551292"
-    }
-   ],
-   "rumor": "Denied by officials",
-   "base": 19.34,
-   "plausibility": 15,
-   "why": [
-    "Denied by officials: base 10",
-    "Most trusted outlet reporting it (المصري اليوم): +5",
-    "Reported by 2 independent outlets: +8",
-    "Officially denied: capped at 15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T20:58:54.309008+00:00",
-   "importance": 58,
-   "rank": 10.37
+   "rank": 10.51
   },
   {
    "id": "b3190240afeb",
@@ -393,7 +390,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 57,
-   "rank": 10.31
+   "rank": 10.02
   },
   {
    "id": "0333fabf5134",
@@ -421,7 +418,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 45,
-   "rank": 10.27
+   "rank": 9.98
   },
   {
    "id": "c06d64587c3d",
@@ -451,7 +448,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 57,
-   "rank": 10.09
+   "rank": 9.81
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -480,7 +477,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 9.75
+   "rank": 9.48
   },
   {
    "id": "fd9da7bc8886",
@@ -508,12 +505,12 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 53,
-   "rank": 9.6
+   "rank": 9.33
   },
   {
    "id": "2d13f9103482",
    "title": "نصف غرام كل شهر.. كيف تواجه المصريات التضخم؟",
-   "link": "https://www.msn.com/ar-ae/money/investment/%D9%86%D8%B5%D9%81-%D8%BA%D8%B1%D8%A7%D9%85-%D9%83%D9%84-%D8%B4%D9%87%D8%B1-%D9%83%D9%8A%D9%81-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85/ar-AA2jZpdb",
+   "link": "https://www.msn.com/ar-ae/money/economy/%D9%86%D8%B5%D9%81-%D8%BA%D8%B1%D8%A7%D9%85-%D9%83%D9%84-%D8%B4%D9%87%D8%B1-%D9%83%D9%8A%D9%81-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85/ar-AA2jZfAw",
    "summary": "أثار انتشار ما يعرف بـ\"جمعيات الذهب\" جدلا في مصر، مع لجوء ربات بيوت إلى استبدال الاشتراكات النقدية التقليدية بأوزان محددة من المعدن الأصفر، في محاولة لحماية مدخراتهن من التضخم وتراجع القوة الشرائية لل ...",
    "source": "سكاي نيوز عربية",
    "lang": "ar",
@@ -542,7 +539,7 @@
    "social": false,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 49,
-   "rank": 9.44
+   "rank": 9.18
   },
   {
    "id": "9e5eda3035f1",
@@ -572,7 +569,7 @@
    "social": false,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 53,
-   "rank": 9.22
+   "rank": 8.96
   },
   {
    "id": "5265589a2b44",
@@ -601,7 +598,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 41,
-   "rank": 9.13
+   "rank": 8.87
   },
   {
    "id": "5bffb4acaa23",
@@ -630,7 +627,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 58,
-   "rank": 8.82
+   "rank": 8.57
   },
   {
    "id": "0ae0eb79b90e",
@@ -658,7 +655,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 34,
-   "rank": 8.62
+   "rank": 8.38
   },
   {
    "id": "48eee7fbd364",
@@ -688,7 +685,7 @@
    "social": false,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 70,
-   "rank": 8.42
+   "rank": 8.19
   },
   {
    "id": "1ff56585a79a",
@@ -717,7 +714,7 @@
    "social": false,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 58,
-   "rank": 7.83
+   "rank": 7.61
   },
   {
    "id": "04e301da14c4",
@@ -745,7 +742,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 34,
-   "rank": 7.74
+   "rank": 7.52
   },
   {
    "id": "c6d667b461c4",
@@ -773,7 +770,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 44,
-   "rank": 7.66
+   "rank": 7.45
   },
   {
    "id": "c5f6945e2d14",
@@ -802,7 +799,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 58,
-   "rank": 7.47
+   "rank": 7.27
   },
   {
    "id": "4cd6932f7614",
@@ -830,7 +827,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 7.25
+   "rank": 7.05
   },
   {
    "id": "0d0635d3f79f",
@@ -860,7 +857,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 46,
-   "rank": 7.13
+   "rank": 6.94
   },
   {
    "id": "b952cd33e90f",
@@ -888,7 +885,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 6.37
+   "rank": 6.2
   },
   {
    "id": "52c384d79314",
@@ -919,7 +916,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 6.29
+   "rank": 6.12
   },
   {
    "id": "b46dbe3960e4",
@@ -947,7 +944,7 @@
    "social": false,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 48,
-   "rank": 5.91
+   "rank": 5.75
   },
   {
    "id": "8f11ef9aa5dd",
@@ -978,7 +975,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:33:17.484249+00:00",
    "importance": 64,
-   "rank": 5.63
+   "rank": 5.47
   },
   {
    "id": "8469dc821b31",
@@ -1006,7 +1003,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 5.58
+   "rank": 5.43
   },
   {
    "id": "50b4c8e14492",
@@ -1035,7 +1032,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
-   "rank": 5.58
+   "rank": 5.43
   },
   {
    "id": "f53d9684d831",
@@ -1064,7 +1061,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 5.56
+   "rank": 5.4
   },
   {
    "id": "e9e931b69d9d",
@@ -1092,7 +1089,7 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 5.5
+   "rank": 5.35
   },
   {
    "id": "16248525a647",
@@ -1120,7 +1117,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 5.44
+   "rank": 5.29
   },
   {
    "id": "eb0dc5fc0973",
@@ -1152,7 +1149,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 5.19
+   "rank": 5.05
   },
   {
    "id": "b9a0c7eab7c3",
@@ -1182,7 +1179,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 5.15
+   "rank": 5.01
   },
   {
    "id": "d5c7b9c08fcb",
@@ -1210,7 +1207,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 4.76
+   "rank": 4.63
   },
   {
    "id": "d0d7a92f61da",
@@ -1239,7 +1236,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 4.71
+   "rank": 4.58
   },
   {
    "id": "770f4ac2c496",
@@ -1276,7 +1273,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 62,
-   "rank": 4.69
+   "rank": 4.56
   },
   {
    "id": "cf61eed20341",
@@ -1304,7 +1301,7 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 40,
-   "rank": 4.48
+   "rank": 4.36
   },
   {
    "id": "d1ca7680dfe7",
@@ -1335,7 +1332,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 58,
-   "rank": 3.93
+   "rank": 3.82
   },
   {
    "id": "abb9f5a48280",
@@ -1363,7 +1360,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 34,
-   "rank": 3.72
+   "rank": 3.62
   },
   {
    "id": "248d94f10662",
@@ -1391,7 +1388,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 3.69
+   "rank": 3.59
   },
   {
    "id": "2c153b1792f8",
@@ -1419,7 +1416,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 3.08
+   "rank": 2.99
   },
   {
    "id": "9e05fb51eaef",
@@ -1447,7 +1444,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 2.86
+   "rank": 2.78
   },
   {
    "id": "657b13c6b5b4",
@@ -1475,7 +1472,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 2.65
+   "rank": 2.58
   },
   {
    "id": "4b84b6ca32c6",
@@ -1504,7 +1501,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 43,
-   "rank": 1.9
+   "rank": 1.85
   },
   {
    "id": "af4e4e8945de",
@@ -1533,7 +1530,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 1.78
+   "rank": 1.73
   },
   {
    "id": "9cfd3df40bf5",
@@ -1562,7 +1559,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 1.55
+   "rank": 1.5
   }
  ]
 }

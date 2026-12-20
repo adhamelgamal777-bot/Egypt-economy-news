@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:41:18.133268+00:00",
+ "updated": "2026-12-20T06:55:45.290269+00:00",
  "window_days": 30,
  "stories_read": 132,
  "items": [
@@ -29,7 +29,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.598
+     "weight": 0.596
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -37,7 +37,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.572
+     "weight": 0.57
     },
     {
      "title": "بعد تثبيت الفائدة.. اعرف أرباح شهادات بنك مصر",
@@ -45,7 +45,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.554
+     "weight": 0.552
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -53,7 +53,7 @@
      "source": "Enterprise",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.171
+     "weight": 0.17
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -81,11 +81,11 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.964384079712554,
-   "low": 14.018630447827533,
-   "high": 15.910137711597574,
+   "forecast": 14.964638221307409,
+   "low": 14.018782932784447,
+   "high": 15.91049350983037,
    "call": "Up",
-   "signal": -0.136,
+   "signal": -0.135,
    "confidence": "Low to medium",
    "stories": 6,
    "reasoning": [
@@ -99,7 +99,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.598
+     "weight": 0.596
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -107,7 +107,7 @@
      "source": "Enterprise",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "down",
-     "weight": 0.171
+     "weight": 0.17
     },
     {
      "title": "“إى إف جى هيرميس” تتوقع نمو الاقتصاد المصرى 4.7% فى 2027",
@@ -115,7 +115,7 @@
      "source": "البورصة",
      "published": "2026-12-19T19:44:46+00:00",
      "dir": "down",
-     "weight": 0.168
+     "weight": 0.167
     },
     {
      "title": "ما تأثير «تثبيت الفائدة» على التضخم في مصر؟",
@@ -131,7 +131,7 @@
      "source": "Daily News Egypt",
      "published": "2026-12-19T16:33:48+00:00",
      "dir": "steady",
-     "weight": 0.154
+     "weight": 0.153
     },
     {
      "title": "المركزي الألماني يتوقع تعافياً اقتصادياً وسط تضخم مرتفع",
@@ -139,7 +139,7 @@
      "source": "سكاي نيوز عربية",
      "published": "2026-12-18T13:45:17+00:00",
      "dir": "up",
-     "weight": 0.114
+     "weight": 0.113
     }
    ],
    "imf": null
@@ -172,11 +172,11 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.51106082486133,
-   "low": 4.244636494916798,
-   "high": 4.777485154805862,
+   "forecast": 4.5112773056440085,
+   "low": 4.2447663833864056,
+   "high": 4.7777882279016115,
    "call": "Down",
-   "signal": -0.28,
+   "signal": -0.279,
    "confidence": "Low",
    "stories": 1,
    "reasoning": [
@@ -190,7 +190,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.583
+     "weight": 0.581
     }
    ],
    "imf": null
@@ -220,7 +220,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.52
+     "weight": 0.518
     },
     {
      "title": "سعر الدولار مقابل الجنيه المصري اليوم السبت 19-12-2026 قبل عودة عمل البنوك",
@@ -228,7 +228,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.444
+     "weight": 0.443
     }
    ],
    "imf": null

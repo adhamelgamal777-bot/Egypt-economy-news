@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T05:39:26.867446+00:00",
- "net": -21,
+ "updated": "2026-12-20T06:53:44.492669+00:00",
+ "net": -20,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 35,
+   "stories": 36,
    "evidence": [
     {
      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
@@ -18,6 +18,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-19T21:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "أسعار الذهب في الإمارات تحت ضغط الدولار وترقب قرارات الفيدرالي الأمريكي",
+     "link": "https://www.youm7.com/story/2026/12/20/أسعار-الذهب-في-الإمارات-تحت-ضغط-الدولار-وترقب-قرارات-الفيدرالي/7661184",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-19T16:00:00+00:00",
      "signal": "neutral"
     },
     {
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-19T05:35:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "أميركا تنفي خطط استبدال المراقبين الجويين بالذكاء الاصطناعي",
-     "link": "https://www.skynewsarabia.com/technology/1912372-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D9%86%D9%81%D9%8A-%D8%AE%D8%B7%D8%B7-%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-19T16:41:58+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -52,9 +52,17 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 86,
-   "stories": 33,
+   "strength": 89,
+   "stories": 35,
    "evidence": [
+    {
+     "title": "أسعار الذهب في الإمارات تحت ضغط الدولار وترقب قرارات الفيدرالي الأمريكي",
+     "link": "https://www.youm7.com/story/2026/12/20/أسعار-الذهب-في-الإمارات-تحت-ضغط-الدولار-وترقب-قرارات-الفيدرالي/7661184",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-19T16:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
      "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
@@ -77,14 +85,6 @@
      "source": "MarketWatch",
      "lang": "en",
      "published": "2026-12-19T05:20:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الدولار يضغط على أسعار العملات عالميًا مع توقع رفع سعر الفائدة يناير المقبل",
-     "link": "https://www.almasryalyoum.com/news/details/4441829",
-     "source": "المصري اليوم",
-     "lang": "ar",
-     "published": "2026-12-18T12:43:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -142,7 +142,7 @@
    "stories": 11,
    "evidence": [
     {
-     "title": "عقوبات ترامب تهدد قدرة الجنائية الدولية على مواصلة عملها",
+     "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
      "link": "https://www.skynewsarabia.com/world/1912423-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%87%D8%AF%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%B9%D9%85%D9%84%D9%87%D8%A7",
      "source": "سكاي نيوز عربية",
      "lang": "ar",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 16,
+   "stories": 17,
    "evidence": [
     {
      "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
@@ -267,8 +267,8 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 52,
-   "stories": 3,
+   "strength": 56,
+   "stories": 4,
    "evidence": [
     {
      "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
@@ -284,6 +284,14 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-19T20:04:14+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "أسعار الذهب في الإمارات تحت ضغط الدولار وترقب قرارات الفيدرالي الأمريكي",
+     "link": "https://www.youm7.com/story/2026/12/20/أسعار-الذهب-في-الإمارات-تحت-ضغط-الدولار-وترقب-قرارات-الفيدرالي/7661184",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-19T16:00:00+00:00",
      "signal": "neutral"
     },
     {

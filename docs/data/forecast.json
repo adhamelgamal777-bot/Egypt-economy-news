@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T06:55:45.290269+00:00",
+ "updated": "2026-12-20T07:53:57.133689+00:00",
  "window_days": 30,
- "stories_read": 132,
+ "stories_read": 134,
  "items": [
   {
    "key": "interest",
@@ -14,7 +14,7 @@
    "low": 19.0,
    "high": 20,
    "call": "Hold",
-   "signal": 0.117,
+   "signal": 0.118,
    "confidence": "Low to medium",
    "stories": 8,
    "reasoning": [
@@ -29,7 +29,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.596
+     "weight": 0.594
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -37,7 +37,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.57
+     "weight": 0.569
     },
     {
      "title": "بعد تثبيت الفائدة.. اعرف أرباح شهادات بنك مصر",
@@ -45,7 +45,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.552
+     "weight": 0.551
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -61,7 +61,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "steady",
-     "weight": 0.164
+     "weight": 0.163
     },
     {
      "title": "«مصرفيون»: سعى «المركزى» لاحتواء التضخم فى 2027 وراء «تثبيت الفائدة»",
@@ -69,7 +69,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T18:07:00+00:00",
      "dir": "steady",
-     "weight": 0.162
+     "weight": 0.161
     }
    ],
    "imf": null
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.964638221307409,
-   "low": 14.018782932784447,
-   "high": 15.91049350983037,
+   "forecast": 14.964836846056695,
+   "low": 14.018902107634018,
+   "high": 15.910771584479372,
    "call": "Up",
    "signal": -0.135,
    "confidence": "Low to medium",
@@ -99,7 +99,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.596
+     "weight": 0.594
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -123,7 +123,7 @@
      "source": "الشرق الأوسط",
      "published": "2026-12-18T08:06:00+00:00",
      "dir": "down",
-     "weight": 0.164
+     "weight": 0.163
     },
     {
      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.5112773056440085,
-   "low": 4.2447663833864056,
-   "high": 4.7777882279016115,
+   "forecast": 4.511446283732346,
+   "low": 4.2448677702394075,
+   "high": 4.778024797225285,
    "call": "Down",
    "signal": -0.279,
    "confidence": "Low",
@@ -190,7 +190,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.581
+     "weight": 0.579
     }
    ],
    "imf": null
@@ -207,11 +207,11 @@
    "high": 55.09635,
    "call": "Up",
    "signal": 0.0,
-   "confidence": "Low",
-   "stories": 2,
+   "confidence": "Low to medium",
+   "stories": 3,
    "reasoning": [
     "Last move was +0.39 EGP; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 0 down, 2 steady (weighted by importance and age). Net signal +0.00 on a -1 to +1 scale."
+    "News in the last 30 days: 0 stories point up, 0 down, 3 steady (weighted by importance and age). Net signal +0.00 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -220,7 +220,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.518
+     "weight": 0.517
     },
     {
      "title": "سعر الدولار مقابل الجنيه المصري اليوم السبت 19-12-2026 قبل عودة عمل البنوك",
@@ -228,7 +228,15 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.443
+     "weight": 0.441
+    },
+    {
+     "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",
+     "link": "https://www.almasryalyoum.com/news/details/4443038",
+     "source": "المصري اليوم",
+     "published": "2026-12-19T04:38:00+00:00",
+     "dir": "steady",
+     "weight": 0.379
     }
    ],
    "imf": null

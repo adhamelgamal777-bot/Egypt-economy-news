@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:53:44.492669+00:00",
+ "updated": "2026-12-20T07:52:11.002655+00:00",
  "net": -20,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 36,
+   "stories": 37,
    "evidence": [
+    {
+     "title": "تباطؤ مرتقب للتضخم الأساسي في أمريكا.. و”الفيدرالي” يتمسك برفع الفائدة",
+     "link": "https://alborsaanews.com/2026/12/20/2014743",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T07:02:14+00:00",
+     "signal": "bad"
+    },
     {
      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
      "link": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-19T10:00:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
-     "link": "https://finance.yahoo.com/economy/policy/articles/goldman-sachs-cuts-2027-us-133500285.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-19T05:35:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,9 +95,17 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 42,
-   "stories": 8,
+   "strength": 45,
+   "stories": 9,
    "evidence": [
+    {
+     "title": "تباطؤ مرتقب للتضخم الأساسي في أمريكا.. و”الفيدرالي” يتمسك برفع الفائدة",
+     "link": "https://alborsaanews.com/2026/12/20/2014743",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T07:02:14+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
      "link": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
@@ -121,14 +129,6 @@
      "lang": "en",
      "published": "2026-12-18T20:44:52+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "أسعار الذهب العالمية تتجه لتسجيل ثاني تراجع أسبوعي مع توقعات رفع الفائدة الأمريكية",
-     "link": "https://www.almasryalyoum.com/news/details/4441484",
-     "source": "المصري اليوم",
-     "lang": "ar",
-     "published": "2026-12-18T04:43:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -138,9 +138,17 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 67,
-   "stories": 11,
+   "strength": 70,
+   "stories": 12,
    "evidence": [
+    {
+     "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
+     "link": "https://alborsaanews.com/2026/12/20/2014745",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T07:19:33+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
      "link": "https://www.skynewsarabia.com/world/1912423-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%87%D8%AF%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%B9%D9%85%D9%84%D9%87%D8%A7",
@@ -164,14 +172,6 @@
      "lang": "ar",
      "published": "2026-12-19T07:20:09+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "الحرب والعقوبات تعمّقان أزمة إيران.. الاقتصاد ينكمش 10.8%",
-     "link": "https://www.alarabiya.net/iran/2026/12/19/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B9%D9%85-%D9%82%D8%A7%D9%86-%D8%A7%D8%B2%D9%85%D8%A9-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%8A%D9%86%D9%83%D9%85%D8%B4-108",
-     "source": "العربية",
-     "lang": "ar",
-     "published": "2026-12-18T22:29:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,8 +182,24 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 42,
+   "stories": 47,
    "evidence": [
+    {
+     "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
+     "link": "https://alborsaanews.com/2026/12/20/2014745",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T07:19:33+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
+     "link": "https://alborsaanews.com/2026/12/20/2014745",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T07:19:33+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
      "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
@@ -199,22 +215,6 @@
      "lang": "ar",
      "published": "2026-12-19T14:58:33+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "“الخارجية الأمريكية” تفرض عقوبات جديدة على أطراف تشارك في تجارة المنتجات النفطية الإيرانية",
-     "link": "https://alborsaanews.com/2026/12/19/2014559",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-19T07:20:09+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-     "link": "https://www.msn.com/en-us/news/other/wall-street-s-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw/ar-AA2jW0JR",
-     "source": "MarketWatch",
-     "lang": "en",
-     "published": "2026-12-19T05:20:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 17,
+   "stories": 18,
    "evidence": [
     {
      "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
@@ -244,19 +244,19 @@
      "signal": "good"
     },
     {
+     "title": "سعر الدولار في مصر اليوم الأحد 20/12/2026",
+     "link": "https://alborsaanews.com/2026/12/20/2014749",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-20T07:36:58+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "“أبوظبى الإسلامى – مصر” يواصل إدارة الميزانية العمومية بكفاءة خلال 2027",
      "link": "https://alborsaanews.com/2026/12/19/2014657",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-19T20:04:14+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-19T14:56:56+00:00",
      "signal": "neutral"
     }
    ]

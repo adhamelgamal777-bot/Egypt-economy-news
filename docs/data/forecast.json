@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T10:58:10.960000+00:00",
+ "updated": "2026-12-21T11:27:05.151442+00:00",
  "window_days": 30,
- "stories_read": 264,
+ "stories_read": 267,
  "items": [
   {
    "key": "interest",
@@ -29,7 +29,7 @@
      "source": "العربية",
      "published": "2026-12-19T19:46:00+00:00",
      "dir": "steady",
-     "weight": 0.616
+     "weight": 0.615
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -37,7 +37,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.55
+     "weight": 0.549
     },
     {
      "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
@@ -45,7 +45,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.55
+     "weight": 0.549
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -53,7 +53,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.526
+     "weight": 0.525
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.78622448268898,
-   "low": 13.911734689613388,
-   "high": 15.66071427576457,
+   "forecast": 14.786411734977769,
+   "low": 13.911847040986661,
+   "high": 15.660976428968876,
    "call": "Up",
    "signal": -0.314,
    "confidence": "Medium",
@@ -99,7 +99,7 @@
      "source": "مباشر",
      "published": "2026-12-21T01:11:00+00:00",
      "dir": "down",
-     "weight": 0.564
+     "weight": 0.563
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -107,7 +107,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.55
+     "weight": 0.549
     },
     {
      "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
@@ -139,7 +139,7 @@
      "source": "الأسبوع",
      "published": "2026-12-20T01:48:00+00:00",
      "dir": "down",
-     "weight": 0.148
+     "weight": 0.147
     }
    ],
    "imf": null
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.567807569207696,
-   "low": 4.278684541524618,
-   "high": 4.856930596890774,
+   "forecast": 4.56782456758406,
+   "low": 4.278694740550436,
+   "high": 4.856954394617683,
    "call": "Down",
    "signal": -0.091,
    "confidence": "Low to medium",
@@ -190,7 +190,7 @@
      "source": "Daily News Egypt",
      "published": "2026-12-20T20:44:03+00:00",
      "dir": "up",
-     "weight": 0.576
+     "weight": 0.575
     },
     {
      "title": "“عمر مهنا”: القطاع الخاص يوفر 80% من فرص العمل",
@@ -206,7 +206,7 @@
      "source": "مباشر",
      "published": "2026-12-20T07:06:00+00:00",
      "dir": "down",
-     "weight": 0.535
+     "weight": 0.534
     },
     {
      "title": "“رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خلال 12 شهرًا",
@@ -214,7 +214,7 @@
      "source": "البورصة",
      "published": "2026-12-20T13:08:26+00:00",
      "dir": "up",
-     "weight": 0.106
+     "weight": 0.105
     },
     {
      "title": "CBE forecasts Egypt’s GDP growth at 5.1% in FY2026/27",
@@ -222,7 +222,7 @@
      "source": "Zawya (LSEG)",
      "published": "2026-12-20T21:28:00+00:00",
      "dir": "up",
-     "weight": 0.087
+     "weight": 0.086
     }
    ],
    "imf": null
@@ -232,17 +232,17 @@
    "label": "USD to EGP",
    "target": "Exchange rate in about one month",
    "unit": "egp_rate",
-   "latest": 53.95,
+   "latest": 53.9,
    "previous": 53.77000000000001,
-   "forecast": 54.01947587656024,
-   "low": 53.218435525936144,
-   "high": 54.82051622718434,
+   "forecast": 53.94450726846197,
+   "low": 53.14420436107718,
+   "high": 54.74481017584676,
    "call": "Steady",
    "signal": -0.025,
    "confidence": "Low to medium",
    "stories": 5,
    "reasoning": [
-    "Last move was +0.18 EGP; half of it is carried forward as momentum.",
+    "Last move was +0.13 EGP; half of it is carried forward as momentum.",
     "News in the last 30 days: 0 stories point up, 1 down, 4 steady (weighted by importance and age). Net signal -0.03 on a -1 to +1 scale."
    ],
    "evidence": [
@@ -260,7 +260,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.478
+     "weight": 0.477
     },
     {
      "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",

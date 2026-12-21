@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T13:02:33.107189+00:00",
+ "updated": "2026-12-21T13:09:49.242707+00:00",
  "window_days": 30,
- "stories_read": 282,
+ "stories_read": 283,
  "items": [
   {
    "key": "interest",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.787030481888662,
-   "low": 13.912218289133197,
-   "high": 15.661842674644127,
+   "forecast": 14.787077610552858,
+   "low": 13.912246566331715,
+   "high": 15.661908654774,
    "call": "Up",
    "signal": -0.313,
    "confidence": "Medium",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.567880729295935,
-   "low": 4.278728437577562,
-   "high": 4.857033021014309,
+   "forecast": 4.567885006585264,
+   "low": 4.278731003951159,
+   "high": 4.85703900921937,
    "call": "Down",
    "signal": -0.09,
    "confidence": "Low to medium",
@@ -234,16 +234,16 @@
    "unit": "egp_rate",
    "latest": 53.9,
    "previous": 53.77000000000001,
-   "forecast": 53.94454814366916,
-   "low": 53.14422888620149,
-   "high": 54.74486740113683,
+   "forecast": 53.94672489371488,
+   "low": 53.14553493622893,
+   "high": 54.74791485120083,
    "call": "Steady",
-   "signal": -0.025,
+   "signal": -0.023,
    "confidence": "Low to medium",
-   "stories": 5,
+   "stories": 6,
    "reasoning": [
     "Last move was +0.13 EGP; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 1 down, 4 steady (weighted by importance and age). Net signal -0.03 on a -1 to +1 scale."
+    "News in the last 30 days: 0 stories point up, 1 down, 5 steady (weighted by importance and age). Net signal -0.02 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -261,6 +261,14 @@
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
      "weight": 0.475
+    },
+    {
+     "title": "سعر الجنيه الإسترليني يتراجع في أغلب البنوك اليوم الاثنين 21-12-2026",
+     "link": "https://almalnews.com/2155349/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%81%D9%8A-%D8%A3%D8%BA%D9%84%D8%A8-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/",
+     "source": "المال",
+     "published": "2026-12-20T04:56:00+00:00",
+     "dir": "steady",
+     "weight": 0.41
     },
     {
      "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",

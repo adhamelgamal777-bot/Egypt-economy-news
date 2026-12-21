@@ -1,8 +1,30 @@
 {
- "updated": "2026-12-21T13:00:42.259360+00:00",
+ "updated": "2026-12-21T13:08:02.954135+00:00",
  "title": "US economy",
- "count": 235,
+ "count": 238,
  "stories": [
+  {
+   "id": "380853316af8",
+   "title": "إنتاج النفط في روسيا عند أدنى مستوى في 23 عاماً وسط قصف المصافي",
+   "link": "https://alborsanews.com/2026/12/21/2015169",
+   "summary": "تراجع إنتاج روسيا من النفط الخام إلى أدنى مستوى في نحو ربع قرن، في ظل الصعوبات التي تواجهها في تصدير أو تخزين كميات الخام التي تعجز عن تكريرها بسبب الهجمات الأوكرانية على مصافيها. اضطرت روسيا، ثالث أكبر منتج للنفط الخام في العالم، إلى خفض إنتاجها رغم زيادة الكميات المسموح لها بضخها بموجب اتفاق “أوبك+”. وتراجع […] المقال إنتاج النفط في روسيا عند أدنى مستوى في 23 عاماً وسط قصف المصافي تم كتابته في ج",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-21T13:03:39+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 23.55,
+   "first_seen": "2026-12-21T13:08:02.954135+00:00",
+   "importance": 66,
+   "rank": 23.5
+  },
   {
    "id": "3d58c1f0c91b",
    "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -25,7 +47,7 @@
    "base": 24.7,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 67,
-   "rank": 21.96
+   "rank": 21.88
   },
   {
    "id": "3d8eace43bbf",
@@ -48,7 +70,30 @@
    "base": 21.5,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 62,
-   "rank": 20.88
+   "rank": 20.81
+  },
+  {
+   "id": "66c622ad2951",
+   "title": "Stocks Rise on Year-End Rally Hopes; Senate Passes AI Chip Export Controls; Saudi Port Attacked",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-brief-12-21-2026-video",
+   "summary": "US equity futures rise as a rebound in AI stocks fuels optimism for a year-end rally. The Senate passes legislation aimed at restricting China’s access to advanced AI chips and equipment. Oil holds last week’s gains as traders weigh resilient crude flows against escalating attacks by Iran and its allies on shipping and port infrastructure along with Houthis attacking a Saudi port. Henry Allen of D",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Oil & energy",
+    "Markets"
+   ],
+   "published": "2026-12-21T12:46:02+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.62,
+   "first_seen": "2026-12-21T13:08:02.954135+00:00",
+   "importance": 59,
+   "rank": 19.41
   },
   {
    "id": "49944b6b1b96",
@@ -71,7 +116,7 @@
    "base": 26.5,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 70,
-   "rank": 19.4
+   "rank": 19.33
   },
   {
    "id": "9ab8f8e0b82f",
@@ -95,17 +140,16 @@
    "base": 19.52,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 59,
-   "rank": 17.6
+   "rank": 17.54
   },
   {
    "id": "bc16e8a5ae2b",
-   "title": "Gold rises on softer dollar ahead of key U.S. inflation data",
-   "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
-   "summary": "Gold rose Monday, supported by a softer dollar, while markets awaited key U.S. inflation data due this week for the Fed's rate outlook clues.",
-   "source": "CNBC",
+   "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+   "summary": "Gold was steady — after a weekly loss — as a rally in the dollar moderated ahead of US inflation data due this week.",
+   "source": "Bloomberg",
    "lang": "en",
    "topics": [
-    "Fed & interest rates",
     "US inflation",
     "Dollar & yields"
    ],
@@ -117,17 +161,12 @@
     "Yahoo Finance"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 31.2,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 76,
-   "rank": 17.01
+   "rank": 16.95
   },
   {
    "id": "de8f0ba8a16f",
@@ -149,7 +188,7 @@
    "base": 17.05,
    "first_seen": "2026-12-21T11:39:49.822255+00:00",
    "importance": 54,
-   "rank": 16.32
+   "rank": 16.26
   },
   {
    "id": "66105daeffd2",
@@ -175,7 +214,7 @@
    "base": 22.0,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 63,
-   "rank": 16.29
+   "rank": 16.23
   },
   {
    "id": "b30416fc6341",
@@ -200,7 +239,7 @@
    "base": 26.5,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 70,
-   "rank": 16.21
+   "rank": 16.16
   },
   {
    "id": "f3daca0753d0",
@@ -223,7 +262,7 @@
    "base": 25.46,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 69,
-   "rank": 15.74
+   "rank": 15.69
   },
   {
    "id": "3bb08aa03eea",
@@ -252,7 +291,7 @@
    "base": 20.52,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 61,
-   "rank": 14.49
+   "rank": 14.44
   },
   {
    "id": "1b5a56216695",
@@ -276,7 +315,7 @@
    "base": 25.88,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 69,
-   "rank": 14.03
+   "rank": 13.98
   },
   {
    "id": "1ebcfa9e8521",
@@ -299,7 +338,7 @@
    "base": 14.35,
    "first_seen": "2026-12-21T11:50:07.033973+00:00",
    "importance": 48,
-   "rank": 13.87
+   "rank": 13.82
   },
   {
    "id": "b0f71a2a4b86",
@@ -322,7 +361,7 @@
    "base": 26.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 70,
-   "rank": 13.44
+   "rank": 13.39
   },
   {
    "id": "66b88aa789de",
@@ -345,7 +384,7 @@
    "base": 23.38,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 65,
-   "rank": 13.34
+   "rank": 13.29
   },
   {
    "id": "438fd6920f2a",
@@ -368,7 +407,30 @@
    "base": 17.75,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 55,
-   "rank": 13.14
+   "rank": 13.09
+  },
+  {
+   "id": "f7f9ecd8f6a8",
+   "title": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-santa-claus-rally-120107822.html",
+   "summary": "The S&P 500 rose 1.46% on Friday to close at over 7,300. From Tuesday's close through Friday, the index gained 5.9%, while the Nasdaq Composite advanced 7.7%, marking the strongest three-day stretch ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "US inflation",
+    "Markets"
+   ],
+   "published": "2026-12-21T04:01:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-21T13:08:02.954135+00:00",
+   "importance": 54,
+   "rank": 13.06
   },
   {
    "id": "adf84539d1dc",
@@ -390,7 +452,7 @@
    "base": 18.96,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 58,
-   "rank": 13.05
+   "rank": 13.0
   },
   {
    "id": "c0309b541a8d",
@@ -412,7 +474,7 @@
    "base": 13.2,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 45,
-   "rank": 12.97
+   "rank": 12.93
   },
   {
    "id": "a7e247d7e6d5",
@@ -434,7 +496,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 44,
-   "rank": 12.57
+   "rank": 12.52
   },
   {
    "id": "4ca0fe3e01c6",
@@ -456,7 +518,7 @@
    "base": 16.5,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 53,
-   "rank": 12.45
+   "rank": 12.4
   },
   {
    "id": "6076827e25ac",
@@ -478,7 +540,29 @@
    "base": 16.71,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 53,
-   "rank": 12.17
+   "rank": 12.12
+  },
+  {
+   "id": "dd4301f1ac9e",
+   "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
+   "summary": "Anthropic and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution. Anthropic’s inclusion, roughly a month after it went public, shows how quickly AI companies are becoming embedded in the global financial system. OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals. “An employee misconfigured the",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-21T11:19:15+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-21T13:00:42.259360+00:00",
+   "importance": 44,
+   "rank": 12.1
   },
   {
    "id": "d8aa37dfa826",
@@ -501,7 +585,7 @@
    "base": 17.8,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 55,
-   "rank": 12.11
+   "rank": 12.07
   },
   {
    "id": "42e5a45fc059",
@@ -523,7 +607,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 44,
-   "rank": 12.1
+   "rank": 12.06
   },
   {
    "id": "a8222ac5b83f",
@@ -545,7 +629,7 @@
    "base": 25.85,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 69,
-   "rank": 11.85
+   "rank": 11.81
   },
   {
    "id": "8065124692a1",
@@ -568,7 +652,7 @@
    "base": 28.15,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 72,
-   "rank": 11.84
+   "rank": 11.8
   },
   {
    "id": "0c403121e5a8",
@@ -590,7 +674,7 @@
    "base": 16.0,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 52,
-   "rank": 11.77
+   "rank": 11.73
   },
   {
    "id": "5929f6cdc1f4",
@@ -613,7 +697,7 @@
    "base": 21.5,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 62,
-   "rank": 11.72
+   "rank": 11.68
   },
   {
    "id": "ced4301110f6",
@@ -635,7 +719,7 @@
    "base": 13.2,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 45,
-   "rank": 11.68
+   "rank": 11.64
   },
   {
    "id": "0cbf8110328e",
@@ -657,7 +741,7 @@
    "base": 17.75,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 55,
-   "rank": 11.51
+   "rank": 11.46
   },
   {
    "id": "3c8e62c3c0d3",
@@ -679,7 +763,7 @@
    "base": 12.56,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 43,
-   "rank": 11.14
+   "rank": 11.1
   },
   {
    "id": "c0156de92a26",
@@ -702,7 +786,7 @@
    "base": 14.35,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 48,
-   "rank": 10.97
+   "rank": 10.93
   },
   {
    "id": "5d5b99d69102",
@@ -725,7 +809,7 @@
    "base": 19.0,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 58,
-   "rank": 10.77
+   "rank": 10.74
   },
   {
    "id": "e80266c6d2ff",
@@ -749,7 +833,7 @@
    "base": 17.59,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 55,
-   "rank": 10.52
+   "rank": 10.49
   },
   {
    "id": "c046aa0cd93f",
@@ -771,7 +855,7 @@
    "base": 13.85,
    "first_seen": "2026-12-21T11:39:49.822255+00:00",
    "importance": 47,
-   "rank": 10.44
+   "rank": 10.4
   },
   {
    "id": "fd40d33adfc5",
@@ -793,7 +877,7 @@
    "base": 18.0,
    "first_seen": "2026-12-21T11:39:49.822255+00:00",
    "importance": 56,
-   "rank": 10.4
+   "rank": 10.36
   },
   {
    "id": "aaa79a5820cc",
@@ -816,7 +900,7 @@
    "base": 15.88,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 51,
-   "rank": 10.32
+   "rank": 10.28
   },
   {
    "id": "fe77b159e01a",
@@ -838,7 +922,7 @@
    "base": 15.5,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 51,
-   "rank": 10.08
+   "rank": 10.05
   },
   {
    "id": "06387a39d70c",
@@ -860,7 +944,7 @@
    "base": 11.35,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 40,
-   "rank": 10.02
+   "rank": 9.98
   },
   {
    "id": "229125075709",
@@ -883,29 +967,7 @@
    "base": 13.9,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 47,
-   "rank": 9.88
-  },
-  {
-   "id": "dd4301f1ac9e",
-   "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
-   "summary": "Anthropic and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution. Anthropic’s inclusion, roughly a month after it went public, shows how quickly AI companies are becoming embedded in the global financial system. OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals. “An employee misconfigured the",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-21T11:19:15+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.25,
-   "first_seen": "2026-12-21T13:00:42.259360+00:00",
-   "importance": 37,
-   "rank": 9.76
+   "rank": 9.84
   },
   {
    "id": "fef318f395e1",
@@ -934,7 +996,7 @@
    "base": 17.59,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 55,
-   "rank": 9.59
+   "rank": 9.55
   },
   {
    "id": "d7b11d2d5fe3",
@@ -957,7 +1019,7 @@
    "base": 13.38,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 46,
-   "rank": 9.38
+   "rank": 9.35
   },
   {
    "id": "e0556680b026",
@@ -980,7 +1042,7 @@
    "base": 13.5,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 46,
-   "rank": 9.19
+   "rank": 9.16
   },
   {
    "id": "377119a1ef98",
@@ -1003,7 +1065,7 @@
    "base": 19.75,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 59,
-   "rank": 9.05
+   "rank": 9.02
   },
   {
    "id": "b4983b86885f",
@@ -1025,7 +1087,7 @@
    "base": 9.75,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 36,
-   "rank": 8.98
+   "rank": 8.95
   },
   {
    "id": "3be4dedced2a",
@@ -1047,7 +1109,7 @@
    "base": 16.45,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 53,
-   "rank": 8.97
+   "rank": 8.93
   },
   {
    "id": "97f7931ec5ae",
@@ -1071,7 +1133,7 @@
    "base": 20.56,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 61,
-   "rank": 8.92
+   "rank": 8.88
   },
   {
    "id": "19882a549c2e",
@@ -1094,7 +1156,7 @@
    "base": 20.67,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 61,
-   "rank": 8.77
+   "rank": 8.74
   },
   {
    "id": "421f91a38740",
@@ -1116,7 +1178,7 @@
    "base": 11.0,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 39,
-   "rank": 8.64
+   "rank": 8.61
   },
   {
    "id": "000d8592f4f4",
@@ -1138,7 +1200,7 @@
    "base": 16.35,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 52,
-   "rank": 8.63
+   "rank": 8.6
   },
   {
    "id": "0625011f351e",
@@ -1160,7 +1222,7 @@
    "base": 12.75,
    "first_seen": "2026-12-20T23:43:43.181154+00:00",
    "importance": 44,
-   "rank": 8.53
+   "rank": 8.5
   },
   {
    "id": "a6447f7b716c",
@@ -1182,7 +1244,7 @@
    "base": 16.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 53,
-   "rank": 8.37
+   "rank": 8.34
   },
   {
    "id": "63450f59a0d2",
@@ -1204,7 +1266,7 @@
    "base": 10.65,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 38,
-   "rank": 8.36
+   "rank": 8.33
   },
   {
    "id": "656b799806d5",
@@ -1226,7 +1288,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 44,
-   "rank": 8.28
+   "rank": 8.25
   },
   {
    "id": "a6d43f84a35c",
@@ -1248,7 +1310,7 @@
    "base": 11.0,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 39,
-   "rank": 8.26
+   "rank": 8.23
   },
   {
    "id": "268269e87b5e",
@@ -1270,7 +1332,7 @@
    "base": 14.0,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 47,
-   "rank": 8.0
+   "rank": 7.98
   },
   {
    "id": "bf16e47f2912",
@@ -1292,7 +1354,7 @@
    "base": 14.55,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 48,
-   "rank": 7.93
+   "rank": 7.9
   },
   {
    "id": "4719e69aeac0",
@@ -1314,7 +1376,7 @@
    "base": 11.05,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 39,
-   "rank": 7.92
+   "rank": 7.89
   },
   {
    "id": "3cb4ac3f1208",
@@ -1336,7 +1398,7 @@
    "base": 10.26,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 37,
-   "rank": 7.91
+   "rank": 7.88
   },
   {
    "id": "f8cf5c23e984",
@@ -1359,7 +1421,7 @@
    "base": 14.5,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 48,
-   "rank": 7.9
+   "rank": 7.88
   },
   {
    "id": "4bec53bf81df",
@@ -1381,7 +1443,7 @@
    "base": 10.25,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 37,
-   "rank": 7.88
+   "rank": 7.85
   },
   {
    "id": "36386fd47c9a",
@@ -1404,7 +1466,7 @@
    "base": 18.0,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 56,
-   "rank": 7.71
+   "rank": 7.68
   },
   {
    "id": "2afa8f0a97c6",
@@ -1426,7 +1488,7 @@
    "base": 12.0,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 42,
-   "rank": 7.68
+   "rank": 7.65
   },
   {
    "id": "67446786283f",
@@ -1449,7 +1511,7 @@
    "base": 18.0,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 56,
-   "rank": 7.57
+   "rank": 7.54
   },
   {
    "id": "c7e4bf89d14a",
@@ -1472,7 +1534,7 @@
    "base": 16.0,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 52,
-   "rank": 7.55
+   "rank": 7.53
   },
   {
    "id": "a5ddf35954b5",
@@ -1494,7 +1556,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 44,
-   "rank": 7.48
+   "rank": 7.45
   },
   {
    "id": "7fd2b0a261af",
@@ -1516,7 +1578,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 44,
-   "rank": 7.4
+   "rank": 7.38
   },
   {
    "id": "4cc3a9fbdf57",
@@ -1538,7 +1600,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 48,
-   "rank": 7.36
+   "rank": 7.33
   },
   {
    "id": "07f63de47a6b",
@@ -1560,7 +1622,7 @@
    "base": 13.2,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 45,
-   "rank": 7.0
+   "rank": 6.98
   },
   {
    "id": "84130f42ea92",
@@ -1582,7 +1644,7 @@
    "base": 19.0,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 58,
-   "rank": 7.0
+   "rank": 6.97
   },
   {
    "id": "7ce8a61ba4cf",
@@ -1604,7 +1666,7 @@
    "base": 12.75,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 44,
-   "rank": 6.96
+   "rank": 6.93
   },
   {
    "id": "2fc30d2d5c09",
@@ -1626,7 +1688,7 @@
    "base": 15.55,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 51,
-   "rank": 6.88
+   "rank": 6.86
   },
   {
    "id": "1c75ce63150f",
@@ -1649,7 +1711,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 62,
-   "rank": 6.77
+   "rank": 6.75
   },
   {
    "id": "5bffb4acaa23",
@@ -1673,7 +1735,7 @@
    "base": 22.4,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 64,
-   "rank": 6.65
+   "rank": 6.63
   },
   {
    "id": "95f1b28bc02d",
@@ -1695,7 +1757,7 @@
    "base": 14.9,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 49,
-   "rank": 6.63
+   "rank": 6.61
   },
   {
    "id": "7cb7005e0191",
@@ -1717,7 +1779,7 @@
    "base": 17.5,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 55,
-   "rank": 6.54
+   "rank": 6.52
   },
   {
    "id": "b5aa97d2b8cb",
@@ -1740,7 +1802,7 @@
    "base": 24.0,
    "first_seen": "2026-12-20T06:53:44.492669+00:00",
    "importance": 66,
-   "rank": 6.54
+   "rank": 6.52
   },
   {
    "id": "36116f6a09e0",
@@ -1762,7 +1824,7 @@
    "base": 11.7,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 41,
-   "rank": 6.53
+   "rank": 6.5
   },
   {
    "id": "9deba3e33c19",
@@ -1785,7 +1847,7 @@
    "base": 15.03,
    "first_seen": "2026-12-21T11:39:49.822255+00:00",
    "importance": 49,
-   "rank": 6.46
+   "rank": 6.44
   },
   {
    "id": "f9d8e2707d8c",
@@ -1807,7 +1869,7 @@
    "base": 10.25,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 37,
-   "rank": 6.39
+   "rank": 6.37
   },
   {
    "id": "a025f2898fca",
@@ -1830,7 +1892,7 @@
    "base": 17.5,
    "first_seen": "2026-12-20T22:48:36.881035+00:00",
    "importance": 55,
-   "rank": 6.37
+   "rank": 6.34
   },
   {
    "id": "74a96b1d717e",
@@ -1853,7 +1915,7 @@
    "base": 27.75,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 72,
-   "rank": 6.36
+   "rank": 6.34
   },
   {
    "id": "ad605bcb8194",
@@ -1875,7 +1937,7 @@
    "base": 15.25,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 50,
-   "rank": 6.23
+   "rank": 6.21
   },
   {
    "id": "ed9cdf9517a9",
@@ -1897,7 +1959,7 @@
    "base": 11.0,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 39,
-   "rank": 6.0
+   "rank": 5.97
   },
   {
    "id": "f5e4e4951dbf",
@@ -1920,7 +1982,7 @@
    "base": 14.92,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 49,
-   "rank": 5.92
+   "rank": 5.9
   },
   {
    "id": "7d2ad791fd86",
@@ -1942,7 +2004,7 @@
    "base": 11.35,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 40,
-   "rank": 5.9
+   "rank": 5.88
   },
   {
    "id": "ba8cef1bc0c9",
@@ -1964,7 +2026,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 48,
-   "rank": 5.85
+   "rank": 5.83
   },
   {
    "id": "ce0ef1f27ffd",
@@ -1986,7 +2048,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 48,
-   "rank": 5.84
+   "rank": 5.82
   },
   {
    "id": "579299408daa",
@@ -2009,7 +2071,7 @@
    "base": 11.59,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 41,
-   "rank": 5.81
+   "rank": 5.79
   },
   {
    "id": "0547e799785e",
@@ -2031,7 +2093,7 @@
    "base": 10.7,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 39,
-   "rank": 5.7
+   "rank": 5.68
   },
   {
    "id": "c43056cbe48f",
@@ -2053,7 +2115,7 @@
    "base": 12.4,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 43,
-   "rank": 5.54
+   "rank": 5.52
   },
   {
    "id": "e40c144eee7e",
@@ -2075,7 +2137,7 @@
    "base": 9.75,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 36,
-   "rank": 5.53
+   "rank": 5.51
   },
   {
    "id": "90f4c1c2228f",
@@ -2097,7 +2159,7 @@
    "base": 14.45,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 48,
-   "rank": 5.47
+   "rank": 5.45
   },
   {
    "id": "11eb9d038251",
@@ -2119,7 +2181,7 @@
    "base": 10.0,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 37,
-   "rank": 5.45
+   "rank": 5.43
   },
   {
    "id": "5d27bc1e604f",
@@ -2141,7 +2203,7 @@
    "base": 15.55,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 51,
-   "rank": 5.38
+   "rank": 5.36
   },
   {
    "id": "a849acc8067b",
@@ -2163,7 +2225,7 @@
    "base": 10.25,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 37,
-   "rank": 5.36
+   "rank": 5.34
   },
   {
    "id": "0161743fad6d",
@@ -2186,12 +2248,12 @@
    "base": 15.03,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 49,
-   "rank": 5.35
+   "rank": 5.33
   },
   {
    "id": "be765b829be7",
    "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-   "link": "https://www.msn.com/en-us/news/other/holiday-lights-after-all-wall-street-eyes-odds-of-a-santa-claus-rally-amid-recent-ai-trade-shakiness/ar-AA2jZL4c",
+   "link": "https://www.msn.com/en-us/money/top-stocks/holiday-lights-after-all-wall-street-eyes-odds-of-a-santa-claus-rally-amid-recent-ai-trade-shakiness/ar-AA2jZL4c",
    "summary": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
    "source": "Yahoo Finance",
    "lang": "en",
@@ -2208,7 +2270,7 @@
    "base": 11.5,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 41,
-   "rank": 5.35
+   "rank": 5.33
   },
   {
    "id": "7e4b0ef23ab3",
@@ -2230,7 +2292,7 @@
    "base": 12.0,
    "first_seen": "2026-12-20T18:18:56.528308+00:00",
    "importance": 42,
-   "rank": 5.34
+   "rank": 5.32
   },
   {
    "id": "5399a51c7c32",
@@ -2252,7 +2314,7 @@
    "base": 21.0,
    "first_seen": "2026-12-20T08:45:29.979495+00:00",
    "importance": 62,
-   "rank": 5.1
+   "rank": 5.08
   },
   {
    "id": "83d06cc7de2d",
@@ -2274,7 +2336,7 @@
    "base": 13.5,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
-   "rank": 5.05
+   "rank": 5.03
   },
   {
    "id": "eb5bd1e943e4",
@@ -2296,7 +2358,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 58,
-   "rank": 5.01
+   "rank": 5.0
   },
   {
    "id": "391135d6783b",
@@ -2318,7 +2380,7 @@
    "base": 13.5,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 46,
-   "rank": 4.89
+   "rank": 4.88
   },
   {
    "id": "952ca76ee6c2",
@@ -2340,7 +2402,7 @@
    "base": 10.65,
    "first_seen": "2026-12-20T18:18:56.528308+00:00",
    "importance": 38,
-   "rank": 4.87
+   "rank": 4.85
   },
   {
    "id": "0c24ae3b98b1",
@@ -2362,7 +2424,7 @@
    "base": 5.15,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 21,
-   "rank": 4.82
+   "rank": 4.81
   },
   {
    "id": "d0da60c95f81",
@@ -2384,7 +2446,7 @@
    "base": 12.05,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 42,
-   "rank": 4.72
+   "rank": 4.7
   },
   {
    "id": "2bf3c40f9806",
@@ -2407,7 +2469,7 @@
    "base": 7.68,
    "first_seen": "2026-12-21T11:50:07.033973+00:00",
    "importance": 29,
-   "rank": 4.66
+   "rank": 4.65
   },
   {
    "id": "25eaf46938c6",
@@ -2430,7 +2492,7 @@
    "base": 17.22,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 54,
-   "rank": 4.61
+   "rank": 4.59
   },
   {
    "id": "db7ed286e6ce",
@@ -2452,7 +2514,7 @@
    "base": 8.6,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 32,
-   "rank": 4.57
+   "rank": 4.56
   },
   {
    "id": "85cf8f4d5844",
@@ -2474,7 +2536,7 @@
    "base": 5.15,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 21,
-   "rank": 4.54
+   "rank": 4.53
   },
   {
    "id": "8d3af5f4d44a",
@@ -2497,7 +2559,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 62,
-   "rank": 4.34
+   "rank": 4.32
   },
   {
    "id": "373e09184199",
@@ -2519,7 +2581,7 @@
    "base": 14.0,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 47,
-   "rank": 4.3
+   "rank": 4.28
   },
   {
    "id": "ce4d27d18286",
@@ -2541,7 +2603,7 @@
    "base": 11.35,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 40,
-   "rank": 4.28
+   "rank": 4.27
   },
   {
    "id": "e875a593fe4c",
@@ -2563,7 +2625,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 58,
-   "rank": 4.25
+   "rank": 4.23
   },
   {
    "id": "f1b90b6d8b17",
@@ -2585,7 +2647,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T16:44:22.099484+00:00",
    "importance": 48,
-   "rank": 4.03
+   "rank": 4.02
   },
   {
    "id": "9b1cfb632cbd",
@@ -2607,7 +2669,7 @@
    "base": 15.25,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 50,
-   "rank": 4.03
+   "rank": 4.02
   },
   {
    "id": "214908c44096",
@@ -2629,7 +2691,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 48,
-   "rank": 3.95
+   "rank": 3.94
   },
   {
    "id": "59aa2599951c",
@@ -2652,7 +2714,7 @@
    "base": 18.57,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 3.94
+   "rank": 3.93
   },
   {
    "id": "d569d43f6b3d",
@@ -2674,7 +2736,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 3.93
+   "rank": 3.91
   },
   {
    "id": "c9421b97e6f3",
@@ -2697,7 +2759,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 62,
-   "rank": 3.91
+   "rank": 3.9
   },
   {
    "id": "c5f6945e2d14",
@@ -2719,7 +2781,7 @@
    "base": 15.55,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 51,
-   "rank": 3.9
+   "rank": 3.89
   },
   {
    "id": "69d6e584ce15",
@@ -2743,7 +2805,7 @@
    "base": 19.4,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 59,
-   "rank": 3.89
+   "rank": 3.87
   },
   {
    "id": "4b4c783ee9f8",
@@ -2767,7 +2829,7 @@
    "base": 24.62,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 67,
-   "rank": 3.85
+   "rank": 3.83
   },
   {
    "id": "d5a32ca0f707",
@@ -2791,7 +2853,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 3.84
+   "rank": 3.83
   },
   {
    "id": "283a3cb40243",
@@ -2813,7 +2875,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T16:44:22.099484+00:00",
    "importance": 58,
-   "rank": 3.81
+   "rank": 3.79
   },
   {
    "id": "d58c06b0244b",
@@ -2836,7 +2898,7 @@
    "base": 16.5,
    "first_seen": "2026-12-19T18:42:04.174231+00:00",
    "importance": 53,
-   "rank": 3.79
+   "rank": 3.78
   },
   {
    "id": "660440d74810",
@@ -2859,7 +2921,7 @@
    "base": 30.01,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 74,
-   "rank": 3.72
+   "rank": 3.71
   },
   {
    "id": "ea5e551da612",
@@ -2882,7 +2944,7 @@
    "base": 8.6,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 32,
-   "rank": 3.69
+   "rank": 3.68
   },
   {
    "id": "e5a76c3a0e53",
@@ -2905,7 +2967,7 @@
    "base": 22.38,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 64,
-   "rank": 3.68
+   "rank": 3.66
   },
   {
    "id": "b5649e8512d4",
@@ -2928,7 +2990,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 55,
-   "rank": 3.63
+   "rank": 3.62
   },
   {
    "id": "3a5c9bca8cf4",
@@ -2950,7 +3012,7 @@
    "base": 13.0,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 45,
-   "rank": 3.54
+   "rank": 3.53
   },
   {
    "id": "346c5c4baee8",
@@ -2972,7 +3034,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 56,
-   "rank": 3.39
+   "rank": 3.38
   },
   {
    "id": "de026b6a6d30",
@@ -2994,7 +3056,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 44,
-   "rank": 3.38
+   "rank": 3.37
   },
   {
    "id": "084ee3a17fcb",
@@ -3016,7 +3078,7 @@
    "base": 12.4,
    "first_seen": "2026-12-20T06:53:44.492669+00:00",
    "importance": 43,
-   "rank": 3.38
+   "rank": 3.37
   },
   {
    "id": "e0905f53d778",
@@ -3038,7 +3100,7 @@
    "base": 12.4,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 43,
-   "rank": 3.38
+   "rank": 3.37
   },
   {
    "id": "dcb1b0aba352",
@@ -3060,7 +3122,7 @@
    "base": 13.5,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 46,
-   "rank": 3.38
+   "rank": 3.36
   },
   {
    "id": "af26ed536eaa",
@@ -3082,7 +3144,7 @@
    "base": 5.15,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 21,
-   "rank": 3.28
+   "rank": 3.27
   },
   {
    "id": "d653c9c264f5",
@@ -3104,7 +3166,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 44,
-   "rank": 3.19
+   "rank": 3.18
   },
   {
    "id": "4d1c01de7c17",
@@ -3126,7 +3188,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 37,
-   "rank": 3.14
+   "rank": 3.12
   },
   {
    "id": "4934f33a9846",
@@ -3148,7 +3210,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 48,
-   "rank": 3.12
+   "rank": 3.11
   },
   {
    "id": "cc2f34f18367",
@@ -3170,7 +3232,7 @@
    "base": 14.96,
    "first_seen": "2026-12-19T17:40:23.761540+00:00",
    "importance": 49,
-   "rank": 3.11
+   "rank": 3.1
   },
   {
    "id": "ba6567609c10",
@@ -3238,7 +3300,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 41,
-   "rank": 2.96
+   "rank": 2.95
   },
   {
    "id": "ffd3db7a9d54",
@@ -3260,7 +3322,7 @@
    "base": 20.5,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 61,
-   "rank": 2.88
+   "rank": 2.87
   },
   {
    "id": "079d76be574f",
@@ -3282,7 +3344,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 44,
-   "rank": 2.84
+   "rank": 2.83
   },
   {
    "id": "54a61cac7dfd",
@@ -3304,7 +3366,7 @@
    "base": 12.25,
    "first_seen": "2026-12-19T18:42:04.174231+00:00",
    "importance": 43,
-   "rank": 2.83
+   "rank": 2.82
   },
   {
    "id": "4b23be3e8137",
@@ -3326,7 +3388,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 52,
-   "rank": 2.81
+   "rank": 2.8
   },
   {
    "id": "74b53b27fa8b",
@@ -3350,7 +3412,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 56,
-   "rank": 2.78
+   "rank": 2.77
   },
   {
    "id": "964f7fd2e53c",
@@ -3372,7 +3434,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 48,
-   "rank": 2.73
+   "rank": 2.72
   },
   {
    "id": "7b4e4324056b",
@@ -3441,7 +3503,7 @@
    "base": 10.06,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 37,
-   "rank": 2.7
+   "rank": 2.69
   },
   {
    "id": "ba70a96d4f43",
@@ -3487,7 +3549,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 62,
-   "rank": 2.67
+   "rank": 2.66
   },
   {
    "id": "69802899683f",
@@ -3532,7 +3594,7 @@
    "base": 11.0,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 39,
-   "rank": 2.64
+   "rank": 2.63
   },
   {
    "id": "b3ba9d6b03c1",
@@ -3554,7 +3616,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 37,
-   "rank": 2.64
+   "rank": 2.63
   },
   {
    "id": "cf61eed20341",
@@ -3576,7 +3638,7 @@
    "base": 10.3,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 37,
-   "rank": 2.63
+   "rank": 2.62
   },
   {
    "id": "009ac9f74daf",
@@ -3620,7 +3682,7 @@
    "base": 5.15,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 21,
-   "rank": 2.57
+   "rank": 2.56
   },
   {
    "id": "172f0ccc5c66",
@@ -3643,7 +3705,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 2.54
+   "rank": 2.53
   },
   {
    "id": "161c2ab4fd99",
@@ -3665,7 +3727,7 @@
    "base": 18.46,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 57,
-   "rank": 2.53
+   "rank": 2.52
   },
   {
    "id": "e258593bc3dc",
@@ -3688,7 +3750,7 @@
    "base": 18.34,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 57,
-   "rank": 2.5
+   "rank": 2.49
   },
   {
    "id": "b9dd61480ff1",
@@ -3826,7 +3888,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T23:58:06.362535+00:00",
    "importance": 43,
-   "rank": 2.36
+   "rank": 2.35
   },
   {
    "id": "d9d7076d19ac",
@@ -3937,7 +3999,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 2.31
+   "rank": 2.3
   },
   {
    "id": "c9272bd09edc",
@@ -3959,7 +4021,7 @@
    "base": 11.7,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 41,
-   "rank": 2.28
+   "rank": 2.27
   },
   {
    "id": "b6eb216a8388",
@@ -3981,7 +4043,7 @@
    "base": 9.96,
    "first_seen": "2026-12-19T18:12:41.734063+00:00",
    "importance": 36,
-   "rank": 2.28
+   "rank": 2.27
   },
   {
    "id": "f76f80f1d612",
@@ -4003,7 +4065,7 @@
    "base": 16.5,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 53,
-   "rank": 2.25
+   "rank": 2.24
   },
   {
    "id": "be050efd918c",
@@ -4026,7 +4088,7 @@
    "base": 17.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 2.25
+   "rank": 2.24
   },
   {
    "id": "4b6768065a07",
@@ -4048,7 +4110,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T18:18:44.615510+00:00",
    "importance": 48,
-   "rank": 2.22
+   "rank": 2.21
   },
   {
    "id": "97dae669e674",
@@ -4071,7 +4133,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 2.21
+   "rank": 2.2
   },
   {
    "id": "260f44115925",
@@ -4093,7 +4155,7 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 2.19
+   "rank": 2.18
   },
   {
    "id": "f8b65e84833d",
@@ -4117,7 +4179,7 @@
    "base": 11.14,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 40,
-   "rank": 2.19
+   "rank": 2.18
   },
   {
    "id": "b271fdeb85e5",
@@ -4161,7 +4223,7 @@
    "base": 7.8,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 30,
-   "rank": 2.13
+   "rank": 2.12
   },
   {
    "id": "fc27eac17ee4",
@@ -4206,7 +4268,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 2.12
+   "rank": 2.11
   },
   {
    "id": "cb929155a0c7",
@@ -4228,7 +4290,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 2.11
+   "rank": 2.1
   },
   {
    "id": "6aa74ac70fb5",
@@ -4324,7 +4386,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T18:42:04.174231+00:00",
    "importance": 42,
-   "rank": 2.06
+   "rank": 2.05
   },
   {
    "id": "00ea32942d4a",
@@ -4368,7 +4430,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 52,
-   "rank": 2.03
+   "rank": 2.02
   },
   {
    "id": "6086373dba9a",
@@ -4416,28 +4478,6 @@
    "rank": 2.01
   },
   {
-   "id": "69d01eb7b19a",
-   "title": "استقرار سعر الدولار في بنوك الأهلي ومصر وCIB والإسكندرية عند 54.1 جنيه",
-   "link": "https://www.youm7.com/story/2026/12/19/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D9%85%D8%B5%D8%B1-%D9%88CIB-%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%B9%D9%86%D8%AF/7659646",
-   "summary": "استقرت أسعار الدولار عند مستوى موحد في ستة بنوك عاملة بالسوق المصرفية المصرية، وفق آخر الأسعار المعلنة قبل عطلة السبت 19 ديسمبر 2026، إذ سجل البنك الأهلي.",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Dollar & yields"
-   ],
-   "published": "2026-12-18T16:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 48,
-   "rank": 1.98
-  },
-  {
    "id": "ba97c8dd3691",
    "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
    "link": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
@@ -4458,6 +4498,28 @@
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 53,
    "rank": 1.98
+  },
+  {
+   "id": "69d01eb7b19a",
+   "title": "استقرار سعر الدولار في بنوك الأهلي ومصر وCIB والإسكندرية عند 54.1 جنيه",
+   "link": "https://www.youm7.com/story/2026/12/19/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D9%85%D8%B5%D8%B1-%D9%88CIB-%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%B9%D9%86%D8%AF/7659646",
+   "summary": "استقرت أسعار الدولار عند مستوى موحد في ستة بنوك عاملة بالسوق المصرفية المصرية، وفق آخر الأسعار المعلنة قبل عطلة السبت 19 ديسمبر 2026، إذ سجل البنك الأهلي.",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-18T16:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 48,
+   "rank": 1.97
   },
   {
    "id": "7a3870d13ff9",
@@ -4501,7 +4563,7 @@
    "base": 9.5,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 35,
-   "rank": 1.86
+   "rank": 1.85
   },
   {
    "id": "690f8903c18b",
@@ -4523,7 +4585,7 @@
    "base": 11.35,
    "first_seen": "2026-12-19T16:44:22.099484+00:00",
    "importance": 40,
-   "rank": 1.86
+   "rank": 1.85
   },
   {
    "id": "d5460bf85183",
@@ -4545,7 +4607,7 @@
    "base": 5.05,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 21,
-   "rank": 1.84
+   "rank": 1.83
   },
   {
    "id": "79fa75d08862",
@@ -4567,7 +4629,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 1.84
+   "rank": 1.83
   },
   {
    "id": "f7cb8334d2dd",
@@ -4611,7 +4673,7 @@
    "base": 9.0,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 1.79
+   "rank": 1.78
   },
   {
    "id": "c0498a1e888b",
@@ -4633,7 +4695,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 1.77
+   "rank": 1.76
   },
   {
    "id": "b8a621d08f19",
@@ -4655,29 +4717,7 @@
    "base": 13.2,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 45,
-   "rank": 1.76
-  },
-  {
-   "id": "39a41d02cef6",
-   "title": "انتعاشة التكنولوجيا تقود أسواق العالم..«ناسداك» يقفز 5.5%",
-   "link": "https://www.alkhaleej.ae/2026-12-19/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%86%D8%AA%D8%B9%D8%A7%D8%B4%D8%A9-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D9%88%D8%AF-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%AF%D8%A7%D9%83-%D9%8A%D9%82%D9%81%D8%B2-55",
-   "summary": "اختتمت مؤشرات الأسهم الأمريكية الرئيسية الأسبوع على ارتفاع، إذ ساهم انتعاش قوي لاحق لأسهم قطاع التكنولوجيا والذكاء الاصطناعي في تعويض جانب من الخسائر التي سُجلت مطلعه. وجاء التحول مدفوعاً بعودة الطلب ...",
-   "source": "الخليج",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T16:55:00+00:00",
-   "sources": [
-    "الخليج"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.4,
-   "first_seen": "2026-12-19T12:05:08.229514+00:00",
-   "importance": 43,
-   "rank": 1.74
+   "rank": 1.75
   },
   {
    "id": "204614f89fac",
@@ -4700,6 +4740,28 @@
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 48,
    "rank": 1.74
+  },
+  {
+   "id": "39a41d02cef6",
+   "title": "انتعاشة التكنولوجيا تقود أسواق العالم..«ناسداك» يقفز 5.5%",
+   "link": "https://www.alkhaleej.ae/2026-12-19/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%86%D8%AA%D8%B9%D8%A7%D8%B4%D8%A9-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D9%88%D8%AF-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%AF%D8%A7%D9%83-%D9%8A%D9%82%D9%81%D8%B2-55",
+   "summary": "اختتمت مؤشرات الأسهم الأمريكية الرئيسية الأسبوع على ارتفاع، إذ ساهم انتعاش قوي لاحق لأسهم قطاع التكنولوجيا والذكاء الاصطناعي في تعويض جانب من الخسائر التي سُجلت مطلعه. وجاء التحول مدفوعاً بعودة الطلب ...",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T16:55:00+00:00",
+   "sources": [
+    "الخليج"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.4,
+   "first_seen": "2026-12-19T12:05:08.229514+00:00",
+   "importance": 43,
+   "rank": 1.73
   },
   {
    "id": "8b8b3af012c6",
@@ -4811,7 +4873,7 @@
    "base": 12.05,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 42,
-   "rank": 1.65
+   "rank": 1.64
   },
   {
    "id": "1d02d4143fae",
@@ -4855,7 +4917,7 @@
    "base": 6.0,
    "first_seen": "2026-12-20T02:43:42.766603+00:00",
    "importance": 24,
-   "rank": 1.64
+   "rank": 1.63
   },
   {
    "id": "11a42f138d5b",
@@ -4943,7 +5005,7 @@
    "base": 11.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 1.51
+   "rank": 1.5
   },
   {
    "id": "b2002b533d26",
@@ -5014,7 +5076,7 @@
    "base": 8.5,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 32,
-   "rank": 1.46
+   "rank": 1.45
   },
   {
    "id": "21e7357762ba",
@@ -5146,7 +5208,7 @@
    "base": 9.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 36,
-   "rank": 1.32
+   "rank": 1.31
   },
   {
    "id": "92dd95fea168",

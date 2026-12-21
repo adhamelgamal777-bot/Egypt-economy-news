@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:15:22.765967+00:00",
+ "updated": "2026-12-21T13:31:33.657457+00:00",
  "net": 16,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 40,
+   "stories": 39,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -29,12 +29,12 @@
      "signal": "bad"
     },
     {
-     "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
-     "link": "https://www.msn.com/en-us/money/investment/gold-slips-on-hawkish-fed-rate-outlook-ahead-of-us-inflation-data/ar-AA2k2P5Y",
+     "title": "Gold holds steady as markets await inflation data for Fed rate clues",
+     "link": "https://www.msn.com/en-us/money/economy/gold-holds-steady-as-markets-await-inflation-data-for-fed-rate-clues/ar-AA2k0WSK",
      "source": "Reuters",
      "lang": "en",
-     "published": "2026-12-21T02:12:56+00:00",
-     "signal": "bad"
+     "published": "2026-12-20T20:22:16+00:00",
+     "signal": "neutral"
     },
     {
      "title": "تباين المؤشرات الأوروبية في مستهل جلسات الأسبوع",
@@ -53,7 +53,7 @@
    "direction": "positive",
    "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
    "strength": 100,
-   "stories": 53,
+   "stories": 56,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -64,12 +64,20 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-     "source": "Bloomberg",
+     "title": "Gold slips on hawkish Fed rate outlook ahead of U.S. inflation data",
+     "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-20T19:06:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Gold Prices Remain Broadly Stable Ahead of US Inflation Data as Dollar Strength Limits Gains",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-remain-broadly-stable-102712542.html",
+     "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-20T16:00:00+00:00",
-     "signal": "good"
+     "signal": "neutral"
     },
     {
      "title": "تراجع الذهب والنفط واستقرار الدولار.. كيف تحركت الأسواق العالمية؟",
@@ -77,14 +85,6 @@
      "source": "مصراوي",
      "lang": "ar",
      "published": "2026-12-21T02:36:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-20T20:00:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 85,
-   "stories": 32,
+   "strength": 86,
+   "stories": 33,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -115,11 +115,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
-     "link": "https://www.msn.com/en-us/money/investment/gold-slips-on-hawkish-fed-rate-outlook-ahead-of-us-inflation-data/ar-AA2k2P5Y",
+     "title": "Gold holds steady as markets await inflation data for Fed rate clues",
+     "link": "https://www.msn.com/en-us/money/economy/gold-holds-steady-as-markets-await-inflation-data-for-fed-rate-clues/ar-AA2k0WSK",
      "source": "Reuters",
      "lang": "en",
-     "published": "2026-12-21T02:12:56+00:00",
+     "published": "2026-12-20T20:22:16+00:00",
      "signal": "neutral"
     },
     {
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 96,
+   "stories": 97,
    "evidence": [
     {
      "title": "إنتاج النفط في روسيا عند أدنى مستوى في 23 عاماً وسط قصف المصافي",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 37,
+   "stories": 38,
    "evidence": [
     {
      "title": "عمومية “المنصورة للدواجن” تُقر زيادة رأسمالها إلى 395 مليون جنيه لتمويل 3 مشروعات",

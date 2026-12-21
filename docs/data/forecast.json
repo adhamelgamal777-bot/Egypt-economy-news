@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T13:17:34.314808+00:00",
+ "updated": "2026-12-21T13:33:39.787490+00:00",
  "window_days": 30,
- "stories_read": 284,
+ "stories_read": 289,
  "items": [
   {
    "key": "interest",
@@ -37,7 +37,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.547
+     "weight": 0.546
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -45,7 +45,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.546
+     "weight": 0.545
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.787127868621884,
-   "low": 13.91227672117313,
-   "high": 15.661979016070637,
+   "forecast": 14.787232210849126,
+   "low": 13.912339326509477,
+   "high": 15.662125095188776,
    "call": "Up",
    "signal": -0.313,
    "confidence": "Medium",
@@ -107,7 +107,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.546
+     "weight": 0.545
     },
     {
      "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.56788956782492,
-   "low": 4.278733740694952,
-   "high": 4.857045394954887,
+   "forecast": 4.5678990373244766,
+   "low": 4.278739422394686,
+   "high": 4.857058652254267,
    "call": "Down",
    "signal": -0.09,
    "confidence": "Low to medium",
@@ -198,7 +198,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.532
+     "weight": 0.531
     },
     {
      "title": "المالية المصرية: تراجع دين أجهزة الموازنة من 96% إلى أقل من 82% من الناتج المحلي",
@@ -206,7 +206,7 @@
      "source": "مباشر",
      "published": "2026-12-20T07:06:00+00:00",
      "dir": "down",
-     "weight": 0.532
+     "weight": 0.531
     },
     {
      "title": "“رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خلال 12 شهرًا",
@@ -232,17 +232,17 @@
    "label": "USD to EGP",
    "target": "Exchange rate in about one month",
    "unit": "egp_rate",
-   "latest": 53.89,
+   "latest": 53.87,
    "previous": 53.77,
-   "forecast": 53.93185946896721,
-   "low": 53.130765681380325,
-   "high": 54.7329532565541,
+   "forecast": 53.90187162685946,
+   "low": 53.101072976115674,
+   "high": 54.70267027760325,
    "call": "Steady",
    "signal": -0.022,
    "confidence": "Low to medium",
    "stories": 6,
    "reasoning": [
-    "Last move was +0.12 EGP; half of it is carried forward as momentum.",
+    "Last move was +0.10 EGP; half of it is carried forward as momentum.",
     "News in the last 30 days: 0 stories point up, 1 down, 5 steady (weighted by importance and age). Net signal -0.02 on a -1 to +1 scale."
    ],
    "evidence": [
@@ -260,7 +260,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.475
+     "weight": 0.474
     },
     {
      "title": "سعر الجنيه الإسترليني يتراجع في أغلب البنوك اليوم الاثنين 21-12-2026",
@@ -276,7 +276,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T04:38:00+00:00",
      "dir": "steady",
-     "weight": 0.408
+     "weight": 0.407
     },
     {
      "title": "سعر الدولار مقابل الجنيه المصري اليوم الأحد 20-12-2026.. وصل كام داخل البنك المركزي؟",

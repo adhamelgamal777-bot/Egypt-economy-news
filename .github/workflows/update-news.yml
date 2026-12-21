@@ -28,7 +28,12 @@ jobs:
         run: python collector/linkcheck.py
       - name: Update exchange rates and economic indicators (TradingView)
         continue-on-error: true
-        run: python collector/tradingview.py && python collector/probe_tv.py
+        run: python collector/tradingview.py
+      - name: Indicator history and year-over-year table (TradingView)
+        continue-on-error: true
+        run: |
+          pip install --quiet websocket-client
+          python collector/tv_history.py
       - name: Update indicator history (IMF, World Bank) and forecasts
         continue-on-error: true
         run: |

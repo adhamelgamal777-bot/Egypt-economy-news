@@ -30,7 +30,7 @@ def split(raw):
     return [p for p in re.split(r"~m~\d+~m~", raw) if p]
 
 
-def history(ws, symbol, n=120):
+def history(ws, symbol, n=300):
     cs = "cs_" + "".join(random.choices(string.ascii_lowercase, k=12))
     ws.send(frame("chart_create_session", [cs, ""]))
     ws.send(frame("resolve_symbol", [cs, "sym1", "=" + json.dumps({"symbol": symbol, "adjustment": "splits"})]))

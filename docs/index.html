@@ -92,7 +92,7 @@
   .klegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
   #kchart{position:relative}
   #kchart svg{display:block;width:100%}
-  .ktip{position:absolute;pointer-events:none;background:var(--green-900);color:#fff;border-radius:6px;padding:5px 9px;font-size:12px;white-space:nowrap;transform:translate(-50%,-115%)}
+  .ktip{position:absolute;pointer-events:none;background:#2a2e2c;color:#fff;border-radius:8px;padding:7px 14px;font-size:12px;white-space:nowrap;text-align:center;transform:translate(-50%,-125%);box-shadow:0 2px 8px rgba(0,0,0,.2)}
   .fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
   .fcard{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff}
   .fcard h3{margin:0;font-size:14px}.fcard .tg{font-size:12px;color:var(--ink-3)}
@@ -332,6 +332,7 @@ async function load(){
   S.econ = await getJSON("econ.json");
   S.hist = await getJSON("history.json");
   S.yoy = await getJSON("yoy.json");
+  S.eh = await getJSON("econ_history.json");
   S.hm = await getJSON("hotmoney.json");
   S.fc = await getJSON("forecast.json");
   renderFx(); renderUsd();
@@ -590,15 +591,17 @@ function econChange(r, max){
 const KEYS = ["gdp", "gdp_growth", "interest", "inflation", "unemployment", "reserves", "debt", "current_account"];
 const K = {sel: "interest", range: "10Y", style: "line"};
 const fmtK = (v, u) => v == null ? "–" : u === "egp_rate" ? v.toFixed(2) + " EGP" : fmtVal(v, u);
-const KSYM = ["ECONOMICS:EGGDP", "ECONOMICS:EGINTR", "ECONOMICS:EGIRYY", "ECONOMICS:EGCIR", "ECONOMICS:EGUR",
-  "ECONOMICS:EGFER", "ECONOMICS:EGGDG", "ECONOMICS:EGCA", "ECONOMICS:EGEXP", "ECONOMICS:EGIMP", "ECONOMICS:EGM2"];
-let kSym = "ECONOMICS:EGINTR";
+const KSYM = ["ECONOMICS:EGGDP", "ECONOMICS:EGGDPYY", "ECONOMICS:EGINTR", "ECONOMICS:EGIRYY", "ECONOMICS:EGCIR", "ECONOMICS:EGIRMM",
+  "ECONOMICS:EGUR", "ECONOMICS:EGFER", "ECONOMICS:EGGDG", "ECONOMICS:EGCA", "ECONOMICS:EGBOT", "ECONOMICS:EGEXP", "ECONOMICS:EGIMP",
+  "ECONOMICS:EGM2", "ECONOMICS:EGFDI"];
+let kSym = "ECONOMICS:EGINTR", kRange = "5Y";
 function renderKeys(){
-  const d = S.econ;
+  const d = S.econ, H = (S.eh && S.eh.series) || {};
   if (!d || !d.rows){ $("kCards").innerHTML = `<p class="note">Indicators will appear after the next automatic update.</p>`; return; }
-  const rows = KSYM.map(s => d.rows.find(r => r.symbol === s)).filter(Boolean);
+  const rows = KSYM.map(s => d.rows.find(r => r.symbol === s)).filter(r => r && H[r.symbol] && H[r.symbol].length);
+  if (!rows.length){ $("kCards").innerHTML = `<p class="note">Charts will appear after the next automatic update.</p>`; return; }
   if (!rows.find(r => r.symbol === kSym)) kSym = rows[0].symbol;
-  $("kNote").textContent = `Live from TradingView · figures checked ${cairo(d.updated)} Cairo`;
+  $("kNote").textContent = `Data: TradingView · checked ${cairo(d.updated)} Cairo, automatically every hour`;
   $("kCards").innerHTML = rows.map(r => {
     const diff = r.previous == null ? null : r.value - r.previous;
     const ch = diff == null || Math.abs(diff) < 1e-9 ? "No change from previous" :
@@ -607,30 +610,83 @@ function renderKeys(){
   }).join("");
   document.querySelectorAll(".kcard").forEach(b => b.onclick = () => { kSym = b.dataset.s; renderKeys(); });
   $("kPrev").onclick = () => $("kCards").scrollBy({left: -360}); $("kNext").onclick = () => $("kCards").scrollBy({left: 360});
-  $("kTools").innerHTML = ""; $("kLegend").innerHTML = "";
+  $("kTools").innerHTML = ["1Y", "5Y", "10Y", "All"].map(x => `<button data-r="${x}" class="${kRange === x ? "on" : ""}">${x}</button>`).join("");
+  document.querySelectorAll("#kTools [data-r]").forEach(b => b.onclick = () => { kRange = b.dataset.r; renderKeys(); });
   const r = rows.find(x => x.symbol === kSym);
-  $("kCap").textContent = `Chart: ${r.label} · vertical axis: ${r.unit === "%" ? "percent" : r.unit === "usd" ? "US dollars" : r.unit === "egp" ? "Egyptian pounds" : "value"} · horizontal axis: date · source: TradingView`;
-  if ($("kchart").dataset.sym !== kSym){
-    $("kchart").dataset.sym = kSym;
-    tvWidget($("kchart"), "embed-widget-symbol-overview.js", {symbols: [[r.label, kSym + "|60M"]], chartOnly: false, width: "100%", height: 420,
-      locale: "en", colorTheme: "light", autosize: false, showVolume: false, hideDateRanges: false, scalePosition: "right", scaleMode: "Normal",
-      fontFamily: "Inter, sans-serif", valuesTracking: "1", changeMode: "price-and-percent", chartType: "line", lineWidth: 2, lineType: 0,
-      color: "#006a4a", lineColor: "#006a4a", dateRanges: ["12m|1D", "60m|1W", "all|1M"]});
-  }
-  $("kSrc").textContent = `Chart and figures: TradingView (${r.description || r.label}). Use 1Y, 5Y or All on the chart to change the period.`;
+  const unitName = r.unit === "%" ? "percent" : r.unit === "usd" ? "US dollars" : r.unit === "egp" ? "Egyptian pounds" : "value";
+  $("kCap").textContent = `${r.label} · vertical axis: ${unitName} · horizontal axis: date of each official reading · hover any dot for its number`;
+  drawTV(r, H[r.symbol]);
+  $("kLegend").innerHTML = ""; $("kSrc").textContent = `Source: TradingView (${r.description || r.label}).`;
 }
+function drawTV(r, bars){
+  const el = $("kchart"), W = Math.max(320, el.clientWidth || 800), Hh = 340, m = {l: 70, r: 70, t: 24, b: 30};
+  const yrs = {"1Y": 1, "5Y": 5, "10Y": 10, "All": 99}[kRange];
+  const lastT = bars.at(-1)[0];
+  let pts = bars.filter(b => b[0] >= lastT - yrs * 365.25 * 864e2).map(([t, v]) => ({t: t * 1000, v}));
+  if (pts.length < 2) pts = bars.slice(-2).map(([t, v]) => ({t: t * 1000, v}));
+  const fmt = v => fmtVal(v, r.unit);
+  const t0 = pts[0].t, t1 = pts.at(-1).t;
+  let v0 = Math.min(...pts.map(p => p.v)), v1 = Math.max(...pts.map(p => p.v));
+  const raw = (v1 - v0) / 4 || Math.abs(v1) / 4 || 1, mag = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => k >= raw);
+  v0 = Math.floor(v0 / st) * st; v1 = Math.ceil(v1 / st) * st; if (v1 === v0) v1 = v0 + st;
+  const X = t => m.l + (t1 === t0 ? 0.5 : (t - t0) / (t1 - t0)) * (W - m.l - m.r), Y = v => m.t + (1 - (v - v0) / (v1 - v0)) * (Hh - m.t - m.b);
+  const ticks = []; for (let v = v0; v <= v1 + st / 2; v += st) ticks.push(v);
+  const y0 = new Date(t0).getFullYear(), y1 = new Date(t1).getFullYear(), ystep = Math.max(1, Math.ceil((y1 - y0 + 1) / 10));
+  const years = []; for (let y = y0 + 1; y <= y1; y += ystep) years.push(y);
+  const showAll = pts.length <= 16;
+  const lab = (p, i) => `<text x="${X(p.t)}" y="${Y(p.v) - 10}" text-anchor="${i === 0 ? "start" : i === pts.length - 1 ? "end" : "middle"}" font-size="11" font-weight="600" fill="#14231d">${fmt(p.v)}</text>`;
+  const imax = pts.reduce((a, p, i) => p.v > pts[a].v ? i : a, 0), imin = pts.reduce((a, p, i) => p.v < pts[a].v ? i : a, 0);
+  const labelled = showAll ? pts.map((_, i) => i) : [...new Set([0, imax, imin, pts.length - 1])];
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" height="${Hh}" role="img" aria-label="${esc(r.label)}">
+    ${ticks.map(t => `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#eef1f0" stroke-dasharray="3 4"/><text x="${W - m.r + 8}" y="${Y(t) + 4}" font-size="11" fill="#7c8a84">${fmt(t)}</text>`).join("")}
+    ${years.map(y => `<text x="${X(new Date(y, 0, 1).getTime())}" y="${Hh - 8}" text-anchor="middle" font-size="11" fill="#7c8a84">${y}</text>`).join("")}
+    <path d="${pts.map((p, i) => `${i ? "L" : "M"}${X(p.t)},${Y(p.v)}`).join("")}" fill="none" stroke="#006a4a" stroke-width="2"/>
+    ${pts.map(p => `<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="${pts.length > 60 ? 2.5 : 4}" fill="#006a4a" stroke="#fff" stroke-width="1.5"/>`).join("")}
+    ${labelled.map(i => lab(pts[i], i)).join("")}
+    <line id="kx" y1="${m.t}" y2="${Hh - m.b}" stroke="#9aa7a1" hidden/>
+    <rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${Hh - m.b}" fill="transparent" id="khit"/>
+  </svg><div class="ktip" id="ktip" hidden></div>`;
+  const tip = $("ktip"), kx = $("kx");
+  $("khit").onmousemove = e => {
+    const b = el.getBoundingClientRect(), sc = b.width / W, mx = (e.clientX - b.left) / sc;
+    const p = pts.reduce((a, q) => Math.abs(X(q.t) - mx) < Math.abs(X(a.t) - mx) ? q : a);
+    kx.removeAttribute("hidden"); kx.setAttribute("x1", X(p.t)); kx.setAttribute("x2", X(p.t));
+    tip.hidden = false; tip.style.left = X(p.t) * sc + "px"; tip.style.top = Y(p.v) * sc + "px";
+    tip.innerHTML = `<b style="font-size:14px">${fmt(p.v)}</b><br><span style="opacity:.75">${new Date(p.t).toLocaleDateString("en-GB", {day: "2-digit", month: "short", year: "2-digit"}).replace(/ (\d\d)$/, " '$1")}</span>`;
+  };
+  $("khit").onmouseleave = () => { tip.hidden = true; kx.setAttribute("hidden", ""); };
+}
+window.addEventListener("resize", () => { if (!$("econView").hidden && S.eh) renderKeys(); });
 function renderHot(){
   const d = S.hm;
-  if (!d){ $("hmBody").innerHTML = `<p class="note">Hot money reports will appear after the next automatic update.</p>`; return; }
-  $("hmNote").textContent = `From reliable outlets on this dashboard · last ${d.window_days} days · updated ${cairo(d.updated)} Cairo`;
-  const L = d.latest;
-  const tag = x => x === "inflow" ? `<span class="call down">Inflow</span>` : x === "outflow" ? `<span class="call up">Outflow</span>` : `<span class="call flat">Comment</span>`;
-  $("hmBody").innerHTML = `<div class="fc" style="margin-bottom:10px">
-      <div class="fcard"><h3>Latest reported flow</h3>${L ? `<div class="fnum"><b>${L.direction === "outflow" ? "−" : "+"}${fmtVal(L.amount_usd, "usd")}</b>${tag(L.direction)}</div><div class="tg">${esc(L.source || "")} · ${cairo(L.published)}</div>` : `<div class="tg" style="margin-top:8px">No figure reported yet in the period.</div>`}</div>
-      <div class="fcard"><h3>Direction of reports</h3><div class="fnum"><b>${d.inflow_reports}</b><span>inflow</span><b>${d.outflow_reports}</b><span>outflow</span></div><div class="tg">Stories in the last ${d.window_days} days</div></div>
+  if (!d || !("flows" in d)){ $("hmBody").innerHTML = `<p class="note">Hot money figures will appear after the next automatic update.</p>`; return; }
+  $("hmNote").textContent = `Figures as reported by reliable outlets · updated ${cairo(d.updated)} Cairo, automatically every hour`;
+  const T = d.total, F = d.latest_flow;
+  const sign = e => e.kind === "outflow" ? "−" : "+";
+  const tag = k => /^inflow/.test(k) ? `<span class="call down">Inflow</span>` : /^outflow/.test(k) ? `<span class="call up">Outflow</span>` : k === "total" ? `<span class="call flat">Total</span>` : `<span class="call flat">Comment</span>`;
+  const day = x => new Date(x).toLocaleDateString("en-GB", {day: "2-digit", month: "short", year: "numeric"});
+  const flows = d.flows.slice(0, 12).reverse();
+  let chart = `<p class="note">No reported flows with an amount yet.</p>`;
+  if (flows.length){
+    const W = 640, Hh = 210, m = {l: 10, r: 10, t: 26, b: 34}, bw = Math.min(60, (W - m.l - m.r) / flows.length - 10);
+    const mx = Math.max(...flows.map(f => f.amount_usd)), mid = m.t + (Hh - m.t - m.b) / 2, sc = (Hh - m.t - m.b) / 2 / mx;
+    chart = `<div class="cap">Reported hot money flows · bar height: amount in US dollars · above the line = money coming in, below = money leaving · horizontal axis: date reported</div>
+    <svg viewBox="0 0 ${W} ${Hh}" style="width:100%;max-width:${W}px;display:block">
+      <line x1="${m.l}" x2="${W - m.r}" y1="${mid}" y2="${mid}" stroke="#9aa7a1"/>
+      ${flows.map((f, i) => { const x = m.l + 5 + i * ((W - m.l - m.r) / flows.length), h = f.amount_usd * sc, up = f.kind === "inflow";
+        return `<g><title>${esc(f.title)}</title><rect x="${x}" y="${up ? mid - h : mid}" width="${bw}" height="${Math.max(2, h)}" rx="3" fill="${up ? "#006a4a" : "#c0392b"}"/>
+        <text x="${x + bw / 2}" y="${up ? mid - h - 6 : mid + h + 14}" text-anchor="middle" font-size="11" font-weight="700" fill="#14231d">${sign(f)}${fmtVal(f.amount_usd, "usd").replace(" USD", "")}</text>
+        <text x="${x + bw / 2}" y="${Hh - 6}" text-anchor="middle" font-size="10.5" fill="#7c8a84">${new Date(f.published).toLocaleDateString("en-GB", {day: "numeric", month: "short"})}</text></g>`; }).join("")}
+    </svg>`;
+  }
+  $("hmBody").innerHTML = `<div class="fc" style="margin-bottom:12px">
+      <div class="fcard"><h3>Total hot money in Egypt</h3><div class="tg">Foreign holdings of Egyptian treasury bills and bonds, latest reported</div>${T ? `<div class="fnum"><b>${fmtVal(T.amount_usd, "usd")}</b></div><div class="tg">${esc(T.source || "")} · ${day(T.published)} · <a href="${esc(T.link)}" target="_blank" rel="noopener">source</a></div>` : `<div class="tg" style="margin-top:8px">No total reported in the last year yet.</div>`}</div>
+      <div class="fcard"><h3>Latest reported flow</h3><div class="tg">Money entering or leaving Egyptian debt</div>${F ? `<div class="fnum"><b>${sign(F)}${fmtVal(F.amount_usd, "usd")}</b>${tag(F.kind)}</div><div class="tg">${esc(F.source || "")} · ${day(F.published)} · <a href="${esc(F.link)}" target="_blank" rel="noopener">source</a></div>` : `<div class="tg" style="margin-top:8px">None reported yet.</div>`}</div>
     </div>
-    ${d.items.length ? `<ul class="ev" style="margin:0;padding-left:18px">${d.items.slice(0, 8).map(i => `<li style="margin:4px 0">${tag(i.direction)} <a href="${esc(i.link)}" target="_blank" rel="noopener" dir="auto">${esc(i.title)}</a> <span class="tg">${esc(i.source || "")} · ${cairoDay(i.published)}</span></li>`).join("")}</ul>` : `<p class="note">No hot money stories in the period yet.</p>`}
-    <p class="note">Hot money means foreign investors' holdings of Egyptian treasury bills and bonds. TradingView doesn't publish this series, so the figures come from news reports. Amounts are as reported by each outlet.</p>`;
+    ${chart}
+    <h3 style="font-size:13.5px;margin:14px 0 4px">All hot money reports, newest first</h3>
+    <ul class="ev" style="margin:0;padding-left:18px">${d.reports.slice(0, 15).map(i => `<li style="margin:5px 0">${tag(i.kind)} ${i.amount_usd ? `<b>${i.kind === "outflow" ? "−" : ""}${fmtVal(i.amount_usd, "usd")}</b> · ` : ""}<a href="${esc(i.link)}" target="_blank" rel="noopener" dir="auto">${esc(i.title)}</a> <span class="tg">${esc(i.source || "")} · ${day(i.published)}</span></li>`).join("")}</ul>
+    <p class="note">Hot money is foreign investors' money in Egyptian treasury bills and bonds. TradingView and other free data services don't publish this series, so these numbers are the figures that reliable outlets report, each linked to its source. Flows reported over overlapping days can overlap, so they shouldn't be added together.</p>`;
 }
 function renderYoy(){
   const d = S.yoy;
@@ -672,8 +728,10 @@ function renderEcon(){
     const LD = (S.yoy && S.yoy.latest_dates) || {};
     const fresh = r => !LD[r.symbol] || (Date.now() - new Date(LD[r.symbol])) < 730 * 864e5;
     const asOf = r => LD[r.symbol] ? new Date(LD[r.symbol]).toLocaleDateString("en-GB", {month: "short", year: "numeric"}) : "–";
-    const hm = S.hm && S.hm.latest;
-    const hmRow = hm ? `<tr><td class="cur">Hot money (latest reported weekly flow)<small>${esc(hm.source || "")}, from the news</small></td><td class="px">${hm.direction === "outflow" ? "−" : "+"}${fmtVal(hm.amount_usd, "usd")}</td><td>–</td><td style="color:var(--ink-3)">${cairoDay(hm.published)}</td><td style="background:${hm.direction === "outflow" ? "#f3c9c9" : "#cfe6d8"};font-weight:600">${hm.direction === "outflow" ? "Outflow" : "Inflow"}</td></tr>` : "";
+    const hT = S.hm && S.hm.total, hF = S.hm && S.hm.latest_flow;
+    const mon2 = x => new Date(x).toLocaleDateString("en-GB", {month: "short", year: "numeric"});
+    const hmRow = (hT ? `<tr><td class="cur">Hot money: total foreign holdings of local debt<small>${esc(hT.source || "")}, as reported</small></td><td class="px">${fmtVal(hT.amount_usd, "usd")}</td><td>–</td><td style="color:var(--ink-3)">${mon2(hT.published)}</td><td style="color:var(--ink-3)">–</td></tr>` : "") +
+      (hF ? `<tr><td class="cur">Hot money: latest reported flow<small>${esc(hF.source || "")}, as reported</small></td><td class="px">${hF.kind === "outflow" ? "−" : "+"}${fmtVal(hF.amount_usd, "usd")}</td><td>–</td><td style="color:var(--ink-3)">${mon2(hF.published)}</td><td style="background:${hF.kind === "outflow" ? "#f3c9c9" : "#cfe6d8"};font-weight:600">${hF.kind === "outflow" ? "Outflow" : "Inflow"}</td></tr>` : "");
     $("econTable").innerHTML = `<table><thead><tr><th>Indicator</th><th>Latest</th><th>Previous</th><th>As of</th><th>Change</th></tr></thead><tbody>
       ${groups.map(g => `<tr><th class="grp" colspan="5">${esc(g)}</th></tr>` + d.rows.filter(r => r.group === g && fresh(r)).map(r =>
         `<tr title="${esc(r.description || "")}"><td class="cur">${esc(r.label)}</td><td class="px">${fmtVal(r.value, r.unit)}</td><td>${fmtVal(r.previous, r.unit)}</td><td style="color:var(--ink-3)">${asOf(r)}</td>${econChange(r, max)}</tr>`).join("") + (g === "Egypt" ? hmRow : "")).join("")}

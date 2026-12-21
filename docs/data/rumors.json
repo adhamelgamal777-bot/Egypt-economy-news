@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:00:35.456698+00:00",
+ "updated": "2026-12-21T06:00:14.357026+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 51,
+ "count": 52,
  "stories": [
   {
    "id": "efba1f20977c",
@@ -116,7 +116,7 @@
    "social": false,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 73,
-   "rank": 18.58
+   "rank": 18.05
   },
   {
    "id": "178174a3ba1e",
@@ -154,7 +154,7 @@
    "social": false,
    "first_seen": "2026-12-20T23:43:43.181154+00:00",
    "importance": 67,
-   "rank": 15.28
+   "rank": 14.85
   },
   {
    "id": "1a78b6f6641b",
@@ -188,7 +188,7 @@
    "social": false,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 59,
-   "rank": 13.46
+   "rank": 13.08
   },
   {
    "id": "9444cf67b8a0",
@@ -219,7 +219,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 81,
-   "rank": 12.9
+   "rank": 12.53
   },
   {
    "id": "9e5eda3035f1",
@@ -251,7 +251,7 @@
    "social": false,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 65,
-   "rank": 10.64
+   "rank": 10.34
   },
   {
    "id": "4c61c785653e",
@@ -281,7 +281,43 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 65,
-   "rank": 10.55
+   "rank": 10.26
+  },
+  {
+   "id": "6224775499cd",
+   "title": "الأهلي المصري يُنجز استحواذه على فروع بنك مصر في الإمارات",
+   "link": "https://enterpriseam.com/egypt-ar/2026/12/21/%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%8a%d9%8f%d9%86%d8%ac%d8%b2-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0%d9%87-%d8%b9%d9%84%d9%89-%d9%81%d8%b1%d9%88%d8%b9/",
+   "summary": "في عدد اليوم: تتجه محفظة اتصالات موني إلى تقديم منتجات استثمارية، علما بأنها استحوذت على 23% من محافظ الهاتف المحمول المسجلة في مصر خلال ...",
+   "source": "Enterprise",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T02:28:00+00:00",
+   "sources": [
+    "Enterprise",
+    "المال"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "المال",
+     "link": "https://almalnews.com/2155269/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%A3%D8%AA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9/"
+    }
+   ],
+   "rumor": "Under consideration",
+   "base": 22.3,
+   "plausibility": 73,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (Enterprise): +20",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-21T06:00:14.357026+00:00",
+   "importance": 64,
+   "rank": 10.07
   },
   {
    "id": "4a7dd3de1c20",
@@ -310,7 +346,7 @@
    "social": false,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 47,
-   "rank": 10.17
+   "rank": 9.88
   },
   {
    "id": "6d91103f355e",
@@ -344,7 +380,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 65,
-   "rank": 10.11
+   "rank": 9.83
   },
   {
    "id": "3f1ff77d3593",
@@ -376,7 +412,7 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 9.89
+   "rank": 9.61
   },
   {
    "id": "104a09b12e6c",
@@ -405,7 +441,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 48,
-   "rank": 9.81
+   "rank": 9.53
   },
   {
    "id": "e70e8a9a19b3",
@@ -435,7 +471,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 71,
-   "rank": 9.41
+   "rank": 9.14
   },
   {
    "id": "bf542b1334b5",
@@ -463,7 +499,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 41,
-   "rank": 8.97
+   "rank": 8.71
   },
   {
    "id": "ef88b088e424",
@@ -491,7 +527,7 @@
    "social": false,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 39,
-   "rank": 8.78
+   "rank": 8.54
   },
   {
    "id": "b3190240afeb",
@@ -520,7 +556,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 57,
-   "rank": 8.38
+   "rank": 8.14
   },
   {
    "id": "0333fabf5134",
@@ -548,7 +584,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 45,
-   "rank": 8.35
+   "rank": 8.11
   },
   {
    "id": "c06d64587c3d",
@@ -578,7 +614,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 57,
-   "rank": 8.2
+   "rank": 7.97
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -607,7 +643,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 7.92
+   "rank": 7.7
   },
   {
    "id": "fd9da7bc8886",
@@ -635,7 +671,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 53,
-   "rank": 7.8
+   "rank": 7.58
   },
   {
    "id": "2d13f9103482",
@@ -669,7 +705,7 @@
    "social": false,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 49,
-   "rank": 7.67
+   "rank": 7.46
   },
   {
    "id": "5265589a2b44",
@@ -698,7 +734,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 41,
-   "rank": 7.42
+   "rank": 7.21
   },
   {
    "id": "5bffb4acaa23",
@@ -727,7 +763,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 58,
-   "rank": 7.17
+   "rank": 6.96
   },
   {
    "id": "0ae0eb79b90e",
@@ -755,7 +791,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 34,
-   "rank": 7.0
+   "rank": 6.81
   },
   {
    "id": "48eee7fbd364",
@@ -785,7 +821,7 @@
    "social": false,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 70,
-   "rank": 6.85
+   "rank": 6.65
   },
   {
    "id": "1ff56585a79a",
@@ -814,7 +850,7 @@
    "social": false,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 58,
-   "rank": 6.37
+   "rank": 6.19
   },
   {
    "id": "04e301da14c4",
@@ -842,7 +878,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 34,
-   "rank": 6.29
+   "rank": 6.11
   },
   {
    "id": "c6d667b461c4",
@@ -870,7 +906,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 44,
-   "rank": 6.23
+   "rank": 6.05
   },
   {
    "id": "c5f6945e2d14",
@@ -899,7 +935,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 58,
-   "rank": 6.08
+   "rank": 5.9
   },
   {
    "id": "4cd6932f7614",
@@ -927,7 +963,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 5.9
+   "rank": 5.73
   },
   {
    "id": "0d0635d3f79f",
@@ -957,7 +993,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 46,
-   "rank": 5.8
+   "rank": 5.64
   },
   {
    "id": "b952cd33e90f",
@@ -985,7 +1021,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 5.18
+   "rank": 5.03
   },
   {
    "id": "52c384d79314",
@@ -1016,7 +1052,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 72,
-   "rank": 5.12
+   "rank": 4.97
   },
   {
    "id": "b46dbe3960e4",
@@ -1044,7 +1080,7 @@
    "social": false,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 48,
-   "rank": 4.8
+   "rank": 4.67
   },
   {
    "id": "8f11ef9aa5dd",
@@ -1075,7 +1111,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:33:17.484249+00:00",
    "importance": 64,
-   "rank": 4.58
+   "rank": 4.45
   },
   {
    "id": "8469dc821b31",
@@ -1103,7 +1139,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 4.54
+   "rank": 4.41
   },
   {
    "id": "50b4c8e14492",
@@ -1132,7 +1168,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
-   "rank": 4.54
+   "rank": 4.41
   },
   {
    "id": "f53d9684d831",
@@ -1161,7 +1197,7 @@
    "social": false,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 56,
-   "rank": 4.52
+   "rank": 4.39
   },
   {
    "id": "e9e931b69d9d",
@@ -1189,7 +1225,7 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 4.47
+   "rank": 4.35
   },
   {
    "id": "16248525a647",
@@ -1217,7 +1253,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 4.42
+   "rank": 4.29
   },
   {
    "id": "eb0dc5fc0973",
@@ -1249,7 +1285,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 4.22
+   "rank": 4.1
   },
   {
    "id": "b9a0c7eab7c3",
@@ -1279,7 +1315,7 @@
    "social": false,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 75,
-   "rank": 4.19
+   "rank": 4.07
   },
   {
    "id": "d5c7b9c08fcb",
@@ -1307,7 +1343,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 3.87
+   "rank": 3.76
   },
   {
    "id": "d0d7a92f61da",
@@ -1336,7 +1372,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 70,
-   "rank": 3.83
+   "rank": 3.72
   },
   {
    "id": "770f4ac2c496",
@@ -1373,7 +1409,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 62,
-   "rank": 3.81
+   "rank": 3.71
   },
   {
    "id": "cf61eed20341",
@@ -1401,7 +1437,7 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 40,
-   "rank": 3.65
+   "rank": 3.54
   },
   {
    "id": "3cf86bd82b31",
@@ -1429,7 +1465,7 @@
    "social": false,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 30,
-   "rank": 3.43
+   "rank": 3.34
   },
   {
    "id": "d1ca7680dfe7",
@@ -1460,7 +1496,7 @@
    "social": false,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 58,
-   "rank": 3.19
+   "rank": 3.1
   },
   {
    "id": "abb9f5a48280",
@@ -1488,7 +1524,7 @@
    "social": false,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 34,
-   "rank": 3.03
+   "rank": 2.94
   },
   {
    "id": "248d94f10662",
@@ -1516,7 +1552,7 @@
    "social": false,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 34,
-   "rank": 3.0
+   "rank": 2.91
   },
   {
    "id": "2c153b1792f8",
@@ -1544,7 +1580,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 51,
-   "rank": 2.5
+   "rank": 2.43
   },
   {
    "id": "657b13c6b5b4",
@@ -1572,7 +1608,7 @@
    "social": false,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 49,
-   "rank": 2.15
+   "rank": 2.09
   },
   {
    "id": "af4e4e8945de",
@@ -1601,7 +1637,7 @@
    "social": false,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 31,
-   "rank": 1.44
+   "rank": 1.4
   }
  ]
 }

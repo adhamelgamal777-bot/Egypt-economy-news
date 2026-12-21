@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T01:30:20.010961+00:00",
+ "updated": "2026-12-21T02:37:48.325234+00:00",
  "title": "US economy",
- "count": 169,
+ "count": 174,
  "stories": [
   {
    "id": "b30416fc6341",
@@ -26,7 +26,7 @@
    "base": 26.5,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 70,
-   "rank": 22.6
+   "rank": 21.88
   },
   {
    "id": "1b5a56216695",
@@ -50,7 +50,7 @@
    "base": 25.88,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 69,
-   "rank": 19.55
+   "rank": 18.93
   },
   {
    "id": "b0f71a2a4b86",
@@ -73,13 +73,59 @@
    "base": 26.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 70,
-   "rank": 18.74
+   "rank": 18.14
+  },
+  {
+   "id": "66b88aa789de",
+   "title": "Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge",
+   "link": "https://www.msn.com/en-us/money/economy/indian-rupee-may-stumble-on-upbeat-dollar-bonds-seen-falling-amid-oil-surge/ar-AA2k0eS2",
+   "summary": "By Dharamraj Dhutia and Jaspreet Kalra MUMBAI, Dec 21 (Reuters) - The Indian rupee is expected to be rangebound this week with traders keeping tabs on the US dollar's rally, while bonds are expected ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Dollar & yields",
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T17:34:25+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 23.38,
+   "first_seen": "2026-12-21T02:37:48.325234+00:00",
+   "importance": 65,
+   "rank": 18.0
+  },
+  {
+   "id": "438fd6920f2a",
+   "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
+   "summary": "Copper extended its rebound from a one-year low, as a weaker dollar aided demand and the shutdown at an Anglo American Plc mine in Chile added to global supply concerns.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Dollar & yields",
+    "Fiscal & debt"
+   ],
+   "published": "2026-12-21T02:35:38+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.75,
+   "first_seen": "2026-12-21T02:37:48.325234+00:00",
+   "importance": 55,
+   "rank": 17.73
   },
   {
    "id": "bc16e8a5ae2b",
-   "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+   "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
    "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-   "summary": "Gold steadied as traders assessed the impact of a stronger dollar ahead of key US inflation data this week.",
+   "summary": "Gold was steady — after a weekly loss — as a rally in the dollar moderated ahead of US inflation data due this week.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
@@ -96,7 +142,7 @@
    "base": 19.0,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 58,
-   "rank": 18.05
+   "rank": 17.48
   },
   {
    "id": "a8222ac5b83f",
@@ -118,7 +164,7 @@
    "base": 25.85,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 69,
-   "rank": 16.52
+   "rank": 15.99
   },
   {
    "id": "8065124692a1",
@@ -141,7 +187,7 @@
    "base": 28.15,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 72,
-   "rank": 16.51
+   "rank": 15.99
   },
   {
    "id": "5d5b99d69102",
@@ -164,13 +210,13 @@
    "base": 19.0,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 58,
-   "rank": 15.02
+   "rank": 14.54
   },
   {
    "id": "aaa79a5820cc",
-   "title": "Asian Stocks Track US Peers Higher, Oil Advances: Markets Wrap",
+   "title": "Asian Stocks Rise After US Rally, Oil Advances: Markets Wrap",
    "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
-   "summary": "Asian stocks rose, following Friday’s rally on Wall Street, as largely positive updates on artificial intelligence projects last week boosted sentiment. Investors shrugged off new US legislation aimed at curbing China’s access to AI technology.",
+   "summary": "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week boosted sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
@@ -187,7 +233,7 @@
    "base": 15.88,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 51,
-   "rank": 14.38
+   "rank": 13.92
   },
   {
    "id": "19882a549c2e",
@@ -210,7 +256,7 @@
    "base": 20.67,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 61,
-   "rank": 12.23
+   "rank": 11.84
   },
   {
    "id": "0625011f351e",
@@ -232,7 +278,7 @@
    "base": 12.75,
    "first_seen": "2026-12-20T23:43:43.181154+00:00",
    "importance": 44,
-   "rank": 11.89
+   "rank": 11.51
   },
   {
    "id": "a6447f7b716c",
@@ -254,7 +300,7 @@
    "base": 16.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 53,
-   "rank": 11.67
+   "rank": 11.29
   },
   {
    "id": "36386fd47c9a",
@@ -277,7 +323,7 @@
    "base": 18.0,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 56,
-   "rank": 10.74
+   "rank": 10.4
   },
   {
    "id": "67446786283f",
@@ -300,7 +346,7 @@
    "base": 18.0,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 56,
-   "rank": 10.55
+   "rank": 10.21
   },
   {
    "id": "c7e4bf89d14a",
@@ -323,7 +369,29 @@
    "base": 16.0,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 52,
-   "rank": 10.53
+   "rank": 10.19
+  },
+  {
+   "id": "7fd2b0a261af",
+   "title": "Rupee likely to weaken on return of oil risks, trading activity set to thin",
+   "link": "https://www.msn.com/en-us/news/other/rupee-likely-to-weaken-on-return-of-oil-risks-trading-activity-set-to-thin/ar-AA2k0Ll5",
+   "summary": "By Nimesh Vora MUMBAI, Dec 21 (Reuters) - The Indian rupee is set to come under pressure at the open on Monday following a resurgence in oil-related risks, though holiday-thinned trading volumes are ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T18:11:23+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-21T02:37:48.325234+00:00",
+   "importance": 44,
+   "rank": 9.99
   },
   {
    "id": "4cc3a9fbdf57",
@@ -345,7 +413,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 48,
-   "rank": 10.26
+   "rank": 9.93
   },
   {
    "id": "84130f42ea92",
@@ -367,7 +435,7 @@
    "base": 19.0,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 58,
-   "rank": 9.75
+   "rank": 9.44
   },
   {
    "id": "7ce8a61ba4cf",
@@ -389,7 +457,7 @@
    "base": 12.75,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 44,
-   "rank": 9.7
+   "rank": 9.39
   },
   {
    "id": "2fc30d2d5c09",
@@ -411,7 +479,7 @@
    "base": 15.55,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 51,
-   "rank": 9.59
+   "rank": 9.29
   },
   {
    "id": "1c75ce63150f",
@@ -434,7 +502,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 62,
-   "rank": 9.44
+   "rank": 9.14
   },
   {
    "id": "5bffb4acaa23",
@@ -458,7 +526,51 @@
    "base": 22.4,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 64,
-   "rank": 9.28
+   "rank": 8.98
+  },
+  {
+   "id": "fef318f395e1",
+   "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+   "link": "https://www.cnbc.com/2026/12/21/oil-price-today-wti-brent-hormuz.html",
+   "summary": "Oil rose in early trade Monday on persistent concerns about attacks on oil and gas facilities and tankers by Iran and Yemen's Iran-aligned Houthis.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T16:00:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.05,
+   "first_seen": "2026-12-21T02:37:48.325234+00:00",
+   "importance": 42,
+   "rank": 8.86
+  },
+  {
+   "id": "bf16e47f2912",
+   "title": "Oil surplus looms in 2027 on rising supply, weak Asian demand: Expert",
+   "link": "https://www.cnbc.com/video/2026/12/21/oil-surplus-looms-in-2027-on-rising-supply-weak-asian-demand-expert.html",
+   "summary": "Lipow Oil Associates' Andy Lipow sees crude prices falling to $80–$85 if shipping disruptions ease, and rising to $95–$100 if attacks intensify.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T16:00:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.05,
+   "first_seen": "2026-12-21T02:37:48.325234+00:00",
+   "importance": 42,
+   "rank": 8.86
   },
   {
    "id": "7cb7005e0191",
@@ -480,7 +592,7 @@
    "base": 17.5,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 55,
-   "rank": 9.12
+   "rank": 8.83
   },
   {
    "id": "b5aa97d2b8cb",
@@ -503,12 +615,12 @@
    "base": 24.0,
    "first_seen": "2026-12-20T06:53:44.492669+00:00",
    "importance": 66,
-   "rank": 9.12
+   "rank": 8.83
   },
   {
    "id": "a025f2898fca",
    "title": "خبير اقتصادي: ارتفاع تكاليف تأمين ناقلات النفط يهدد التضخم العالمي",
-   "link": "https://www.youm7.com/story/2026/12/21/خبير-اقتصادي-ارتفاع-تكاليف-تأمين-ناقلات-النفط-يهدد-التضخم-العالمي/7662527",
+   "link": "https://www.youm7.com/story/2026/12/21/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AA%D9%83%D8%A7%D9%84%D9%8A%D9%81-%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A/7662527",
    "summary": "حذر الدكتور أحمد معطي، الخبير الاقتصادي، من تداعيات ارتفاع تكاليف نقل وتأمين شحنات النفط على معدلات التضخم العالمي، مؤكدًا أن أزمة الطاقة الحالية لم تعد مرتبطة فقط بتوافر الإمدادات، ...",
    "source": "اليوم السابع",
    "lang": "ar",
@@ -526,7 +638,7 @@
    "base": 17.5,
    "first_seen": "2026-12-20T22:48:36.881035+00:00",
    "importance": 55,
-   "rank": 8.88
+   "rank": 8.59
   },
   {
    "id": "74a96b1d717e",
@@ -549,7 +661,7 @@
    "base": 27.75,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 72,
-   "rank": 8.87
+   "rank": 8.58
   },
   {
    "id": "ad605bcb8194",
@@ -571,7 +683,7 @@
    "base": 15.25,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 50,
-   "rank": 8.68
+   "rank": 8.4
   },
   {
    "id": "ed9cdf9517a9",
@@ -593,7 +705,7 @@
    "base": 11.0,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 39,
-   "rank": 8.36
+   "rank": 8.09
   },
   {
    "id": "f5e4e4951dbf",
@@ -616,7 +728,7 @@
    "base": 14.92,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 49,
-   "rank": 8.25
+   "rank": 7.99
   },
   {
    "id": "7d2ad791fd86",
@@ -638,7 +750,7 @@
    "base": 11.35,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 40,
-   "rank": 8.23
+   "rank": 7.97
   },
   {
    "id": "ba8cef1bc0c9",
@@ -660,7 +772,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T05:39:26.867446+00:00",
    "importance": 48,
-   "rank": 8.15
+   "rank": 7.89
   },
   {
    "id": "ce0ef1f27ffd",
@@ -682,7 +794,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 48,
-   "rank": 8.15
+   "rank": 7.89
   },
   {
    "id": "90f4c1c2228f",
@@ -704,7 +816,7 @@
    "base": 14.45,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 48,
-   "rank": 7.62
+   "rank": 7.38
   },
   {
    "id": "5d27bc1e604f",
@@ -726,7 +838,7 @@
    "base": 15.55,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 51,
-   "rank": 7.5
+   "rank": 7.26
   },
   {
    "id": "a849acc8067b",
@@ -748,7 +860,7 @@
    "base": 10.25,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 37,
-   "rank": 7.47
+   "rank": 7.23
   },
   {
    "id": "0161743fad6d",
@@ -771,7 +883,7 @@
    "base": 15.03,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 49,
-   "rank": 7.45
+   "rank": 7.22
   },
   {
    "id": "7e4b0ef23ab3",
@@ -793,7 +905,7 @@
    "base": 12.0,
    "first_seen": "2026-12-20T18:18:56.528308+00:00",
    "importance": 42,
-   "rank": 7.45
+   "rank": 7.21
   },
   {
    "id": "5399a51c7c32",
@@ -815,7 +927,7 @@
    "base": 21.0,
    "first_seen": "2026-12-20T08:45:29.979495+00:00",
    "importance": 62,
-   "rank": 7.11
+   "rank": 6.88
   },
   {
    "id": "83d06cc7de2d",
@@ -837,7 +949,7 @@
    "base": 13.5,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
-   "rank": 7.04
+   "rank": 6.82
   },
   {
    "id": "eb5bd1e943e4",
@@ -859,7 +971,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 58,
-   "rank": 6.99
+   "rank": 6.77
   },
   {
    "id": "391135d6783b",
@@ -881,7 +993,7 @@
    "base": 13.5,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 46,
-   "rank": 6.82
+   "rank": 6.6
   },
   {
    "id": "952ca76ee6c2",
@@ -903,7 +1015,7 @@
    "base": 10.65,
    "first_seen": "2026-12-20T18:18:56.528308+00:00",
    "importance": 38,
-   "rank": 6.79
+   "rank": 6.57
   },
   {
    "id": "d0da60c95f81",
@@ -925,7 +1037,7 @@
    "base": 12.05,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 42,
-   "rank": 6.58
+   "rank": 6.37
   },
   {
    "id": "25eaf46938c6",
@@ -948,7 +1060,7 @@
    "base": 17.22,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 54,
-   "rank": 6.42
+   "rank": 6.22
   },
   {
    "id": "db7ed286e6ce",
@@ -970,7 +1082,7 @@
    "base": 8.6,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 32,
-   "rank": 6.37
+   "rank": 6.17
   },
   {
    "id": "8d3af5f4d44a",
@@ -993,7 +1105,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 62,
-   "rank": 6.05
+   "rank": 5.85
   },
   {
    "id": "373e09184199",
@@ -1015,7 +1127,7 @@
    "base": 14.0,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 47,
-   "rank": 5.99
+   "rank": 5.8
   },
   {
    "id": "ce4d27d18286",
@@ -1037,7 +1149,7 @@
    "base": 11.35,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 40,
-   "rank": 5.97
+   "rank": 5.78
   },
   {
    "id": "e875a593fe4c",
@@ -1059,12 +1171,12 @@
    "base": 18.95,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 58,
-   "rank": 5.93
+   "rank": 5.74
   },
   {
    "id": "be765b829be7",
    "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-   "link": "https://www.msn.com/en-us/news/other/holiday-lights-after-all-wall-street-eyes-odds-of-a-santa-claus-rally-amid-recent-ai-trade-shakiness/ar-AA2jZL4c",
+   "link": "https://www.msn.com/en-us/money/top-stocks/holiday-lights-after-all-wall-street-eyes-odds-of-a-santa-claus-rally-amid-recent-ai-trade-shakiness/ar-AA2jZL4c",
    "summary": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
    "source": "Yahoo Finance",
    "lang": "en",
@@ -1081,7 +1193,7 @@
    "base": 9.0,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 34,
-   "rank": 5.83
+   "rank": 5.65
   },
   {
    "id": "f1b90b6d8b17",
@@ -1103,7 +1215,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T16:44:22.099484+00:00",
    "importance": 48,
-   "rank": 5.62
+   "rank": 5.44
   },
   {
    "id": "9b1cfb632cbd",
@@ -1125,7 +1237,7 @@
    "base": 15.25,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 50,
-   "rank": 5.62
+   "rank": 5.44
   },
   {
    "id": "214908c44096",
@@ -1147,7 +1259,7 @@
    "base": 14.5,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 48,
-   "rank": 5.51
+   "rank": 5.33
   },
   {
    "id": "59aa2599951c",
@@ -1170,7 +1282,7 @@
    "base": 18.57,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 5.49
+   "rank": 5.32
   },
   {
    "id": "d569d43f6b3d",
@@ -1192,7 +1304,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 5.47
+   "rank": 5.3
   },
   {
    "id": "c9421b97e6f3",
@@ -1215,7 +1327,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 62,
-   "rank": 5.45
+   "rank": 5.28
   },
   {
    "id": "c5f6945e2d14",
@@ -1237,7 +1349,7 @@
    "base": 15.55,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 51,
-   "rank": 5.44
+   "rank": 5.26
   },
   {
    "id": "69d6e584ce15",
@@ -1261,7 +1373,7 @@
    "base": 19.4,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 59,
-   "rank": 5.42
+   "rank": 5.24
   },
   {
    "id": "4b4c783ee9f8",
@@ -1285,7 +1397,7 @@
    "base": 24.62,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 67,
-   "rank": 5.36
+   "rank": 5.19
   },
   {
    "id": "d5a32ca0f707",
@@ -1309,7 +1421,7 @@
    "base": 24.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 66,
-   "rank": 5.35
+   "rank": 5.18
   },
   {
    "id": "283a3cb40243",
@@ -1331,7 +1443,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T16:44:22.099484+00:00",
    "importance": 58,
-   "rank": 5.31
+   "rank": 5.14
   },
   {
    "id": "d58c06b0244b",
@@ -1354,7 +1466,7 @@
    "base": 16.5,
    "first_seen": "2026-12-19T18:42:04.174231+00:00",
    "importance": 53,
-   "rank": 5.29
+   "rank": 5.12
   },
   {
    "id": "660440d74810",
@@ -1377,7 +1489,7 @@
    "base": 30.01,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 74,
-   "rank": 5.19
+   "rank": 5.02
   },
   {
    "id": "e5a76c3a0e53",
@@ -1400,7 +1512,7 @@
    "base": 22.38,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 64,
-   "rank": 5.13
+   "rank": 4.96
   },
   {
    "id": "b5649e8512d4",
@@ -1423,7 +1535,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 55,
-   "rank": 5.07
+   "rank": 4.9
   },
   {
    "id": "3a5c9bca8cf4",
@@ -1445,7 +1557,7 @@
    "base": 13.0,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 45,
-   "rank": 4.94
+   "rank": 4.78
   },
   {
    "id": "346c5c4baee8",
@@ -1467,7 +1579,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 56,
-   "rank": 4.73
+   "rank": 4.58
   },
   {
    "id": "de026b6a6d30",
@@ -1489,7 +1601,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 44,
-   "rank": 4.72
+   "rank": 4.57
   },
   {
    "id": "084ee3a17fcb",
@@ -1511,7 +1623,7 @@
    "base": 12.4,
    "first_seen": "2026-12-20T06:53:44.492669+00:00",
    "importance": 43,
-   "rank": 4.71
+   "rank": 4.56
   },
   {
    "id": "e0905f53d778",
@@ -1533,7 +1645,7 @@
    "base": 12.4,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 43,
-   "rank": 4.71
+   "rank": 4.56
   },
   {
    "id": "dcb1b0aba352",
@@ -1555,7 +1667,7 @@
    "base": 13.5,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 46,
-   "rank": 4.71
+   "rank": 4.56
   },
   {
    "id": "d653c9c264f5",
@@ -1577,7 +1689,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 44,
-   "rank": 4.45
+   "rank": 4.31
   },
   {
    "id": "4d1c01de7c17",
@@ -1599,7 +1711,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 37,
-   "rank": 4.37
+   "rank": 4.23
   },
   {
    "id": "4934f33a9846",
@@ -1621,7 +1733,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 48,
-   "rank": 4.35
+   "rank": 4.21
   },
   {
    "id": "cc2f34f18367",
@@ -1643,7 +1755,7 @@
    "base": 14.96,
    "first_seen": "2026-12-19T17:40:23.761540+00:00",
    "importance": 49,
-   "rank": 4.33
+   "rank": 4.19
   },
   {
    "id": "0488e6c5b394",
@@ -1665,7 +1777,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 41,
-   "rank": 4.13
+   "rank": 4.0
   },
   {
    "id": "ffd3db7a9d54",
@@ -1687,7 +1799,7 @@
    "base": 20.5,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 61,
-   "rank": 4.01
+   "rank": 3.88
   },
   {
    "id": "079d76be574f",
@@ -1709,7 +1821,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 44,
-   "rank": 3.96
+   "rank": 3.83
   },
   {
    "id": "54a61cac7dfd",
@@ -1731,7 +1843,7 @@
    "base": 12.25,
    "first_seen": "2026-12-19T18:42:04.174231+00:00",
    "importance": 43,
-   "rank": 3.95
+   "rank": 3.82
   },
   {
    "id": "4b23be3e8137",
@@ -1753,7 +1865,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T09:40:08.267618+00:00",
    "importance": 52,
-   "rank": 3.92
+   "rank": 3.79
   },
   {
    "id": "74b53b27fa8b",
@@ -1777,7 +1889,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 56,
-   "rank": 3.88
+   "rank": 3.76
   },
   {
    "id": "964f7fd2e53c",
@@ -1799,7 +1911,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 48,
-   "rank": 3.8
+   "rank": 3.68
   },
   {
    "id": "6d826534776b",
@@ -1822,7 +1934,7 @@
    "base": 21.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 62,
-   "rank": 3.72
+   "rank": 3.6
   },
   {
    "id": "fd9c9d2a46c7",
@@ -1844,7 +1956,7 @@
    "base": 11.0,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 39,
-   "rank": 3.68
+   "rank": 3.56
   },
   {
    "id": "b3ba9d6b03c1",
@@ -1866,7 +1978,7 @@
    "base": 10.25,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 37,
-   "rank": 3.68
+   "rank": 3.56
   },
   {
    "id": "cf61eed20341",
@@ -1888,7 +2000,7 @@
    "base": 10.3,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 37,
-   "rank": 3.66
+   "rank": 3.54
   },
   {
    "id": "009ac9f74daf",
@@ -1910,7 +2022,7 @@
    "base": 9.25,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 3.63
+   "rank": 3.52
   },
   {
    "id": "b435de71392d",
@@ -1932,7 +2044,7 @@
    "base": 5.15,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 21,
-   "rank": 3.58
+   "rank": 3.46
   },
   {
    "id": "172f0ccc5c66",
@@ -1955,7 +2067,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 3.55
+   "rank": 3.43
   },
   {
    "id": "161c2ab4fd99",
@@ -1977,7 +2089,7 @@
    "base": 18.46,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 57,
-   "rank": 3.53
+   "rank": 3.42
   },
   {
    "id": "e258593bc3dc",
@@ -2000,7 +2112,7 @@
    "base": 18.34,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 57,
-   "rank": 3.48
+   "rank": 3.37
   },
   {
    "id": "655058423e97",
@@ -2023,7 +2135,7 @@
    "base": 25.4,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 68,
-   "rank": 3.48
+   "rank": 3.37
   },
   {
    "id": "b9dd61480ff1",
@@ -2046,7 +2158,7 @@
    "base": 18.37,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 57,
-   "rank": 3.44
+   "rank": 3.33
   },
   {
    "id": "5712eaf468a5",
@@ -2070,7 +2182,7 @@
    "base": 9.01,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 34,
-   "rank": 3.37
+   "rank": 3.27
   },
   {
    "id": "a120a973dae3",
@@ -2092,7 +2204,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 3.32
+   "rank": 3.22
   },
   {
    "id": "8fe7dc4be1a5",
@@ -2118,7 +2230,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T23:58:06.362535+00:00",
    "importance": 43,
-   "rank": 3.29
+   "rank": 3.18
   },
   {
    "id": "d9d7076d19ac",
@@ -2141,7 +2253,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 3.28
+   "rank": 3.18
   },
   {
    "id": "7b4e4324056b",
@@ -2164,7 +2276,7 @@
    "base": 22.6,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 64,
-   "rank": 3.27
+   "rank": 3.16
   },
   {
    "id": "224c0f83dd14",
@@ -2186,7 +2298,7 @@
    "base": 20.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 3.25
+   "rank": 3.15
   },
   {
    "id": "21292422fb29",
@@ -2208,96 +2320,7 @@
    "base": 19.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 58,
-   "rank": 3.22
-  },
-  {
-   "id": "c9272bd09edc",
-   "title": "Oil terminal reopens after two years",
-   "link": "https://www.msn.com/en-us/news/other/oil-terminal-reopens-after-two-years/ar-AA2jVyGL",
-   "summary": "Cumbria's only oil terminal operates again two years after being axed by the giant Petroineos firm.",
-   "source": "BBC",
-   "lang": "en",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-19T04:25:38+00:00",
-   "sources": [
-    "BBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.7,
-   "first_seen": "2026-12-19T12:50:41.666024+00:00",
-   "importance": 41,
-   "rank": 3.18
-  },
-  {
-   "id": "b6eb216a8388",
-   "title": "54.10 جنيه سعر الدولار فى البنك التجارى الدولى cib اليوم السبت",
-   "link": "https://www.youm7.com/story/2026/12/19/54-10-%D8%AC%D9%86%D9%8A%D9%87-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89-cib/7660780",
-   "summary": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم السبت 19 ديسمبر 2026، في البنك التجارى الدولى عند 54.10 جنيه للشراء، و54.20 جنيه للبيع ...",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Dollar & yields"
-   ],
-   "published": "2026-12-19T10:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.96,
-   "first_seen": "2026-12-19T18:12:41.734063+00:00",
-   "importance": 36,
-   "rank": 3.18
-  },
-  {
-   "id": "f76f80f1d612",
-   "title": "Global central banks enter 2027 at different hike speeds",
-   "link": "https://www.msn.com/en-us/money/companies/global-central-banks-enter-2027-at-different-hike-speeds/ar-AA2jRtUS",
-   "summary": "By Howard Schneider, William Schomberg and Balazs Koranyi WASHINGTON/LONDON/FRANKFURT, Dec 18 (Reuters) - The world's top central banks head into 2027 with the US Federal Reserve and Bank of Japan ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T16:00:00+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.5,
-   "first_seen": "2026-12-19T16:06:20.102498+00:00",
-   "importance": 53,
-   "rank": 3.13
-  },
-  {
-   "id": "be050efd918c",
-   "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
-   "link": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-   "summary": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.",
-   "source": "New York Times",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates",
-    "Markets"
-   ],
-   "published": "2026-12-18T13:26:00+00:00",
-   "sources": [
-    "New York Times"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.75,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 55,
-   "rank": 3.13
+   "rank": 3.11
   },
   {
    "id": "ba6567609c10",
@@ -2323,6 +2346,95 @@
    "rank": 3.1
   },
   {
+   "id": "c9272bd09edc",
+   "title": "Oil terminal reopens after two years",
+   "link": "https://www.msn.com/en-us/news/other/oil-terminal-reopens-after-two-years/ar-AA2jVyGL",
+   "summary": "Cumbria's only oil terminal operates again two years after being axed by the giant Petroineos firm.",
+   "source": "BBC",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-19T04:25:38+00:00",
+   "sources": [
+    "BBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.7,
+   "first_seen": "2026-12-19T12:50:41.666024+00:00",
+   "importance": 41,
+   "rank": 3.08
+  },
+  {
+   "id": "b6eb216a8388",
+   "title": "54.10 جنيه سعر الدولار فى البنك التجارى الدولى cib اليوم السبت",
+   "link": "https://www.youm7.com/story/2026/12/19/54-10-%D8%AC%D9%86%D9%8A%D9%87-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89-cib/7660780",
+   "summary": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم السبت 19 ديسمبر 2026، في البنك التجارى الدولى عند 54.10 جنيه للشراء، و54.20 جنيه للبيع ...",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-19T10:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.96,
+   "first_seen": "2026-12-19T18:12:41.734063+00:00",
+   "importance": 36,
+   "rank": 3.08
+  },
+  {
+   "id": "f76f80f1d612",
+   "title": "Global central banks enter 2027 at different hike speeds",
+   "link": "https://www.msn.com/en-us/money/companies/global-central-banks-enter-2027-at-different-hike-speeds/ar-AA2jRtUS",
+   "summary": "By Howard Schneider, William Schomberg and Balazs Koranyi WASHINGTON/LONDON/FRANKFURT, Dec 18 (Reuters) - The world's top central banks head into 2027 with the US Federal Reserve and Bank of Japan ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T16:00:00+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.5,
+   "first_seen": "2026-12-19T16:06:20.102498+00:00",
+   "importance": 53,
+   "rank": 3.03
+  },
+  {
+   "id": "be050efd918c",
+   "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+   "link": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+   "summary": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.",
+   "source": "New York Times",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "Markets"
+   ],
+   "published": "2026-12-18T13:26:00+00:00",
+   "sources": [
+    "New York Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.75,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 55,
+   "rank": 3.03
+  },
+  {
    "id": "69d489cc9504",
    "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
    "link": "https://finance.yahoo.com/markets/stocks/articles/perella-weinberg-stock-plunge-exposes-204700274.html",
@@ -2343,7 +2455,7 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 3.09
+   "rank": 2.99
   },
   {
    "id": "4b6768065a07",
@@ -2365,7 +2477,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T18:18:44.615510+00:00",
    "importance": 48,
-   "rank": 3.09
+   "rank": 2.99
   },
   {
    "id": "97dae669e674",
@@ -2388,7 +2500,7 @@
    "base": 17.0,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 54,
-   "rank": 3.08
+   "rank": 2.99
   },
   {
    "id": "260f44115925",
@@ -2410,7 +2522,7 @@
    "base": 17.86,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 3.05
+   "rank": 2.95
   },
   {
    "id": "f8b65e84833d",
@@ -2434,7 +2546,7 @@
    "base": 11.14,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 40,
-   "rank": 3.05
+   "rank": 2.95
   },
   {
    "id": "b176ba5e8757",
@@ -2457,7 +2569,7 @@
    "base": 20.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 60,
-   "rank": 2.97
+   "rank": 2.87
   },
   {
    "id": "a8cc225ca0dd",
@@ -2479,7 +2591,7 @@
    "base": 7.8,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 30,
-   "rank": 2.96
+   "rank": 2.87
   },
   {
    "id": "fc27eac17ee4",
@@ -2502,7 +2614,7 @@
    "base": 17.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 55,
-   "rank": 2.96
+   "rank": 2.87
   },
   {
    "id": "8841525a9e21",
@@ -2524,7 +2636,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 2.95
+   "rank": 2.86
   },
   {
    "id": "cb929155a0c7",
@@ -2546,7 +2658,7 @@
    "base": 15.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 51,
-   "rank": 2.94
+   "rank": 2.84
   },
   {
    "id": "84b746e44244",
@@ -2569,7 +2681,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T18:42:04.174231+00:00",
    "importance": 42,
-   "rank": 2.87
+   "rank": 2.78
   },
   {
    "id": "f4f8b32fb5af",
@@ -2591,7 +2703,7 @@
    "base": 22.6,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 64,
-   "rank": 2.86
+   "rank": 2.77
   },
   {
    "id": "ba70a96d4f43",
@@ -2614,7 +2726,7 @@
    "base": 22.44,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 64,
-   "rank": 2.85
+   "rank": 2.75
   },
   {
    "id": "f2161d6e4655",
@@ -2636,7 +2748,7 @@
    "base": 16.35,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 52,
-   "rank": 2.83
+   "rank": 2.73
   },
   {
    "id": "69d01eb7b19a",
@@ -2658,7 +2770,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 2.75
+   "rank": 2.67
   },
   {
    "id": "7a3870d13ff9",
@@ -2680,73 +2792,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 42,
-   "rank": 2.75
-  },
-  {
-   "id": "6aa74ac70fb5",
-   "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
-   "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-   "summary": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over rule-making.",
-   "source": "New York Times",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T08:34:00+00:00",
-   "sources": [
-    "New York Times"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.5,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 55,
-   "rank": 2.68
-  },
-  {
-   "id": "7769a3a86e69",
-   "title": "ترامب عن رئيس الفيدرالي: أشعر بخيبة أمل",
-   "link": "https://www.mubasher.info/news/4718153/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B9%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%A3%D8%B4%D8%B9%D8%B1-%D8%A8%D8%AE%D9%8A%D8%A8%D8%A9-%D8%A3%D9%85%D9%84",
-   "summary": "مباشر - أعرب الرئيس الأمريكي دونالد ترامب أمس الخميس عن استيائه من قرار بنك الاحتياطي الفيدرالي رفع أسعار الفائدة، قائلاً إنه يشعر بخيبة أمل تجاه ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T04:55:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 19.4,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 59,
-   "rank": 2.68
-  },
-  {
-   "id": "ba97c8dd3691",
-   "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
-   "summary": "Decades before helming the Bank of Japan’s unprecedented campaign to normalize monetary policy, Kazuo Ueda studied the training regimens of gold-medal runners in the 1964 Tokyo Olympics.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T10:16:01+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.5,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 53,
-   "rank": 2.66
+   "rank": 2.67
   },
   {
    "id": "69802899683f",
@@ -2772,6 +2818,72 @@
    "rank": 2.66
   },
   {
+   "id": "6aa74ac70fb5",
+   "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+   "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+   "summary": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over rule-making.",
+   "source": "New York Times",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T08:34:00+00:00",
+   "sources": [
+    "New York Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.5,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 55,
+   "rank": 2.6
+  },
+  {
+   "id": "7769a3a86e69",
+   "title": "ترامب عن رئيس الفيدرالي: أشعر بخيبة أمل",
+   "link": "https://www.mubasher.info/news/4718153/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B9%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%A3%D8%B4%D8%B9%D8%B1-%D8%A8%D8%AE%D9%8A%D8%A8%D8%A9-%D8%A3%D9%85%D9%84",
+   "summary": "مباشر - أعرب الرئيس الأمريكي دونالد ترامب أمس الخميس عن استيائه من قرار بنك الاحتياطي الفيدرالي رفع أسعار الفائدة، قائلاً إنه يشعر بخيبة أمل تجاه ...",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T04:55:00+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.4,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 59,
+   "rank": 2.59
+  },
+  {
+   "id": "ba97c8dd3691",
+   "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
+   "summary": "Decades before helming the Bank of Japan’s unprecedented campaign to normalize monetary policy, Kazuo Ueda studied the training regimens of gold-medal runners in the 1964 Tokyo Olympics.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T10:16:01+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.5,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 53,
+   "rank": 2.57
+  },
+  {
    "id": "b271fdeb85e5",
    "title": "The Fed is rethinking how it signals interest rates. What could replace the 'dot plot'?",
    "link": "https://www.msn.com/en-us/money/economy/the-fed-is-rethinking-how-it-signals-interest-rates-what-could-replace-the-dot-plot/ar-AA2jSuci",
@@ -2791,7 +2903,7 @@
    "base": 18.0,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
-   "rank": 2.64
+   "rank": 2.56
   },
   {
    "id": "6086373dba9a",
@@ -2814,7 +2926,7 @@
    "base": 16.82,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 53,
-   "rank": 2.6
+   "rank": 2.52
   },
   {
    "id": "52bdce7835a9",
@@ -2836,7 +2948,7 @@
    "base": 9.5,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 35,
-   "rank": 2.59
+   "rank": 2.51
   },
   {
    "id": "690f8903c18b",
@@ -2858,7 +2970,7 @@
    "base": 11.35,
    "first_seen": "2026-12-19T16:44:22.099484+00:00",
    "importance": 40,
-   "rank": 2.59
+   "rank": 2.5
   },
   {
    "id": "9e05fb51eaef",
@@ -2880,7 +2992,7 @@
    "base": 19.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 59,
-   "rank": 2.57
+   "rank": 2.49
   },
   {
    "id": "d5460bf85183",
@@ -2897,17 +3009,12 @@
     "المصري اليوم"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "المصري اليوم",
-     "link": "https://www.almasryalyoum.com/news/details/4443800"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 5.05,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 21,
-   "rank": 2.57
+   "rank": 2.48
   },
   {
    "id": "79fa75d08862",
@@ -2929,96 +3036,7 @@
    "base": 14.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 48,
-   "rank": 2.57
-  },
-  {
-   "id": "e5c5d97e0447",
-   "title": "Retirees Who Want Dividends Backed by Federal Contracts Should Look at These Stocks for 2027",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/retirees-want-dividends-backed-federal-130749868.html",
-   "summary": "Three dividend payers collect their cash from Washington, and only one of them has stopped raising its payout. Which contractor gives retirees the steadiest check, and which one carries a risk worth ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-19T05:07:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-19T14:37:15.863266+00:00",
-   "importance": 34,
-   "rank": 2.5
-  },
-  {
-   "id": "c0498a1e888b",
-   "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
-   "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after another year of massive AI spending, Wall Street is asking whether the revenue can justify the investment",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-19T00:12:55+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.25,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 37,
-   "rank": 2.47
-  },
-  {
-   "id": "b8a621d08f19",
-   "title": "تراجع العقود الآجلة للأسهم الأمريكية قبل افتتاح وول ستريت",
-   "link": "https://alborsaanews.com/2026/12/18/2014528",
-   "summary": "تراجعت العقود الآجلة للمؤشرات الأمريكية قبل افتتاح تعاملات الجمعة، بعد مكاسب قوية في الجلسة السابقة بدعم من أسهم شركات تصنيع الرقائق والحوسبة السحابية. المقال تراجع العقود الآجلة للأسهم الأمريكية قبل افتتاح وول ستريت تم كتابته في جريدة البورصة .",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T15:12:38+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.2,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 45,
-   "rank": 2.45
-  },
-  {
-   "id": "fea01fd6c438",
-   "title": "Why Wall Street Loves This 1 Lesser-Known Cybersecurity Stock for 2027",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-loves-1-132418972.html",
-   "summary": "Jefferies sees Rubrik as a standout cybersecurity play for 2027, backed by resilient demand, solid growth, and expanding opportunities.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Jobs & growth",
-    "Markets"
-   ],
-   "published": "2026-12-18T05:24:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.46,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 55,
-   "rank": 2.44
+   "rank": 2.48
   },
   {
    "id": "676bd64bc8dd",
@@ -3043,38 +3061,38 @@
    "rank": 2.43
   },
   {
-   "id": "39a41d02cef6",
-   "title": "انتعاشة التكنولوجيا تقود أسواق العالم..«ناسداك» يقفز 5.5%",
-   "link": "https://www.alkhaleej.ae/2026-12-19/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%86%D8%AA%D8%B9%D8%A7%D8%B4%D8%A9-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D9%88%D8%AF-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%AF%D8%A7%D9%83-%D9%8A%D9%82%D9%81%D8%B2-55",
-   "summary": "اختتمت مؤشرات الأسهم الأمريكية الرئيسية الأسبوع على ارتفاع، إذ ساهم انتعاش قوي لاحق لأسهم قطاع التكنولوجيا والذكاء الاصطناعي في تعويض جانب من الخسائر التي سُجلت مطلعه. وجاء التحول مدفوعاً بعودة الطلب ...",
-   "source": "الخليج",
-   "lang": "ar",
+   "id": "e5c5d97e0447",
+   "title": "Retirees Who Want Dividends Backed by Federal Contracts Should Look at These Stocks for 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/retirees-want-dividends-backed-federal-130749868.html",
+   "summary": "Three dividend payers collect their cash from Washington, and only one of them has stopped raising its payout. Which contractor gives retirees the steadiest check, and which one carries a risk worth ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
    "topics": [
     "Markets"
    ],
-   "published": "2026-12-18T16:55:00+00:00",
+   "published": "2026-12-19T05:07:00+00:00",
    "sources": [
-    "الخليج"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 12.4,
-   "first_seen": "2026-12-19T12:05:08.229514+00:00",
-   "importance": 43,
+   "base": 9.0,
+   "first_seen": "2026-12-19T14:37:15.863266+00:00",
+   "importance": 34,
    "rank": 2.42
   },
   {
-   "id": "8b8b3af012c6",
-   "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-   "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+   "id": "c0498a1e888b",
+   "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+   "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after another year of massive AI spending, Wall Street is asking whether the revenue can justify the investment",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
     "Markets"
    ],
-   "published": "2026-12-18T23:14:46+00:00",
+   "published": "2026-12-19T00:12:55+00:00",
    "sources": [
     "Bloomberg"
    ],
@@ -3084,51 +3102,52 @@
    "base": 10.25,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 37,
-   "rank": 2.4
-  },
-  {
-   "id": "204614f89fac",
-   "title": "قانون جديد يفتح الباب أمام كشف المزيد من أسرار إبستين",
-   "link": "https://www.skynewsarabia.com/world/1912176-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D8%A7%D9%85-%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86",
-   "summary": "قد يكشف قانون جديد يلزم وزارة العدل الأميركية بالإفراج عن مزيد من الملفات المتعلقة بجيفري إبستين، عن مقابلات إضافية أجراها مكتب التحقيقات الفيدرالي، ومراسلات داخلية، ووثائق مرتبطة بتحقيقات حكومية أخرى بشأن رجل الأعمال الراحل المدان بجرائم جنسية بحق قاصرين.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-18T11:09:38+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-19T08:10:22.937290+00:00",
-   "importance": 48,
-   "rank": 2.4
-  },
-  {
-   "id": "cab7d5360fd9",
-   "title": "الدولار بين المكاسب العالمية والتراجع المحلي",
-   "link": "https://www.masrawy.com/news/news-banking/details/2026/12/19/3096353/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7-%D9%84%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86-%D9%88%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-9-%D8%A8%D9%86%D9%88%D9%83",
-   "summary": "تعرف على تحركات الدولار عالمي ا ومحلي ا خلال أسبوع بعدما سجل أطول سلسلة مكاسب أسبوعية منذ 2023 بينما تراجع أمام الجنيه في 9 بنوك مصرية بقيم وصلت إلى 10 قروش | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Dollar & yields"
-   ],
-   "published": "2026-12-18T20:35:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-19T15:10:58.363541+00:00",
-   "importance": 39,
    "rank": 2.39
+  },
+  {
+   "id": "b8a621d08f19",
+   "title": "تراجع العقود الآجلة للأسهم الأمريكية قبل افتتاح وول ستريت",
+   "link": "https://alborsaanews.com/2026/12/18/2014528",
+   "summary": "تراجعت العقود الآجلة للمؤشرات الأمريكية قبل افتتاح تعاملات الجمعة، بعد مكاسب قوية في الجلسة السابقة بدعم من أسهم شركات تصنيع الرقائق والحوسبة السحابية. المقال تراجع العقود الآجلة للأسهم الأمريكية قبل افتتاح وول ستريت تم كتابته في جريدة البورصة .",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T15:12:38+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.2,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 45,
+   "rank": 2.37
+  },
+  {
+   "id": "fea01fd6c438",
+   "title": "Why Wall Street Loves This 1 Lesser-Known Cybersecurity Stock for 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-loves-1-132418972.html",
+   "summary": "Jefferies sees Rubrik as a standout cybersecurity play for 2027, backed by resilient demand, solid growth, and expanding opportunities.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Jobs & growth",
+    "Markets"
+   ],
+   "published": "2026-12-18T05:24:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.46,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 55,
+   "rank": 2.36
   },
   {
    "id": "1c58f92ecc90",
@@ -3153,6 +3172,94 @@
    "rank": 2.35
   },
   {
+   "id": "39a41d02cef6",
+   "title": "انتعاشة التكنولوجيا تقود أسواق العالم..«ناسداك» يقفز 5.5%",
+   "link": "https://www.alkhaleej.ae/2026-12-19/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%86%D8%AA%D8%B9%D8%A7%D8%B4%D8%A9-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D9%88%D8%AF-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%AF%D8%A7%D9%83-%D9%8A%D9%82%D9%81%D8%B2-55",
+   "summary": "اختتمت مؤشرات الأسهم الأمريكية الرئيسية الأسبوع على ارتفاع، إذ ساهم انتعاش قوي لاحق لأسهم قطاع التكنولوجيا والذكاء الاصطناعي في تعويض جانب من الخسائر التي سُجلت مطلعه. وجاء التحول مدفوعاً بعودة الطلب ...",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T16:55:00+00:00",
+   "sources": [
+    "الخليج"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.4,
+   "first_seen": "2026-12-19T12:05:08.229514+00:00",
+   "importance": 43,
+   "rank": 2.34
+  },
+  {
+   "id": "8b8b3af012c6",
+   "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+   "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T23:14:46+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.25,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 37,
+   "rank": 2.32
+  },
+  {
+   "id": "204614f89fac",
+   "title": "قانون جديد يفتح الباب أمام كشف المزيد من أسرار إبستين",
+   "link": "https://www.skynewsarabia.com/world/1912176-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D8%A7%D9%85-%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86",
+   "summary": "قد يكشف قانون جديد يلزم وزارة العدل الأميركية بالإفراج عن مزيد من الملفات المتعلقة بجيفري إبستين، عن مقابلات إضافية أجراها مكتب التحقيقات الفيدرالي، ومراسلات داخلية، ووثائق مرتبطة بتحقيقات حكومية أخرى بشأن رجل الأعمال الراحل المدان بجرائم جنسية بحق قاصرين.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-18T11:09:38+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 48,
+   "rank": 2.32
+  },
+  {
+   "id": "cab7d5360fd9",
+   "title": "الدولار بين المكاسب العالمية والتراجع المحلي",
+   "link": "https://www.masrawy.com/news/news-banking/details/2026/12/19/3096353/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7-%D9%84%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86-%D9%88%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-9-%D8%A8%D9%86%D9%88%D9%83",
+   "summary": "تعرف على تحركات الدولار عالمي ا ومحلي ا خلال أسبوع بعدما سجل أطول سلسلة مكاسب أسبوعية منذ 2023 بينما تراجع أمام الجنيه في 9 بنوك مصرية بقيم وصلت إلى 10 قروش | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-18T20:35:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.0,
+   "first_seen": "2026-12-19T15:10:58.363541+00:00",
+   "importance": 39,
+   "rank": 2.31
+  },
+  {
    "id": "a4b2d2c41a0f",
    "title": "Six African Oil and Gas Projects Set the Stage for Dealmaking at African Energy Week (AEW) 2027",
    "link": "https://www.zawya.com/en/press-release/africa-press-releases/six-african-oil-and-gas-projects-set-the-stage-for-dealmaking-at-african-energy-week-aew-2027-3084620",
@@ -3172,7 +3279,7 @@
    "base": 12.05,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 42,
-   "rank": 2.3
+   "rank": 2.23
   },
   {
    "id": "1d02d4143fae",
@@ -3194,7 +3301,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T12:50:41.666024+00:00",
    "importance": 44,
-   "rank": 2.29
+   "rank": 2.22
   },
   {
    "id": "dfb1267c7cee",
@@ -3216,7 +3323,7 @@
    "base": 6.0,
    "first_seen": "2026-12-20T02:43:42.766603+00:00",
    "importance": 24,
-   "rank": 2.28
+   "rank": 2.21
   },
   {
    "id": "0f7fe1657f07",
@@ -3244,7 +3351,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 54,
-   "rank": 2.21
+   "rank": 2.14
   },
   {
    "id": "f7cb8334d2dd",
@@ -3266,7 +3373,7 @@
    "base": 15.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 49,
-   "rank": 2.13
+   "rank": 2.06
   },
   {
    "id": "4306955dd1ea",
@@ -3288,7 +3395,7 @@
    "base": 16.71,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 53,
-   "rank": 2.13
+   "rank": 2.06
   },
   {
    "id": "4598befee3b4",
@@ -3310,51 +3417,7 @@
    "base": 11.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 41,
-   "rank": 2.1
-  },
-  {
-   "id": "11a42f138d5b",
-   "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
-   "link": "https://finance.yahoo.com/energy/articles/crude-prices-slip-middle-east-201538682.html",
-   "summary": "January WTI crude oil (CLF27 ) closed down -0.26 (-0.32%) on Friday, and January RBOB gasoline (RBF27 ) closed down -0.0095 (-0.39%). Crude oil and gasoline prices fell from 1-week highs on Friday and ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-18T08:39:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.5,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 46,
-   "rank": 2.07
-  },
-  {
-   "id": "b2002b533d26",
-   "title": "كيف تصل التكنولوجيا الأميركية إلى بكين؟",
-   "link": "https://www.skynewsarabia.com/business/1912190-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D9%83%D9%8A%D9%86",
-   "summary": "كشفت تحقيقات أميركية عن اتساع نطاق عمليات تهريب رقائق الذكاء الاصطناعي المتطورة من شركة إنفيديا إلى الصين، رغم القيود المفروضة على تصدير هذه التكنولوجيا، عبر شبكة تجارية معقدة تمر في معظمها بدول جنوب شرق آسيا، وتحولت إلى نشاط يدر مليارات الدولارات.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Dollar & yields"
-   ],
-   "published": "2026-12-18T11:20:07+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.4,
-   "first_seen": "2026-12-19T08:10:22.937290+00:00",
-   "importance": 43,
-   "rank": 2.06
+   "rank": 2.04
   },
   {
    "id": "00ea32942d4a",
@@ -3379,6 +3442,50 @@
    "rank": 2.04
   },
   {
+   "id": "11a42f138d5b",
+   "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
+   "link": "https://finance.yahoo.com/energy/articles/crude-prices-slip-middle-east-201538682.html",
+   "summary": "January WTI crude oil (CLF27 ) closed down -0.26 (-0.32%) on Friday, and January RBOB gasoline (RBF27 ) closed down -0.0095 (-0.39%). Crude oil and gasoline prices fell from 1-week highs on Friday and ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-18T08:39:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.5,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 46,
+   "rank": 2.01
+  },
+  {
+   "id": "b2002b533d26",
+   "title": "كيف تصل التكنولوجيا الأميركية إلى بكين؟",
+   "link": "https://www.skynewsarabia.com/business/1912190-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D9%83%D9%8A%D9%86",
+   "summary": "كشفت تحقيقات أميركية عن اتساع نطاق عمليات تهريب رقائق الذكاء الاصطناعي المتطورة من شركة إنفيديا إلى الصين، رغم القيود المفروضة على تصدير هذه التكنولوجيا، عبر شبكة تجارية معقدة تمر في معظمها بدول جنوب شرق آسيا، وتحولت إلى نشاط يدر مليارات الدولارات.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-18T11:20:07+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.4,
+   "first_seen": "2026-12-19T08:10:22.937290+00:00",
+   "importance": 43,
+   "rank": 1.99
+  },
+  {
    "id": "d33e9790db95",
    "title": "54.05 جنيه أقل سعر للدولار فى بنك التعمير والإسكان اليوم السبت",
    "link": "https://www.youm7.com/story/2026/12/19/54-05-%D8%AC%D9%86%D9%8A%D9%87-%D8%A3%D9%82%D9%84-%D8%B3%D8%B9%D8%B1-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%89-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86/7660777",
@@ -3398,7 +3505,7 @@
    "base": 8.5,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 32,
-   "rank": 2.03
+   "rank": 1.97
   },
   {
    "id": "21e7357762ba",
@@ -3420,7 +3527,7 @@
    "base": 12.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 42,
-   "rank": 2.0
+   "rank": 1.93
   },
   {
    "id": "724f8913cbe7",
@@ -3444,7 +3551,7 @@
    "base": 14.09,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 47,
-   "rank": 2.0
+   "rank": 1.93
   },
   {
    "id": "5606ebafeb8f",
@@ -3466,7 +3573,7 @@
    "base": 9.75,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 36,
-   "rank": 1.84
+   "rank": 1.78
   },
   {
    "id": "ab620ccb7b41",
@@ -3488,7 +3595,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T13:43:13.224845+00:00",
    "importance": 41,
-   "rank": 1.8
+   "rank": 1.74
   },
   {
    "id": "7bbfd53917bf",
@@ -3510,7 +3617,7 @@
    "base": 11.7,
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 41,
-   "rank": 1.75
+   "rank": 1.69
   },
   {
    "id": "a5e2583174b0",
@@ -3554,7 +3661,7 @@
    "base": 11.75,
    "first_seen": "2026-12-19T11:10:07.804786+00:00",
    "importance": 41,
-   "rank": 1.66
+   "rank": 1.61
   },
   {
    "id": "45596d1f5555",
@@ -3576,7 +3683,7 @@
    "base": 12.75,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 44,
-   "rank": 1.62
+   "rank": 1.57
   },
   {
    "id": "341a889283a8",
@@ -3603,7 +3710,7 @@
    "base": 12.4,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 43,
-   "rank": 1.62
+   "rank": 1.57
   },
   {
    "id": "ba727f88cabb",
@@ -3625,7 +3732,7 @@
    "base": 9.0,
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 34,
-   "rank": 1.58
+   "rank": 1.53
   },
   {
    "id": "b1e1f3f040fe",
@@ -3669,7 +3776,7 @@
    "base": 11.5,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 41,
-   "rank": 1.49
+   "rank": 1.45
   },
   {
    "id": "92dd95fea168",
@@ -3691,7 +3798,7 @@
    "base": 10.7,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 39,
-   "rank": 1.48
+   "rank": 1.43
   },
   {
    "id": "dfe6acde56fa",
@@ -3713,7 +3820,7 @@
    "base": 7.65,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 29,
-   "rank": 1.4
+   "rank": 1.35
   },
   {
    "id": "26abfde14839",
@@ -3735,7 +3842,7 @@
    "base": 7.5,
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 29,
-   "rank": 1.27
+   "rank": 1.23
   },
   {
    "id": "3024c2fe89f1",
@@ -3757,7 +3864,7 @@
    "base": 6.5,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 26,
-   "rank": 1.03
+   "rank": 1.0
   },
   {
    "id": "770f4ac2c496",
@@ -3779,7 +3886,7 @@
    "base": 5.15,
    "first_seen": "2026-12-19T17:44:11.246530+00:00",
    "importance": 21,
-   "rank": 1.02
+   "rank": 0.99
   },
   {
    "id": "7abc07eff132",
@@ -3801,7 +3908,7 @@
    "base": 5.25,
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 21,
-   "rank": 0.91
+   "rank": 0.88
   }
  ]
 }

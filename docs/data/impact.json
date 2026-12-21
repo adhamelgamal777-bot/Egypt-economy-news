@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T14:57:34.835767+00:00",
- "net": 16,
- "overall": "Overall, outside news is supportive for Egypt's economy.",
+ "updated": "2026-12-21T15:52:19.115147+00:00",
+ "net": 0,
+ "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 41,
+   "stories": 40,
    "evidence": [
+    {
+     "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
+     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-21T06:45:29+00:00",
+     "signal": "bad"
+    },
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
      "link": "https://alborsanews.com/2026/12/21/2015042",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-20T20:22:16+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "تباين المؤشرات الأوروبية في مستهل جلسات الأسبوع",
-     "link": "https://alborsanews.com/2026/12/21/2015060",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-21T09:25:49+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -50,11 +50,19 @@
    "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
    "region": "us",
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
-   "direction": "positive",
-   "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 56,
+   "stories": 58,
    "evidence": [
+    {
+     "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
+     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-21T06:45:29+00:00",
+     "signal": "bad"
+    },
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
      "link": "https://alborsanews.com/2026/12/21/2015042",
@@ -64,27 +72,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Gold slips on hawkish Fed rate outlook ahead of U.S. inflation data",
+     "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-20T19:06:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold Prices Remain Broadly Stable Ahead of US Inflation Data as Dollar Strength Limits Gains",
      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-remain-broadly-stable-102712542.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-20T16:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "تراجع الذهب والنفط واستقرار الدولار.. كيف تحركت الأسواق العالمية؟",
-     "link": "https://www.masrawy.com/news/news_economy/details/2026/12/21/3097133/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-",
-     "source": "مصراوي",
-     "lang": "ar",
-     "published": "2026-12-21T02:36:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-20T20:00:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -98,6 +98,14 @@
    "strength": 87,
    "stories": 34,
    "evidence": [
+    {
+     "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
+     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-21T06:45:29+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
      "link": "https://alborsanews.com/2026/12/21/2015042",
@@ -120,14 +128,6 @@
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-20T20:22:16+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "تباين المؤشرات الأوروبية في مستهل جلسات الأسبوع",
-     "link": "https://alborsanews.com/2026/12/21/2015060",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-21T09:25:49+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 97,
+   "stories": 98,
    "evidence": [
     {
      "title": "إنتاج النفط في روسيا عند أدنى مستوى في 23 عاماً وسط قصف المصافي",

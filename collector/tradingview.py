@@ -55,10 +55,42 @@ def build(out_path: Path):
             ch[lab] = None if a is None or b is None else round(((1 + a / 100) / (1 + b / 100) - 1) * 100, 2)
         rows.append({"code": code, "name": name, "price": usd["close"] / d["close"], "changes": ch,
                      "symbol": f"FX_IDC:USDEGP/FX_IDC:USD{code}"})
+    usd_rows = build_usd()
     if rows:
         out_path.write_text(json.dumps({"updated": datetime.now(timezone.utc).isoformat(), "source": "TradingView",
-                                        "rows": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"fx: {len(rows)} currencies")
+                                        "rows": rows, "usd_rows": usd_rows}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"fx: {len(rows)} currencies, usd table {len(usd_rows)}")
+
+
+# US dollar against the pound and other currencies. "up" = the dollar buys more of that currency.
+USD_VS = [("EGP", "Egyptian pound"), ("EUR", "Euro"), ("GBP", "British pound"), ("JPY", "Japanese yen"),
+          ("CHF", "Swiss franc"), ("CNY", "Chinese yuan"), ("SAR", "Saudi riyal"), ("AED", "UAE dirham"),
+          ("KWD", "Kuwaiti dinar"), ("QAR", "Qatari riyal"), ("TRY", "Turkish lira")]
+
+
+def build_usd():
+    tickers = [f"FX_IDC:USD{c}" for c, _ in USD_VS] + [f"FX_IDC:{c}USD" for c, _ in USD_VS]
+    try:
+        got = scan(tickers)
+    except Exception as e:
+        print(f"  ! usd: {e}")
+        return []
+    rows = []
+    for code, name in USD_VS:
+        d = got.get(f"FX_IDC:USD{code}")
+        if d and d.get("close"):
+            rows.append({"code": code, "name": name, "price": d["close"],
+                         "changes": dict(zip(LABELS, [d.get(c) for c in COLS[1:]])), "symbol": f"FX_IDC:USD{code}"})
+            continue
+        d = got.get(f"FX_IDC:{code}USD")  # only the inverse pair exists: flip it
+        if d and d.get("close"):
+            ch = {lab: (None if d.get(col) is None else round((1 / (1 + d[col] / 100) - 1) * 100, 2))
+                  for lab, col in zip(LABELS, COLS[1:])}
+            rows.append({"code": code, "name": name, "price": 1 / d["close"], "changes": ch,
+                         "symbol": f"1/FX_IDC:{code}USD"})
+        else:
+            print(f"  ! usd: no data for {code}")
+    return rows
 
 
 # Economic indicators: (TradingView symbol, label, unit, group). Symbols TradingView doesn't have are skipped.

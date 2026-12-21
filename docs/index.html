@@ -227,6 +227,11 @@
     <div class="scroll" id="fxTable"><p class="note">Loading rates…</p></div>
     <div id="fxChart" style="margin-top:14px"></div>
   </div>
+  <div class="panel fx" id="usdView">
+    <div class="head"><h2>US dollar against the pound and other currencies</h2><span class="note" id="usdNote"></span></div>
+    <div class="scroll" id="usdTable"><p class="note">Loading rates…</p></div>
+    <div id="usdChart" style="margin-top:14px"></div>
+  </div>
   <section id="econView" hidden>
     <div class="panel fx">
       <div class="head"><h2>Key economic indicators: Egypt</h2><span class="note" id="kNote"></span></div>
@@ -314,7 +319,7 @@ async function load(){
   S.econ = await getJSON("econ.json");
   S.hist = await getJSON("history.json");
   S.fc = await getJSON("forecast.json");
-  renderFx();
+  renderFx(); renderUsd();
 
   S.updated = d.updated;
   stampHeader();
@@ -380,6 +385,7 @@ function render(){
   document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.m === S.mode));
   document.querySelector(".kpis").hidden = I;
   $("fxView").hidden = S.mode !== "news";
+  $("usdView").hidden = S.mode !== "news";
   $("impactView").hidden = !I; $("viz").hidden = I; $("mainView").hidden = I; $("filters").hidden = I;
   $("econView").hidden = !E;
   if (E){ $("impactView").hidden = true; renderEcon(); return; }
@@ -534,6 +540,20 @@ function renderFx(){
   document.querySelectorAll("#fxTable tbody tr").forEach(tr => tr.onclick = () => { fxSel = +tr.dataset.i; renderFx(); });
   const r = d.rows[fxSel] || d.rows[0];
   if ($("fxChart").dataset.sym !== r.symbol){ $("fxChart").dataset.sym = r.symbol; tvChart($("fxChart"), [[`${r.code} to EGP`, r.symbol + "|12M"]], 360); }
+}
+let usdSel = 0;
+function renderUsd(){
+  const d = S.fx, rows = d && d.usd_rows;
+  if (!rows || !rows.length){ $("usdTable").innerHTML = `<p class="note">Rates will appear after the next automatic update.</p>`; return; }
+  const P = ["today", "week", "month", "6 months", "year", "5 years"];
+  const max = Object.fromEntries(P.map(p => [p, Math.max(...rows.map(r => Math.abs(r.changes[p] || 0)))]));
+  $("usdNote").textContent = `Source: TradingView · refreshed ${cairo(d.updated)} Cairo, automatically every hour · green = the dollar got stronger · click a row for its chart`;
+  $("usdTable").innerHTML = `<table><thead><tr><th></th><th>Price</th>${P.map(p => `<th>${p[0].toUpperCase() + p.slice(1)}</th>`).join("")}</tr></thead><tbody>
+    ${rows.map((r, i) => `<tr data-i="${i}" class="${i === usdSel ? "sel" : ""}"><td class="cur">USD to ${esc(r.code)}<small>${esc(r.name)}</small></td><td class="px">${r.price.toFixed(4)}</td>${P.map(p => heat(r.changes[p], max[p])).join("")}</tr>`).join("")}
+  </tbody></table>`;
+  document.querySelectorAll("#usdTable tbody tr").forEach(tr => tr.onclick = () => { usdSel = +tr.dataset.i; renderUsd(); });
+  const r = rows[usdSel] || rows[0];
+  if ($("usdChart").dataset.sym !== r.symbol){ $("usdChart").dataset.sym = r.symbol; tvChart($("usdChart"), [[`USD to ${r.code}`, r.symbol + "|12M"]], 360); }
 }
 const fmtVal = (v, u) => v == null ? "–" : u === "%" ? v.toFixed(2) + "%" :
   (u === "usd" || u === "egp") ? (Math.abs(v) >= 1e12 ? (v / 1e12).toFixed(2) + " tn" : Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(2) + " bn" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + " m" : v.toFixed(0)) + (u === "usd" ? " USD" : " EGP") :

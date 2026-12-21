@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T02:37:48.325234+00:00",
- "net": 16,
+ "updated": "2026-12-21T03:56:57.260355+00:00",
+ "net": 30,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
   {
@@ -21,6 +21,14 @@
      "signal": "neutral"
     },
     {
+     "title": "Gold rises on softer dollar ahead of key U.S. inflation data",
+     "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-20T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
      "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
      "source": "Bloomberg",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-20T13:30:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "تباطؤ مرتقب للتضخم الأساسي في أمريكا.. و”الفيدرالي” يتمسك برفع الفائدة",
-     "link": "https://alborsaanews.com/2026/12/20/2014743",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-20T07:02:14+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "positive",
    "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
    "strength": 100,
-   "stories": 48,
+   "stories": 49,
    "evidence": [
     {
      "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
@@ -61,6 +61,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-20T20:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Gold rises on softer dollar ahead of key U.S. inflation data",
+     "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-20T16:00:00+00:00",
      "signal": "neutral"
     },
     {
@@ -78,14 +86,6 @@
      "lang": "en",
      "published": "2026-12-20T17:34:25+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-21T02:35:38+00:00",
-     "signal": "good"
     }
    ]
   },
@@ -93,10 +93,10 @@
    "channel": "US inflation → path of US rates",
    "region": "us",
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 58,
-   "stories": 15,
+   "direction": "positive",
+   "assessment": "Supportive: cooling US inflation raises the chance of Fed cuts later.",
+   "strength": 95,
+   "stories": 20,
    "evidence": [
     {
      "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
@@ -107,19 +107,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Gold rises on softer dollar ahead of key U.S. inflation data",
+     "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-20T16:00:00+00:00",
+     "signal": "good"
+    },
+    {
      "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
      "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-20T15:48:04+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-20T23:44:11+00:00",
      "signal": "neutral"
     },
     {
@@ -193,6 +193,14 @@
      "signal": "neutral"
     },
     {
+     "title": "THIS MORNING: Ades Holding is targeting a 20% rise in its central Syria gas output for 2027",
+     "link": "https://enterpriseam.com/ksa/2026/12/21/this-morning-ades-holding-is-targeting-a-20-rise-in-its-central-syria-gas-output-for-2027/",
+     "source": "Enterprise",
+     "lang": "en",
+     "published": "2026-12-20T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Asian Stocks Rise After US Rally, Oil Advances: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg",
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-20T23:05:12+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-20T20:36:26+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 34,
+   "stories": 33,
    "evidence": [
     {
      "title": "NBE starts operations at five branches acquired from Banque Misr in UAE",
@@ -244,19 +244,19 @@
      "signal": "good"
     },
     {
-     "title": "\"الأهلي المصري\" يبدأ أعماله المصرفية بعد استحواذه على 5 فروع لبنك مصر بالإمارات",
-     "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/20/%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%A8%D8%AF%D8%A7-%D8%A7%D8%B9%D9%85%D8%A7%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0%D9%87-%D8%B9%D9%84%D9%89-5-%D9%81%D8%B1%D9%88%D8%B9-%D9%84%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA",
-     "source": "العربية",
-     "lang": "ar",
-     "published": "2026-12-20T05:13:00+00:00",
-     "signal": "good"
-    },
-    {
      "title": "محمد الأتربي: البنك الأهلي المصري بدأ إدارة فروع بنك مصر الخمسة في الإمارات بعد الحصول على ...",
      "link": "https://almalnews.com/2155269/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%A3%D8%AA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9/",
      "source": "المال",
      "lang": "ar",
      "published": "2026-12-20T02:28:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "National Bank of Egypt gets nod to start UAE operations after Banq Misr branch takeover",
+     "link": "https://www.msn.com/en-ae/money/news/national-bank-of-egypt-gets-nod-to-start-uae-operations-after-banq-misr-branch-takeover/ar-AA2jZsMY",
+     "source": "Khaleej Times",
+     "lang": "en",
+     "published": "2026-12-20T08:59:55+00:00",
      "signal": "neutral"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:24:33.297730+00:00",
+ "updated": "2026-12-21T08:41:33.003069+00:00",
  "net": 31,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 41,
+   "stories": 39,
    "evidence": [
     {
      "title": "Gold rises on softer dollar ahead of key U.S. inflation data",
@@ -30,7 +30,7 @@
     },
     {
      "title": "Gold muted as markets await inflation data for Fed rate clues",
-     "link": "https://www.msn.com/en-us/news/other/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues/ar-AA2k1qK8",
+     "link": "https://www.msn.com/en-us/money/investment/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues/ar-AA2k1qK8",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-20T20:22:16+00:00",
@@ -53,7 +53,7 @@
    "direction": "positive",
    "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
    "strength": 100,
-   "stories": 51,
+   "stories": 52,
    "evidence": [
     {
      "title": "Gold rises on softer dollar ahead of key U.S. inflation data",
@@ -96,7 +96,7 @@
    "direction": "positive",
    "assessment": "Supportive: cooling US inflation raises the chance of Fed cuts later.",
    "strength": 100,
-   "stories": 22,
+   "stories": 23,
    "evidence": [
     {
      "title": "Gold rises on softer dollar ahead of key U.S. inflation data",
@@ -116,7 +116,7 @@
     },
     {
      "title": "Gold muted as markets await inflation data for Fed rate clues",
-     "link": "https://www.msn.com/en-us/news/other/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues/ar-AA2k1qK8",
+     "link": "https://www.msn.com/en-us/money/investment/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues/ar-AA2k1qK8",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-20T20:22:16+00:00",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 75,
+   "stories": 79,
    "evidence": [
     {
      "title": "\"فيتش\" تتوقع نمو اقتصاد الإمارات بـ10.1 بالمئة في 2027",
@@ -225,8 +225,16 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 32,
+   "stories": 33,
    "evidence": [
+    {
+     "title": "مستثمرون خليجيون وأوروبيون يدرسون شراكات مع مصانع أدوية مصرية",
+     "link": "https://alborsanews.com/2026/12/21/2015026",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-21T08:36:19+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "NBE starts operations at five branches acquired from Banque Misr in UAE",
      "link": "https://dailynewsegypt.com/2026/12/20/nbe-starts-operations-at-five-branches-acquired-from-banque-misr-in-uae/",
@@ -244,19 +252,11 @@
      "signal": "good"
     },
     {
-     "title": "الأهلي المصري يُنجز استحواذه على فروع بنك مصر في الإمارات",
-     "link": "https://enterpriseam.com/egypt-ar/2026/12/21/%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%8a%d9%8f%d9%86%d8%ac%d8%b2-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0%d9%87-%d8%b9%d9%84%d9%89-%d9%81%d8%b1%d9%88%d8%b9/",
-     "source": "Enterprise",
+     "title": "سعر الدولار في مصر اليوم الاثنين 21/12/2026",
+     "link": "https://alborsanews.com/2026/12/21/2015010",
+     "source": "البورصة",
      "lang": "ar",
-     "published": "2026-12-20T02:28:00+00:00",
-     "signal": "good"
-    },
-    {
-     "title": "الإتربي: البنك الأهلي يتحمل الغرامات الأمريكية المحتملة على فروع بنك مصر بالإمارات",
-     "link": "https://www.almasryalyoum.com/news/details/4443720",
-     "source": "المصري اليوم",
-     "lang": "ar",
-     "published": "2026-12-20T00:12:00+00:00",
+     "published": "2026-12-21T08:14:20+00:00",
      "signal": "neutral"
     }
    ]

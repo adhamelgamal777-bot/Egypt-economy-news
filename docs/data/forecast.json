@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:41:51.842581+00:00",
+ "updated": "2026-12-21T11:51:52.653280+00:00",
  "window_days": 30,
  "stories_read": 270,
  "items": [
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.786507491227416,
-   "low": 13.91190449473645,
-   "high": 15.661110487718382,
+   "forecast": 14.786572379917775,
+   "low": 13.911943427950666,
+   "high": 15.661201331884884,
    "call": "Up",
    "signal": -0.313,
    "confidence": "Medium",
@@ -99,7 +99,7 @@
      "source": "مباشر",
      "published": "2026-12-21T01:11:00+00:00",
      "dir": "down",
-     "weight": 0.563
+     "weight": 0.562
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.567833259766225,
-   "low": 4.278699955859735,
-   "high": 4.856966563672715,
+   "forecast": 4.567839149831852,
+   "low": 4.278703489899112,
+   "high": 4.856974809764592,
    "call": "Down",
    "signal": -0.091,
    "confidence": "Low to medium",
@@ -190,7 +190,7 @@
      "source": "Daily News Egypt",
      "published": "2026-12-20T20:44:03+00:00",
      "dir": "up",
-     "weight": 0.575
+     "weight": 0.574
     },
     {
      "title": "“عمر مهنا”: القطاع الخاص يوفر 80% من فرص العمل",
@@ -232,17 +232,17 @@
    "label": "USD to EGP",
    "target": "Exchange rate in about one month",
    "unit": "egp_rate",
-   "latest": 53.89,
-   "previous": 53.77,
-   "forecast": 53.92951739517408,
-   "low": 53.12936043710445,
-   "high": 54.72967435324371,
+   "latest": 53.94,
+   "previous": 53.77000000000001,
+   "forecast": 54.00450268095183,
+   "low": 53.20360160857109,
+   "high": 54.80540375333257,
    "call": "Steady",
    "signal": -0.025,
    "confidence": "Low to medium",
    "stories": 5,
    "reasoning": [
-    "Last move was +0.12 EGP; half of it is carried forward as momentum.",
+    "Last move was +0.17 EGP; half of it is carried forward as momentum.",
     "News in the last 30 days: 0 stories point up, 1 down, 4 steady (weighted by importance and age). Net signal -0.03 on a -1 to +1 scale."
    ],
    "evidence": [

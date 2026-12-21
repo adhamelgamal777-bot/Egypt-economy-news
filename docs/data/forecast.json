@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T13:13:31.536778+00:00",
+ "updated": "2026-12-21T13:17:34.314808+00:00",
  "window_days": 30,
- "stories_read": 283,
+ "stories_read": 284,
  "items": [
   {
    "key": "interest",
@@ -53,7 +53,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.523
+     "weight": 0.522
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.787101632461516,
-   "low": 13.91226097947691,
-   "high": 15.661942285446122,
+   "forecast": 14.787127868621884,
+   "low": 13.91227672117313,
+   "high": 15.661979016070637,
    "call": "Up",
    "signal": -0.313,
    "confidence": "Medium",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.567887186735036,
-   "low": 4.278732312041022,
-   "high": 4.85704206142905,
+   "forecast": 4.56788956782492,
+   "low": 4.278733740694952,
+   "high": 4.857045394954887,
    "call": "Down",
    "signal": -0.09,
    "confidence": "Low to medium",
@@ -234,16 +234,16 @@
    "unit": "egp_rate",
    "latest": 53.89,
    "previous": 53.77,
-   "forecast": 53.92955663738899,
-   "low": 53.129383982433396,
-   "high": 54.72972929234459,
+   "forecast": 53.93185946896721,
+   "low": 53.130765681380325,
+   "high": 54.7329532565541,
    "call": "Steady",
-   "signal": -0.025,
+   "signal": -0.022,
    "confidence": "Low to medium",
-   "stories": 5,
+   "stories": 6,
    "reasoning": [
     "Last move was +0.12 EGP; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 1 down, 4 steady (weighted by importance and age). Net signal -0.03 on a -1 to +1 scale."
+    "News in the last 30 days: 0 stories point up, 1 down, 5 steady (weighted by importance and age). Net signal -0.02 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -252,7 +252,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-20T09:05:00+00:00",
      "dir": "steady",
-     "weight": 0.572
+     "weight": 0.571
     },
     {
      "title": "استقرار سعر الدولار في بنوك الأهلي ومصر وCIB والإسكندرية عند 54.1 جنيه",
@@ -261,6 +261,14 @@
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
      "weight": 0.475
+    },
+    {
+     "title": "سعر الجنيه الإسترليني يتراجع في أغلب البنوك اليوم الاثنين 21-12-2026",
+     "link": "https://almalnews.com/2155349/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%81%D9%8A-%D8%A3%D8%BA%D9%84%D8%A8-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/",
+     "source": "المال",
+     "published": "2026-12-20T04:56:00+00:00",
+     "dir": "steady",
+     "weight": 0.437
     },
     {
      "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",
@@ -276,7 +284,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.406
+     "weight": 0.405
     },
     {
      "title": "هل يصل إلى 50 جنيهًا؟ خبراء يكشفون سيناريوهات سعر الدولار في مصر خلال 2027",

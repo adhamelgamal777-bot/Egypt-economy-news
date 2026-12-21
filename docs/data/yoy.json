@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:13:30.628023+00:00",
+ "updated": "2026-12-21T13:17:33.284263+00:00",
  "source": "TradingView",
  "rows": [
   {
@@ -183,18 +183,6 @@
    "change_pct": 7.438245501472784
   },
   {
-   "symbol": "ECONOMICS:EGTA",
-   "label": "Tourist arrivals",
-   "unit": "num",
-   "group": "Egypt",
-   "value": 885000.0,
-   "date": "2019-02-01",
-   "year_ago": 730000.0,
-   "year_ago_date": "2018-02-01",
-   "change": 155000.0,
-   "change_pct": 21.232876712328764
-  },
-  {
    "symbol": "ECONOMICS:USINTR",
    "label": "US Fed interest rate",
    "unit": "%",
@@ -289,18 +277,33 @@
    "year_ago_date": "2025-10-01",
    "change": 0.0,
    "change_pct": 0.0
-  },
-  {
-   "symbol": "ECONOMICS:AEIRYY",
-   "label": "UAE inflation rate",
-   "unit": "%",
-   "group": "US & Gulf",
-   "value": 6.51,
-   "date": "2026-06-01",
-   "year_ago": 1.3,
-   "year_ago_date": "2024-12-01",
-   "change": 5.21,
-   "change_pct": 400.7692307692308
   }
- ]
+ ],
+ "latest_dates": {
+  "ECONOMICS:EGINTR": "2026-12-01",
+  "ECONOMICS:EGIRYY": "2026-11-01",
+  "ECONOMICS:EGCIR": "2026-11-01",
+  "ECONOMICS:EGIRMM": "2026-10-01",
+  "ECONOMICS:EGGDPYY": "2026-06-01",
+  "ECONOMICS:EGGDP": "2025-12-01",
+  "ECONOMICS:EGUR": "2025-12-01",
+  "ECONOMICS:EGFER": "2026-11-01",
+  "ECONOMICS:EGCA": "2026-06-01",
+  "ECONOMICS:EGBOT": "2026-08-01",
+  "ECONOMICS:EGEXP": "2026-08-01",
+  "ECONOMICS:EGIMP": "2026-07-01",
+  "ECONOMICS:EGGDG": "2025-12-01",
+  "ECONOMICS:EGM2": "2026-10-01",
+  "ECONOMICS:EGFDI": "2026-03-01",
+  "ECONOMICS:EGTA": "2019-02-01",
+  "ECONOMICS:USINTR": "2026-12-01",
+  "ECONOMICS:USIRYY": "2026-11-01",
+  "ECONOMICS:USGDPYY": "2026-09-01",
+  "ECONOMICS:USUR": "2026-11-01",
+  "ECONOMICS:SAINTR": "2026-09-01",
+  "ECONOMICS:SAIRYY": "2026-10-01",
+  "ECONOMICS:SAGDPYY": "2026-09-01",
+  "ECONOMICS:AEINTR": "2026-10-01",
+  "ECONOMICS:AEIRYY": "2026-06-01"
+ }
 }

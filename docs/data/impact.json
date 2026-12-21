@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T17:44:48.413967+00:00",
- "net": 0,
- "overall": "Overall, outside news is balanced for Egypt's economy.",
+ "updated": "2026-12-21T18:52:31.468501+00:00",
+ "net": -16,
+ "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,11 +10,11 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 39,
+   "stories": 40,
    "evidence": [
     {
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
+     "link": "https://www.msn.com/en-us/money/economy/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-21T06:45:29+00:00",
@@ -27,14 +27,6 @@
      "lang": "ar",
      "published": "2026-12-21T08:56:34+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Gold slips to near three-week low as rate-hike bets lift yields",
-     "link": "https://www.msn.com/en-us/money/general/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields/ar-AA2k44vp",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-21T08:58:51+00:00",
-     "signal": "bad"
     },
     {
      "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
@@ -43,6 +35,14 @@
      "lang": "en",
      "published": "2026-12-21T12:00:01+00:00",
      "signal": "bad"
+    },
+    {
+     "title": "Atlanta Fed sees weak year-end GDP growth. Why it isn’t time to worry just yet.",
+     "link": "https://www.msn.com/en-us/money/economy/atlanta-fed-sees-weak-year-end-gdp-growth-why-it-isn-t-time-to-worry-just-yet/ar-AA2k47H6",
+     "source": "Barron's",
+     "lang": "en",
+     "published": "2026-12-21T10:05:00+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -50,14 +50,14 @@
    "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
    "region": "us",
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "direction": "negative",
+   "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
    "stories": 55,
    "evidence": [
     {
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
+     "link": "https://www.msn.com/en-us/money/economy/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-21T06:45:29+00:00",
@@ -72,19 +72,19 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold slips to near three-week low as rate-hike bets lift yields",
-     "link": "https://www.msn.com/en-us/money/general/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields/ar-AA2k44vp",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-21T08:58:51+00:00",
-     "signal": "neutral"
-    },
-    {
      "title": "Gold slips on hawkish Fed rate outlook ahead of U.S. inflation data",
      "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-20T19:06:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Gold Prices Remain Broadly Stable Ahead of US Inflation Data as Dollar Strength Limits Gains",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-remain-broadly-stable-102712542.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-20T16:00:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -95,12 +95,12 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 87,
-   "stories": 34,
+   "strength": 89,
+   "stories": 35,
    "evidence": [
     {
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
+     "link": "https://www.msn.com/en-us/money/economy/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-21T06:45:29+00:00",
@@ -138,9 +138,17 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 47,
-   "stories": 10,
+   "strength": 50,
+   "stories": 11,
    "evidence": [
+    {
+     "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-21T17:49:26+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "How did my 2026 predictions do?",
      "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
@@ -163,14 +171,6 @@
      "source": "الجزيرة نت",
      "lang": "ar",
      "published": "2026-12-21T04:38:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
-     "link": "https://www.skynewsarabia.com/world/1912423-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%87%D8%AF%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%B9%D9%85%D9%84%D9%87%D8%A7",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-20T05:33:37+00:00",
      "signal": "neutral"
     }
    ]

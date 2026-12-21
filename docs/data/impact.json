@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:00:31.959825+00:00",
+ "updated": "2026-12-21T10:56:13.889879+00:00",
  "net": 31,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 41,
+   "stories": 42,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -19,6 +19,14 @@
      "lang": "ar",
      "published": "2026-12-21T08:56:34+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+     "link": "https://www.msn.com/en-us/money/economy/gold-slips-on-hawkish-fed-rate-outlook-ahead-of-us-inflation-data/ar-AA2k2wpu",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-21T02:12:56+00:00",
+     "signal": "bad"
     },
     {
      "title": "تباين المؤشرات الأوروبية في مستهل جلسات الأسبوع",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-20T16:00:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-20T20:00:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "positive",
    "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
    "strength": 100,
-   "stories": 54,
+   "stories": 56,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -72,19 +72,19 @@
      "signal": "neutral"
     },
     {
+     "title": "تراجع الذهب والنفط واستقرار الدولار.. كيف تحركت الأسواق العالمية؟",
+     "link": "https://www.masrawy.com/news/news_economy/details/2026/12/21/3097133/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-",
+     "source": "مصراوي",
+     "lang": "ar",
+     "published": "2026-12-21T02:36:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
      "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-20T20:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-20T13:30:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -96,7 +96,7 @@
    "direction": "positive",
    "assessment": "Supportive: cooling US inflation raises the chance of Fed cuts later.",
    "strength": 100,
-   "stories": 26,
+   "stories": 28,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -104,6 +104,14 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-21T08:56:34+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+     "link": "https://www.msn.com/en-us/money/economy/gold-slips-on-hawkish-fed-rate-outlook-ahead-of-us-inflation-data/ar-AA2k2wpu",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-21T02:12:56+00:00",
      "signal": "neutral"
     },
     {
@@ -121,14 +129,6 @@
      "lang": "en",
      "published": "2026-12-20T16:00:00+00:00",
      "signal": "good"
-    },
-    {
-     "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-20T20:00:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,8 +182,24 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 81,
+   "stories": 83,
    "evidence": [
+    {
+     "title": "تراجع الذهب والنفط واستقرار الدولار.. كيف تحركت الأسواق العالمية؟",
+     "link": "https://www.masrawy.com/news/news_economy/details/2026/12/21/3097133/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-",
+     "source": "مصراوي",
+     "lang": "ar",
+     "published": "2026-12-21T02:36:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "\"مبادلة للطاقة\" تقرر تطوير مشروع \"تانجكولو\" للغاز بإندونيسيا",
+     "link": "https://www.skynewsarabia.com/business/1912643-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D8%A9-%D9%84%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%AA%D8%A7%D9%86%D8%AC%D9%83%D9%88%D9%84%D9%88-%D9%84%D9%84%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-21T10:08:05+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "\"فيتش\" تتوقع نمو اقتصاد الإمارات بـ10.1 بالمئة في 2027",
      "link": "https://www.skynewsarabia.com/business/1912571-%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A810-1-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-2027",
@@ -193,27 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "UAE-Qatar: Economic partnership spanning generations",
-     "link": "https://www.zawya.com/en/economy/uae-qatar-economic-partnership-spanning-generations-3080558",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-20T22:07:00+00:00",
-     "signal": "neutral"
-    },
-    {
      "title": "\"فيتش\" تتوقع نمو اقتصاد الإمارات بـ10.1 بالمئة في 2027",
      "link": "https://www.skynewsarabia.com/business/1912571-%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A810-1-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-2027",
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-20T16:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge",
-     "link": "https://www.msn.com/en-us/news/other/indian-rupee-may-stumble-on-upbeat-dollar-bonds-seen-falling-amid-oil-surge/ar-AA2k0WEU",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-20T17:34:25+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 35,
+   "stories": 36,
    "evidence": [
     {
      "title": "عمومية “المنصورة للدواجن” تُقر زيادة رأسمالها إلى 395 مليون جنيه لتمويل 3 مشروعات",
@@ -244,20 +244,20 @@
      "signal": "neutral"
     },
     {
+     "title": "\"مبادلة للطاقة\" تقرر تطوير مشروع \"تانجكولو\" للغاز بإندونيسيا",
+     "link": "https://www.skynewsarabia.com/business/1912643-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D8%A9-%D9%84%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%AA%D8%A7%D9%86%D8%AC%D9%83%D9%88%D9%84%D9%88-%D9%84%D9%84%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-21T10:08:05+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "NBE starts operations at five branches acquired from Banque Misr in UAE",
      "link": "https://dailynewsegypt.com/2026/12/20/nbe-starts-operations-at-five-branches-acquired-from-banque-misr-in-uae/",
      "source": "Daily News Egypt",
      "lang": "en",
      "published": "2026-12-20T20:55:56+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "تابعة لـ«أوراسكوم» توقع اتفاقية تسهيل ائتماني مع «QNB» بقيمة 500 مليون جنيه",
-     "link": "https://alborsanews.com/2026/12/20/2014895",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-20T15:28:45+00:00",
-     "signal": "good"
     }
    ]
   },
@@ -270,6 +270,14 @@
    "strength": 100,
    "stories": 13,
    "evidence": [
+    {
+     "title": "\"فيتش\" تتوقع نمو اقتصاد الإمارات بـ10.1 بالمئة في 2027",
+     "link": "https://www.skynewsarabia.com/business/1912571-%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A810-1-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-2027",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-20T16:00:00+00:00",
+     "signal": "good"
+    },
     {
      "title": "UAE-Qatar: Economic partnership spanning generations",
      "link": "https://www.zawya.com/en/economy/uae-qatar-economic-partnership-spanning-generations-3080558",
@@ -285,14 +293,6 @@
      "lang": "ar",
      "published": "2026-12-20T15:28:45+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "\"فيتش\" تتوقع نمو اقتصاد الإمارات بـ10.1 بالمئة في 2027",
-     "link": "https://www.skynewsarabia.com/business/1912571-%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A810-1-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-2027",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-20T16:00:00+00:00",
-     "signal": "good"
     },
     {
      "title": "40% تراجع انخفاض الاستقدام في السعودية.. وإثيوبيا الأقل بـ 3750 ريالا",

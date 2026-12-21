@@ -80,6 +80,14 @@ def main():
                 s["link"], changed = n, True
         if changed:
             p.write_text(json.dumps(a, ensure_ascii=False, indent=1), encoding="utf-8")
+    # and in the impact sheet and forecast evidence
+    for name in ("impact.json", "forecast.json"):
+        p = DATA / name
+        if p.exists():
+            t = p.read_text("utf-8")
+            for bad, good in HOST_FIX.items():
+                t = t.replace("//" + bad + "/", "//" + good + "/")
+            p.write_text(t, encoding="utf-8")
     links = {s["link"] for d in docs.values() for s in d.get("stories", [])}
     hosts = {urlparse(l).netloc for l in links}
     with ThreadPoolExecutor(16) as ex:

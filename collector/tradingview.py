@@ -62,14 +62,14 @@ def build(out_path: Path):
     print(f"fx: {len(rows)} currencies, usd table {len(usd_rows)}")
 
 
-# US dollar against the pound and other currencies. "up" = the dollar buys more of that currency.
-USD_VS = [("EGP", "Egyptian pound"), ("EUR", "Euro"), ("GBP", "British pound"), ("JPY", "Japanese yen"),
-          ("CHF", "Swiss franc"), ("CNY", "Chinese yuan"), ("SAR", "Saudi riyal"), ("AED", "UAE dirham"),
+# Other currencies against the US dollar (EUR to USD, EGP to USD, ...). "up" = that currency got stronger.
+USD_VS = [("EUR", "Euro"), ("GBP", "British pound"), ("JPY", "Japanese yen"), ("CHF", "Swiss franc"),
+          ("CNY", "Chinese yuan"), ("EGP", "Egyptian pound"), ("SAR", "Saudi riyal"), ("AED", "UAE dirham"),
           ("KWD", "Kuwaiti dinar"), ("QAR", "Qatari riyal"), ("TRY", "Turkish lira")]
 
 
 def build_usd():
-    tickers = [f"FX_IDC:USD{c}" for c, _ in USD_VS] + [f"FX_IDC:{c}USD" for c, _ in USD_VS]
+    tickers = [f"FX_IDC:{c}USD" for c, _ in USD_VS] + [f"FX_IDC:USD{c}" for c, _ in USD_VS]
     try:
         got = scan(tickers)
     except Exception as e:
@@ -77,17 +77,17 @@ def build_usd():
         return []
     rows = []
     for code, name in USD_VS:
-        d = got.get(f"FX_IDC:USD{code}")
+        d = got.get(f"FX_IDC:{code}USD")
         if d and d.get("close"):
             rows.append({"code": code, "name": name, "price": d["close"],
-                         "changes": dict(zip(LABELS, [d.get(c) for c in COLS[1:]])), "symbol": f"FX_IDC:USD{code}"})
+                         "changes": dict(zip(LABELS, [d.get(c) for c in COLS[1:]])), "symbol": f"FX_IDC:{code}USD"})
             continue
-        d = got.get(f"FX_IDC:{code}USD")  # only the inverse pair exists: flip it
+        d = got.get(f"FX_IDC:USD{code}")  # only the opposite pair exists: flip it
         if d and d.get("close"):
             ch = {lab: (None if d.get(col) is None else round((1 / (1 + d[col] / 100) - 1) * 100, 2))
                   for lab, col in zip(LABELS, COLS[1:])}
             rows.append({"code": code, "name": name, "price": 1 / d["close"], "changes": ch,
-                         "symbol": f"1/FX_IDC:{code}USD"})
+                         "symbol": f"1/FX_IDC:USD{code}"})
         else:
             print(f"  ! usd: no data for {code}")
     return rows

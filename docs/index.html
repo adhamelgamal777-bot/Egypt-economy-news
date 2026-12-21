@@ -187,7 +187,7 @@
       <div class="kpi"><div class="l">Sources reporting</div><div class="v" id="k3">–</div></div>
       <div class="kpi"><div class="l">Top topic</div><div class="v small" id="k4">–</div></div>
     </div>
-    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#impact" data-m="impact">Impact on Egypt</a></nav>
+    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#fxusd" data-m="fxusd">Currencies vs USD</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#impact" data-m="impact">Impact on Egypt</a></nav>
   </div>
 </header>
 
@@ -228,7 +228,7 @@
     <div id="fxChart" style="margin-top:14px"></div>
   </div>
   <div class="panel fx" id="usdView">
-    <div class="head"><h2>US dollar against the pound and other currencies</h2><span class="note" id="usdNote"></span></div>
+    <div class="head"><h2>Currencies against the US dollar</h2><span class="note" id="usdNote"></span></div>
     <div class="scroll" id="usdTable"><p class="note">Loading rates…</p></div>
     <div id="usdChart" style="margin-top:14px"></div>
   </div>
@@ -381,14 +381,15 @@ function label(p, kind){
 
 let lastMode = null;
 function render(){
-  const R = S.mode === "rumors", E = S.mode === "econ", I = S.mode === "impact" || E;
+  const R = S.mode === "rumors", U = S.mode === "fxusd", E = S.mode === "econ", I = S.mode === "impact" || E || U;
   document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.m === S.mode));
   document.querySelector(".kpis").hidden = I;
   $("fxView").hidden = S.mode !== "news";
-  $("usdView").hidden = S.mode !== "news";
+  $("usdView").hidden = !U;
   $("impactView").hidden = !I; $("viz").hidden = I; $("mainView").hidden = I; $("filters").hidden = I;
   $("econView").hidden = !E;
   if (E){ $("impactView").hidden = true; renderEcon(); return; }
+  if (U){ $("impactView").hidden = true; renderUsd(); return; }
   if (I){ renderImpact(); return; }
   S.all = S[S.mode] || [];
   if (lastMode !== S.mode){
@@ -547,13 +548,13 @@ function renderUsd(){
   if (!rows || !rows.length){ $("usdTable").innerHTML = `<p class="note">Rates will appear after the next automatic update.</p>`; return; }
   const P = ["today", "week", "month", "6 months", "year", "5 years"];
   const max = Object.fromEntries(P.map(p => [p, Math.max(...rows.map(r => Math.abs(r.changes[p] || 0)))]));
-  $("usdNote").textContent = `Source: TradingView · refreshed ${cairo(d.updated)} Cairo, automatically every hour · green = the dollar got stronger · click a row for its chart`;
+  $("usdNote").textContent = `Source: TradingView · refreshed ${cairo(d.updated)} Cairo, automatically every hour · green = the currency got stronger against the dollar · click a row for its chart`;
   $("usdTable").innerHTML = `<table><thead><tr><th></th><th>Price</th>${P.map(p => `<th>${p[0].toUpperCase() + p.slice(1)}</th>`).join("")}</tr></thead><tbody>
-    ${rows.map((r, i) => `<tr data-i="${i}" class="${i === usdSel ? "sel" : ""}"><td class="cur">USD to ${esc(r.code)}<small>${esc(r.name)}</small></td><td class="px">${r.price.toFixed(4)}</td>${P.map(p => heat(r.changes[p], max[p])).join("")}</tr>`).join("")}
+    ${rows.map((r, i) => `<tr data-i="${i}" class="${i === usdSel ? "sel" : ""}"><td class="cur">${esc(r.code)} to USD<small>${esc(r.name)}</small></td><td class="px">${r.price < 0.1 ? r.price.toFixed(6) : r.price.toFixed(4)}</td>${P.map(p => heat(r.changes[p], max[p])).join("")}</tr>`).join("")}
   </tbody></table>`;
   document.querySelectorAll("#usdTable tbody tr").forEach(tr => tr.onclick = () => { usdSel = +tr.dataset.i; renderUsd(); });
   const r = rows[usdSel] || rows[0];
-  if ($("usdChart").dataset.sym !== r.symbol){ $("usdChart").dataset.sym = r.symbol; tvChart($("usdChart"), [[`USD to ${r.code}`, r.symbol + "|12M"]], 360); }
+  if ($("usdChart").dataset.sym !== r.symbol){ $("usdChart").dataset.sym = r.symbol; tvChart($("usdChart"), [[`${r.code} to USD`, r.symbol + "|12M"]], 360); }
 }
 const fmtVal = (v, u) => v == null ? "–" : u === "%" ? v.toFixed(2) + "%" :
   (u === "usd" || u === "egp") ? (Math.abs(v) >= 1e12 ? (v / 1e12).toFixed(2) + " tn" : Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(2) + " bn" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + " m" : v.toFixed(0)) + (u === "usd" ? " USD" : " EGP") :
@@ -667,7 +668,7 @@ function rumorScore(s){
   return `<div class="score" title="Plausibility (0-100)"><div class="n" style="color:${col}">${s.plausibility}</div><div class="lbl">Plausibility</div><div class="meter"><i style="width:${s.plausibility}%;background:${col}"></i></div></div>`;
 }
 
-const MODES = ["news", "us", "gulf", "rumors", "econ", "impact"];
+const MODES = ["news", "us", "gulf", "rumors", "fxusd", "econ", "impact"];
 const modeFromHash = () => { const h = location.hash.slice(1); return MODES.includes(h) ? h : "news"; };
 function route(){ S.mode = modeFromHash(); S.shown = 30; render(); }
 addEventListener("hashchange", route);

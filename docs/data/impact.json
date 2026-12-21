@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:51:22.433293+00:00",
+ "updated": "2026-12-21T17:44:48.413967+00:00",
  "net": 0,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 38,
+   "stories": 39,
    "evidence": [
     {
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
@@ -29,20 +29,20 @@
      "signal": "neutral"
     },
     {
+     "title": "Gold slips to near three-week low as rate-hike bets lift yields",
+     "link": "https://www.msn.com/en-us/money/general/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields/ar-AA2k44vp",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-21T08:58:51+00:00",
+     "signal": "bad"
+    },
+    {
      "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
      "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/fed-s-favorite-inflation-gauge-to-cement-tightening-plans",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-21T12:00:01+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Gold holds steady as markets await inflation data for Fed rate clues",
-     "link": "https://www.msn.com/en-us/money/economy/gold-holds-steady-as-markets-await-inflation-data-for-fed-rate-clues/ar-AA2k0WSK",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-20T20:22:16+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 56,
+   "stories": 55,
    "evidence": [
     {
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
@@ -72,19 +72,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Gold slips to near three-week low as rate-hike bets lift yields",
+     "link": "https://www.msn.com/en-us/money/general/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields/ar-AA2k44vp",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-21T08:58:51+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold slips on hawkish Fed rate outlook ahead of U.S. inflation data",
      "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-20T19:06:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold Prices Remain Broadly Stable Ahead of US Inflation Data as Dollar Strength Limits Gains",
-     "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-remain-broadly-stable-102712542.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-20T16:00:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 91,
+   "stories": 96,
    "evidence": [
     {
      "title": "إنتاج النفط في روسيا عند أدنى مستوى في 23 عاماً وسط قصف المصافي",

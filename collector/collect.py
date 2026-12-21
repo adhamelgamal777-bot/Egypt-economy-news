@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
 import regions  # noqa: E402
 import verify  # noqa: E402
+from linkcheck import fix as fix_link  # noqa: E402
 
 for _k, _v in regions.EXTRA_SOURCES.items():
     config.SOURCES.setdefault(_k, _v)
@@ -111,6 +112,7 @@ def parse_bing(raw: bytes, lang_hint: str):
         if not src or not title or not url.startswith("http") or not published:
             continue
         msn_fresh = domain_of(url).endswith("msn.com") and datetime.now(timezone.utc) - published < timedelta(hours=36)
+        url = fix_link(url)
         out.append({"title": title, "link": url, "url": url, "summary": clean(it.findtext("description"))[:300],
                     "trusted_date": msn_fresh,
                     "source": src[1], "domain": src[0], "tier": src[2], "rumor_only": len(src) > 3,
@@ -162,6 +164,7 @@ def parse_rss(raw: bytes, lang_hint: str, fixed_source: str | None = None):
         published = parse_date(it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date"))
         if not published:
             continue  # no date, no entry
+        link = fix_link(link)
         out.append({
             "title": title,
             "link": link,

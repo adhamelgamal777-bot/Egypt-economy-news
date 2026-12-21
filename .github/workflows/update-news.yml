@@ -23,6 +23,9 @@ jobs:
           python-version: "3.12"
       - name: Collect and rank news
         run: python collector/collect.py
+      - name: Check every story link opens
+        continue-on-error: true
+        run: python collector/linkcheck.py
       - name: Update exchange rates and economic indicators (TradingView)
         continue-on-error: true
         run: python collector/tradingview.py

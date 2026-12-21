@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:09:49.242707+00:00",
+ "updated": "2026-12-21T13:13:31.536778+00:00",
  "window_days": 30,
  "stories_read": 283,
  "items": [
@@ -81,9 +81,9 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.787077610552858,
-   "low": 13.912246566331715,
-   "high": 15.661908654774,
+   "forecast": 14.787101632461516,
+   "low": 13.91226097947691,
+   "high": 15.661942285446122,
    "call": "Up",
    "signal": -0.313,
    "confidence": "Medium",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.567885006585264,
-   "low": 4.278731003951159,
-   "high": 4.85703900921937,
+   "forecast": 4.567887186735036,
+   "low": 4.278732312041022,
+   "high": 4.85704206142905,
    "call": "Down",
    "signal": -0.09,
    "confidence": "Low to medium",
@@ -232,18 +232,18 @@
    "label": "USD to EGP",
    "target": "Exchange rate in about one month",
    "unit": "egp_rate",
-   "latest": 53.9,
-   "previous": 53.77000000000001,
-   "forecast": 53.94672489371488,
-   "low": 53.14553493622893,
-   "high": 54.74791485120083,
+   "latest": 53.89,
+   "previous": 53.77,
+   "forecast": 53.92955663738899,
+   "low": 53.129383982433396,
+   "high": 54.72972929234459,
    "call": "Steady",
-   "signal": -0.023,
+   "signal": -0.025,
    "confidence": "Low to medium",
-   "stories": 6,
+   "stories": 5,
    "reasoning": [
-    "Last move was +0.13 EGP; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 1 down, 5 steady (weighted by importance and age). Net signal -0.02 on a -1 to +1 scale."
+    "Last move was +0.12 EGP; half of it is carried forward as momentum.",
+    "News in the last 30 days: 0 stories point up, 1 down, 4 steady (weighted by importance and age). Net signal -0.03 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -261,14 +261,6 @@
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
      "weight": 0.475
-    },
-    {
-     "title": "سعر الجنيه الإسترليني يتراجع في أغلب البنوك اليوم الاثنين 21-12-2026",
-     "link": "https://almalnews.com/2155349/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%81%D9%8A-%D8%A3%D8%BA%D9%84%D8%A8-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/",
-     "source": "المال",
-     "published": "2026-12-20T04:56:00+00:00",
-     "dir": "steady",
-     "weight": 0.41
     },
     {
      "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",

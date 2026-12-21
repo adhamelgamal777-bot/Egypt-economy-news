@@ -187,7 +187,7 @@
       <div class="kpi"><div class="l">Sources reporting</div><div class="v" id="k3">–</div></div>
       <div class="kpi"><div class="l">Top topic</div><div class="v small" id="k4">–</div></div>
     </div>
-    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#fxusd" data-m="fxusd">Currencies vs USD</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#impact" data-m="impact">Impact on Egypt</a></nav>
+    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#fxusd" data-m="fxusd">Currencies vs USD</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#yoy" data-m="yoy">Year over year</a><a href="#impact" data-m="impact">Impact on Egypt</a></nav>
   </div>
 </header>
 
@@ -232,6 +232,10 @@
     <div class="scroll" id="usdTable"><p class="note">Loading rates…</p></div>
     <div id="usdChart" style="margin-top:14px"></div>
   </div>
+  <div class="panel fx" id="yoyView" hidden>
+    <div class="head"><h2>Year over year: latest reading vs the same time last year</h2><span class="note" id="yoyNote"></span></div>
+    <div class="scroll" id="yoyTable"><p class="note">Loading…</p></div>
+  </div>
   <section id="econView" hidden>
     <div class="panel fx">
       <div class="head"><h2>Key economic indicators: Egypt</h2><span class="note" id="kNote"></span></div>
@@ -245,6 +249,10 @@
       <div class="head"><h2>Forecast: the next readings</h2><span class="note" id="fNote"></span></div>
       <div class="fc" id="fCards"><p class="note">Loading forecasts…</p></div>
       <p class="note">How it works: each forecast starts from the latest official reading, carries forward half of the last move, then adds the direction of Egypt news from the last 30 days on this dashboard (each story weighted by its importance score, older stories count less). The interest rate call also considers inflation's last move. This is a simple rule-based estimate to support discussion, not investment advice. The IMF's projection is shown for comparison.</p>
+    </div>
+    <div class="panel fx">
+      <div class="head"><h2>Hot money: foreign flows into Egyptian debt</h2><span class="note" id="hmNote"></span></div>
+      <div id="hmBody"><p class="note">Loading…</p></div>
     </div>
     <div class="panel fx">
       <div class="head"><h2>Economic indicators</h2><span class="note" id="econNote"></span></div>
@@ -318,6 +326,8 @@ async function load(){
   S.fx = await getJSON("fx.json");
   S.econ = await getJSON("econ.json");
   S.hist = await getJSON("history.json");
+  S.yoy = await getJSON("yoy.json");
+  S.hm = await getJSON("hotmoney.json");
   S.fc = await getJSON("forecast.json");
   renderFx(); renderUsd();
 
@@ -381,15 +391,17 @@ function label(p, kind){
 
 let lastMode = null;
 function render(){
-  const R = S.mode === "rumors", U = S.mode === "fxusd", E = S.mode === "econ", I = S.mode === "impact" || E || U;
+  const R = S.mode === "rumors", U = S.mode === "fxusd", Y = S.mode === "yoy", E = S.mode === "econ", I = S.mode === "impact" || E || U || Y;
   document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.m === S.mode));
   document.querySelector(".kpis").hidden = I;
   $("fxView").hidden = S.mode !== "news";
   $("usdView").hidden = !U;
+  $("yoyView").hidden = !Y;
   $("impactView").hidden = !I; $("viz").hidden = I; $("mainView").hidden = I; $("filters").hidden = I;
   $("econView").hidden = !E;
   if (E){ $("impactView").hidden = true; renderEcon(); return; }
   if (U){ $("impactView").hidden = true; renderUsd(); return; }
+  if (Y){ $("impactView").hidden = true; renderYoy(); return; }
   if (I){ renderImpact(); return; }
   S.all = S[S.mode] || [];
   if (lastMode !== S.mode){
@@ -598,6 +610,33 @@ function renderKeys(){
   }
   $("kSrc").textContent = `Chart and figures: TradingView (${r.description || r.label}). Use 1Y, 5Y or All on the chart to change the period.`;
 }
+function renderHot(){
+  const d = S.hm;
+  if (!d){ $("hmBody").innerHTML = `<p class="note">Hot money reports will appear after the next automatic update.</p>`; return; }
+  $("hmNote").textContent = `From reliable outlets on this dashboard · last ${d.window_days} days · updated ${cairo(d.updated)} Cairo`;
+  const L = d.latest;
+  const tag = x => x === "inflow" ? `<span class="call down">Inflow</span>` : x === "outflow" ? `<span class="call up">Outflow</span>` : `<span class="call flat">Comment</span>`;
+  $("hmBody").innerHTML = `<div class="fc" style="margin-bottom:10px">
+      <div class="fcard"><h3>Latest reported flow</h3>${L ? `<div class="fnum"><b>${L.direction === "outflow" ? "−" : "+"}${fmtVal(L.amount_usd, "usd")}</b>${tag(L.direction)}</div><div class="tg">${esc(L.source || "")} · ${cairo(L.published)}</div>` : `<div class="tg" style="margin-top:8px">No figure reported yet in the period.</div>`}</div>
+      <div class="fcard"><h3>Direction of reports</h3><div class="fnum"><b>${d.inflow_reports}</b><span>inflow</span><b>${d.outflow_reports}</b><span>outflow</span></div><div class="tg">Stories in the last ${d.window_days} days</div></div>
+    </div>
+    ${d.items.length ? `<ul class="ev" style="margin:0;padding-left:18px">${d.items.slice(0, 8).map(i => `<li style="margin:4px 0">${tag(i.direction)} <a href="${esc(i.link)}" target="_blank" rel="noopener" dir="auto">${esc(i.title)}</a> <span class="tg">${esc(i.source || "")} · ${cairoDay(i.published)}</span></li>`).join("")}</ul>` : `<p class="note">No hot money stories in the period yet.</p>`}
+    <p class="note">Hot money means foreign investors' holdings of Egyptian treasury bills and bonds. TradingView doesn't publish this series, so the figures come from news reports. Amounts are as reported by each outlet.</p>`;
+}
+function renderYoy(){
+  const d = S.yoy;
+  if (!d || !d.rows){ $("yoyTable").innerHTML = `<p class="note">The table will appear after the next automatic update.</p>`; return; }
+  $("yoyNote").textContent = `Source: TradingView history · updated ${cairo(d.updated)} Cairo, automatically every hour`;
+  const groups = [...new Set(d.rows.map(r => r.group))];
+  const mon = x => new Date(x).toLocaleDateString("en-GB", {month: "short", year: "numeric"});
+  const max = Math.max(...d.rows.map(r => Math.abs(r.change_pct || 0)).filter(x => x < 200));
+  $("yoyTable").innerHTML = `<table><thead><tr><th>Indicator</th><th>Latest</th><th>A year earlier</th><th>Change</th><th>Change %</th></tr></thead><tbody>
+    ${groups.map(g => `<tr><th class="grp" colspan="5">${esc(g)}</th></tr>` + d.rows.filter(r => r.group === g).map(r => {
+      const pts = r.unit === "%" ? `${r.change > 0 ? "+" : ""}${r.change.toFixed(2)} pts` : `${r.change > 0 ? "+" : ""}${fmtVal(r.change, r.unit)}`;
+      return `<tr><td class="cur">${esc(r.label)}</td><td class="px">${fmtVal(r.value, r.unit)}<small style="display:block;color:var(--ink-3);font-weight:400">${mon(r.date)}</small></td><td>${fmtVal(r.year_ago, r.unit)}<small style="display:block;color:var(--ink-3)">${mon(r.year_ago_date)}</small></td>${econChange({value: r.value, previous: r.year_ago, unit: r.unit, change_pct: r.change_pct}, max).replace(/>[^<]*<\/td>$/, `>${Math.abs(r.change) < 1e-9 ? "0" : pts}</td>`)}${r.unit === "%" ? `<td style="color:var(--ink-3)">–</td>` : heat(r.change_pct, max)}</tr>`;
+    }).join("")).join("")}
+  </tbody></table><p class="note">Each indicator's newest reading compared with its reading about 12 months earlier. For rates (%), the change is in percentage points. Green means the figure went up, red means it went down; whether that is good depends on the indicator.</p>`;
+}
 function renderForecast(){
   const d = S.fc;
   if (!d || !d.items){ $("fCards").innerHTML = `<p class="note">Forecasts will appear after the next automatic update.</p>`; return; }
@@ -614,16 +653,21 @@ function renderForecast(){
 }
 let econDone = false;
 function renderEcon(){
-  renderKeys(); renderForecast();
+  renderKeys(); renderForecast(); renderHot();
   const d = S.econ;
   if (!d || !d.rows){ $("econTable").innerHTML = `<p class="note">Indicators will appear after the next automatic update.</p>`; }
   else {
     $("econNote").textContent = `Source: TradingView · latest official figures · checked ${cairo(d.updated)} Cairo`;
     const groups = [...new Set(d.rows.map(r => r.group))];
     const max = Math.max(...d.rows.map(r => Math.abs(r.change_pct || 0)).filter(x => x < 200));
-    $("econTable").innerHTML = `<table><thead><tr><th>Indicator</th><th>Latest</th><th>Previous</th><th>Change</th></tr></thead><tbody>
-      ${groups.map(g => `<tr><th class="grp" colspan="4">${esc(g)}</th></tr>` + d.rows.filter(r => r.group === g).map(r =>
-        `<tr title="${esc(r.description || "")}"><td class="cur">${esc(r.label)}</td><td class="px">${fmtVal(r.value, r.unit)}</td><td>${fmtVal(r.previous, r.unit)}</td>${econChange(r, max)}</tr>`).join("")).join("")}
+    const LD = (S.yoy && S.yoy.latest_dates) || {};
+    const fresh = r => !LD[r.symbol] || (Date.now() - new Date(LD[r.symbol])) < 730 * 864e5;
+    const asOf = r => LD[r.symbol] ? new Date(LD[r.symbol]).toLocaleDateString("en-GB", {month: "short", year: "numeric"}) : "–";
+    const hm = S.hm && S.hm.latest;
+    const hmRow = hm ? `<tr><td class="cur">Hot money (latest reported weekly flow)<small>${esc(hm.source || "")}, from the news</small></td><td class="px">${hm.direction === "outflow" ? "−" : "+"}${fmtVal(hm.amount_usd, "usd")}</td><td>–</td><td style="color:var(--ink-3)">${cairoDay(hm.published)}</td><td style="background:${hm.direction === "outflow" ? "#f3c9c9" : "#cfe6d8"};font-weight:600">${hm.direction === "outflow" ? "Outflow" : "Inflow"}</td></tr>` : "";
+    $("econTable").innerHTML = `<table><thead><tr><th>Indicator</th><th>Latest</th><th>Previous</th><th>As of</th><th>Change</th></tr></thead><tbody>
+      ${groups.map(g => `<tr><th class="grp" colspan="5">${esc(g)}</th></tr>` + d.rows.filter(r => r.group === g && fresh(r)).map(r =>
+        `<tr title="${esc(r.description || "")}"><td class="cur">${esc(r.label)}</td><td class="px">${fmtVal(r.value, r.unit)}</td><td>${fmtVal(r.previous, r.unit)}</td><td style="color:var(--ink-3)">${asOf(r)}</td>${econChange(r, max)}</tr>`).join("") + (g === "Egypt" ? hmRow : "")).join("")}
     </tbody></table><p class="note">Change is the move from the previous official reading: in percentage points for rates, and in value for amounts. Green means the figure went up, red means it went down; whether that is good depends on the indicator (higher inflation is bad, higher reserves are good).</p>`;
   }
   if (!econDone){
@@ -668,7 +712,7 @@ function rumorScore(s){
   return `<div class="score" title="Plausibility (0-100)"><div class="n" style="color:${col}">${s.plausibility}</div><div class="lbl">Plausibility</div><div class="meter"><i style="width:${s.plausibility}%;background:${col}"></i></div></div>`;
 }
 
-const MODES = ["news", "us", "gulf", "rumors", "fxusd", "econ", "impact"];
+const MODES = ["news", "us", "gulf", "rumors", "fxusd", "econ", "yoy", "impact"];
 const modeFromHash = () => { const h = location.hash.slice(1); return MODES.includes(h) ? h : "news"; };
 function route(){ S.mode = modeFromHash(); S.shown = 30; render(); }
 addEventListener("hashchange", route);

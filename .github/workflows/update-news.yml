@@ -39,6 +39,7 @@ jobs:
         run: |
           python collector/history.py
           python collector/forecast.py
+          python collector/hotmoney.py
       - name: Save results
         run: |
           git config user.name "news-bot"

@@ -84,6 +84,7 @@ def main():
     now = datetime.now(timezone.utc)
     (DATA / "econ_history.json").write_text(json.dumps({"updated": now.isoformat(), "series": out}), encoding="utf-8")
 
+    now = datetime.now(timezone.utc)
     rows = []
     for sym, label, unit, group in INDICATORS:
         bars = out.get(sym)
@@ -95,14 +96,18 @@ def main():
         if not older:
             continue
         t_prev, v_prev = older[-1]
-        if t_last - t_prev < 300 * 86400:  # no reading about a year earlier
+        if not 300 * 86400 <= t_last - t_prev <= 400 * 86400:  # no reading about a year earlier
+            continue
+        if now.timestamp() - t_last > 730 * 86400:  # series no longer updated
             continue
         rows.append({"symbol": sym, "label": label, "unit": unit, "group": group,
                      "value": v_last, "date": datetime.fromtimestamp(t_last, timezone.utc).date().isoformat(),
                      "year_ago": v_prev, "year_ago_date": datetime.fromtimestamp(t_prev, timezone.utc).date().isoformat(),
                      "change": v_last - v_prev,
                      "change_pct": (v_last / v_prev - 1) * 100 if v_prev else None})
-    (DATA / "yoy.json").write_text(json.dumps({"updated": now.isoformat(), "source": "TradingView", "rows": rows},
+    (DATA / "yoy.json").write_text(json.dumps({"updated": now.isoformat(), "source": "TradingView", "rows": rows,
+                                               "latest_dates": {k: datetime.fromtimestamp(v[-1][0], timezone.utc).date().isoformat()
+                                                                for k, v in out.items()}},
                                               ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"yoy: {len(rows)} indicators")
 

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T21:44:15.345859+00:00",
- "net": -16,
- "overall": "Overall, outside news is putting pressure on Egypt's economy.",
+ "updated": "2026-12-21T22:43:39.450194+00:00",
+ "net": 0,
+ "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -50,8 +50,8 @@
    "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
    "region": "us",
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
-   "direction": "negative",
-   "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
    "stories": 54,
    "evidence": [
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 91,
-   "stories": 37,
+   "strength": 92,
+   "stories": 38,
    "evidence": [
     {
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Wall Street higher as investors eye AI, inflation risks",
+     "link": "https://www.msn.com/en-us/money/top-stocks/wall-street-higher-as-investors-eye-ai-inflation-risks/ar-AA2k4M37",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-21T10:50:15+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
      "link": "https://alborsanews.com/2026/12/21/2015042",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-21T08:56:34+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-     "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/fed-s-favorite-inflation-gauge-to-cement-tightening-plans",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-21T12:00:01+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 43,
+   "stories": 44,
    "evidence": [
     {
      "title": "«مور إيجيبت» للاستشارات يتوسع فى خدمات التعهيد والمراجعة الداخلية 2027",

@@ -11,10 +11,15 @@ const D = {};
 for (const f of FILES) {
   try { D[f] = JSON.parse(fs.readFileSync(path.join(DATA, f + ".json"), "utf8")); } catch (e) { D[f] = null; }
 }
-const { pres, THEME, fileName } = buildAlcoPack(D, pptxgen);
+const sharp = require("sharp");
+const rasterize = async (svg, w, h) => "image/png;base64," + (await sharp(Buffer.from(svg), { density: 192 }).resize(w, h).png().toBuffer()).toString("base64");
+
+(async () => {
+const { pres, THEME, fileName } = await buildAlcoPack(D, pptxgen, rasterize);
 const OUT = process.argv[3] || path.join(__dirname, "out", fileName);
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 pres.write({ outputType: "nodebuffer" }).then(async (buf) => {
   fs.writeFileSync(OUT, await finishDeck(buf, THEME, JSZip, "nodebuffer"));
   console.log("Wrote", OUT);
 });
+})();

@@ -3,7 +3,116 @@
 // (alco/build_alco.js). Free and rule-based: every number comes from the hourly data files.
 (function (root) {
 const FILES = ["econ", "econ_history", "fx", "forecast", "yoy", "hotmoney", "impact", "news", "rumors"];
-function buildAlcoPack(D, pptxgen) {
+
+// ---------- charts drawn as pictures (SVG -> PNG) ----------
+// Native PowerPoint charts do not show in iPhone/iPad previews, so every chart is a picture.
+const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+function niceTicks(lo, hi, n) {
+  if (lo === hi) { lo -= 1; hi += 1; }
+  const raw = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map((k) => k * mag).find((k) => raw <= k) || 10 * mag;
+  const a = Math.floor(lo / step) * step, b = Math.ceil(hi / step) * step;
+  const t = [];
+  for (let v = a; v <= b + step / 2; v += step) t.push(+v.toFixed(10));
+  return t;
+}
+function svgChart(c, wIn, hIn) {
+  const W = wIn * 96, H = hIn * 96, F = "Calibri, Carlito, Arial, sans-serif";
+  const fmt = c.fmt || ((v) => String(v));
+  const tfmt = c.tickFmt || ((v) => String(+v.toFixed(2)));
+  const legendH = c.legend ? 26 : 0;
+  const top = 36, bottom = 50 + legendH, left = c.kind === "bar" ? 62 : 58, right = c.kind === "bar" ? 46 : 18;
+  const pw = W - left - right, ph = H - top - bottom;
+  const all = [];
+  c.series.forEach((s) => s.values.forEach((v) => { if (v !== null && v !== undefined && !isNaN(v)) all.push(v); }));
+  let lo = c.yMin !== undefined ? c.yMin : Math.min(0, ...all), hi = Math.max(...all);
+  if (c.kind !== "line") { lo = Math.min(0, ...all); hi = Math.max(0, ...all); }
+  const ticks = niceTicks(lo, hi, 5);
+  lo = ticks[0]; hi = ticks[ticks.length - 1];
+  const o = [];
+  o.push(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">`);
+  o.push(`<rect width="${W}" height="${H}" fill="#FFFFFF"/>`);
+  o.push(`<text x="${W / 2}" y="20" font-size="16" fill="#14231D" text-anchor="middle">${esc(c.title)}</text>`);
+  const n = c.labels.length;
+  if (c.kind === "bar") {
+    // horizontal bars: categories down, values across
+    const X = (v) => left + ((v - lo) / (hi - lo)) * pw;
+    ticks.forEach((t) => {
+      o.push(`<line x1="${X(t)}" y1="${top}" x2="${X(t)}" y2="${top + ph}" stroke="#E2E8E5" stroke-width="1"/>`);
+      o.push(`<text x="${X(t)}" y="${top + ph + 16}" font-size="12" fill="#4A5A53" text-anchor="middle">${esc(tfmt(t))}</text>`);
+    });
+    const band = ph / n, bh = band * 0.62;
+    c.labels.forEach((lab, i) => {
+      const v = c.series[0].values[i], y = top + i * band + (band - bh) / 2, col = (c.pointColors && c.pointColors[i]) || c.series[0].color;
+      o.push(`<text x="${left - 8}" y="${y + bh / 2 + 4}" font-size="12" fill="#4A5A53" text-anchor="end">${esc(lab)}</text>`);
+      if (v === null || v === undefined) return;
+      const x0 = X(Math.max(lo, 0)), x1 = X(v);
+      o.push(`<rect x="${Math.min(x0, x1)}" y="${y}" width="${Math.max(1, Math.abs(x1 - x0))}" height="${bh}" fill="#${col}"/>`);
+      o.push(`<text x="${(v >= 0 ? x1 + 5 : x1 - 5)}" y="${y + bh / 2 + 4}" font-size="12" fill="#14231D" text-anchor="${v >= 0 ? "start" : "end"}">${esc(fmt(v))}</text>`);
+    });
+    o.push(`<line x1="${X(Math.max(lo, 0))}" y1="${top}" x2="${X(Math.max(lo, 0))}" y2="${top + ph}" stroke="#7C8A84" stroke-width="1"/>`);
+    o.push(`<text x="${left + pw / 2}" y="${top + ph + 38}" font-size="12" fill="#7C8A84" text-anchor="middle">${esc(c.xTitle || "")}</text>`);
+    o.push(`<text transform="translate(14 ${top + ph / 2}) rotate(-90)" font-size="12" fill="#7C8A84" text-anchor="middle">${esc(c.yTitle || "")}</text>`);
+  } else {
+    const Y = (v) => top + ph - ((v - lo) / (hi - lo)) * ph;
+    ticks.forEach((t) => {
+      o.push(`<line x1="${left}" y1="${Y(t)}" x2="${left + pw}" y2="${Y(t)}" stroke="${t === 0 && lo < 0 ? "#7C8A84" : "#E2E8E5"}" stroke-width="1"/>`);
+      o.push(`<text x="${left - 8}" y="${Y(t) + 4}" font-size="12" fill="#4A5A53" text-anchor="end">${esc(tfmt(t))}</text>`);
+    });
+    const band = pw / n, every = c.labelEvery || 1;
+    const cx = (i) => left + band * i + band / 2;
+    c.labels.forEach((lab, i) => {
+      if (i % every !== (n - 1) % every) return;
+      o.push(`<text x="${cx(i)}" y="${top + ph + 18}" font-size="12" fill="#4A5A53" text-anchor="middle">${esc(lab)}</text>`);
+    });
+    if (c.kind === "col") {
+      const bw = band * 0.58;
+      c.series[0].values.forEach((v, i) => {
+        if (v === null || v === undefined) return;
+        const col = (c.pointColors && c.pointColors[i]) || c.series[0].color;
+        const y0 = Y(Math.max(lo, 0)), y1 = Y(v);
+        o.push(`<rect x="${cx(i) - bw / 2}" y="${Math.min(y0, y1)}" width="${bw}" height="${Math.max(1, Math.abs(y1 - y0))}" fill="#${col}"/>`);
+        o.push(`<text x="${cx(i)}" y="${v >= 0 ? y1 - 6 : y1 + 15}" font-size="12" fill="#14231D" text-anchor="middle">${esc(fmt(v))}</text>`);
+      });
+    } else {
+      c.series.forEach((s) => {
+        let d = "", pen = false;
+        s.values.forEach((v, i) => {
+          if (v === null || v === undefined) { pen = false; return; }
+          d += `${pen ? "L" : "M"}${cx(i).toFixed(1)} ${Y(v).toFixed(1)} `; pen = true;
+        });
+        o.push(`<path d="${d}" fill="none" stroke="#${s.color}" stroke-width="${s.width || 2.75}" stroke-linejoin="round" stroke-linecap="round"/>`);
+        if (c.markers) s.values.forEach((v, i) => { if (v !== null && v !== undefined) o.push(`<circle cx="${cx(i)}" cy="${Y(v)}" r="3.5" fill="#${s.color}"/>`); });
+        if (c.endLabels) {
+          const i = s.values.map((v) => v !== null && v !== undefined).lastIndexOf(true);
+          if (i >= 0) o.push(`<circle cx="${cx(i)}" cy="${Y(s.values[i])}" r="4" fill="#${s.color}"/>`);
+        }
+      });
+      if (c.endLabels) {
+        // label the last point of each series, nudged apart so they do not overlap
+        const pts = c.series.map((s) => { const i = s.values.map((v) => v !== null && v !== undefined).lastIndexOf(true); return { s, i, y: Y(s.values[i]) }; }).filter((p) => p.i >= 0).sort((a, b) => a.y - b.y);
+        for (let k = 1; k < pts.length; k++) if (pts[k].y - pts[k - 1].y < 15) pts[k].y = pts[k - 1].y + 15;
+        pts.forEach((p) => o.push(`<text x="${cx(p.i) - 8}" y="${p.y - 8}" font-size="12" font-weight="bold" fill="#${p.s.color}" text-anchor="end">${esc(fmt(p.s.values[p.i]))}</text>`));
+      }
+    }
+    o.push(`<line x1="${left}" y1="${top + ph}" x2="${left + pw}" y2="${top + ph}" stroke="#7C8A84" stroke-width="1"/>`);
+    o.push(`<text x="${left + pw / 2}" y="${top + ph + 38}" font-size="12" fill="#7C8A84" text-anchor="middle">${esc(c.xTitle || "")}</text>`);
+    o.push(`<text transform="translate(14 ${top + ph / 2}) rotate(-90)" font-size="12" fill="#7C8A84" text-anchor="middle">${esc(c.yTitle || "")}</text>`);
+  }
+  if (c.legend) {
+    const items = c.series.map((s) => ({ name: s.name, color: s.color, w: 34 + s.name.length * 6.6 }));
+    let x = W / 2 - items.reduce((a, b) => a + b.w, 0) / 2;
+    const y = H - 12;
+    items.forEach((it) => {
+      o.push(`<line x1="${x}" y1="${y - 4}" x2="${x + 22}" y2="${y - 4}" stroke="#${it.color}" stroke-width="3"/>`);
+      o.push(`<text x="${x + 28}" y="${y}" font-size="12.5" fill="#4A5A53">${esc(it.name)}</text>`);
+      x += it.w;
+    });
+  }
+  o.push("</svg>");
+  return o.join("");
+}
+async function buildAlcoPack(D, pptxgen, rasterize) {
 const load = (f) => D[f.replace(".json", "")] || null;
 const econ = load("econ.json") || { rows: [] };
 const hist = (load("econ_history.json") || { series: {} }).series;
@@ -159,7 +268,12 @@ function bullets(s, items, x, y, w, h, size) {
   s.addText(items.map((t, i) => ({ text: t, options: { bullet: { indent: 16 }, breakLine: i < items.length - 1, paraSpaceAfter: 8 } })),
     { x, y, w, h, fontSize: size || 15, color: HEX.ink, valign: "top", margin: 0, isTextBox: true });
 }
-const axisText = { catAxisLabelColor: HEX.ink2, valAxisLabelColor: HEX.ink2, catAxisLabelFontFace: "+mn-lt", valAxisLabelFontFace: "+mn-lt", catAxisLabelFontSize: 10, valAxisLabelFontSize: 10, valGridLine: { color: HEX.line, size: 0.5 }, catGridLine: { style: "none" }, titleFontFace: "+mn-lt", titleFontSize: 13, titleColor: HEX.ink, showCatAxisTitle: true, showValAxisTitle: true, catAxisTitleColor: HEX.ink3, valAxisTitleColor: HEX.ink3, catAxisTitleFontSize: 10, valAxisTitleFontSize: 10, legendFontFace: "+mn-lt", legendFontSize: 11, legendColor: HEX.ink2, dataLabelFontFace: "+mn-lt", dataLabelFontSize: 10, dataLabelColor: HEX.ink };
+
+async function chartImage(s, spec, box) {
+  const svgText = svgChart(spec, box.w, box.h);
+  const data = await rasterize(svgText, Math.round(box.w * 96 * 2), Math.round(box.h * 96 * 2));
+  s.addImage({ data, x: box.x, y: box.y, w: box.w, h: box.h, altText: spec.alt || spec.title, objectName: box.name });
+}
 const dirColor = (d) => (d === "positive" ? HEX.green7 : d === "negative" ? HEX.red : HEX.goldD);
 const hdr = (t, align) => ({ text: t, options: { bold: true, color: HEX.white, fill: { color: HEX.green7 }, align: align || "left" } });
 
@@ -201,11 +315,13 @@ addSection("Interest rates and inflation");
 {
   const s = content("Policy rate vs inflation", `Real policy rate ${sgn(realRate)} pts on headline, ${sgn(realCore)} pts on core`);
   const a = aligned(["EGINTR", "EGIRYY", "EGCIR"], 36);
-  s.addChart(pres.charts.LINE, [
-    { name: "CBE overnight deposit rate", labels: a.labels, values: a.out[0] },
-    { name: "Headline inflation (y/y)", labels: a.labels, values: a.out[1] },
-    { name: "Core inflation (y/y)", labels: a.labels, values: a.out[2] },
-  ], { x: M, y: 1.65, w: 8.2, h: 5.2, ...axisText, chartColors: [HEX.green9, HEX.gold, HEX.ink3], lineSize: 2.25, lineDataSymbol: "none", showLegend: true, legendPos: "b", showTitle: true, title: "Last 36 months, %", catAxisTitle: "Month", valAxisTitle: "Percent", catAxisLabelFrequency: 3, objectName: "chart-rate-infl" });
+  await chartImage(s, { kind: "line", title: "Last 36 months, %", labels: a.labels, labelEvery: 3, legend: true, endLabels: true, fmt: (v) => v.toFixed(1),
+    series: [
+      { name: "CBE overnight deposit rate", values: a.out[0], color: HEX.green9 },
+      { name: "Headline inflation (y/y)", values: a.out[1], color: HEX.gold },
+      { name: "Core inflation (y/y)", values: a.out[2], color: HEX.ink3, width: 2 },
+    ], xTitle: "Month", yTitle: "Percent", alt: "Line chart of the CBE overnight deposit rate, headline and core inflation over the last 36 months" },
+    { x: M, y: 1.65, w: 8.2, h: 5.2, name: "chart-rate-infl" });
   const x2 = 9.2, w2 = W - M - x2;
   card(s, x2, 1.65, w2, 2.45, HEX.gold05, "card-real");
   s.addText("Real policy rate", { x: x2 + 0.25, y: 1.8, w: w2 - 0.5, h: 0.35, fontSize: 13, color: HEX.ink2, margin: 0, isTextBox: true });
@@ -223,8 +339,9 @@ addSection("Interest rates and inflation");
 {
   const s = content("Inflation outlook", `Next print: ${num(fInfl.forecast)}% expected (range ${num(fInfl.low)} to ${num(fInfl.high)}%)`);
   const m = monthly("EGIRMM", 12);
-  s.addChart(pres.charts.BAR, [{ name: "Monthly inflation (m/m)", labels: m.labels, values: m.values }], {
-    x: M, y: 1.65, w: 7.4, h: 5.2, barDir: "col", ...axisText, chartColors: [HEX.green7], showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: "0.0", showLegend: false, showTitle: true, title: "Monthly inflation, last 12 months (%)", catAxisTitle: "Month", valAxisTitle: "% m/m", objectName: "chart-mom" });
+  await chartImage(s, { kind: "col", title: "Monthly inflation, last 12 months (%)", labels: m.labels, fmt: (v) => v.toFixed(1),
+    series: [{ name: "Monthly inflation (m/m)", values: m.values, color: HEX.green7 }], pointColors: m.values.map((v) => (v < 0 ? HEX.gold : HEX.green7)),
+    xTitle: "Month", yTitle: "% m/m" }, { x: M, y: 1.65, w: 7.4, h: 5.2, name: "chart-mom" });
   const x2 = 8.4, w2 = W - M - x2;
   const rows = [
     [hdr("Measure"), hdr("Latest", "right"), hdr("Prior", "right"), hdr("Year ago", "right")],
@@ -251,8 +368,9 @@ addSection("FX and liquidity");
   const rows = [[hdr("Currency"), hdr("EGP rate", "right"), hdr("1 week", "right"), hdr("1 month", "right"), hdr("6 months", "right"), hdr("1 year", "right")]];
   rowsFx.forEach((r) => rows.push([`${r.code}  ${r.name}`, { text: num(r.price, r.price < 1 ? 4 : 2), options: { align: "right", bold: true } }, pc(r.changes.week), pc(r.changes.month), pc(r.changes["6 months"]), pc(r.changes.year)]));
   s.addTable(rows, { x: M, y: 1.65, w: 7.6, colW: [2.2, 1.2, 1.05, 1.05, 1.05, 1.05], fontSize: 13, color: HEX.ink, border: { type: "solid", pt: 0.5, color: HEX.line }, rowH: 0.42, objectName: "table-fx" });
-  s.addChart(pres.charts.BAR, [{ name: "1-year change", labels: rowsFx.map((r) => r.code), values: rowsFx.map((r) => +r.changes.year.toFixed(1)) }], {
-    x: 8.5, y: 1.65, w: W - M - 8.5, h: 5.2, barDir: "bar", ...axisText, chartColors: [HEX.gold], showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: "0.0", showLegend: false, showTitle: true, title: "EGP rate change over 1 year (%)", catAxisTitle: "Currency", valAxisTitle: "% change", catAxisOrientation: "maxMin", objectName: "chart-fx-1y" });
+  await chartImage(s, { kind: "bar", title: "EGP rate change over 1 year (%)", labels: rowsFx.map((r) => r.code), fmt: (v) => v.toFixed(1),
+    series: [{ name: "1-year change", values: rowsFx.map((r) => +r.changes.year.toFixed(1)), color: HEX.gold }],
+    xTitle: "% change (positive = pound weaker)", yTitle: "Currency" }, { x: 8.5, y: 1.65, w: W - M - 8.5, h: 5.2, name: "chart-fx-1y" });
   s.addNotes(`USD/EGP one-month rule-based view: ${fUsd.call} near ${num(fUsd.forecast, 2)} (range ${num(fUsd.low, 2)} to ${num(fUsd.high, 2)}). ` + (fUsd.reasoning || []).join(" "));
 }
 
@@ -260,8 +378,11 @@ addSection("FX and liquidity");
 {
   const s = content("External liquidity and reserves", `Reserves $${bn(res.value)} bn, ${sgn(resYoY.change / 1e9)} bn over the year`);
   const r = monthly("EGFER", 24);
-  s.addChart(pres.charts.LINE, [{ name: "Net international reserves", labels: r.labels, values: r.values.map((v) => (v === null ? null : +(v / 1e9).toFixed(2))) }], {
-    x: M, y: 1.65, w: 7.6, h: 5.2, ...axisText, chartColors: [HEX.green7], lineSize: 2.5, lineDataSymbol: "circle", lineDataSymbolSize: 5, showLegend: false, showTitle: true, title: "Net international reserves, last 24 months (USD bn)", valAxisMinVal: Math.floor(Math.min(...r.values.filter((v) => v !== null)) / 1e10) * 10, catAxisTitle: "Month", valAxisTitle: "USD bn", catAxisLabelFrequency: 2, objectName: "chart-reserves" });
+  const rv = r.values.map((v) => (v === null ? null : +(v / 1e9).toFixed(2)));
+  await chartImage(s, { kind: "line", title: "Net international reserves, last 24 months (USD bn)", labels: r.labels, labelEvery: 3, markers: true, endLabels: true, fmt: (v) => v.toFixed(1),
+    yMin: Math.floor(Math.min(...rv.filter((v) => v !== null)) / 5) * 5,
+    series: [{ name: "Net international reserves", values: rv, color: HEX.green7 }], xTitle: "Month", yTitle: "USD bn" },
+    { x: M, y: 1.65, w: 7.6, h: 5.2, name: "chart-reserves" });
   const x2 = 8.5, w2 = W - M - x2, ch = 1.15, gap = 0.2;
   const facts = [
     ["Current account", usdBn(ca.value), `Quarter to ${ymLabel(yo("EGCA").date)}; prior ${usdBn(ca.previous)}`],
@@ -283,8 +404,10 @@ addSection("FX and liquidity");
   const s = content("Portfolio flows (hot money)", `Reported net flows over 90 days: ${hot.net_90d >= 0 ? "+" : "-"}$${bn(Math.abs(hot.net_90d || 0), 2)} bn from ${hot.flows_90d || 0} news reports`);
   const flows = (hot.flows || []).slice().sort((a, b) => a.published.localeCompare(b.published));
   if (flows.length) {
-    s.addChart(pres.charts.BAR, [{ name: "Reported flow", labels: flows.map((f) => fmtDate(cairo(f.published)).replace(/ \d{4}$/, "")), values: flows.map((f) => +((f.kind === "outflow" ? -1 : 1) * f.amount_usd / 1e9).toFixed(2)) }], {
-      x: M, y: 1.65, w: 6.2, h: 5.2, barDir: "col", ...axisText, chartColors: flows.map((f) => (f.kind === "outflow" ? HEX.red : HEX.green7)), showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: "0.00", showLegend: false, showTitle: true, title: "Reported foreign flows into EGP debt (USD bn; negative = outflow)", catAxisTitle: "Report date", valAxisTitle: "USD bn", objectName: "chart-hot" });
+    await chartImage(s, { kind: "col", title: "Reported foreign flows into EGP debt (USD bn)", labels: flows.map((f) => fmtDate(cairo(f.published)).replace(/ \d{4}$/, "")), fmt: (v) => v.toFixed(2),
+      series: [{ name: "Reported flow", values: flows.map((f) => +((f.kind === "outflow" ? -1 : 1) * f.amount_usd / 1e9).toFixed(2)), color: HEX.green7 }],
+      pointColors: flows.map((f) => (f.kind === "outflow" ? HEX.red : HEX.green7)), xTitle: "Report date (green = inflow, red = outflow)", yTitle: "USD bn" },
+      { x: M, y: 1.65, w: 6.2, h: 5.2, name: "chart-hot" });
   }
   const x2 = 7.1, w2 = W - M - x2;
   s.addText("Latest reports", { x: x2, y: 1.65, w: w2, h: 0.4, fontSize: 18, bold: true, color: HEX.green9, fontFace: THEME.headFontFace, margin: 0, isTextBox: true });
@@ -444,7 +567,7 @@ async function finishDeck(data, THEME, JSZip, type) {
   for (const name of Object.keys(zip.files)) if (zip.files[name].dir) delete zip.files[name];
   return zip.generateAsync({ type, compression: "DEFLATE", mimeType: "application/vnd.openxmlformats-officedocument.presentationml.presentation" });
 }
-const api = { buildAlcoPack, finishDeck, FILES };
+const api = { buildAlcoPack, finishDeck, svgChart, FILES };
 if (typeof module !== "undefined" && module.exports) module.exports = api;
 else root.AlcoPack = api;
 })(typeof window !== "undefined" ? window : this);

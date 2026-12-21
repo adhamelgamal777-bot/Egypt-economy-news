@@ -832,7 +832,19 @@ setInterval(load, 10 * 60 * 1000); // pick up new data without reloading the pag
       await Promise.all(AlcoPack.FILES.map(async (f) => {
         try { const r = await fetch("data/" + f + ".json?t=" + Date.now()); D[f] = r.ok ? await r.json() : null; } catch (e) { D[f] = null; }
       }));
-      const { pres, THEME, fileName } = AlcoPack.buildAlcoPack(D, window.PptxGenJS);
+      // Charts are drawn as SVG and turned into PNG pictures so they show on iPhone/iPad too.
+      const rasterize = (svg, w, h) => new Promise((ok, fail) => {
+        const img = new Image();
+        img.onload = () => {
+          const cv = document.createElement("canvas"); cv.width = w; cv.height = h;
+          const ctx = cv.getContext("2d"); ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(img, 0, 0, w, h);
+          ok(cv.toDataURL("image/png").replace(/^data:/, ""));
+        };
+        img.onerror = () => fail(new Error("Could not draw a chart"));
+        img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      });
+      const { pres, THEME, fileName } = await AlcoPack.buildAlcoPack(D, window.PptxGenJS, rasterize);
       const blob = await AlcoPack.finishDeck(await pres.write({ outputType: "arraybuffer" }), THEME, window.JSZip, "blob");
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob); a.download = fileName;

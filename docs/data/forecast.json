@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T11:27:05.151442+00:00",
+ "updated": "2026-12-21T11:41:51.842581+00:00",
  "window_days": 30,
- "stories_read": 267,
+ "stories_read": 270,
  "items": [
   {
    "key": "interest",
@@ -32,20 +32,20 @@
      "weight": 0.615
     },
     {
-     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
-     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
-     "source": "Egypt Independent",
-     "published": "2026-12-18T04:11:31+00:00",
-     "dir": "steady",
-     "weight": 0.549
-    },
-    {
      "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
      "link": "https://www.almasryalyoum.com/news/details/4443081",
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
      "weight": 0.549
+    },
+    {
+     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
+     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
+     "source": "Egypt Independent",
+     "published": "2026-12-18T04:11:31+00:00",
+     "dir": "steady",
+     "weight": 0.548
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -61,7 +61,7 @@
      "source": "Enterprise",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.157
+     "weight": 0.156
     },
     {
      "title": "«مصرفيون»: سعى «المركزى» لاحتواء التضخم فى 2027 وراء «تثبيت الفائدة»",
@@ -81,11 +81,11 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.786411734977769,
-   "low": 13.911847040986661,
-   "high": 15.660976428968876,
+   "forecast": 14.786507491227416,
+   "low": 13.91190449473645,
+   "high": 15.661110487718382,
    "call": "Up",
-   "signal": -0.314,
+   "signal": -0.313,
    "confidence": "Medium",
    "stories": 8,
    "reasoning": [
@@ -107,7 +107,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.549
+     "weight": 0.548
     },
     {
      "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
@@ -123,7 +123,7 @@
      "source": "Enterprise",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "down",
-     "weight": 0.157
+     "weight": 0.156
     },
     {
      "title": "“إى إف جى هيرميس” تتوقع نمو الاقتصاد المصرى 4.7% فى 2027",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.56782456758406,
-   "low": 4.278694740550436,
-   "high": 4.856954394617683,
+   "forecast": 4.567833259766225,
+   "low": 4.278699955859735,
+   "high": 4.856966563672715,
    "call": "Down",
    "signal": -0.091,
    "confidence": "Low to medium",
@@ -198,7 +198,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.535
+     "weight": 0.534
     },
     {
      "title": "المالية المصرية: تراجع دين أجهزة الموازنة من 96% إلى أقل من 82% من الناتج المحلي",
@@ -232,17 +232,17 @@
    "label": "USD to EGP",
    "target": "Exchange rate in about one month",
    "unit": "egp_rate",
-   "latest": 53.9,
-   "previous": 53.77000000000001,
-   "forecast": 53.94450726846197,
-   "low": 53.14420436107718,
-   "high": 54.74481017584676,
+   "latest": 53.89,
+   "previous": 53.77,
+   "forecast": 53.92951739517408,
+   "low": 53.12936043710445,
+   "high": 54.72967435324371,
    "call": "Steady",
    "signal": -0.025,
    "confidence": "Low to medium",
    "stories": 5,
    "reasoning": [
-    "Last move was +0.13 EGP; half of it is carried forward as momentum.",
+    "Last move was +0.12 EGP; half of it is carried forward as momentum.",
     "News in the last 30 days: 0 stories point up, 1 down, 4 steady (weighted by importance and age). Net signal -0.03 on a -1 to +1 scale."
    ],
    "evidence": [
@@ -252,7 +252,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-20T09:05:00+00:00",
      "dir": "steady",
-     "weight": 0.575
+     "weight": 0.574
     },
     {
      "title": "استقرار سعر الدولار في بنوك الأهلي ومصر وCIB والإسكندرية عند 54.1 جنيه",
@@ -268,7 +268,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T04:38:00+00:00",
      "dir": "steady",
-     "weight": 0.41
+     "weight": 0.409
     },
     {
      "title": "سعر الدولار مقابل الجنيه المصري اليوم الأحد 20-12-2026.. وصل كام داخل البنك المركزي؟",
@@ -276,7 +276,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T05:50:17+00:00",
      "dir": "steady",
-     "weight": 0.408
+     "weight": 0.407
     },
     {
      "title": "هل يصل إلى 50 جنيهًا؟ خبراء يكشفون سيناريوهات سعر الدولار في مصر خلال 2027",

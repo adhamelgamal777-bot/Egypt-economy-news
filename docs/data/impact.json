@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:25:19.545802+00:00",
+ "updated": "2026-12-21T11:39:49.822255+00:00",
  "net": 31,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 42,
+   "stories": 43,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -96,7 +96,7 @@
    "direction": "positive",
    "assessment": "Supportive: cooling US inflation raises the chance of Fed cuts later.",
    "strength": 100,
-   "stories": 28,
+   "stories": 29,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -182,8 +182,16 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 88,
+   "stories": 90,
    "evidence": [
+    {
+     "title": "صادرات النفط من الشرق الأوسط تتعافى جزئيًا عبر مضيق هرمز",
+     "link": "https://alborsanews.com/2026/12/21/2015137",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-21T11:30:03+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "تراجع الذهب والنفط واستقرار الدولار.. كيف تحركت الأسواق العالمية؟",
      "link": "https://www.masrawy.com/news/news_economy/details/2026/12/21/3097133/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-",
@@ -206,14 +214,6 @@
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-21T00:58:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "\"فيتش\" تتوقع نمو اقتصاد الإمارات بـ10.1 بالمئة في 2027",
-     "link": "https://www.skynewsarabia.com/business/1912571-%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A810-1-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-2027",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-20T16:00:00+00:00",
      "signal": "neutral"
     }
    ]

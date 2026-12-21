@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:31:33.657457+00:00",
+ "updated": "2026-12-21T14:05:00.486382+00:00",
  "net": 16,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 39,
+   "stories": 40,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -53,7 +53,7 @@
    "direction": "positive",
    "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
    "strength": 100,
-   "stories": 56,
+   "stories": 55,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -61,14 +61,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-21T08:56:34+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold slips on hawkish Fed rate outlook ahead of U.S. inflation data",
-     "link": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-20T19:06:00+00:00",
      "signal": "neutral"
     },
     {
@@ -86,6 +78,14 @@
      "lang": "ar",
      "published": "2026-12-21T02:36:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-20T20:00:00+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 86,
-   "stories": 33,
+   "strength": 87,
+   "stories": 34,
    "evidence": [
     {
      "title": "انخفاض طفيف في أسعار الذهب مع استقرار الدولار",
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 52,
-   "stories": 12,
+   "strength": 50,
+   "stories": 11,
    "evidence": [
     {
      "title": "How did my 2026 predictions do?",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 38,
+   "stories": 40,
    "evidence": [
     {
      "title": "عمومية “المنصورة للدواجن” تُقر زيادة رأسمالها إلى 395 مليون جنيه لتمويل 3 مشروعات",

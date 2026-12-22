@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:54:22.122665+00:00",
+ "updated": "2026-12-22T05:53:09.270628+00:00",
  "net": -26,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,14 +10,22 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 39,
+   "stories": 38,
    "evidence": [
     {
-     "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+     "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-21T23:45:50+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Gold hits near three-week low; U.S. inflation data in focus",
+     "link": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-21T16:00:00+00:00",
      "signal": "neutral"
     },
     {
@@ -29,20 +37,12 @@
      "signal": "bad"
     },
     {
-     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-     "source": "Federal Reserve",
+     "title": "Japan bond yields rise with US rates on tightening bets",
+     "link": "https://www.zawya.com/en/capital-markets/japan-bond-yields-rise-with-us-rates-on-tightening-bets-3086585",
+     "source": "Zawya (LSEG)",
      "lang": "en",
-     "published": "2026-12-21T21:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold hits near three-week low; U.S. inflation data in focus",
-     "link": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-21T16:00:00+00:00",
-     "signal": "neutral"
+     "published": "2026-12-21T20:12:00+00:00",
+     "signal": "bad"
     }
    ]
   },
@@ -53,10 +53,10 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 53,
+   "stories": 55,
    "evidence": [
     {
-     "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+     "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
@@ -80,12 +80,12 @@
      "signal": "bad"
     },
     {
-     "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
-     "source": "Bloomberg",
+     "title": "Japan bond yields rise with US rates on tightening bets",
+     "link": "https://www.zawya.com/en/capital-markets/japan-bond-yields-rise-with-us-rates-on-tightening-bets-3086585",
+     "source": "Zawya (LSEG)",
      "lang": "en",
-     "published": "2026-12-21T20:50:07+00:00",
-     "signal": "neutral"
+     "published": "2026-12-21T20:12:00+00:00",
+     "signal": "bad"
     }
    ]
   },
@@ -95,11 +95,11 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 96,
-   "stories": 41,
+   "strength": 97,
+   "stories": 42,
    "evidence": [
     {
-     "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+     "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Gold hits near three-week low; U.S. inflation data in focus",
+     "link": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-21T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
      "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-21T06:45:29+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Wall Street higher as investors eye AI, inflation risks",
-     "link": "https://www.msn.com/en-us/news/other/wall-street-higher-as-investors-eye-ai-inflation-risks/ar-AA2k4M37",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-21T10:50:15+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,10 +182,10 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 102,
+   "stories": 105,
    "evidence": [
     {
-     "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+     "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
@@ -225,8 +225,16 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 44,
+   "stories": 45,
    "evidence": [
+    {
+     "title": "Pertamina buys 9mln barrels of crude, including rare Saudi Jafurah condensate, traders say",
+     "link": "https://www.zawya.com/en/business/pertamina-buys-9mln-barrels-of-crude-including-rare-saudi-jafurah-condensate-traders-say-3086648",
+     "source": "Zawya (LSEG)",
+     "lang": "en",
+     "published": "2026-12-21T20:54:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "«مور إيجيبت» للاستشارات يتوسع فى خدمات التعهيد والمراجعة الداخلية 2027",
      "link": "https://alborsanews.com/2026/12/21/2015190",
@@ -249,14 +257,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-21T09:48:47+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "مستثمرون خليجيون وأوروبيون يدرسون شراكات مع مصانع أدوية مصرية",
-     "link": "https://alborsanews.com/2026/12/21/2015026",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-21T08:36:19+00:00",
      "signal": "neutral"
     }
    ]

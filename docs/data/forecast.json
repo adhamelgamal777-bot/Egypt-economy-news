@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T10:26:55.822226+00:00",
+ "updated": "2026-12-22T11:21:08.726303+00:00",
  "window_days": 30,
- "stories_read": 336,
+ "stories_read": 337,
  "items": [
   {
    "key": "interest",
@@ -29,15 +29,7 @@
      "source": "العربية",
      "published": "2026-12-19T19:46:00+00:00",
      "dir": "steady",
-     "weight": 0.576
-    },
-    {
-     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
-     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
-     "source": "Egypt Independent",
-     "published": "2026-12-18T04:11:31+00:00",
-     "dir": "steady",
-     "weight": 0.514
+     "weight": 0.574
     },
     {
      "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
@@ -45,7 +37,15 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.514
+     "weight": 0.513
+    },
+    {
+     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
+     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
+     "source": "Egypt Independent",
+     "published": "2026-12-18T04:11:31+00:00",
+     "dir": "steady",
+     "weight": 0.512
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -53,7 +53,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.491
+     "weight": 0.49
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -61,7 +61,7 @@
      "source": "Enterprise",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.147
+     "weight": 0.146
     },
     {
      "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
@@ -81,11 +81,11 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.75645644171239,
-   "low": 13.893873865027434,
-   "high": 15.619039018397345,
+   "forecast": 14.7568678872226,
+   "low": 13.89412073233356,
+   "high": 15.619615042111638,
    "call": "Up",
-   "signal": -0.344,
+   "signal": -0.343,
    "confidence": "Low to medium",
    "stories": 7,
    "reasoning": [
@@ -99,7 +99,7 @@
      "source": "مباشر",
      "published": "2026-12-21T01:11:00+00:00",
      "dir": "down",
-     "weight": 0.527
+     "weight": 0.525
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -107,7 +107,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.514
+     "weight": 0.512
     },
     {
      "title": "بعد انتهاء برنامج مصر مع صندوق النقد الدولي.. وزير المالية يكشف خطة الدولة لخفض الدين وتقليص ...",
@@ -115,7 +115,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T17:10:00+00:00",
      "dir": "down",
-     "weight": 0.168
+     "weight": 0.167
     },
     {
      "title": "CBE holds rates at 20%, saying October’s preemptive hike keeps policy tight as the fuel increase feeds through",
@@ -123,7 +123,7 @@
      "source": "Enterprise",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "down",
-     "weight": 0.147
+     "weight": 0.146
     },
     {
      "title": "“إى إف جى هيرميس” تتوقع نمو الاقتصاد المصرى 4.7% فى 2027",
@@ -172,9 +172,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.568638554856706,
-   "low": 4.2791831329140235,
-   "high": 4.858093976799389,
+   "forecast": 4.568670623551614,
+   "low": 4.279202374130969,
+   "high": 4.858138872972259,
    "call": "Down",
    "signal": -0.088,
    "confidence": "Low to medium",
@@ -190,7 +190,7 @@
      "source": "Daily News Egypt",
      "published": "2026-12-20T20:44:03+00:00",
      "dir": "up",
-     "weight": 0.538
+     "weight": 0.537
     },
     {
      "title": "“عمر مهنا”: القطاع الخاص يوفر 80% من فرص العمل",
@@ -198,7 +198,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.5
+     "weight": 0.499
     },
     {
      "title": "المالية المصرية: تراجع دين أجهزة الموازنة من 96% إلى أقل من 82% من الناتج المحلي",
@@ -206,7 +206,7 @@
      "source": "مباشر",
      "published": "2026-12-20T07:06:00+00:00",
      "dir": "down",
-     "weight": 0.5
+     "weight": 0.499
     },
     {
      "title": "“رامبل” تتوقع ارتفاع سهم “القاهرة للدواجن” 48% خلال 12 شهرًا",
@@ -214,7 +214,7 @@
      "source": "البورصة",
      "published": "2026-12-20T13:08:26+00:00",
      "dir": "up",
-     "weight": 0.099
+     "weight": 0.098
     },
     {
      "title": "CBE forecasts Egypt’s GDP growth at 5.1% in FY2026/27",
@@ -232,17 +232,17 @@
    "label": "USD to EGP",
    "target": "Exchange rate in about one month",
    "unit": "egp_rate",
-   "latest": 53.76,
-   "previous": 53.77,
-   "forecast": 53.73978721552628,
-   "low": 52.93947232931576,
-   "high": 54.54010210173679,
+   "latest": 53.78,
+   "previous": 53.77000000000001,
+   "forecast": 53.76979526892923,
+   "low": 52.969177161357536,
+   "high": 54.57041337650092,
    "call": "Steady",
    "signal": -0.019,
    "confidence": "Low to medium",
    "stories": 7,
    "reasoning": [
-    "Last move was -0.01 EGP; half of it is carried forward as momentum.",
+    "Last move was +0.01 EGP; half of it is carried forward as momentum.",
     "News in the last 30 days: 0 stories point up, 1 down, 6 steady (weighted by importance and age). Net signal -0.02 on a -1 to +1 scale."
    ],
    "evidence": [
@@ -252,7 +252,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-20T09:05:00+00:00",
      "dir": "steady",
-     "weight": 0.538
+     "weight": 0.536
     },
     {
      "title": "استقرار سعر الدولار اليوم الثلاثاء في بداية التعاملات",
@@ -260,7 +260,7 @@
      "source": "مصراوي",
      "published": "2026-12-21T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.502
+     "weight": 0.501
     },
     {
      "title": "الآن بعد الانخفاض الجديد.. سعر الدولار مقابل الجنيه المصري اليوم الثلاثاء 22 ديسمبر 2026",
@@ -268,7 +268,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-21T02:00:00+00:00",
      "dir": "steady",
-     "weight": 0.483
+     "weight": 0.481
     },
     {
      "title": "استقرار سعر الدولار في بنوك الأهلي ومصر وCIB والإسكندرية عند 54.1 جنيه",
@@ -276,7 +276,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.447
+     "weight": 0.445
     },
     {
      "title": "سعر الجنيه الإسترليني يتراجع في أغلب البنوك اليوم الاثنين 21-12-2026",
@@ -284,7 +284,7 @@
      "source": "المال",
      "published": "2026-12-20T04:56:00+00:00",
      "dir": "steady",
-     "weight": 0.411
+     "weight": 0.41
     },
     {
      "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",
@@ -292,7 +292,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T04:38:00+00:00",
      "dir": "steady",
-     "weight": 0.383
+     "weight": 0.382
     }
    ],
    "imf": null

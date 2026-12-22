@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T10:24:47.334334+00:00",
- "net": -15,
- "overall": "Overall, outside news is balanced for Egypt's economy.",
+ "updated": "2026-12-22T11:19:03.497812+00:00",
+ "net": -26,
+ "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 39,
+   "stories": 40,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -53,16 +53,8 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 58,
+   "stories": 57,
    "evidence": [
-    {
-     "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-21T23:45:50+00:00",
-     "signal": "neutral"
-    },
     {
      "title": "انخفاض الذهب مع توقعات تشديد السياسة النقدية في أمريكا",
      "link": "https://alborsanews.com/2026/12/22/2015336",
@@ -86,6 +78,14 @@
      "lang": "en",
      "published": "2026-12-22T00:43:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "Dollar holds ground ahead of key U.S. inflation reading",
+     "link": "https://www.cnbc.com/2026/12/22/dollar-price-today-federal-reserve-euro.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-21T16:00:00+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 46,
+   "stories": 47,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -136,10 +136,10 @@
    "channel": "US trade policy and tariffs → Egypt's exports",
    "region": "us",
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 47,
-   "stories": 10,
+   "direction": "negative",
+   "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
+   "strength": 72,
+   "stories": 12,
    "evidence": [
     {
      "title": "الاتحاد الأوروبي يخفض الرسوم الجمركية على صادرات فنزويلا غير النفطية",
@@ -147,6 +147,14 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-22T08:23:01+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Analysis-Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
+     "link": "https://www.msn.com/en-ca/news/other/analysis-canada-diversifies-trade-in-tariff-free-sectors-while-manufacturers-struggle/ar-AA2k79vH",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-22T03:03:30+00:00",
      "signal": "neutral"
     },
     {
@@ -158,20 +166,12 @@
      "signal": "neutral"
     },
     {
-     "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
-     "link": "https://www.msn.com/en-us/money/companies/trump-announces-100-tariff-on-us-anthracite-coal-imports-on-national-security-grounds/ar-AA2k4KKM",
+     "title": "Trump imposes 100% tariff on US anthracite coal imports",
+     "link": "https://www.msn.com/en-us/money/companies/trump-imposes-100-tariff-on-us-anthracite-coal-imports/ar-AA2k4oik",
      "source": "Reuters",
      "lang": "en",
-     "published": "2026-12-21T16:30:03+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "How did my 2026 predictions do?",
-     "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "lang": "en",
-     "published": "2026-12-21T12:31:02+00:00",
-     "signal": "neutral"
+     "published": "2026-12-21T14:04:39+00:00",
+     "signal": "bad"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 113,
+   "stories": 117,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -201,20 +201,20 @@
      "signal": "neutral"
     },
     {
+     "title": "Turkish Finance Chief Says Disinflation Hinges on Oil Prices",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-22/turkish-finance-chief-says-disinflation-hinges-on-oil-prices",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-22T10:44:35+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "انخفاض أسعار النفط مع تقييم آفاق الإمدادات",
      "link": "https://alborsanews.com/2026/12/22/2015351",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-22T08:35:39+00:00",
      "signal": "good"
-    },
-    {
-     "title": "Oil prices little changed as rising supply in Middle East offsets shipping risks",
-     "link": "https://www.msn.com/en-us/money/economy/oil-prices-little-changed-as-rising-supply-in-middle-east-offsets-shipping-risks/ar-AA2k68RT",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-21T16:00:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 22,
+   "stories": 23,
    "evidence": [
     {
      "title": "إصدارات الدين الخليجية تتجه للتعافي في 2027 مع تزايد احتياجات إعادة التمويل",
@@ -277,6 +277,14 @@
      "lang": "ar",
      "published": "2026-12-21T16:00:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "الإمارات تستشرف 2027 باقتصاد مرن ومؤشرات نمو قوية",
+     "link": "https://www.alkhaleej.ae/2026-12-22/اقتصاد/أسواق-الإمارات/الإمارات-تستشرف-2027-باقتصاد-مرن-ومؤشرات-نمو-قوية",
+     "source": "الخليج",
+     "lang": "ar",
+     "published": "2026-12-22T01:48:00+00:00",
+     "signal": "good"
     },
     {
      "title": "اقتصاد الإمارات في 2026: أرقام قياسية وثقة دولية",
@@ -292,14 +300,6 @@
      "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-21T17:19:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "GCC debt issuance set to recover in 2027 as refinancing needs mount",
-     "link": "https://enterpriseam.com/uae/2026/12/22/gcc-debt-issuance-set-to-recover-in-2027-as-refinancing-needs-mount/",
-     "source": "Enterprise",
-     "lang": "en",
-     "published": "2026-12-21T16:00:00+00:00",
      "signal": "neutral"
     }
    ]

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T07:04:30.480216+00:00",
- "net": -26,
+ "updated": "2026-12-22T08:13:15.369925+00:00",
+ "net": -25,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 37,
+   "stories": 38,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -21,28 +21,28 @@
      "signal": "neutral"
     },
     {
+     "title": "انخفاض العقود الآجلة لمؤشر ناسداك مع هبوط أسهم التكنولوجيا",
+     "link": "https://alborsanews.com/2026/12/22/2015332",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-22T08:05:11+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "من \"بيمكو\" إلى \"بلاك روك\".. تعرف على رهانات عمالقة الاستثمار في الأسواق الناشئة لعام 2027",
+     "link": "https://www.msn.com/ar-sa/money/news/%D9%85%D9%86-%D8%A8%D9%8A%D9%85%D9%83%D9%88-%D8%A5%D9%84%D9%89-%D8%A8%D9%84%D8%A7%D9%83-%D8%B1%D9%88%D9%83-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B1%D9%87%D8%A7%D9%86%D8%A7%D8%AA-%D8%B9%D9%85%D8%A7%D9%84%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-2027/ar-AA2k5M81",
+     "source": "الاقتصادية",
+     "lang": "ar",
+     "published": "2026-12-21T22:05:21+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold hits near three-week low; U.S. inflation data in focus",
      "link": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-21T16:00:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-21T06:45:29+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "Japan bond yields rise with US rates on tightening bets",
-     "link": "https://www.zawya.com/en/capital-markets/japan-bond-yields-rise-with-us-rates-on-tightening-bets-3086585",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-21T20:12:00+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 55,
+   "stories": 57,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -61,6 +61,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-21T23:45:50+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "من \"بيمكو\" إلى \"بلاك روك\".. تعرف على رهانات عمالقة الاستثمار في الأسواق الناشئة لعام 2027",
+     "link": "https://www.msn.com/ar-sa/money/news/%D9%85%D9%86-%D8%A8%D9%8A%D9%85%D9%83%D9%88-%D8%A5%D9%84%D9%89-%D8%A8%D9%84%D8%A7%D9%83-%D8%B1%D9%88%D9%83-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B1%D9%87%D8%A7%D9%86%D8%A7%D8%AA-%D8%B9%D9%85%D8%A7%D9%84%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-2027/ar-AA2k5M81",
+     "source": "الاقتصادية",
+     "lang": "ar",
+     "published": "2026-12-21T22:05:21+00:00",
      "signal": "neutral"
     },
     {
@@ -72,20 +80,12 @@
      "signal": "neutral"
     },
     {
-     "title": "الدولار يستقر قرب أعلى مستوياته في 21 شهرا قبيل صدور بيانات التضخم الأمريكية",
-     "link": "https://qna.org.qa/ar-QA/News-Area/News/2026-12/22/الدولار-يستقر-قرب-اعلى-مستوياته-في-21-شهرا-قبيل-صدور-بيانات-التضخم-الامريكية",
-     "source": "Qatar News Agency",
+     "title": "الدولار يستقر قرب أعلى مستوياته في 21 شهراً ترقباً للتضخم الأميركي",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5355474-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%82%D8%B1%D8%A8-%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA%D9%87-%D9%81%D9%8A-21-%D8%B4%D9%87%D8%B1%D8%A7%D9%8B-%D8%AA%D8%B1%D9%82%D8%A8%D8%A7%D9%8B-%D9%84%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A",
+     "source": "الشرق الأوسط",
      "lang": "ar",
      "published": "2026-12-21T16:00:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-21T06:45:29+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -107,18 +107,18 @@
      "signal": "neutral"
     },
     {
+     "title": "انخفاض العقود الآجلة لمؤشر ناسداك مع هبوط أسهم التكنولوجيا",
+     "link": "https://alborsanews.com/2026/12/22/2015332",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-22T08:05:11+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Dollar holds ground ahead of key U.S. inflation reading",
      "link": "https://www.cnbc.com/2026/12/22/dollar-price-today-federal-reserve-euro.html",
      "source": "CNBC",
      "lang": "en",
-     "published": "2026-12-21T16:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الدولار يستقر قرب أعلى مستوياته في 21 شهرا قبيل صدور بيانات التضخم الأمريكية",
-     "link": "https://qna.org.qa/ar-QA/News-Area/News/2026-12/22/الدولار-يستقر-قرب-اعلى-مستوياته-في-21-شهرا-قبيل-صدور-بيانات-التضخم-الامريكية",
-     "source": "Qatar News Agency",
-     "lang": "ar",
      "published": "2026-12-21T16:00:00+00:00",
      "signal": "neutral"
     },
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 72,
-   "stories": 12,
+   "strength": 70,
+   "stories": 11,
    "evidence": [
     {
      "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 108,
+   "stories": 107,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 47,
+   "stories": 46,
    "evidence": [
     {
      "title": "Pertamina buys 9mln barrels of crude, including rare Saudi Jafurah condensate, traders say",
@@ -244,8 +244,8 @@
      "signal": "neutral"
     },
     {
-     "title": "سعر الدولار في مصر اليوم الاثنين 21/12/2026.. تراجع بختام التعاملات",
-     "link": "https://alborsanews.com/2026/12/21/2015221",
+     "title": "سعر الدولار في مصر اليوم الثلاثاء 22/12/2026",
+     "link": "https://alborsanews.com/2026/12/22/2015324",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-21T14:08:16+00:00",
@@ -272,7 +272,7 @@
    "evidence": [
     {
      "title": "إصدارات الدين الخليجية تتجه للتعافي في 2027 مع تزايد احتياجات إعادة التمويل",
-     "link": "https://enterpriseam.com/uae-ar/2026/12/22/%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d8%ac%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d9%84%d9%84%d8%aa%d8%b9%d8%a7%d9%81%d9%8a-%d9%81/",
+     "link": "https://enterpriseam.com/egypt-ar/2026/12/22/%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d8%ac%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d9%84%d9%84%d8%aa%d8%b9%d8%a7%d9%81%d9%8a-%d9%81/",
      "source": "Enterprise",
      "lang": "ar",
      "published": "2026-12-21T16:00:00+00:00",
@@ -287,9 +287,9 @@
      "signal": "neutral"
     },
     {
-     "title": "\"فيتش\" تتوقع نمو اقتصاد الإمارات بـ10.1 بالمئة في 2027",
-     "link": "https://www.skynewsarabia.com/business/1912571-%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A810-1-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-2027",
-     "source": "سكاي نيوز عربية",
+     "title": "\"فيتش\" تتوقع نمو اقتصاد الإمارات 10.1‎% في 2027",
+     "link": "https://www.mubasher.info/news/21594029/%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-10-1-%D9%81%D9%8A-2027",
+     "source": "مباشر",
      "lang": "ar",
      "published": "2026-12-20T16:00:00+00:00",
      "signal": "good"

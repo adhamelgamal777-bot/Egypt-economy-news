@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:18:47.478292+00:00",
+ "updated": "2026-12-22T13:39:37.206611+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 276,
+ "count": 282,
  "stories": [
   {
    "id": "3e2fba849467",
@@ -110,7 +110,7 @@
    "base": 32.17,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 77,
-   "rank": 29.92
+   "rank": 28.78
   },
   {
    "id": "09b69a7f2e66",
@@ -133,7 +133,7 @@
    "base": 16.07,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 52,
-   "rank": 15.64
+   "rank": 15.04
   },
   {
    "id": "aac95163481b",
@@ -157,7 +157,7 @@
    "base": 19.5,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 59,
-   "rank": 14.17
+   "rank": 13.63
   },
   {
    "id": "8bffd5954bfd",
@@ -179,7 +179,7 @@
    "base": 15.5,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 51,
-   "rank": 13.99
+   "rank": 13.46
   },
   {
    "id": "ed242cc6c16a",
@@ -202,7 +202,7 @@
    "base": 31.18,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 76,
-   "rank": 13.73
+   "rank": 13.21
   },
   {
    "id": "21845976051d",
@@ -226,7 +226,7 @@
    "base": 29.91,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 74,
-   "rank": 12.72
+   "rank": 12.24
   },
   {
    "id": "f900dea63e28",
@@ -248,7 +248,7 @@
    "base": 14.35,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 48,
-   "rank": 12.59
+   "rank": 12.11
   },
   {
    "id": "b787b82fd63f",
@@ -271,7 +271,7 @@
    "base": 17.2,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 54,
-   "rank": 12.24
+   "rank": 11.77
   },
   {
    "id": "1abfffea38f4",
@@ -295,7 +295,29 @@
    "base": 21.82,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 63,
-   "rank": 11.76
+   "rank": 11.31
+  },
+  {
+   "id": "e8d45d1e5c47",
+   "title": "مجلس الوزراء السعودي يوافق على الترخيص لـ«سيتي بنك» الأميركي",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5355610-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5-%D9%84%D9%80%D8%B3%D9%8A%D8%AA%D9%8A-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A",
+   "summary": "وافق مجلس الوزراء على الترخيص لبنك «سيتي بنك» الأميركي بافتتاح فرع له في المملكة لمزاولة الأعمال المصرفية، في تطور يعزز حضور المؤسسات المالية في السوق السعودية.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-22T04:56:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-22T13:39:37.206611+00:00",
+   "importance": 48,
+   "rank": 11.27
   },
   {
    "id": "62b1902096fc",
@@ -319,7 +341,30 @@
    "base": 20.8,
    "first_seen": "2026-12-22T07:04:30.480216+00:00",
    "importance": 61,
-   "rank": 11.57
+   "rank": 11.13
+  },
+  {
+   "id": "79128c30754d",
+   "title": "Qalaa’s indirect stake in ERC increases to 27.1% as New Age Refining completes its purchase of QPI Egypt",
+   "link": "https://enterpriseam.com/egypt/2026/12/22/qalaas-indirect-stake-in-erc-increases-to-27-1-as-new-age-refining-completes-its-purchase-of-qpi-egypt/",
+   "summary": "The first tranche of c. USD 203 mn has been fully settled, with the purchase financed through a JPMorgan bridge loan ...",
+   "source": "Enterprise",
+   "lang": "en",
+   "topics": [
+    "IMF & financing",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-21T20:05:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 18.4,
+   "first_seen": "2026-12-22T13:39:37.206611+00:00",
+   "importance": 57,
+   "rank": 11.08
   },
   {
    "id": "cb22a2c0c5c8",
@@ -341,7 +386,7 @@
    "base": 12.25,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 43,
-   "rank": 11.02
+   "rank": 10.6
   },
   {
    "id": "3e81d88f86db",
@@ -364,7 +409,7 @@
    "base": 16.7,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 53,
-   "rank": 10.77
+   "rank": 10.36
   },
   {
    "id": "2592dae89720",
@@ -388,7 +433,7 @@
    "base": 21.85,
    "first_seen": "2026-12-22T05:53:09.270628+00:00",
    "importance": 63,
-   "rank": 10.66
+   "rank": 10.25
   },
   {
    "id": "4fbf5ad6e57a",
@@ -411,7 +456,7 @@
    "base": 17.22,
    "first_seen": "2026-12-21T19:48:03.718148+00:00",
    "importance": 54,
-   "rank": 10.58
+   "rank": 10.17
   },
   {
    "id": "889a3a543a74",
@@ -433,7 +478,7 @@
    "base": 15.5,
    "first_seen": "2026-12-21T22:43:39.450194+00:00",
    "importance": 51,
-   "rank": 10.2
+   "rank": 9.81
   },
   {
    "id": "c89d7688f0af",
@@ -456,7 +501,7 @@
    "base": 20.1,
    "first_seen": "2026-12-21T11:39:49.822255+00:00",
    "importance": 60,
-   "rank": 9.85
+   "rank": 9.48
   },
   {
    "id": "feef8d11aad2",
@@ -480,7 +525,7 @@
    "base": 18.95,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 58,
-   "rank": 9.78
+   "rank": 9.4
   },
   {
    "id": "393795cebcc8",
@@ -504,7 +549,7 @@
    "base": 20.67,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 61,
-   "rank": 9.75
+   "rank": 9.38
   },
   {
    "id": "6717f61ef0e1",
@@ -527,7 +572,7 @@
    "base": 17.8,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 55,
-   "rank": 9.52
+   "rank": 9.16
   },
   {
    "id": "4677f7016c74",
@@ -551,7 +596,7 @@
    "base": 17.65,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 55,
-   "rank": 9.25
+   "rank": 8.89
   },
   {
    "id": "fe72808b960f",
@@ -575,7 +620,29 @@
    "base": 16.5,
    "first_seen": "2026-12-22T02:56:05.579074+00:00",
    "importance": 53,
-   "rank": 9.18
+   "rank": 8.83
+  },
+  {
+   "id": "f2856a363854",
+   "title": "عملة صعبة لا ترد: كيف أصبحت تحويلات المصريين بالخارج صمام الأمان للاقتصاد؟",
+   "link": "https://enterpriseam.com/egypt-ar/2026/12/22/%d8%b9%d9%85%d9%84%d8%a9-%d8%b5%d8%b9%d8%a8%d8%a9-%d9%84%d8%a7-%d8%aa%d8%b1%d8%af-%d9%83%d9%8a%d9%81-%d8%a3%d8%b5%d8%a8%d8%ad%d8%aa-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b5/",
+   "summary": "جلبت تحويلات المصريين بالخارج عملة صعبة أكثر مما تجنيه البلاد من أي سلعة تبيعها، إذ شكلت التحويلات البالغة 47.3 مليار دولار في العام المالي ...",
+   "source": "Enterprise",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-22T05:15:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.2,
+   "first_seen": "2026-12-22T13:39:37.206611+00:00",
+   "importance": 40,
+   "rank": 8.78
   },
   {
    "id": "f98fb6034c0a",
@@ -598,7 +665,7 @@
    "base": 14.35,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 48,
-   "rank": 9.11
+   "rank": 8.77
   },
   {
    "id": "943107fb6e41",
@@ -622,7 +689,7 @@
    "base": 18.57,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 57,
-   "rank": 8.91
+   "rank": 8.57
   },
   {
    "id": "bff88c74e133",
@@ -644,7 +711,7 @@
    "base": 12.8,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 44,
-   "rank": 8.85
+   "rank": 8.51
   },
   {
    "id": "389bc85d9512",
@@ -666,7 +733,29 @@
    "base": 15.55,
    "first_seen": "2026-12-22T07:04:30.480216+00:00",
    "importance": 51,
-   "rank": 8.65
+   "rank": 8.32
+  },
+  {
+   "id": "f2a8cf2e804a",
+   "title": "Egypt’s Sisi tells Suez Canal chief to find new income as ships return",
+   "link": "https://africa.dailynewsegypt.com/sisi-suez-canal-income/",
+   "summary": "Sisi told the Suez Canal chief to diversify income as traffic recovers, after 726 ships and $373mn in transit revenue in the first half of December.",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-22T04:43:00+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-22T13:39:37.206611+00:00",
+   "importance": 38,
+   "rank": 8.19
   },
   {
    "id": "b9e7617e2a69",
@@ -691,7 +780,7 @@
    "base": 25.53,
    "first_seen": "2026-12-21T18:52:31.468501+00:00",
    "importance": 69,
-   "rank": 8.39
+   "rank": 8.07
   },
   {
    "id": "dc76acd105f4",
@@ -713,7 +802,7 @@
    "base": 15.55,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 51,
-   "rank": 8.28
+   "rank": 7.96
   },
   {
    "id": "05fa78c24178",
@@ -736,7 +825,7 @@
    "base": 17.22,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 54,
-   "rank": 8.05
+   "rank": 7.74
   },
   {
    "id": "dab24d9191ba",
@@ -759,7 +848,7 @@
    "base": 17.22,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 54,
-   "rank": 8.01
+   "rank": 7.7
   },
   {
    "id": "15de485a5695",
@@ -784,7 +873,7 @@
    "base": 29.23,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 74,
-   "rank": 8.01
+   "rank": 7.7
   },
   {
    "id": "f641085ee34f",
@@ -808,7 +897,7 @@
    "base": 24.12,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 67,
-   "rank": 7.95
+   "rank": 7.64
   },
   {
    "id": "3086620086cb",
@@ -831,7 +920,29 @@
    "base": 19.0,
    "first_seen": "2026-12-21T17:44:48.413967+00:00",
    "importance": 58,
-   "rank": 7.81
+   "rank": 7.51
+  },
+  {
+   "id": "5308c5a28e45",
+   "title": "البورصة تستضيف مسابقة الابتكارات التكنولوجية المعتمدة على الذكاء الاصطناعي",
+   "link": "https://www.mubasher.info/news/21594293/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+   "summary": "استضافت البورصة المصرية بالتعاون مع مركز التطوير والابتكار والمختبر التنظيمي للهيئة العامة للرقابة المالية مسابقة للابتكارات في مجال المستشار المالي ...",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-22T03:18:00+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.5,
+   "first_seen": "2026-12-22T13:39:37.206611+00:00",
+   "importance": 35,
+   "rank": 7.04
   },
   {
    "id": "d921725691db",
@@ -854,7 +965,7 @@
    "base": 12.93,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 44,
-   "rank": 7.17
+   "rank": 6.9
   },
   {
    "id": "e52580da0b35",
@@ -876,7 +987,7 @@
    "base": 12.8,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 44,
-   "rank": 6.84
+   "rank": 6.58
   },
   {
    "id": "9ca779411811",
@@ -899,7 +1010,7 @@
    "base": 18.84,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 58,
-   "rank": 6.84
+   "rank": 6.58
   },
   {
    "id": "229125075709",
@@ -923,7 +1034,7 @@
    "base": 18.85,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 58,
-   "rank": 6.83
+   "rank": 6.57
   },
   {
    "id": "762b69e63455",
@@ -945,7 +1056,7 @@
    "base": 16.1,
    "first_seen": "2026-12-21T14:05:00.486382+00:00",
    "importance": 52,
-   "rank": 6.61
+   "rank": 6.36
   },
   {
    "id": "5e3edcc87d6f",
@@ -967,7 +1078,7 @@
    "base": 9.75,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 36,
-   "rank": 6.6
+   "rank": 6.34
   },
   {
    "id": "d5cd150fe488",
@@ -989,7 +1100,7 @@
    "base": 10.6,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 38,
-   "rank": 6.53
+   "rank": 6.28
   },
   {
    "id": "a8222ac5b83f",
@@ -1029,7 +1140,7 @@
    "base": 35.16,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 80,
-   "rank": 6.45
+   "rank": 6.2
   },
   {
    "id": "ce1402f3e813",
@@ -1052,7 +1163,7 @@
    "base": 19.95,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 60,
-   "rank": 6.36
+   "rank": 6.12
   },
   {
    "id": "bb76d428b533",
@@ -1074,7 +1185,7 @@
    "base": 16.01,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 52,
-   "rank": 6.36
+   "rank": 6.12
   },
   {
    "id": "e14c380a6461",
@@ -1096,7 +1207,7 @@
    "base": 14.35,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 48,
-   "rank": 6.33
+   "rank": 6.09
   },
   {
    "id": "07b1f0face0e",
@@ -1118,7 +1229,7 @@
    "base": 16.6,
    "first_seen": "2026-12-21T23:39:20.544667+00:00",
    "importance": 53,
-   "rank": 6.33
+   "rank": 6.09
   },
   {
    "id": "1c1af5e52389",
@@ -1137,17 +1248,12 @@
     "اليوم السابع"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "المصري اليوم",
-     "link": "https://www.almasryalyoum.com/news/details/4445149"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 16.8,
    "first_seen": "2026-12-21T22:43:39.450194+00:00",
    "importance": 53,
-   "rank": 6.24
+   "rank": 6.0
   },
   {
    "id": "b516482a9158",
@@ -1169,7 +1275,7 @@
    "base": 10.6,
    "first_seen": "2026-12-21T18:52:31.468501+00:00",
    "importance": 38,
-   "rank": 6.18
+   "rank": 5.94
   },
   {
    "id": "508149ec10a2",
@@ -1191,7 +1297,7 @@
    "base": 15.5,
    "first_seen": "2026-12-21T13:08:02.954135+00:00",
    "importance": 51,
-   "rank": 6.16
+   "rank": 5.93
   },
   {
    "id": "395b7d1d7fea",
@@ -1216,7 +1322,7 @@
    "base": 20.0,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 60,
-   "rank": 6.01
+   "rank": 5.78
   },
   {
    "id": "24192acd25b4",
@@ -1238,7 +1344,29 @@
    "base": 19.96,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 60,
-   "rank": 5.87
+   "rank": 5.65
+  },
+  {
+   "id": "89772b09aa84",
+   "title": "الذهب في مصر يخسر 55 جنيها رغم هبوط الأوقية 30 دولارا",
+   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/22/3097714/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AE%D8%B3%D8%B1-55-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D8%B1%D8%BA%D9%85-%D9%87%D8%A8%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%88%D9%82%D9%8A%D8%A9-30-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7",
+   "summary": "تراجعت أسعار الذهب في مصر مع بداية تعاملات الثلاثاء 22 ديسمبر 2026 ليفقد جرام الذهب عيار 21 نحو 55 جنيه ا منخفض ا من 5730 جنيه ا إلى 5675 جنيه ا بنسبة تراجع بلغت 0 96 | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-22T03:53:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.5,
+   "first_seen": "2026-12-22T12:18:47.478292+00:00",
+   "importance": 29,
+   "rank": 5.65
   },
   {
    "id": "08f50651d34c",
@@ -1262,7 +1390,7 @@
    "base": 26.85,
    "first_seen": "2026-12-20T17:29:52.561709+00:00",
    "importance": 70,
-   "rank": 5.8
+   "rank": 5.58
   },
   {
    "id": "c50f2c404075",
@@ -1285,7 +1413,7 @@
    "base": 22.25,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 64,
-   "rank": 5.73
+   "rank": 5.51
   },
   {
    "id": "592ada00f778",
@@ -1307,7 +1435,7 @@
    "base": 10.3,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 37,
-   "rank": 5.71
+   "rank": 5.49
   },
   {
    "id": "3c44406fdfac",
@@ -1330,7 +1458,7 @@
    "base": 17.22,
    "first_seen": "2026-12-20T22:48:36.881035+00:00",
    "importance": 54,
-   "rank": 5.68
+   "rank": 5.47
   },
   {
    "id": "816cf2b0069b",
@@ -1359,7 +1487,7 @@
    "base": 19.54,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 59,
-   "rank": 5.52
+   "rank": 5.31
   },
   {
    "id": "42bfeb9578d1",
@@ -1381,7 +1509,7 @@
    "base": 10.9,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 39,
-   "rank": 5.48
+   "rank": 5.27
   },
   {
    "id": "3b1a3de611ef",
@@ -1406,7 +1534,7 @@
    "base": 24.05,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 66,
-   "rank": 5.4
+   "rank": 5.19
   },
   {
    "id": "83fa015d3bb0",
@@ -1428,7 +1556,7 @@
    "base": 9.75,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 36,
-   "rank": 5.33
+   "rank": 5.13
   },
   {
    "id": "c4ace5aca91a",
@@ -1451,7 +1579,7 @@
    "base": 16.07,
    "first_seen": "2026-12-20T22:48:36.881035+00:00",
    "importance": 52,
-   "rank": 5.32
+   "rank": 5.12
   },
   {
    "id": "f1fb9af8af4e",
@@ -1474,7 +1602,7 @@
    "base": 17.22,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 54,
-   "rank": 5.32
+   "rank": 5.11
   },
   {
    "id": "1b4727c3d799",
@@ -1496,7 +1624,29 @@
    "base": 10.6,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 38,
-   "rank": 5.25
+   "rank": 5.05
+  },
+  {
+   "id": "7d9e3e09176c",
+   "title": "“السيسي”: تعظيم الموارد المالية لشركات “قناة السويس” ليوازي عائد المجرى الملاحي",
+   "link": "https://alborsanews.com/2026/12/22/2015429",
+   "summary": "أكد الرئيس عبد الفتاح السيسي ضرورة تعظيم الموارد المالية المحققة من جانب الشركات والترسانات التابعة لهيئة قناة السويس؛ بما يحقق عائدًا يوازي عوائد المرور بالمجرى الملاحي لقناة السويس. وعقد الرئيس السيسي، اجتماعًا اليوم الثلاثاء، مع أسامة ربيع، رئيس هيئة قناة السويس، ومصطفى الدجيشي، رئيس مجلس إدارة شركة ترسانة جنوب البحر الأحمر؛ لاستعراض حركة الملاحة في […] المقال “السيسي”: تعظيم الموارد المالية لش",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-22T12:50:45+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.15,
+   "first_seen": "2026-12-22T13:39:37.206611+00:00",
+   "importance": 21,
+   "rank": 5.03
   },
   {
    "id": "48a3cd24480b",
@@ -1519,7 +1669,7 @@
    "base": 17.2,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 54,
-   "rank": 5.2
+   "rank": 5.0
   },
   {
    "id": "5d1074336378",
@@ -1541,7 +1691,7 @@
    "base": 15.5,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 51,
-   "rank": 5.19
+   "rank": 4.99
   },
   {
    "id": "33b0432e3cd9",
@@ -1563,7 +1713,7 @@
    "base": 16.65,
    "first_seen": "2026-12-21T13:15:22.765967+00:00",
    "importance": 53,
-   "rank": 5.16
+   "rank": 4.97
   },
   {
    "id": "2a58ae154b85",
@@ -1586,7 +1736,7 @@
    "base": 18.5,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 57,
-   "rank": 5.14
+   "rank": 4.95
   },
   {
    "id": "0cd76a138653",
@@ -1608,7 +1758,7 @@
    "base": 10.0,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 37,
-   "rank": 5.12
+   "rank": 4.92
   },
   {
    "id": "3606f2e86351",
@@ -1630,7 +1780,7 @@
    "base": 9.75,
    "first_seen": "2026-12-21T14:05:00.486382+00:00",
    "importance": 36,
-   "rank": 5.1
+   "rank": 4.9
   },
   {
    "id": "429cd0f674b1",
@@ -1652,7 +1802,7 @@
    "base": 16.65,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 53,
-   "rank": 5.03
+   "rank": 4.84
   },
   {
    "id": "aa4bbf919c74",
@@ -1674,7 +1824,7 @@
    "base": 9.75,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 36,
-   "rank": 5.03
+   "rank": 4.84
   },
   {
    "id": "bc2ccfbcfecd",
@@ -1697,7 +1847,7 @@
    "base": 15.66,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 51,
-   "rank": 5.02
+   "rank": 4.83
   },
   {
    "id": "7ad890b2de87",
@@ -1719,7 +1869,7 @@
    "base": 10.3,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 37,
-   "rank": 4.98
+   "rank": 4.79
   },
   {
    "id": "ce1f8dbf3784",
@@ -1741,7 +1891,7 @@
    "base": 10.3,
    "first_seen": "2026-12-21T11:39:49.822255+00:00",
    "importance": 37,
-   "rank": 4.93
+   "rank": 4.74
   },
   {
    "id": "c43056cbe48f",
@@ -1766,7 +1916,7 @@
    "base": 21.32,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 62,
-   "rank": 4.86
+   "rank": 4.67
   },
   {
    "id": "c2422e0a88f5",
@@ -1789,7 +1939,7 @@
    "base": 18.76,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 57,
-   "rank": 4.84
+   "rank": 4.66
   },
   {
    "id": "f5ca48f06362",
@@ -1811,7 +1961,7 @@
    "base": 8.0,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 30,
-   "rank": 4.73
+   "rank": 4.55
   },
   {
    "id": "e7b68757cd94",
@@ -1836,7 +1986,7 @@
    "base": 29.87,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 74,
-   "rank": 4.72
+   "rank": 4.54
   },
   {
    "id": "2a06cdc2c17d",
@@ -1860,7 +2010,7 @@
    "base": 16.89,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 54,
-   "rank": 4.7
+   "rank": 4.52
   },
   {
    "id": "5bb5e2229fbd",
@@ -1882,7 +2032,7 @@
    "base": 20.1,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 60,
-   "rank": 4.66
+   "rank": 4.48
   },
   {
    "id": "4107a39b39ed",
@@ -1904,7 +2054,7 @@
    "base": 6.2,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 25,
-   "rank": 4.66
+   "rank": 4.48
   },
   {
    "id": "95029591c410",
@@ -1927,7 +2077,7 @@
    "base": 22.14,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 63,
-   "rank": 4.61
+   "rank": 4.43
   },
   {
    "id": "528e4d4a484c",
@@ -1949,7 +2099,7 @@
    "base": 9.75,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 36,
-   "rank": 4.55
+   "rank": 4.37
   },
   {
    "id": "c94fe8de9510",
@@ -1972,7 +2122,7 @@
    "base": 16.0,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 52,
-   "rank": 4.45
+   "rank": 4.28
   },
   {
    "id": "af246f6d1aea",
@@ -1997,7 +2147,7 @@
    "base": 24.99,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 68,
-   "rank": 4.4
+   "rank": 4.24
   },
   {
    "id": "f50c46defbb2",
@@ -2021,7 +2171,7 @@
    "base": 13.77,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 47,
-   "rank": 4.38
+   "rank": 4.21
   },
   {
    "id": "7aa594b632d1",
@@ -2041,6 +2191,14 @@
    "verified": true,
    "also": [
     {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4444877"
+    },
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4444897"
+    },
+    {
      "source": "اليوم السابع",
      "link": "https://www.youm7.com/story/2026/12/21/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-21-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/7663924"
     }
@@ -2049,7 +2207,7 @@
    "base": 12.39,
    "first_seen": "2026-12-21T11:39:49.822255+00:00",
    "importance": 43,
-   "rank": 4.37
+   "rank": 4.21
   },
   {
    "id": "34425ba43c94",
@@ -2071,7 +2229,7 @@
    "base": 17.8,
    "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 55,
-   "rank": 4.37
+   "rank": 4.2
   },
   {
    "id": "34e265a0ce59",
@@ -2093,7 +2251,7 @@
    "base": 10.3,
    "first_seen": "2026-12-21T16:51:22.433293+00:00",
    "importance": 37,
-   "rank": 4.3
+   "rank": 4.14
   },
   {
    "id": "9ae9038fd2dc",
@@ -2119,7 +2277,7 @@
    "base": 14.32,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 48,
-   "rank": 4.3
+   "rank": 4.14
   },
   {
    "id": "ebc09d58f968",
@@ -2143,7 +2301,7 @@
    "base": 11.45,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 41,
-   "rank": 4.24
+   "rank": 4.08
   },
   {
    "id": "13cbb1a29897",
@@ -2166,7 +2324,7 @@
    "base": 13.9,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 47,
-   "rank": 4.21
+   "rank": 4.05
   },
   {
    "id": "806d5e96b83f",
@@ -2188,7 +2346,7 @@
    "base": 13.1,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 45,
-   "rank": 4.21
+   "rank": 4.05
   },
   {
    "id": "d3e8561c5a44",
@@ -2211,7 +2369,7 @@
    "base": 20.03,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 60,
-   "rank": 4.17
+   "rank": 4.01
   },
   {
    "id": "c5de087f0972",
@@ -2234,7 +2392,7 @@
    "base": 19.15,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 58,
-   "rank": 4.12
+   "rank": 3.96
   },
   {
    "id": "b868070d2dbf",
@@ -2257,7 +2415,7 @@
    "base": 13.0,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 45,
-   "rank": 4.1
+   "rank": 3.94
   },
   {
    "id": "b9b498df00db",
@@ -2279,7 +2437,7 @@
    "base": 8.8,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 33,
-   "rank": 4.09
+   "rank": 3.94
   },
   {
    "id": "4373b8b5defd",
@@ -2303,7 +2461,7 @@
    "base": 28.6,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 73,
-   "rank": 3.98
+   "rank": 3.82
   },
   {
    "id": "4c6a77289ef7",
@@ -2329,7 +2487,7 @@
    "base": 25.53,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 69,
-   "rank": 3.96
+   "rank": 3.81
   },
   {
    "id": "1769e79c1f80",
@@ -2351,7 +2509,7 @@
    "base": 12.05,
    "first_seen": "2026-12-21T14:05:00.486382+00:00",
    "importance": 42,
-   "rank": 3.95
+   "rank": 3.8
   },
   {
    "id": "e33eb0548b37",
@@ -2373,7 +2531,7 @@
    "base": 10.6,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 38,
-   "rank": 3.95
+   "rank": 3.8
   },
   {
    "id": "9a1706055b4d",
@@ -2398,7 +2556,7 @@
    "base": 24.49,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 67,
-   "rank": 3.94
+   "rank": 3.79
   },
   {
    "id": "29c5b1a06c3f",
@@ -2420,29 +2578,7 @@
    "base": 12.8,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 44,
-   "rank": 3.94
-  },
-  {
-   "id": "89772b09aa84",
-   "title": "الذهب في مصر يخسر 55 جنيها رغم هبوط الأوقية 30 دولارا",
-   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/22/3097714/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AE%D8%B3%D8%B1-55-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D8%B1%D8%BA%D9%85-%D9%87%D8%A8%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%88%D9%82%D9%8A%D8%A9-30-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7",
-   "summary": "تراجعت أسعار الذهب في مصر مع بداية تعاملات الثلاثاء 22 ديسمبر 2026 ليفقد جرام الذهب عيار 21 نحو 55 جنيه ا منخفض ا من 5730 جنيه ا إلى 5675 جنيه ا بنسبة تراجع بلغت 0 96 | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-22T03:53:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.0,
-   "first_seen": "2026-12-22T12:18:47.478292+00:00",
-   "importance": 20,
-   "rank": 3.92
+   "rank": 3.79
   },
   {
    "id": "a81608f1b79a",
@@ -2465,7 +2601,7 @@
    "base": 13.77,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 47,
-   "rank": 3.78
+   "rank": 3.63
   },
   {
    "id": "b7dffbc9c7e0",
@@ -2488,13 +2624,13 @@
    "base": 22.97,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 65,
-   "rank": 3.76
+   "rank": 3.61
   },
   {
    "id": "0ad96a578e62",
    "title": "أسعار البنزين والسولار اليوم الثلاثاء 22 ديسمبر 2026.. سعر اللتر بكام؟",
-   "link": "https://www.almasryalyoum.com/news/details/4445022",
-   "summary": "سجلت أسعار البنزين والسولار في مصر مستوياتها المعلنة، اليوم الثلاثاء 22 ديسمبر 2026، وفقًا لآخر قرارات لجنة التسعير التلقائي للمنتجات البترولية، إذ بلغ سعر لتر بنزين 95 نحو ...",
+   "link": "https://www.msn.com/ar-eg/money/economy/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%B2%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-22-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D9%84%D8%AA%D8%B1-%D8%A8%D9%83%D8%A7%D9%85/ar-AA2k6NW5",
+   "summary": "سجلت أسعار البنزين والسولار في مصر مستوياتها المعلنة، اليوم الثلاثاء 22 ديسمبر 2026، وفقًا لآخر قرارات لجنة التسعير التلقائي للمنتجات البترولية، إذ بلغ سعر لتر بنزين 95 نحو 26.50 جنيه، وبنزين 92 نحو 2 ...",
    "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
@@ -2511,7 +2647,7 @@
    "base": 9.01,
    "first_seen": "2026-12-22T02:04:06.891382+00:00",
    "importance": 34,
-   "rank": 3.75
+   "rank": 3.61
   },
   {
    "id": "7cf7789cc857",
@@ -2534,7 +2670,7 @@
    "base": 19.46,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 59,
-   "rank": 3.66
+   "rank": 3.52
   },
   {
    "id": "d17e1a6c796a",
@@ -2556,7 +2692,7 @@
    "base": 5.1,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 21,
-   "rank": 3.66
+   "rank": 3.52
   },
   {
    "id": "9b16b43951d5",
@@ -2578,7 +2714,7 @@
    "base": 15.95,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 52,
-   "rank": 3.66
+   "rank": 3.52
   },
   {
    "id": "f1744b5b6ca1",
@@ -2600,7 +2736,7 @@
    "base": 10.9,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 39,
-   "rank": 3.65
+   "rank": 3.51
   },
   {
    "id": "30322834043e",
@@ -2622,7 +2758,7 @@
    "base": 10.3,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 37,
-   "rank": 3.65
+   "rank": 3.51
   },
   {
    "id": "7f294f20325f",
@@ -2646,7 +2782,7 @@
    "base": 21.82,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 63,
-   "rank": 3.49
+   "rank": 3.35
   },
   {
    "id": "36a41367affa",
@@ -2670,7 +2806,7 @@
    "base": 25.93,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 69,
-   "rank": 3.48
+   "rank": 3.34
   },
   {
    "id": "87351858195a",
@@ -2692,7 +2828,7 @@
    "base": 9.75,
    "first_seen": "2026-12-21T18:52:31.468501+00:00",
    "importance": 36,
-   "rank": 3.48
+   "rank": 3.34
   },
   {
    "id": "5be1c39817ab",
@@ -2715,7 +2851,7 @@
    "base": 13.35,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 45,
-   "rank": 3.44
+   "rank": 3.31
   },
   {
    "id": "2f5487807c7a",
@@ -2738,7 +2874,7 @@
    "base": 21.82,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 63,
-   "rank": 3.44
+   "rank": 3.31
   },
   {
    "id": "8cdee9f13b60",
@@ -2760,7 +2896,7 @@
    "base": 11.35,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 40,
-   "rank": 3.42
+   "rank": 3.29
   },
   {
    "id": "8308ad76ebe8",
@@ -2783,7 +2919,7 @@
    "base": 15.5,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 51,
-   "rank": 3.4
+   "rank": 3.27
   },
   {
    "id": "dc41ad6e8979",
@@ -2808,7 +2944,7 @@
    "base": 23.8,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 66,
-   "rank": 3.39
+   "rank": 3.26
   },
   {
    "id": "2864a5940e34",
@@ -2830,230 +2966,7 @@
    "base": 10.9,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 39,
-   "rank": 3.32
-  },
-  {
-   "id": "8d3f74d549ee",
-   "title": "Egypt, GE HealthCare explore expanding medical imaging manufacturing, exports",
-   "link": "https://dailynewsegypt.com/2026/12/20/egypt-ge-healthcare-explore-expanding-medical-imaging-manufacturing-exports/",
-   "summary": "Egyptian Health and Population Minister Khaled Abdel Ghaffar held talks with GE HealthCare executives on expanding domestic manufacturing of ultrasound, computed tomography (CT) and magnetic resonance imaging (MRI) equipment, as part of efforts to position Egypt as a regional hub for medical device production and exports to African and international markets. The meeting was attended […] The post E",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-20T19:36:02+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-20T20:05:30.252677+00:00",
-   "importance": 38,
-   "rank": 3.27
-  },
-  {
-   "id": "1ebeff4fec12",
-   "title": "Egypt's gold prices decline marginally on December 21",
-   "link": "https://www.zawya.com/en/business/egypts-gold-prices-decline-marginally-on-december-21-3085924",
-   "summary": "Arab Finance: Local gold prices in Egypt declined a bit mid-Monday, December 21, with 24-karat gold recording EGP 6,627.6 per gram for buying and EGP 6,540.95 for selling. According to Dahab Masr's ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-20T22:22:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-21T08:41:33.003069+00:00",
-   "importance": 36,
-   "rank": 3.26
-  },
-  {
-   "id": "7503b7eafb3c",
-   "title": "The Egyptian Exchange indices flag in green on Sunday",
-   "link": "https://www.zawya.com/en/capital-markets/the-egyptian-exchange-indices-flag-in-green-on-sunday-3085384",
-   "summary": "Arab Finance: The Egyptian Exchange (EGX) ended Sunday’s trading session in the green zone, as the EGX30 index rose by 0.55% to 50,302.88 points. The Shariah index went up by 1.18% to 6,035.79 points, ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-20T22:21:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-21T08:41:33.003069+00:00",
-   "importance": 36,
-   "rank": 3.26
-  },
-  {
-   "id": "4e47417a5809",
-   "title": "Egypt amends registration rules for foreign companies exporting to local market",
-   "link": "https://www.zawya.com/en/economy/egypt-amends-registration-rules-for-foreign-companies-exporting-to-local-market-3085811",
-   "summary": "The decision expands the scope of the registry maintained by the General Organization for Export and Import Control (GOEIC) under Decree No. 43 of ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Regulation"
-   ],
-   "published": "2026-12-20T18:26:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-21T13:00:42.259360+00:00",
-   "importance": 39,
-   "rank": 3.25
-  },
-  {
-   "id": "893ade959a14",
-   "title": "البنك المركزي يطرح أذون خزانة بقيمة 150 مليار جنيه",
-   "link": "https://amwalalghad.com/2026/12/20/%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d9%8a%d8%b7%d8%b1%d8%ad-%d8%a3%d8%b0%d9%88%d9%86-%d8%ae%d8%b2%d8%a7%d9%86%d8%a9-%d8%a8%d9%82%d9%8a%d9%85%d8%a9-150-%d9%85-3/",
-   "summary": "يطرح البنك المركزي اليوم الأحد 20-12-2026 أذون خزانة بإجمالي قيمة 150 مليار جنيه وذلك بالتنسيق مع وزارة المالية لتمويل عجز الموازنة.",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing",
-    "Fiscal & budget"
-   ],
-   "published": "2026-12-20T00:08:00+00:00",
-   "sources": [
-    "Amwal Al Ghad"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 18.31,
-   "first_seen": "2026-12-20T08:45:29.979495+00:00",
-   "importance": 56,
-   "rank": 3.22
-  },
-  {
-   "id": "6d9ca386e7dd",
-   "title": "الأجانب يشترون أدوات دين حكومية بـ507 ملايين دولار الأسبوع الماضى",
-   "link": "https://alborsanews.com/2026/12/19/2014693",
-   "summary": "واصل المستثمرون الأجانب زيادة مشترياتهم من أدوات الدين الحكومية المصرية، ليسجلوا صافي شراء بقيمة 507 ملايين دولار عبر السوق الثانوية خلال تعاملات الأسبوع الماضي، مقابل 260 مليون دولار خلال الأسبوع الأسبق، وفقًا لبيانات البورصة المصرية. وارتفع صافي مشتريات الأجانب التراكمى إلى 8.9 مليار دولار بنهاية يونيو الماضي، مقابل 1.1 مليار دولار خلال مايو، بعد تسجيل […] المقال الأجانب يشترون أدوات دين حكومية ",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Reserves & debt",
-    "Markets"
-   ],
-   "published": "2026-12-19T21:44:31+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 19.52,
-   "first_seen": "2026-12-19T22:05:51.302938+00:00",
-   "importance": 59,
    "rank": 3.2
-  },
-  {
-   "id": "7460e5447f22",
-   "title": "Egypt, World Bank discuss cooperation on employment, vocational training",
-   "link": "https://www.egyptindependent.com/egypt-world-bank-discuss-cooperation-on-employment-vocational-training/",
-   "summary": "Minister of Labor Hassan Raddad said Egypt is working to align employment policies and workforce training with the needs of local and international labor markets, stressing the importance of strengthening cooperation with the World Bank Group in vocational training, employment and labor market information systems. Raddad made the remarks during a meeting on Saturday, December … The post Egypt, Wor",
-   "source": "Egypt Independent",
-   "lang": "en",
-   "topics": [
-    "IMF & financing"
-   ],
-   "published": "2026-12-20T10:37:03+00:00",
-   "sources": [
-    "Egypt Independent"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.45,
-   "first_seen": "2026-12-20T11:36:49.195224+00:00",
-   "importance": 46,
-   "rank": 3.2
-  },
-  {
-   "id": "89d490d239d2",
-   "title": "Egyptian delegation visits Mauritania to explore industrial, investment partnerships",
-   "link": "https://dailynewsegypt.com/2026/12/20/egyptian-delegation-visits-mauritania-to-explore-industrial-investment-partnerships/",
-   "summary": "Egypt’s Minister of Industry Khaled Hashem arrived in Nouakchott on Sunday, heading a government delegation and representatives of the Egyptian business community on an official visit to Mauritania running from December 20 to 22. The visit aims to strengthen economic and industrial cooperation between the two countries, expand partnerships between their business communities and encourage […] The p",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-20T18:43:26+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-20T19:21:36.578115+00:00",
-   "importance": 38,
-   "rank": 3.19
-  },
-  {
-   "id": "8e17e62d4510",
-   "title": "«هوندا الفطيم» تطرح سيارة «HR-V» الجديدة في مصر بسعر 1.5 مليون جنيه",
-   "link": "https://alborsanews.com/2026/12/20/2014973",
-   "summary": "طرحت شركة «هوندا الفطيم»، الوكيل المحلي لعلامة «هوندا» التجارية في مصر، الطراز الجديد من السيارة «HR-V» بالسوق المحلية، بسعر 1.5 مليون جنيه، من خلال فئة واحدة من التجهيزات. قال محمد أبو النور، الرئيس التنفيذي للشركة، إن «هوندا HR-V» الجديدة تمتلك مقومات تنافسية في السوق المصرية، مدعومة بتصميمها العصري وتجهيزاتها التكنولوجية ومستويات الأمان والراحة، إلى جانب […] المقال «هوندا الفطيم» تطرح سيارة «HR",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-20T17:40:52+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-20T18:18:56.528308+00:00",
-   "importance": 39,
-   "rank": 3.18
-  },
-  {
-   "id": "64c8326e4df5",
-   "title": "\"الأهلي المصري\" يبدأ أعماله المصرفية بعد استحواذه على 5 فروع لبنك مصر بالإمارات",
-   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/20/%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%A8%D8%AF%D8%A7-%D8%A7%D8%B9%D9%85%D8%A7%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0%D9%87-%D8%B9%D9%84%D9%89-5-%D9%81%D8%B1%D9%88%D8%B9-%D9%84%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA",
-   "summary": "أعلن البنك الأهلي المصري إتمام إجراءات الحصول على الموافقات النهائية من مصرف الإمارات العربية المتحدة المركزي وكذا البنك المركزي المصري، لبدء ممارسة أعماله ...",
-   "source": "العربية",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-19T21:23:00+00:00",
-   "sources": [
-    "العربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 19.5,
-   "first_seen": "2026-12-21T01:30:20.010961+00:00",
-   "importance": 59,
-   "rank": 3.17
   },
   {
    "id": "cf9060b963a8",
@@ -3085,61 +2998,16 @@
    "rank": 3.16
   },
   {
-   "id": "6493feae2f5e",
-   "title": "​”أفريكا جلوبال” تتقدم بعرض للاستحواذ على “إيجيترانس نوسكو” بـ12.25 جنيه للسهم",
-   "link": "https://alborsanews.com/2026/12/20/2014785",
-   "summary": "كشفت الهيئة العامة للرقابة المالية، عن إيداع مشروع عرض شراء إجباري مقدم من شركة \"أفريكا جلوبال لوجيستكس\" للاستحواذ على نسبة تصل إلى 100% من أسهم رأسمال الشركة المصرية لخدمات النقل والتجارة \"إيجيترانس نوسكو\"، بسعر نقدي 12.25 جنيه للسهم الواحد. المقال ​”أفريكا جلوبال” تتقدم بعرض للاستحواذ على “إيجيترانس نوسكو” بـ12.25 جنيه للسهم تم كتابته في جريدة البورصة .",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI",
-    "Markets"
-   ],
-   "published": "2026-12-20T09:12:23+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.77,
-   "first_seen": "2026-12-20T09:39:09.898713+00:00",
-   "importance": 47,
-   "rank": 3.15
-  },
-  {
-   "id": "75502eed4c16",
-   "title": "National Bank of Egypt gets nod to start UAE operations after Banq Misr branch takeover",
-   "link": "https://www.khaleejtimes.com/business/national-bank-of-egypt-gets-nod-to-start-uae-operations-after-banq-misr-branch-takeover",
-   "summary": "New network comprises 5 branches in Abu Dhabi, Dubai, Sharjah and RAK, boosting the bank’s ability to serve individual and corporate customers and institutions ...",
-   "source": "Khaleej Times",
-   "lang": "en",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-20T08:59:55+00:00",
-   "sources": [
-    "Khaleej Times"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.85,
-   "first_seen": "2026-12-20T17:29:52.561709+00:00",
-   "importance": 47,
-   "rank": 3.15
-  },
-  {
-   "id": "dad4b8b73162",
-   "title": "Egypt’s leading developers offer zero-down-payment deals, discounts of up to 50%",
-   "link": "https://dailynewsegypt.com/2026/12/20/egypts-leading-developers-offer-zero-down-payment-deals-discounts-of-up-to-50/",
-   "summary": "Six leading real estate developers in Egypt have launched year-end promotional campaigns offering down payments as low as zero, instalment plans of up to 16 years and cash discounts of up to 50%, alongside cashback incentives and gifts, as companies seek to stimulate demand without reducing advertised property prices. Launched in the fourth quarter of […] The post Egypt’s leading developers offer ",
+   "id": "8d3f74d549ee",
+   "title": "Egypt, GE HealthCare explore expanding medical imaging manufacturing, exports",
+   "link": "https://dailynewsegypt.com/2026/12/20/egypt-ge-healthcare-explore-expanding-medical-imaging-manufacturing-exports/",
+   "summary": "Egyptian Health and Population Minister Khaled Abdel Ghaffar held talks with GE HealthCare executives on expanding domestic manufacturing of ultrasound, computed tomography (CT) and magnetic resonance imaging (MRI) equipment, as part of efforts to position Egypt as a regional hub for medical device production and exports to African and international markets. The meeting was attended […] The post E",
    "source": "Daily News Egypt",
    "lang": "en",
    "topics": [
-    "Investment & FDI"
+    "External sector"
    ],
-   "published": "2026-12-20T18:00:44+00:00",
+   "published": "2026-12-20T19:36:02+00:00",
    "sources": [
     "Daily News Egypt"
    ],
@@ -3147,31 +3015,143 @@
    "also": [],
    "rumor": null,
    "base": 10.6,
-   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 38,
-   "rank": 3.12
+   "rank": 3.15
   },
   {
-   "id": "34d7b1656823",
-   "title": "اتصالات مصر تخطط لإتاحة منتجات استثمارية عبر محفظتها الرقمية.. ومسؤول التكنولوجيا المالية ...",
-   "link": "https://enterpriseam.com/egypt-ar/2026/12/21/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%85%d8%b5%d8%b1-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%85%d9%86%d8%aa%d8%ac%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7/",
-   "summary": "تستحوذ محفظة الشركة على 23% من محافظ شركات الاتصالات المسجلة في السوق، فيما نجحت بطاقة الخصومات الطبية المطروحة من خلالها في جذب أكثر من ...",
-   "source": "Enterprise",
-   "lang": "ar",
+   "id": "1ebeff4fec12",
+   "title": "Egypt's gold prices decline marginally on December 21",
+   "link": "https://www.zawya.com/en/business/egypts-gold-prices-decline-marginally-on-december-21-3085924",
+   "summary": "Arab Finance: Local gold prices in Egypt declined a bit mid-Monday, December 21, with 24-karat gold recording EGP 6,627.6 per gram for buying and EGP 6,540.95 for selling. According to Dahab Masr's ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
    "topics": [
-    "Investment & FDI"
+    "Energy & commodities"
    ],
-   "published": "2026-12-20T16:00:00+00:00",
+   "published": "2026-12-20T22:22:00+00:00",
    "sources": [
-    "Enterprise"
+    "Zawya (LSEG)"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.2,
-   "first_seen": "2026-12-21T06:00:14.357026+00:00",
-   "importance": 40,
-   "rank": 3.11
+   "base": 9.75,
+   "first_seen": "2026-12-21T08:41:33.003069+00:00",
+   "importance": 36,
+   "rank": 3.13
+  },
+  {
+   "id": "7503b7eafb3c",
+   "title": "The Egyptian Exchange indices flag in green on Sunday",
+   "link": "https://www.zawya.com/en/capital-markets/the-egyptian-exchange-indices-flag-in-green-on-sunday-3085384",
+   "summary": "Arab Finance: The Egyptian Exchange (EGX) ended Sunday’s trading session in the green zone, as the EGX30 index rose by 0.55% to 50,302.88 points. The Shariah index went up by 1.18% to 6,035.79 points, ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T22:21:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-21T08:41:33.003069+00:00",
+   "importance": 36,
+   "rank": 3.13
+  },
+  {
+   "id": "4e47417a5809",
+   "title": "Egypt amends registration rules for foreign companies exporting to local market",
+   "link": "https://www.zawya.com/en/economy/egypt-amends-registration-rules-for-foreign-companies-exporting-to-local-market-3085811",
+   "summary": "The decision expands the scope of the registry maintained by the General Organization for Export and Import Control (GOEIC) under Decree No. 43 of ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Regulation"
+   ],
+   "published": "2026-12-20T18:26:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.9,
+   "first_seen": "2026-12-21T13:00:42.259360+00:00",
+   "importance": 39,
+   "rank": 3.13
+  },
+  {
+   "id": "893ade959a14",
+   "title": "البنك المركزي يطرح أذون خزانة بقيمة 150 مليار جنيه",
+   "link": "https://amwalalghad.com/2026/12/20/%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d9%8a%d8%b7%d8%b1%d8%ad-%d8%a3%d8%b0%d9%88%d9%86-%d8%ae%d8%b2%d8%a7%d9%86%d8%a9-%d8%a8%d9%82%d9%8a%d9%85%d8%a9-150-%d9%85-3/",
+   "summary": "يطرح البنك المركزي اليوم الأحد 20-12-2026 أذون خزانة بإجمالي قيمة 150 مليار جنيه وذلك بالتنسيق مع وزارة المالية لتمويل عجز الموازنة.",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-20T00:08:00+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 18.31,
+   "first_seen": "2026-12-20T08:45:29.979495+00:00",
+   "importance": 56,
+   "rank": 3.1
+  },
+  {
+   "id": "6d9ca386e7dd",
+   "title": "الأجانب يشترون أدوات دين حكومية بـ507 ملايين دولار الأسبوع الماضى",
+   "link": "https://alborsanews.com/2026/12/19/2014693",
+   "summary": "واصل المستثمرون الأجانب زيادة مشترياتهم من أدوات الدين الحكومية المصرية، ليسجلوا صافي شراء بقيمة 507 ملايين دولار عبر السوق الثانوية خلال تعاملات الأسبوع الماضي، مقابل 260 مليون دولار خلال الأسبوع الأسبق، وفقًا لبيانات البورصة المصرية. وارتفع صافي مشتريات الأجانب التراكمى إلى 8.9 مليار دولار بنهاية يونيو الماضي، مقابل 1.1 مليار دولار خلال مايو، بعد تسجيل […] المقال الأجانب يشترون أدوات دين حكومية ",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Reserves & debt",
+    "Markets"
+   ],
+   "published": "2026-12-19T21:44:31+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.52,
+   "first_seen": "2026-12-19T22:05:51.302938+00:00",
+   "importance": 59,
+   "rank": 3.08
+  },
+  {
+   "id": "7460e5447f22",
+   "title": "Egypt, World Bank discuss cooperation on employment, vocational training",
+   "link": "https://www.egyptindependent.com/egypt-world-bank-discuss-cooperation-on-employment-vocational-training/",
+   "summary": "Minister of Labor Hassan Raddad said Egypt is working to align employment policies and workforce training with the needs of local and international labor markets, stressing the importance of strengthening cooperation with the World Bank Group in vocational training, employment and labor market information systems. Raddad made the remarks during a meeting on Saturday, December … The post Egypt, Wor",
+   "source": "Egypt Independent",
+   "lang": "en",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-20T10:37:03+00:00",
+   "sources": [
+    "Egypt Independent"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.45,
+   "first_seen": "2026-12-20T11:36:49.195224+00:00",
+   "importance": 46,
+   "rank": 3.08
   },
   {
    "id": "b6c1d5e2fa6d",
@@ -3198,6 +3178,50 @@
    "rank": 3.08
   },
   {
+   "id": "89d490d239d2",
+   "title": "Egyptian delegation visits Mauritania to explore industrial, investment partnerships",
+   "link": "https://dailynewsegypt.com/2026/12/20/egyptian-delegation-visits-mauritania-to-explore-industrial-investment-partnerships/",
+   "summary": "Egypt’s Minister of Industry Khaled Hashem arrived in Nouakchott on Sunday, heading a government delegation and representatives of the Egyptian business community on an official visit to Mauritania running from December 20 to 22. The visit aims to strengthen economic and industrial cooperation between the two countries, expand partnerships between their business communities and encourage […] The p",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T18:43:26+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-20T19:21:36.578115+00:00",
+   "importance": 38,
+   "rank": 3.07
+  },
+  {
+   "id": "8e17e62d4510",
+   "title": "«هوندا الفطيم» تطرح سيارة «HR-V» الجديدة في مصر بسعر 1.5 مليون جنيه",
+   "link": "https://alborsanews.com/2026/12/20/2014973",
+   "summary": "طرحت شركة «هوندا الفطيم»، الوكيل المحلي لعلامة «هوندا» التجارية في مصر، الطراز الجديد من السيارة «HR-V» بالسوق المحلية، بسعر 1.5 مليون جنيه، من خلال فئة واحدة من التجهيزات. قال محمد أبو النور، الرئيس التنفيذي للشركة، إن «هوندا HR-V» الجديدة تمتلك مقومات تنافسية في السوق المصرية، مدعومة بتصميمها العصري وتجهيزاتها التكنولوجية ومستويات الأمان والراحة، إلى جانب […] المقال «هوندا الفطيم» تطرح سيارة «HR",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T17:40:52+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.9,
+   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "importance": 39,
+   "rank": 3.06
+  },
+  {
    "id": "fd053ddffffa",
    "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
    "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
@@ -3222,30 +3246,72 @@
    "rank": 3.06
   },
   {
-   "id": "7aa672fda54b",
-   "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
-   "link": "https://alborsanews.com/2026/12/19/2014626",
-   "summary": "تصدر بنك قناة السويس مؤشر “بزنس نيوز” للبنوك الأسرع نموًا في القطاع المصرفي المصري خلال عام 2025، للعام الثاني على التوالي، محققًا درجة 93.01% في مؤشر النمو العام، بدعم من تصدره مؤشرات نمو إجمالي الأصول وصافي الدخل وصافي العائد والقروض والحصة السوقية. ويقيس المؤشر معدلات النمو في الأنشطة الرئيسية للبنوك من خلال 6 مؤشرات فرعية، […] المقال بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
-   "source": "البورصة",
+   "id": "64c8326e4df5",
+   "title": "\"الأهلي المصري\" يبدأ أعماله المصرفية بعد استحواذه على 5 فروع لبنك مصر بالإمارات",
+   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/20/%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%A8%D8%AF%D8%A7-%D8%A7%D8%B9%D9%85%D8%A7%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0%D9%87-%D8%B9%D9%84%D9%89-5-%D9%81%D8%B1%D9%88%D8%B9-%D9%84%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA",
+   "summary": "أعلن البنك الأهلي المصري إتمام إجراءات الحصول على الموافقات النهائية من مصرف الإمارات العربية المتحدة المركزي وكذا البنك المركزي المصري، لبدء ممارسة أعماله ...",
+   "source": "العربية",
    "lang": "ar",
    "topics": [
     "Banking sector",
-    "Investment & FDI",
-    "External sector",
-    "Markets",
-    "Growth & data"
+    "Investment & FDI"
    ],
-   "published": "2026-12-19T20:54:03+00:00",
+   "published": "2026-12-19T21:23:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.5,
+   "first_seen": "2026-12-21T01:30:20.010961+00:00",
+   "importance": 59,
+   "rank": 3.05
+  },
+  {
+   "id": "6493feae2f5e",
+   "title": "​”أفريكا جلوبال” تتقدم بعرض للاستحواذ على “إيجيترانس نوسكو” بـ12.25 جنيه للسهم",
+   "link": "https://alborsanews.com/2026/12/20/2014785",
+   "summary": "كشفت الهيئة العامة للرقابة المالية، عن إيداع مشروع عرض شراء إجباري مقدم من شركة \"أفريكا جلوبال لوجيستكس\" للاستحواذ على نسبة تصل إلى 100% من أسهم رأسمال الشركة المصرية لخدمات النقل والتجارة \"إيجيترانس نوسكو\"، بسعر نقدي 12.25 جنيه للسهم الواحد. المقال ​”أفريكا جلوبال” تتقدم بعرض للاستحواذ على “إيجيترانس نوسكو” بـ12.25 جنيه للسهم تم كتابته في جريدة البورصة .",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI",
+    "Markets"
+   ],
+   "published": "2026-12-20T09:12:23+00:00",
    "sources": [
     "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 18.95,
-   "first_seen": "2026-12-19T21:34:44.600632+00:00",
-   "importance": 58,
-   "rank": 3.04
+   "base": 13.77,
+   "first_seen": "2026-12-20T09:39:09.898713+00:00",
+   "importance": 47,
+   "rank": 3.03
+  },
+  {
+   "id": "75502eed4c16",
+   "title": "National Bank of Egypt gets nod to start UAE operations after Banq Misr branch takeover",
+   "link": "https://www.khaleejtimes.com/business/national-bank-of-egypt-gets-nod-to-start-uae-operations-after-banq-misr-branch-takeover",
+   "summary": "New network comprises 5 branches in Abu Dhabi, Dubai, Sharjah and RAK, boosting the bank’s ability to serve individual and corporate customers and institutions ...",
+   "source": "Khaleej Times",
+   "lang": "en",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-20T08:59:55+00:00",
+   "sources": [
+    "Khaleej Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.85,
+   "first_seen": "2026-12-20T17:29:52.561709+00:00",
+   "importance": 47,
+   "rank": 3.03
   },
   {
    "id": "3faec0ade965",
@@ -3270,26 +3336,48 @@
    "rank": 3.03
   },
   {
-   "id": "9ddea3d759cb",
-   "title": "An Egyptian’s guide to first-time homeownership",
-   "link": "https://enterpriseam.com/egypt/2026/12/20/an-egyptians-guide-to-first-time-homeownership/",
-   "summary": "Buying your first home in Egypt: the programs, financing, and the paperwork you can’t skip ...",
-   "source": "Enterprise",
+   "id": "dad4b8b73162",
+   "title": "Egypt’s leading developers offer zero-down-payment deals, discounts of up to 50%",
+   "link": "https://dailynewsegypt.com/2026/12/20/egypts-leading-developers-offer-zero-down-payment-deals-discounts-of-up-to-50/",
+   "summary": "Six leading real estate developers in Egypt have launched year-end promotional campaigns offering down payments as low as zero, instalment plans of up to 16 years and cash discounts of up to 50%, alongside cashback incentives and gifts, as companies seek to stimulate demand without reducing advertised property prices. Launched in the fourth quarter of […] The post Egypt’s leading developers offer ",
+   "source": "Daily News Egypt",
    "lang": "en",
    "topics": [
-    "IMF & financing"
+    "Investment & FDI"
    ],
-   "published": "2026-12-20T05:20:00+00:00",
+   "published": "2026-12-20T18:00:44+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "importance": 38,
+   "rank": 3.0
+  },
+  {
+   "id": "34d7b1656823",
+   "title": "اتصالات مصر تخطط لإتاحة منتجات استثمارية عبر محفظتها الرقمية.. ومسؤول التكنولوجيا المالية ...",
+   "link": "https://enterpriseam.com/egypt-ar/2026/12/21/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%85%d8%b5%d8%b1-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%85%d9%86%d8%aa%d8%ac%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7/",
+   "summary": "تستحوذ محفظة الشركة على 23% من محافظ شركات الاتصالات المسجلة في السوق، فيما نجحت بطاقة الخصومات الطبية المطروحة من خلالها في جذب أكثر من ...",
+   "source": "Enterprise",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T16:00:00+00:00",
    "sources": [
     "Enterprise"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.8,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 49,
-   "rank": 3.02
+   "base": 11.2,
+   "first_seen": "2026-12-21T06:00:14.357026+00:00",
+   "importance": 40,
+   "rank": 3.0
   },
   {
    "id": "c11c5e563760",
@@ -3314,51 +3402,6 @@
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 68,
    "rank": 3.0
-  },
-  {
-   "id": "c28175f28b5a",
-   "title": "«التخطيط» تبحث مع وزارة الخزانة الفرنسية آلية ضمان تمويل مشروعات البنية التحتية",
-   "link": "https://www.msn.com/ar-eg/news/featured/%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%AA%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%A2%D9%84%D9%8A%D8%A9-%D8%B6%D9%85%D8%A7%D9%86-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9/ar-AA2jXG64",
-   "summary": "عقد الدكتور أحمد رستم، وزير التخطيط والتنمية الاقتصادية، اجتماعًا مع بول تيبول، رئيس قسم الشئون الثنائية وجذب الاستثمارات بوزارة الخزانة الفرنسية، وذلك لبحث تعزيز العلاقات الاقتصادية المصرية الفرنسية، ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-20T00:52:52+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.6,
-   "first_seen": "2026-12-20T09:39:09.898713+00:00",
-   "importance": 53,
-   "rank": 2.98
-  },
-  {
-   "id": "ba8cef1bc0c9",
-   "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
-   "link": "https://www.skynewsarabia.com/world/1912423-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%87%D8%AF%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%B9%D9%85%D9%84%D9%87%D8%A7",
-   "summary": "تسابق المحكمة الجنائية الدولية الزمن للتوصل إلى اتفاق مع الأوروبيين يضمن استمرار معاملاتها المصرفية، قبل انتهاء مهلة مؤقتة منحتها إدارة الرئيس الأميركي دونالد ترامب في السابع من أبريل المقبل، وسط مخاوف من تعطل التحقيقات والمحاكمات وإجراءات تعويض ضحايا جرائم الحرب والجرائم ضد الإنسانية.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-20T05:33:37+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-20T05:39:26.867446+00:00",
-   "importance": 48,
-   "rank": 2.98
   },
   {
    "id": "9fc63ea7103a",
@@ -3409,6 +3452,125 @@
    "rank": 2.94
   },
   {
+   "id": "7aa672fda54b",
+   "title": "بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
+   "link": "https://alborsanews.com/2026/12/19/2014626",
+   "summary": "تصدر بنك قناة السويس مؤشر “بزنس نيوز” للبنوك الأسرع نموًا في القطاع المصرفي المصري خلال عام 2025، للعام الثاني على التوالي، محققًا درجة 93.01% في مؤشر النمو العام، بدعم من تصدره مؤشرات نمو إجمالي الأصول وصافي الدخل وصافي العائد والقروض والحصة السوقية. ويقيس المؤشر معدلات النمو في الأنشطة الرئيسية للبنوك من خلال 6 مؤشرات فرعية، […] المقال بنك قناة السويس الأسرع نموًا فى مصر للعام الثانى على التوالى",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI",
+    "External sector",
+    "Markets",
+    "Growth & data"
+   ],
+   "published": "2026-12-19T20:54:03+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 18.95,
+   "first_seen": "2026-12-19T21:34:44.600632+00:00",
+   "importance": 58,
+   "rank": 2.92
+  },
+  {
+   "id": "9ddea3d759cb",
+   "title": "An Egyptian’s guide to first-time homeownership",
+   "link": "https://enterpriseam.com/egypt/2026/12/20/an-egyptians-guide-to-first-time-homeownership/",
+   "summary": "Buying your first home in Egypt: the programs, financing, and the paperwork you can’t skip ...",
+   "source": "Enterprise",
+   "lang": "en",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-20T05:20:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.8,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 49,
+   "rank": 2.91
+  },
+  {
+   "id": "c28175f28b5a",
+   "title": "«التخطيط» تبحث مع وزارة الخزانة الفرنسية آلية ضمان تمويل مشروعات البنية التحتية",
+   "link": "https://www.msn.com/ar-eg/news/featured/%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%AA%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%A2%D9%84%D9%8A%D8%A9-%D8%B6%D9%85%D8%A7%D9%86-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9/ar-AA2jXG64",
+   "summary": "عقد الدكتور أحمد رستم، وزير التخطيط والتنمية الاقتصادية، اجتماعًا مع بول تيبول، رئيس قسم الشئون الثنائية وجذب الاستثمارات بوزارة الخزانة الفرنسية، وذلك لبحث تعزيز العلاقات الاقتصادية المصرية الفرنسية، ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T00:52:52+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.6,
+   "first_seen": "2026-12-20T09:39:09.898713+00:00",
+   "importance": 53,
+   "rank": 2.87
+  },
+  {
+   "id": "ba8cef1bc0c9",
+   "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
+   "link": "https://www.skynewsarabia.com/world/1912423-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%87%D8%AF%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%B9%D9%85%D9%84%D9%87%D8%A7",
+   "summary": "تسابق المحكمة الجنائية الدولية الزمن للتوصل إلى اتفاق مع الأوروبيين يضمن استمرار معاملاتها المصرفية، قبل انتهاء مهلة مؤقتة منحتها إدارة الرئيس الأميركي دونالد ترامب في السابع من أبريل المقبل، وسط مخاوف من تعطل التحقيقات والمحاكمات وإجراءات تعويض ضحايا جرائم الحرب والجرائم ضد الإنسانية.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-20T05:33:37+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-20T05:39:26.867446+00:00",
+   "importance": 48,
+   "rank": 2.87
+  },
+  {
+   "id": "f7628be4a4f3",
+   "title": "تثبيت الفائدة يشعل سؤال المدخرين.. الذهب أم الشهادات البنكية؟",
+   "link": "https://www.youm7.com/story/2026/12/18/%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D8%B4%D8%B9%D9%84-%D8%B3%D8%A4%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A3%D9%85-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9/7659788",
+   "summary": "جاء قرار البنك المركزي المصري بتثبيت أسعار الفائدة في اجتماعه الأخير ليضيف متغيرًا جديدًا إلى حسابات المدخرين والمستثمرين في الذهب، خاصة مع استمرار الضغوط على المعدن الأصفر عالميًا.",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Banking sector",
+    "Regulation",
+    "Investment & FDI",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-18T10:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 23.5,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 66,
+   "rank": 2.82
+  },
+  {
    "id": "6b3c25864e3a",
    "title": "«التعمير والإسكان» يتصدر مؤشر «بزنس نيوز» للبنوك الأكثر كفاءة",
    "link": "https://alborsanews.com/2026/12/19/2014622",
@@ -3428,7 +3590,7 @@
    "base": 18.37,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 57,
-   "rank": 2.92
+   "rank": 2.81
   },
   {
    "id": "13c12db3c1a9",
@@ -3458,17 +3620,16 @@
    "base": 14.32,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 48,
-   "rank": 2.89
+   "rank": 2.78
   },
   {
    "id": "c0156de92a26",
-   "title": "أسعار الذهب في مصر 21-12-2026 تواصل النزيف.. عيار 21 يخسر 25 جنيهًا",
-   "link": "https://almalnews.com/2155381/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-21-12-2026/",
-   "summary": "تراجعت أسعار الذهب في مصر خلال تعاملات الاثنين 21 ديسمبر، ليسجل عيار 21 نحو 5775 جنيهًا، وسط ضغوط الفائدة الأمريكية وقوة الدولار وتذبذب الأوقية عالميًا.",
-   "source": "المال",
+   "title": "أسعار الذهب اليوم في مصر مع ختام التعاملات.. عيار 21 يخسر 70 جنيها ويسجل 5740 جنيها",
+   "link": "https://www.youm7.com/story/2026/12/21/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D8%B9-%D8%AE%D8%AA%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%B9%D9%8A%D8%A7%D8%B1-21/7663933",
+   "summary": "اختتمت أسعار الذهب اليوم في مصر تعاملات الاثنين 21 ديسمبر 2026 على تراجع ملحوظ، بعدما فقد جرام الذهب عيار 21 نحو 70 جنيها مقارنة بمستويات بداية التحرك الصاعد ...",
+   "source": "اليوم السابع",
    "lang": "ar",
    "topics": [
-    "Currency (EGP)",
     "Energy & commodities"
    ],
    "published": "2026-12-20T16:59:00+00:00",
@@ -3480,10 +3641,6 @@
    "also": [
     {
      "source": "اليوم السابع",
-     "link": "https://www.youm7.com/story/2026/12/21/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D8%B9-%D8%AE%D8%AA%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%B9%D9%8A%D8%A7%D8%B1-21/7663933"
-    },
-    {
-     "source": "اليوم السابع",
      "link": "https://www.youm7.com/story/2026/12/22/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-22-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1/7663943"
     }
    ],
@@ -3491,7 +3648,7 @@
    "base": 9.99,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 36,
-   "rank": 2.86
+   "rank": 2.75
   },
   {
    "id": "1a713233bc37",
@@ -3515,7 +3672,7 @@
    "base": 21.25,
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 62,
-   "rank": 2.85
+   "rank": 2.74
   },
   {
    "id": "93e723286769",
@@ -3537,77 +3694,7 @@
    "base": 10.9,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 39,
-   "rank": 2.82
-  },
-  {
-   "id": "f7628be4a4f3",
-   "title": "تثبيت الفائدة يشعل سؤال المدخرين.. الذهب أم الشهادات البنكية؟",
-   "link": "https://www.youm7.com/story/2026/12/18/%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D8%B4%D8%B9%D9%84-%D8%B3%D8%A4%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A3%D9%85-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9/7659788",
-   "summary": "جاء قرار البنك المركزي المصري بتثبيت أسعار الفائدة في اجتماعه الأخير ليضيف متغيرًا جديدًا إلى حسابات المدخرين والمستثمرين في الذهب، خاصة مع استمرار الضغوط على المعدن الأصفر عالميًا.",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Banking sector",
-    "Regulation",
-    "Investment & FDI",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-18T10:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 23.5,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 66,
-   "rank": 2.82
-  },
-  {
-   "id": "8152485afaec",
-   "title": "سعر الفراخ البيضاء والساسو وطبق البيض اليوم الإثنين 21 ديسمبر 2026",
-   "link": "https://www.almasryalyoum.com/section/index/622",
-   "summary": "أهم اخبار الخدمات فى مصر والسعودية والامارات، خدمات اسعار السلع، خدمات اسعار الذهب، خدمات التقديم فى المدارس والجامعات، خدمات التموين وترخيص السيارة وغيرها الكثير ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-20T16:00:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.05,
-   "first_seen": "2026-12-21T13:00:42.259360+00:00",
-   "importance": 37,
-   "rank": 2.79
-  },
-  {
-   "id": "7f41ce8bdeeb",
-   "title": "«إليفيت هوسبيتال» تخطط لإضافة مستشفى ثالث للأورام 2027",
-   "link": "https://alborsanews.com/2026/12/20/2014953",
-   "summary": "تستهدف مجموعة «إليفيت هوسبيتال» إضافة مستشفى ثالث إلى محفظتها خلال النصف الثاني من 2027، ضمن خطتها للتوسع في قطاع الرعاية الصحية، حسبما قال عمر عبدالقادر، الرئيس التنفيذي للمجموعة. أضاف عبدالقادر، لـ”البورصة”، أن المستشفى الجديد يأتي بالتوازي مع استكمال تجهيزات مستشفى «جوستاف روسي إنترناشونال إيجيبت» بمنطقة مصر القديمة في القاهرة، وزيادة معدلات الإشغال بمستشفى «نيو جيزة […] المقال «إليفيت هوسبيتال",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-20T16:27:10+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-20T18:18:56.528308+00:00",
-   "importance": 36,
-   "rank": 2.75
+   "rank": 2.71
   },
   {
    "id": "47d69461fb3f",
@@ -3633,6 +3720,50 @@
    "rank": 2.71
   },
   {
+   "id": "8152485afaec",
+   "title": "سعر الفراخ البيضاء والساسو وطبق البيض اليوم الإثنين 21 ديسمبر 2026",
+   "link": "https://www.almasryalyoum.com/section/index/622",
+   "summary": "أهم اخبار الخدمات فى مصر والسعودية والامارات، خدمات اسعار السلع، خدمات اسعار الذهب، خدمات التقديم فى المدارس والجامعات، خدمات التموين وترخيص السيارة وغيرها الكثير ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-20T16:00:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.05,
+   "first_seen": "2026-12-21T13:00:42.259360+00:00",
+   "importance": 37,
+   "rank": 2.69
+  },
+  {
+   "id": "7f41ce8bdeeb",
+   "title": "«إليفيت هوسبيتال» تخطط لإضافة مستشفى ثالث للأورام 2027",
+   "link": "https://alborsanews.com/2026/12/20/2014953",
+   "summary": "تستهدف مجموعة «إليفيت هوسبيتال» إضافة مستشفى ثالث إلى محفظتها خلال النصف الثاني من 2027، ضمن خطتها للتوسع في قطاع الرعاية الصحية، حسبما قال عمر عبدالقادر، الرئيس التنفيذي للمجموعة. أضاف عبدالقادر، لـ”البورصة”، أن المستشفى الجديد يأتي بالتوازي مع استكمال تجهيزات مستشفى «جوستاف روسي إنترناشونال إيجيبت» بمنطقة مصر القديمة في القاهرة، وزيادة معدلات الإشغال بمستشفى «نيو جيزة […] المقال «إليفيت هوسبيتال",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T16:27:10+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "importance": 36,
+   "rank": 2.64
+  },
+  {
    "id": "da9a1cc90d4b",
    "title": "“عمر مهنا”: القطاع الخاص يوفر 80% من فرص العمل",
    "link": "https://alborsanews.com/2026/12/19/2014638",
@@ -3653,7 +3784,7 @@
    "base": 20.67,
    "first_seen": "2026-12-19T14:37:15.863266+00:00",
    "importance": 61,
-   "rank": 2.7
+   "rank": 2.6
   },
   {
    "id": "da2e8f4da0be",
@@ -3676,7 +3807,7 @@
    "base": 17.22,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 54,
-   "rank": 2.69
+   "rank": 2.59
   },
   {
    "id": "6a4639c902b1",
@@ -3699,73 +3830,7 @@
    "base": 6.62,
    "first_seen": "2026-12-22T02:04:06.891382+00:00",
    "importance": 26,
-   "rank": 2.68
-  },
-  {
-   "id": "cb95d9825032",
-   "title": "أحمد صبحى حميدو يكتب: مصر التى تسكن الوجدان العربى",
-   "link": "https://alborsanews.com/2026/12/20/2014925",
-   "summary": "أجمل ما في بعض التجارب أنها لا تنتهي بانتهاء أيامها، بل تظل معك، تستدعي تفاصيلها وتستعيد مشاعرها، وربما تكتشف بعد انتهائها أن ما عشته لم يكن مجرد مجموعة من اللقاءات أو الفعاليات، بل تجربة أعادت إليك اكتشاف أشياء تحبها وتؤمن بقيمتها. هذا ما شعرت به بعد أسبوع ثري عشنا تفاصيله بصحبة الدكتور خالد غطاس، بين […] المقال أحمد صبحى حميدو يكتب: مصر التى تسكن الوجدان العربى تم كتابته في جريدة البورصة .",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-20T15:09:51+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-20T15:17:11.090724+00:00",
-   "importance": 36,
-   "rank": 2.65
-  },
-  {
-   "id": "f50d22997920",
-   "title": "تباين مؤشرات بورصة مصر بالختام وسط سيولة بـ5.7 مليار جنيه",
-   "link": "https://www.mubasher.info/news/21594123/%D8%AA%D8%A8%D8%A7%D9%8A%D9%86-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%AE%D8%AA%D8%A7%D9%85-%D9%88%D8%B3%D8%B7-%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%A8%D9%805-7-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87",
-   "summary": "أغلقت البورصة المصرية على تباين اليوم الاثنين، حيث ارتفع المؤشر الرئيسي EGX30 بنسبة 0.22% ليصل إلى 50414 نقطة، بينما انخفض مؤشر الشركات الصغيرة والمتوسطة ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-20T05:00:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.8,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 44,
-   "rank": 2.59
-  },
-  {
-   "id": "ee7a3111fa5c",
-   "title": "غدًا.. مصر تعلن تفاصيل كشف أثري جديد في منطقة سقّارة",
-   "link": "https://alborsanews.com/2026/12/20/2014816",
-   "summary": "تعلن الحكومة المصرية غدًا الاثنين تفاصيل كشف أثري جديد في منطقة سقّارة، خلال مؤتمرٍ صحفيٍّ عالميٍّ، برعاية وحضور الدكتور مصطفى مدبولي، رئيس مجلس الوزراء. وتفقّد شريف فتحي، وزير السياحة والآثار، أعمال الحفائر التي تنفّذها البعثة الأثرية المصرية المشتركة بين المجلس الأعلى للآثار وجامعة مصر للعلوم والتكنولوجيا، بمنطقة آثار سقّارة، والتي أسفرت عن الكشف عن بئر […] المقال غدًا.. مصر تعلن تفاصيل كشف أثري",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-20T10:08:42+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-20T10:37:18.210115+00:00",
-   "importance": 39,
-   "rank": 2.56
+   "rank": 2.58
   },
   {
    "id": "3e25afe43b9f",
@@ -3791,6 +3856,28 @@
    "rank": 2.56
   },
   {
+   "id": "cb95d9825032",
+   "title": "أحمد صبحى حميدو يكتب: مصر التى تسكن الوجدان العربى",
+   "link": "https://alborsanews.com/2026/12/20/2014925",
+   "summary": "أجمل ما في بعض التجارب أنها لا تنتهي بانتهاء أيامها، بل تظل معك، تستدعي تفاصيلها وتستعيد مشاعرها، وربما تكتشف بعد انتهائها أن ما عشته لم يكن مجرد مجموعة من اللقاءات أو الفعاليات، بل تجربة أعادت إليك اكتشاف أشياء تحبها وتؤمن بقيمتها. هذا ما شعرت به بعد أسبوع ثري عشنا تفاصيله بصحبة الدكتور خالد غطاس، بين […] المقال أحمد صبحى حميدو يكتب: مصر التى تسكن الوجدان العربى تم كتابته في جريدة البورصة .",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T15:09:51+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-20T15:17:11.090724+00:00",
+   "importance": 36,
+   "rank": 2.55
+  },
+  {
    "id": "78f8659cd213",
    "title": "تراجع سعر الذهب يفتح باب الشراء.. هل حان وقت الاستثمار أم الانتظار؟",
    "link": "https://www.youm7.com/story/2026/12/18/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-%D9%87%D9%84-%D8%AD%D8%A7%D9%86-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1/7659786",
@@ -3814,48 +3901,47 @@
    "rank": 2.52
   },
   {
-   "id": "977f54bd362b",
-   "title": "40 دفتر شيكات مزورة وحسابات وهمية.. قرار قضائي جديد في استئناف متهم بتسهيل الاستيلاء على 195.3 مليون ...",
-   "link": "https://www.almasryalyoum.com/news/details/4443287",
-   "summary": "قررت محكمة جنايات مستأنف القاهرة،تأجيل أولي جلسات استئناف مسؤول خزينة بأحد البنوك علي حكم محكمة أول درجة الصادر بمعاقبته بالسجن المؤبد، لاتهامه بتسهيل الاستيلاء بغير حق ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Regulation"
-   ],
-   "published": "2026-12-19T16:13:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.65,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 55,
-   "rank": 2.47
-  },
-  {
-   "id": "0c24ae3b98b1",
-   "title": "تباين المؤشرات الصينية مع مكاسب أسهم شركات الدفاع والتكنولوجيا",
-   "link": "https://alborsanews.com/2026/12/21/2015108",
-   "summary": "تباين أداء مؤشرات الأسهم الصينية في ختام تعاملات اليوم الإثنين، بعدما أبقى البنك المركزي الصيني أسعار الإقراض المرجعية دون تغيير للشهر التاسع عشر على التوالي. واستقرت قيمة العملة الأمريكية أمام نظيرتها الصينية لتتداول عند 6.7061 يوان. وفي حين صعد مؤشر “تشاي نكست” للشركات الناشئة بنسبة 1.2%، ارتفعت أسهم شركات الذكاء الاصطناعي بنسبة 0.8%، وقفزت أسهم […] المقال تباين المؤشرات الصينية مع مكاسب أسهم شر",
-   "source": "البورصة",
+   "id": "f50d22997920",
+   "title": "تباين مؤشرات بورصة مصر بالختام وسط سيولة بـ5.7 مليار جنيه",
+   "link": "https://www.mubasher.info/news/21594123/%D8%AA%D8%A8%D8%A7%D9%8A%D9%86-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%AE%D8%AA%D8%A7%D9%85-%D9%88%D8%B3%D8%B7-%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%A8%D9%805-7-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87",
+   "summary": "أغلقت البورصة المصرية على تباين اليوم الاثنين، حيث ارتفع المؤشر الرئيسي EGX30 بنسبة 0.22% ليصل إلى 50414 نقطة، بينما انخفض مؤشر الشركات الصغيرة والمتوسطة ...",
+   "source": "مباشر",
    "lang": "ar",
    "topics": [
     "Markets"
    ],
-   "published": "2026-12-21T10:44:50+00:00",
+   "published": "2026-12-20T05:00:00+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.8,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 44,
+   "rank": 2.49
+  },
+  {
+   "id": "ee7a3111fa5c",
+   "title": "غدًا.. مصر تعلن تفاصيل كشف أثري جديد في منطقة سقّارة",
+   "link": "https://alborsanews.com/2026/12/20/2014816",
+   "summary": "تعلن الحكومة المصرية غدًا الاثنين تفاصيل كشف أثري جديد في منطقة سقّارة، خلال مؤتمرٍ صحفيٍّ عالميٍّ، برعاية وحضور الدكتور مصطفى مدبولي، رئيس مجلس الوزراء. وتفقّد شريف فتحي، وزير السياحة والآثار، أعمال الحفائر التي تنفّذها البعثة الأثرية المصرية المشتركة بين المجلس الأعلى للآثار وجامعة مصر للعلوم والتكنولوجيا، بمنطقة آثار سقّارة، والتي أسفرت عن الكشف عن بئر […] المقال غدًا.. مصر تعلن تفاصيل كشف أثري",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-20T10:08:42+00:00",
    "sources": [
     "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 5.15,
-   "first_seen": "2026-12-21T10:56:13.889879+00:00",
-   "importance": 21,
+   "base": 10.9,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 39,
    "rank": 2.46
   },
   {
@@ -3883,53 +3969,6 @@
    "rank": 2.46
   },
   {
-   "id": "cc91c8206055",
-   "title": "ما بعد مراجعات الصندوق.. من يراجعنا؟",
-   "link": "https://www.almasryalyoum.com/news/details/4442956",
-   "summary": "فى 15 ديسمبر الجارى انتهى أحدث ترتيبات التمويل الممتد لمصر مع صندوق النقد الدولى، بعد أربع سنوات وثمانى مراجعات، وبلوغ إجمالى التمويل عبر ترتيبين نحو 9.5 مليار دولار، فى ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing"
-   ],
-   "published": "2026-12-19T18:05:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.6,
-   "first_seen": "2026-12-20T02:43:42.766603+00:00",
-   "importance": 53,
-   "rank": 2.45
-  },
-  {
-   "id": "b7679a93e7a5",
-   "title": "البنك الأهلي المصري يبدأ نشاطه في الإمارات عبر 5 فروع استحوذ عليها من بنك مصر",
-   "link": "https://amwalalghad.com/2026/12/20/%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%8a%d8%a8%d8%af%d8%a3-%d9%86%d8%b4%d8%a7%d8%b7%d9%87-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%85/",
-   "summary": "أعلن البنك الأهلي المصري الحصول على الموافقات النهائية من مصرف الإمارات العربية المتحدة المركزي والبنك المركزي المصري، لبدء ممارسة أعماله ...",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-19T18:46:00+00:00",
-   "sources": [
-    "Amwal Al Ghad",
-    "البورصة",
-    "الخليج",
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.05,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 52,
-   "rank": 2.42
-  },
-  {
    "id": "4598befee3b4",
    "title": "الأموال الساخنة تعزز معروض الدولار في أسبوع.. كيف تحرك الجنيه مقابل العملة الأمريكية؟",
    "link": "https://www.almasryalyoum.com/news/details/4441903",
@@ -3954,83 +3993,39 @@
    "rank": 2.42
   },
   {
-   "id": "9db6dd586ab7",
-   "title": "مصر تبحث استغلال المحميات الطبيعية لإقامة مشروعات السياحة الصحية",
-   "link": "https://www.mubasher.info/news/21593936/%D9%85%D8%B5%D8%B1-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9",
-   "summary": "عقد المجلس القومي للسياحة الصحية اجتماعه الرابع برئاسة وزراء الصحة والتنمية المحلية والطيران المدني لمتابعة تنفيذ الاستراتيجية الوطنية وتطوير المنشآت ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-20T09:05:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-20T17:29:52.561709+00:00",
-   "importance": 38,
-   "rank": 2.41
-  },
-  {
-   "id": "26640eada40b",
-   "title": "رئيس الوزراء: الآثار أحد أهم مقومات قوة مصر الناعمة",
-   "link": "https://alborsanews.com/2026/12/21/2015081",
-   "summary": "قال الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، إن الآثار تعد أحد أهم مقومات قوة مصر الناعمة، وأحد أهم عناصر الجذب السياحي التي تستقطب الزائرين من مختلف دول العالم. وأضاف مدبولي، اليوم الأحد، خلال الكشف عن موقعٍ أثريٍّ جديدٍ: «نحن ندرك جيدًا الأهمية الاستراتيجية لقطاع السياحة بالنسبة للاقتصاد القومي، ليس فقط لما يمثله من مساهمةٍ في […] المقال رئيس الوزراء: الآثار أحد أهم مقومات قوة مصر الناعمة تم كتا",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-21T09:43:03+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.15,
-   "first_seen": "2026-12-21T10:00:31.959825+00:00",
-   "importance": 21,
-   "rank": 2.39
-  },
-  {
-   "id": "971bf5e5ab76",
-   "title": "الأهلي يعلن إتمام الاستحواذ على أفرع بنك مصر بالإمارات وبدء أعماله المصرفية",
-   "link": "https://www.masrawy.com/news/news-banking/details/2026/12/20/3096727/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%B9%D9%84%D9%89-%D8%A3%D9%81%D8%B1%D8%B9-%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A8%D8%AF%D8%A1-%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9",
-   "summary": "أعلن البنك الأهلي المصري اليوم إتمام إجراءات الحصول علي الموافقات النهائية من مصرف الإمارات العربية المتحدة المركزي وكذا البنك المركزي المصري لبدء ممارسة أعماله المصرفية من خلال خم | مصراوي ...",
-   "source": "مصراوي",
+   "id": "977f54bd362b",
+   "title": "40 دفتر شيكات مزورة وحسابات وهمية.. قرار قضائي جديد في استئناف متهم بتسهيل الاستيلاء على 195.3 مليون ...",
+   "link": "https://www.almasryalyoum.com/news/details/4443287",
+   "summary": "قررت محكمة جنايات مستأنف القاهرة،تأجيل أولي جلسات استئناف مسؤول خزينة بأحد البنوك علي حكم محكمة أول درجة الصادر بمعاقبته بالسجن المؤبد، لاتهامه بتسهيل الاستيلاء بغير حق ...",
+   "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
     "Banking sector",
-    "Investment & FDI"
+    "Regulation"
    ],
-   "published": "2026-12-19T18:17:00+00:00",
+   "published": "2026-12-19T16:13:00+00:00",
    "sources": [
-    "مصراوي"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 16.0,
+   "base": 17.65,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 52,
+   "importance": 55,
    "rank": 2.38
   },
   {
-   "id": "3cf95c5a56b8",
-   "title": "مصر تعلن الكشف عن مقبرة أمير فرعوني من أوائل المهتمين بالآثار",
-   "link": "https://alborsanews.com/2026/12/21/2015054",
-   "summary": "تفقد الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، اليوم الاثنين، موقع الكشف الأثري الاستثنائي الذي يعود إلى الأسرة التاسعة عشرة، بجنوب منطقة سقارة بمحافظة الجيزة، والذي نفذته البعثة الأثرية المشتركة بين المجلس الأعلى للآثار وجامعة مصر للعلوم والتكنولوجيا. وأوضح شريف فتحي، وزير السياحة والآثار، أن الإعلان اليوم يأتي عقب نجاح البعثة الأثرية المشتركة بين جامعة مصر […] المقال مصر تعلن الكشف عن مقبرة أمير ",
+   "id": "0c24ae3b98b1",
+   "title": "تباين المؤشرات الصينية مع مكاسب أسهم شركات الدفاع والتكنولوجيا",
+   "link": "https://alborsanews.com/2026/12/21/2015108",
+   "summary": "تباين أداء مؤشرات الأسهم الصينية في ختام تعاملات اليوم الإثنين، بعدما أبقى البنك المركزي الصيني أسعار الإقراض المرجعية دون تغيير للشهر التاسع عشر على التوالي. واستقرت قيمة العملة الأمريكية أمام نظيرتها الصينية لتتداول عند 6.7061 يوان. وفي حين صعد مؤشر “تشاي نكست” للشركات الناشئة بنسبة 1.2%، ارتفعت أسهم شركات الذكاء الاصطناعي بنسبة 0.8%، وقفزت أسهم […] المقال تباين المؤشرات الصينية مع مكاسب أسهم شر",
    "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "External sector"
+    "Markets"
    ],
-   "published": "2026-12-21T09:14:54+00:00",
+   "published": "2026-12-21T10:44:50+00:00",
    "sources": [
     "البورصة"
    ],
@@ -4038,32 +4033,31 @@
    "also": [],
    "rumor": null,
    "base": 5.15,
-   "first_seen": "2026-12-21T10:00:31.959825+00:00",
+   "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 21,
-   "rank": 2.36
+   "rank": 2.37
   },
   {
-   "id": "cf5803855ab0",
-   "title": "\"أودن\" تطلق صندوقًا للاستثمار في المعادن بـ100 مليون جنيه",
-   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/20/3096751/-%D8%A3%D9%88%D8%AF%D9%86-%D8%AA%D8%B7%D9%84%D9%82-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%A8%D9%80100-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87",
-   "summary": "أعلنت شركة أودن للاستثمارات المالية حصول نشرة اكتتاب صندوق الاستثمار في المعادن متعدد الإصدارات الذي تؤسسه بالشراكة مع شركة إمبراطورية الذهب | مصراوي ...",
-   "source": "مصراوي",
+   "id": "cc91c8206055",
+   "title": "ما بعد مراجعات الصندوق.. من يراجعنا؟",
+   "link": "https://www.almasryalyoum.com/news/details/4442956",
+   "summary": "فى 15 ديسمبر الجارى انتهى أحدث ترتيبات التمويل الممتد لمصر مع صندوق النقد الدولى، بعد أربع سنوات وثمانى مراجعات، وبلوغ إجمالى التمويل عبر ترتيبين نحو 9.5 مليار دولار، فى ...",
+   "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
-    "Investment & FDI",
-    "Energy & commodities"
+    "IMF & financing"
    ],
-   "published": "2026-12-19T18:56:00+00:00",
+   "published": "2026-12-19T18:05:00+00:00",
    "sources": [
-    "مصراوي"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 51,
-   "rank": 2.35
+   "base": 16.6,
+   "first_seen": "2026-12-20T02:43:42.766603+00:00",
+   "importance": 53,
+   "rank": 2.36
   },
   {
    "id": "ea697385e01a",
@@ -4090,49 +4084,96 @@
    "rank": 2.34
   },
   {
-   "id": "e0b4b8c5e434",
-   "title": "With total contractual investments of EGP 16.04bln",
-   "link": "https://www.zawya.com/en/press-release/companies-news/qatari-diar-and-hassan-allam-construction-sign-two-contracts-for-the-engineering-and-construction-of-sapphire-residences-and-level-business-district-at-citygate-3085207",
-   "summary": "Cairo, Qatari Diar has signed two agreements with Hassan Allam Construction for the development of the Sapphire Residences residential phase and LEVEL Business District at its CityGate project in New ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
+   "id": "b7679a93e7a5",
+   "title": "البنك الأهلي المصري يبدأ نشاطه في الإمارات عبر 5 فروع استحوذ عليها من بنك مصر",
+   "link": "https://amwalalghad.com/2026/12/20/%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%8a%d8%a8%d8%af%d8%a3-%d9%86%d8%b4%d8%a7%d8%b7%d9%87-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%85/",
+   "summary": "أعلن البنك الأهلي المصري الحصول على الموافقات النهائية من مصرف الإمارات العربية المتحدة المركزي والبنك المركزي المصري، لبدء ممارسة أعماله ...",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
    "topics": [
-    "Investment & FDI"
+    "Banking sector"
    ],
-   "published": "2026-12-19T21:20:00+00:00",
+   "published": "2026-12-19T18:46:00+00:00",
    "sources": [
-    "Zawya (LSEG)"
+    "Amwal Al Ghad",
+    "البورصة",
+    "الخليج",
+    "مصراوي"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 48,
+   "base": 16.05,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 52,
    "rank": 2.33
   },
   {
-   "id": "fae7411dc044",
-   "title": "International travel to Hurghada sees 20 percent increase: Italian report",
-   "link": "https://www.egyptindependent.com/international-travel-to-hurghada-sees-20-percent-increase-italian-report/",
-   "summary": "The Italian Federation for the Travel and Tourism Industry, “Federturismo Confindustria,” highlighted a notable surge in international travel to Hurghada – a 20 percent increase compared to the same period last year. Hurghada has recorded one of the most significant growth rates among global tourist destinations—surpassing the four percent growth rate seen in the Egyptian … The post International ",
-   "source": "Egypt Independent",
-   "lang": "en",
+   "id": "9db6dd586ab7",
+   "title": "مصر تبحث استغلال المحميات الطبيعية لإقامة مشروعات السياحة الصحية",
+   "link": "https://www.mubasher.info/news/21593936/%D9%85%D8%B5%D8%B1-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9",
+   "summary": "عقد المجلس القومي للسياحة الصحية اجتماعه الرابع برئاسة وزراء الصحة والتنمية المحلية والطيران المدني لمتابعة تنفيذ الاستراتيجية الوطنية وتطوير المنشآت ...",
+   "source": "مباشر",
+   "lang": "ar",
    "topics": [
-    "External sector",
-    "Growth & data"
+    "External sector"
    ],
-   "published": "2026-12-19T14:31:00+00:00",
+   "published": "2026-12-20T09:05:00+00:00",
    "sources": [
-    "Egypt Independent"
+    "مباشر"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 17.12,
-   "first_seen": "2026-12-19T15:10:58.363541+00:00",
-   "importance": 54,
-   "rank": 2.28
+   "base": 10.6,
+   "first_seen": "2026-12-20T17:29:52.561709+00:00",
+   "importance": 38,
+   "rank": 2.32
+  },
+  {
+   "id": "26640eada40b",
+   "title": "رئيس الوزراء: الآثار أحد أهم مقومات قوة مصر الناعمة",
+   "link": "https://alborsanews.com/2026/12/21/2015081",
+   "summary": "قال الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، إن الآثار تعد أحد أهم مقومات قوة مصر الناعمة، وأحد أهم عناصر الجذب السياحي التي تستقطب الزائرين من مختلف دول العالم. وأضاف مدبولي، اليوم الأحد، خلال الكشف عن موقعٍ أثريٍّ جديدٍ: «نحن ندرك جيدًا الأهمية الاستراتيجية لقطاع السياحة بالنسبة للاقتصاد القومي، ليس فقط لما يمثله من مساهمةٍ في […] المقال رئيس الوزراء: الآثار أحد أهم مقومات قوة مصر الناعمة تم كتا",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-21T09:43:03+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.15,
+   "first_seen": "2026-12-21T10:00:31.959825+00:00",
+   "importance": 21,
+   "rank": 2.3
+  },
+  {
+   "id": "971bf5e5ab76",
+   "title": "الأهلي يعلن إتمام الاستحواذ على أفرع بنك مصر بالإمارات وبدء أعماله المصرفية",
+   "link": "https://www.masrawy.com/news/news-banking/details/2026/12/20/3096727/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%B9%D9%84%D9%89-%D8%A3%D9%81%D8%B1%D8%B9-%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A8%D8%AF%D8%A1-%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9",
+   "summary": "أعلن البنك الأهلي المصري اليوم إتمام إجراءات الحصول علي الموافقات النهائية من مصرف الإمارات العربية المتحدة المركزي وكذا البنك المركزي المصري لبدء ممارسة أعماله المصرفية من خلال خم | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-19T18:17:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.0,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 52,
+   "rank": 2.29
   },
   {
    "id": "69d01eb7b19a",
@@ -4158,25 +4199,70 @@
    "rank": 2.28
   },
   {
-   "id": "bde932dc0235",
-   "title": "“كاتليست” توافق على إتاحة تداول أسهمها لجميع المتعاملين بالسوق الرئيسي",
-   "link": "https://alborsanews.com/2026/12/20/2014790",
-   "summary": "وافق مجلس إدارة شركة \"كاتليست بارتنرز ميديل إيست\"، على المضي في إجراءات إتاحة تداول أسهم الشركة أمام جميع المتعاملين بالسوق الرئيسي للبورصة المصرية. المقال “كاتليست” توافق على إتاحة تداول أسهمها لجميع المتعاملين بالسوق الرئيسي تم كتابته في جريدة البورصة .",
+   "id": "3cf95c5a56b8",
+   "title": "مصر تعلن الكشف عن مقبرة أمير فرعوني من أوائل المهتمين بالآثار",
+   "link": "https://alborsanews.com/2026/12/21/2015054",
+   "summary": "تفقد الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، اليوم الاثنين، موقع الكشف الأثري الاستثنائي الذي يعود إلى الأسرة التاسعة عشرة، بجنوب منطقة سقارة بمحافظة الجيزة، والذي نفذته البعثة الأثرية المشتركة بين المجلس الأعلى للآثار وجامعة مصر للعلوم والتكنولوجيا. وأوضح شريف فتحي، وزير السياحة والآثار، أن الإعلان اليوم يأتي عقب نجاح البعثة الأثرية المشتركة بين جامعة مصر […] المقال مصر تعلن الكشف عن مقبرة أمير ",
    "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "Markets"
+    "External sector"
    ],
-   "published": "2026-12-20T09:26:56+00:00",
+   "published": "2026-12-21T09:14:54+00:00",
    "sources": [
     "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-20T09:39:09.898713+00:00",
-   "importance": 36,
+   "base": 5.15,
+   "first_seen": "2026-12-21T10:00:31.959825+00:00",
+   "importance": 21,
+   "rank": 2.27
+  },
+  {
+   "id": "cf5803855ab0",
+   "title": "\"أودن\" تطلق صندوقًا للاستثمار في المعادن بـ100 مليون جنيه",
+   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/20/3096751/-%D8%A3%D9%88%D8%AF%D9%86-%D8%AA%D8%B7%D9%84%D9%82-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%A8%D9%80100-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87",
+   "summary": "أعلنت شركة أودن للاستثمارات المالية حصول نشرة اكتتاب صندوق الاستثمار في المعادن متعدد الإصدارات الذي تؤسسه بالشراكة مع شركة إمبراطورية الذهب | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-19T18:56:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.5,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 51,
+   "rank": 2.26
+  },
+  {
+   "id": "e0b4b8c5e434",
+   "title": "With total contractual investments of EGP 16.04bln",
+   "link": "https://www.zawya.com/en/press-release/companies-news/qatari-diar-and-hassan-allam-construction-sign-two-contracts-for-the-engineering-and-construction-of-sapphire-residences-and-level-business-district-at-citygate-3085207",
+   "summary": "Cairo, Qatari Diar has signed two agreements with Hassan Allam Construction for the development of the Sapphire Residences residential phase and LEVEL Business District at its CityGate project in New ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-19T21:20:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 48,
    "rank": 2.24
   },
   {
@@ -4200,6 +4286,51 @@
    "first_seen": "2026-12-19T16:06:20.102498+00:00",
    "importance": 57,
    "rank": 2.22
+  },
+  {
+   "id": "fae7411dc044",
+   "title": "International travel to Hurghada sees 20 percent increase: Italian report",
+   "link": "https://www.egyptindependent.com/international-travel-to-hurghada-sees-20-percent-increase-italian-report/",
+   "summary": "The Italian Federation for the Travel and Tourism Industry, “Federturismo Confindustria,” highlighted a notable surge in international travel to Hurghada – a 20 percent increase compared to the same period last year. Hurghada has recorded one of the most significant growth rates among global tourist destinations—surpassing the four percent growth rate seen in the Egyptian … The post International ",
+   "source": "Egypt Independent",
+   "lang": "en",
+   "topics": [
+    "External sector",
+    "Growth & data"
+   ],
+   "published": "2026-12-19T14:31:00+00:00",
+   "sources": [
+    "Egypt Independent"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.12,
+   "first_seen": "2026-12-19T15:10:58.363541+00:00",
+   "importance": 54,
+   "rank": 2.19
+  },
+  {
+   "id": "bde932dc0235",
+   "title": "“كاتليست” توافق على إتاحة تداول أسهمها لجميع المتعاملين بالسوق الرئيسي",
+   "link": "https://alborsanews.com/2026/12/20/2014790",
+   "summary": "وافق مجلس إدارة شركة \"كاتليست بارتنرز ميديل إيست\"، على المضي في إجراءات إتاحة تداول أسهم الشركة أمام جميع المتعاملين بالسوق الرئيسي للبورصة المصرية. المقال “كاتليست” توافق على إتاحة تداول أسهمها لجميع المتعاملين بالسوق الرئيسي تم كتابته في جريدة البورصة .",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T09:26:56+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-20T09:39:09.898713+00:00",
+   "importance": 36,
+   "rank": 2.16
   },
   {
    "id": "74b53b27fa8b",
@@ -4249,29 +4380,6 @@
    "rank": 2.14
   },
   {
-   "id": "4dbdbacc3d8e",
-   "title": "Hospitality leads international investor interest in Egypt: EBRD",
-   "link": "https://dailynewsegypt.com/2026/12/19/hospitality-leads-international-investor-interest-in-egypt-ebrd/",
-   "summary": "George Maltezos, Associate Director and Regional Head of Southern and Eastern Mediterranean (SEMED) Real Estate at the European Bank for Reconstruction and Development (EBRD), described Egypt’s investment climate as “quite positive”, citing growing foreign direct investment (FDI), particularly from Gulf Cooperation Council (GCC) countries, and increasing international interest in the hospitality s",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "Banking sector",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-19T16:29:33+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.0,
-   "first_seen": "2026-12-19T17:24:48.561216+00:00",
-   "importance": 49,
-   "rank": 2.12
-  },
-  {
    "id": "26ce86e15a58",
    "title": "بعد قرار البنك المركزي.. أعلى فوائد شهادات بنك مصر اليوم 2026",
    "link": "https://www.almasryalyoum.com/news/details/4442093",
@@ -4318,28 +4426,6 @@
    "rank": 2.1
   },
   {
-   "id": "746bd1f149b4",
-   "title": "الجنيه الذهب اليوم الاثنين في مصر عند 46400 جنيه",
-   "link": "https://www.youm7.com/story/2026/12/21/الجنيه-الذهب-اليوم-الاثنين-في-مصر-عند-46400-جنيه/7662299",
-   "summary": "سجل سعر الجنيه الذهب في تعاملات اليوم الأثنين 21 ديسمبر 2026 سعر 46400 جنيهًا، مع استقرار نسبي في أسعار الأعيرة المختلفة.",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-20T16:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.5,
-   "first_seen": "2026-12-21T01:30:20.010961+00:00",
-   "importance": 29,
-   "rank": 2.09
-  },
-  {
    "id": "0785955d055a",
    "title": "«المحاسبين والمراجعين» يطلق مؤشرًا لقياس جاهزية المهنة للذكاء الاصطناعي",
    "link": "https://alborsanews.com/2026/12/19/2014575",
@@ -4363,29 +4449,6 @@
    "rank": 2.07
   },
   {
-   "id": "da2bbc37dd84",
-   "title": "Al-Sisi calls for localising water pump manufacturing, cutting consumption",
-   "link": "https://dailynewsegypt.com/2026/12/19/al-sisi-calls-for-localising-water-pump-manufacturing-cutting-consumption/",
-   "summary": "Egyptian President Abdel Fattah Al-Sisi has called for expanding domestic water pump manufacturing and attracting investment to increase production capacity, meet local demand, and boost exports to African and Arab markets. He also directed officials to install water-saving devices across government buildings. The directives came during a meeting with Water Resources and Irrigation Minister Hani [",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "Investment & FDI",
-    "External sector"
-   ],
-   "published": "2026-12-19T18:15:26+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.9,
-   "first_seen": "2026-12-19T19:38:15.552443+00:00",
-   "importance": 47,
-   "rank": 2.06
-  },
-  {
    "id": "0829c7c26222",
    "title": "الاستثمار: الرقابة على الصادرات بمصر تحصل على اعتماد \"إيجاك\" لـ21 قسمًا سلعيًا",
    "link": "https://www.mubasher.info/news/21593692/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A8%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A5%D9%8A%D8%AC%D8%A7%D9%83-%D9%84%D9%8021-%D9%82%D8%B3%D9%85%D8%A7-%D8%B3%D9%84%D8%B9%D9%8A%D8%A7",
@@ -4407,51 +4470,6 @@
    "first_seen": "2026-12-19T10:36:58.036712+00:00",
    "importance": 54,
    "rank": 2.06
-  },
-  {
-   "id": "21374e02c68a",
-   "title": "المالية المصرية تعلن مواعيد صرف المرتبات في يناير وفبراير ومارس 2027",
-   "link": "https://www.mubasher.info/news/21593856/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%81%D8%A8%D8%B1%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3-2027",
-   "summary": "أعلنت وزارة المالية المصرية مواعيد صرف مرتبات العاملين بالوزارات والهيئات الحكومية لأشهر يناير وفبراير ومارس 2027، حيث ستتم عملية الصرف على عدة أيام بكل شهر ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Fiscal & budget"
-   ],
-   "published": "2026-12-20T03:24:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-20T11:36:49.195224+00:00",
-   "importance": 38,
-   "rank": 2.05
-  },
-  {
-   "id": "25826998a392",
-   "title": "ما وراء قرارات التسعير.. كيف تؤثر تكلفة إنتاج رغيف الخبز على منظومة الدعم والمخابز؟",
-   "link": "https://www.almasryalyoum.com/news/details/4443855",
-   "summary": "يمثل رغيف الخبز البلدي أحد أهم السلع الأساسية التي ترتبط مباشرة بالأمن الغذائي ومستوى معيشة المواطنين في مصر، ولذلك لا تتوقف قرارات تسعيره عند تحديد المبلغ الذي ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Regulation",
-    "Fiscal & budget"
-   ],
-   "published": "2026-12-20T04:19:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-21T01:30:20.010961+00:00",
-   "importance": 37,
-   "rank": 2.04
   },
   {
    "id": "f6df7308fecb",
@@ -4501,71 +4519,49 @@
    "rank": 2.04
   },
   {
-   "id": "dfb1267c7cee",
-   "title": "تحديث سعر الدولار مقابل الجنيه.. 53.87 شراء الأخضر في بنك مصر",
-   "link": "https://www.youm7.com/story/2026/12/22/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-53-87-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D9%81%D9%8A/7663876",
-   "summary": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الثلاثاء 22 ديسمبر 2026، في بنك مصر عند 53.87 جنيه للشراء، و 53,97 جنيه للبيع.",
-   "source": "اليوم السابع",
-   "lang": "ar",
+   "id": "4dbdbacc3d8e",
+   "title": "Hospitality leads international investor interest in Egypt: EBRD",
+   "link": "https://dailynewsegypt.com/2026/12/19/hospitality-leads-international-investor-interest-in-egypt-ebrd/",
+   "summary": "George Maltezos, Associate Director and Regional Head of Southern and Eastern Mediterranean (SEMED) Real Estate at the European Bank for Reconstruction and Development (EBRD), described Egypt’s investment climate as “quite positive”, citing growing foreign direct investment (FDI), particularly from Gulf Cooperation Council (GCC) countries, and increasing international interest in the hospitality s",
+   "source": "Daily News Egypt",
+   "lang": "en",
    "topics": [
-    "Currency (EGP)",
-    "Banking sector"
+    "Banking sector",
+    "Investment & FDI"
    ],
-   "published": "2026-12-19T16:00:00+00:00",
+   "published": "2026-12-19T16:29:33+00:00",
    "sources": [
-    "اليوم السابع"
+    "Daily News Egypt"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.46,
-   "first_seen": "2026-12-20T02:43:42.766603+00:00",
-   "importance": 48,
-   "rank": 2.01
+   "base": 15.0,
+   "first_seen": "2026-12-19T17:24:48.561216+00:00",
+   "importance": 49,
+   "rank": 2.03
   },
   {
-   "id": "10a4d8c26293",
-   "title": "تراجع أسعار الذهب في مصر 10 جنيهات خلال التعاملات المسائية.. وعيار 21 يسجل 5790 جنيهًا",
-   "link": "https://almalnews.com/2155284/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-10-%D8%AC%D9%86%D9%8A%D9%87%D8%A7%D8%AA/",
-   "summary": "تراجعت أسعار الذهب في مصر بنحو 10 جنيهات خلال التعاملات المسائية، ليسجل عيار 21 الأكثر مبيعًا 5790 جنيهًا، بالتزامن مع هبوط الأونصة عالميًا وتراجع الطلب المحلي.",
-   "source": "المال",
+   "id": "746bd1f149b4",
+   "title": "الجنيه الذهب اليوم الاثنين في مصر عند 46400 جنيه",
+   "link": "https://www.youm7.com/story/2026/12/21/الجنيه-الذهب-اليوم-الاثنين-في-مصر-عند-46400-جنيه/7662299",
+   "summary": "سجل سعر الجنيه الذهب في تعاملات اليوم الأثنين 21 ديسمبر 2026 سعر 46400 جنيهًا، مع استقرار نسبي في أسعار الأعيرة المختلفة.",
+   "source": "اليوم السابع",
    "lang": "ar",
    "topics": [
     "Energy & commodities"
    ],
-   "published": "2026-12-20T13:53:00+00:00",
-   "sources": [
-    "المال"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.65,
-   "first_seen": "2026-12-21T02:37:48.325234+00:00",
-   "importance": 29,
-   "rank": 2.0
-  },
-  {
-   "id": "ed2827810c8c",
-   "title": "البورصة تواصل الارتفاع.. 2.6 مليار جنيه تداولات في ساعتين وشراء مصري وأجنبي",
-   "link": "https://www.youm7.com/story/2026/12/21/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-2-6-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B3%D8%A7%D8%B9%D8%AA%D9%8A%D9%86/7663335",
-   "summary": "واصلت مؤشرات البورصة المصرية، ارتفاعها بمنتصف تعاملات جلسة اليوم الإثنين، مدفوعة بعمليات شراء من المتعاملين المصريين والأجانب فيما مالت تعاملات العرب للبيع..",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-21T04:22:00+00:00",
+   "published": "2026-12-20T16:00:00+00:00",
    "sources": [
     "اليوم السابع"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 5.0,
-   "first_seen": "2026-12-21T23:39:20.544667+00:00",
-   "importance": 20,
-   "rank": 1.99
+   "base": 7.5,
+   "first_seen": "2026-12-21T01:30:20.010961+00:00",
+   "importance": 29,
+   "rank": 2.01
   },
   {
    "id": "2bcad0e7f2a1",
@@ -4662,26 +4658,95 @@
    "rank": 1.99
   },
   {
-   "id": "9fc51a83c8d7",
-   "title": "«دالتكس» تفاوض «النقل» على 30 فدانًا بالمنطقة اللوجستية فى توشكى",
-   "link": "https://alborsanews.com/2026/12/19/2014668",
-   "summary": "تتفاوض مجموعة «دالتكس» المتخصصة فى الأنشطة الزراعية مع الهيئة العامة للموانئ البرية والجافة والمناطق اللوجستية، التابعة لوزارة النقل، للحصول على 30 فدانًا بالمنطقة اللوجستية فى توشكى، بحسب سيد متولي رئيس الهيئة في تصريحات خاصة لـ«البورصة». وقال متولي إن المجموعة تستهدف من خلال المشروع تعزيز كفاءة سلاسل الإمداد الزراعي، ورفع قدرة الحاصلات المصرية على النفاذ إلى […] المقال «دالتكس» تفاوض «النقل» على",
-   "source": "البورصة",
-   "lang": "ar",
+   "id": "da2bbc37dd84",
+   "title": "Al-Sisi calls for localising water pump manufacturing, cutting consumption",
+   "link": "https://dailynewsegypt.com/2026/12/19/al-sisi-calls-for-localising-water-pump-manufacturing-cutting-consumption/",
+   "summary": "Egyptian President Abdel Fattah Al-Sisi has called for expanding domestic water pump manufacturing and attracting investment to increase production capacity, meet local demand, and boost exports to African and Arab markets. He also directed officials to install water-saving devices across government buildings. The directives came during a meeting with Water Resources and Irrigation Minister Hani [",
+   "source": "Daily News Egypt",
+   "lang": "en",
    "topics": [
-    "Markets"
+    "Investment & FDI",
+    "External sector"
    ],
-   "published": "2026-12-19T15:24:36+00:00",
+   "published": "2026-12-19T18:15:26+00:00",
    "sources": [
-    "البورصة"
+    "Daily News Egypt"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-19T16:06:20.102498+00:00",
+   "base": 13.9,
+   "first_seen": "2026-12-19T19:38:15.552443+00:00",
+   "importance": 47,
+   "rank": 1.98
+  },
+  {
+   "id": "21374e02c68a",
+   "title": "المالية المصرية تعلن مواعيد صرف المرتبات في يناير وفبراير ومارس 2027",
+   "link": "https://www.mubasher.info/news/21593856/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%81%D8%A8%D8%B1%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3-2027",
+   "summary": "أعلنت وزارة المالية المصرية مواعيد صرف مرتبات العاملين بالوزارات والهيئات الحكومية لأشهر يناير وفبراير ومارس 2027، حيث ستتم عملية الصرف على عدة أيام بكل شهر ...",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-20T03:24:00+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-20T11:36:49.195224+00:00",
+   "importance": 38,
+   "rank": 1.97
+  },
+  {
+   "id": "25826998a392",
+   "title": "ما وراء قرارات التسعير.. كيف تؤثر تكلفة إنتاج رغيف الخبز على منظومة الدعم والمخابز؟",
+   "link": "https://www.almasryalyoum.com/news/details/4443855",
+   "summary": "يمثل رغيف الخبز البلدي أحد أهم السلع الأساسية التي ترتبط مباشرة بالأمن الغذائي ومستوى معيشة المواطنين في مصر، ولذلك لا تتوقف قرارات تسعيره عند تحديد المبلغ الذي ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Regulation",
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-20T04:19:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-21T01:30:20.010961+00:00",
+   "importance": 37,
+   "rank": 1.97
+  },
+  {
+   "id": "dfb1267c7cee",
+   "title": "تحديث سعر الدولار مقابل الجنيه.. 53.87 شراء الأخضر في بنك مصر",
+   "link": "https://www.youm7.com/story/2026/12/22/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-53-87-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D9%81%D9%8A/7663876",
+   "summary": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الثلاثاء 22 ديسمبر 2026، في بنك مصر عند 53.87 جنيه للشراء، و 53,97 جنيه للبيع.",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector"
+   ],
+   "published": "2026-12-19T16:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.46,
+   "first_seen": "2026-12-20T02:43:42.766603+00:00",
    "importance": 48,
-   "rank": 1.96
+   "rank": 1.93
   },
   {
    "id": "4934f33a9846",
@@ -4707,6 +4772,28 @@
    "rank": 1.93
   },
   {
+   "id": "10a4d8c26293",
+   "title": "تراجع أسعار الذهب في مصر 10 جنيهات خلال التعاملات المسائية.. وعيار 21 يسجل 5790 جنيهًا",
+   "link": "https://almalnews.com/2155284/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-10-%D8%AC%D9%86%D9%8A%D9%87%D8%A7%D8%AA/",
+   "summary": "تراجعت أسعار الذهب في مصر بنحو 10 جنيهات خلال التعاملات المسائية، ليسجل عيار 21 الأكثر مبيعًا 5790 جنيهًا، بالتزامن مع هبوط الأونصة عالميًا وتراجع الطلب المحلي.",
+   "source": "المال",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-20T13:53:00+00:00",
+   "sources": [
+    "المال"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.65,
+   "first_seen": "2026-12-21T02:37:48.325234+00:00",
+   "importance": 29,
+   "rank": 1.92
+  },
+  {
    "id": "cc2f34f18367",
    "title": "الدولار يصعد عالميًا للأسبوع الثامن.. ويتراجع أمام الجنيه في 9 بنوك",
    "link": "https://www.masrawy.com/news/news-banking/details/2026/12/19/3096353/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7-%D9%84%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86-%D9%88%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-9-%D8%A8%D9%86%D9%88%D9%83",
@@ -4727,6 +4814,28 @@
    "first_seen": "2026-12-19T17:40:23.761540+00:00",
    "importance": 52,
    "rank": 1.92
+  },
+  {
+   "id": "ed2827810c8c",
+   "title": "البورصة تواصل الارتفاع.. 2.6 مليار جنيه تداولات في ساعتين وشراء مصري وأجنبي",
+   "link": "https://www.youm7.com/story/2026/12/21/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-2-6-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B3%D8%A7%D8%B9%D8%AA%D9%8A%D9%86/7663335",
+   "summary": "واصلت مؤشرات البورصة المصرية، ارتفاعها بمنتصف تعاملات جلسة اليوم الإثنين، مدفوعة بعمليات شراء من المتعاملين المصريين والأجانب فيما مالت تعاملات العرب للبيع..",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-21T04:22:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.0,
+   "first_seen": "2026-12-21T23:39:20.544667+00:00",
+   "importance": 20,
+   "rank": 1.91
   },
   {
    "id": "7075c683ed66",
@@ -4775,48 +4884,26 @@
    "rank": 1.9
   },
   {
-   "id": "56bd6953e69e",
-   "title": "“كريدى أجريكول – مصر” يتصدر مؤشر التطور التكنولوجى",
-   "link": "https://alborsanews.com/2026/12/19/2014641",
-   "summary": "تصدر بنك كريدي أجريكول- مصر مؤشر “بزنس نيوز” لقياس التطور التكنولوجي في القطاع المصرفي خلال 2025، بوزن نسبي بلغ 67.36%، مدعومًا بتقدمه في مؤشرات الخدمات الرقمية ونسبة ماكينات الصراف الآلي إلى عدد الفروع، إلى جانب نمو قاعدة عملائه المسجلين في الخدمات المصرفية الرقمية. وجاء البنك التجاري الدولي- مصر في المركز الثاني بوزن نسبي 64.53%، فيما […] المقال “كريدى أجريكول – مصر” يتصدر مؤشر التطور التكنولوجى",
+   "id": "9fc51a83c8d7",
+   "title": "«دالتكس» تفاوض «النقل» على 30 فدانًا بالمنطقة اللوجستية فى توشكى",
+   "link": "https://alborsanews.com/2026/12/19/2014668",
+   "summary": "تتفاوض مجموعة «دالتكس» المتخصصة فى الأنشطة الزراعية مع الهيئة العامة للموانئ البرية والجافة والمناطق اللوجستية، التابعة لوزارة النقل، للحصول على 30 فدانًا بالمنطقة اللوجستية فى توشكى، بحسب سيد متولي رئيس الهيئة في تصريحات خاصة لـ«البورصة». وقال متولي إن المجموعة تستهدف من خلال المشروع تعزيز كفاءة سلاسل الإمداد الزراعي، ورفع قدرة الحاصلات المصرية على النفاذ إلى […] المقال «دالتكس» تفاوض «النقل» على",
    "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "Banking sector"
+    "Markets"
    ],
-   "published": "2026-12-19T20:13:04+00:00",
+   "published": "2026-12-19T15:24:36+00:00",
    "sources": [
     "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 12.05,
-   "first_seen": "2026-12-19T20:38:06.923492+00:00",
-   "importance": 42,
+   "base": 14.35,
+   "first_seen": "2026-12-19T16:06:20.102498+00:00",
+   "importance": 48,
    "rank": 1.89
-  },
-  {
-   "id": "f6d092fc1c0b",
-   "title": "“أبوظبى الإسلامى – مصر” يواصل إدارة الميزانية العمومية بكفاءة خلال 2027",
-   "link": "https://alborsanews.com/2026/12/19/2014657",
-   "summary": "نشاط المصرف يرتكز على الحد من الأثر البيئي للعمليات التشغيلية تستند استراتيجية “مصرف أبوظبي الإسلامي- مصر”، لعام 2027 ، إلى مواصلة تعزيز مكانته الرائدة في السوق المصرفي المصري، من خلال تحقيق نمو مستدام وتعظيم القيمة المضافة للعملاء والمساهمين والزملاء العاملين بالمصرف، مع الحفاظ على قوة المركز المالي والمرونة اللازمة للتعامل مع المتغيرات الاقتصادية والتحولات في […] المقال “أبوظبى الإسلامى – مصر” ي",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-19T20:04:14+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.05,
-   "first_seen": "2026-12-19T20:38:06.923492+00:00",
-   "importance": 42,
-   "rank": 1.88
   },
   {
    "id": "d7eb9c674e13",
@@ -4841,49 +4928,47 @@
    "rank": 1.86
   },
   {
-   "id": "6040a8123362",
-   "title": "من 10 آلاف جنيه.. كيف تستثمر أموالك في ودائع فليكس بلس بنك مصر؟",
-   "link": "https://www.almasryalyoum.com/news/details/4443173",
-   "summary": "تصدر البحث عن ودائع «فليكس بلس» من بنك مصر اهتمام المستخدمين، مع تنوع أسعار العائد على الودائع بين 15.75% و17.50%، بحسب مدة الوديعة وطريقة صرف العائد والشريحة المصرفية للعميل، ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing",
-    "Banking sector"
-   ],
-   "published": "2026-12-19T14:08:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.97,
-   "first_seen": "2026-12-20T10:37:18.210115+00:00",
-   "importance": 47,
-   "rank": 1.84
-  },
-  {
-   "id": "b941e6a79ecc",
-   "title": "قمة «EVs Electrify Egypt» تكرم جريدة «البورصة» لإسهاماتها في قطاع السيارات",
-   "link": "https://alborsanews.com/2026/12/19/2014646",
-   "summary": "كرمت إدارة معرض وقمة «EVs Electrify Egypt 2026»، في دورته الثالثة، الزميلة دينا محمد، رئيسة قسم السيارات بجريدة وموقع «البورصة»، تقديرًا لإسهاماتها المهنية في تغطية أخبار وملفات قطاع السيارات، ومتابعة تطورات السوق والاستثمارات وخطط التصنيع المحلي. وجاء التكريم بحضور عدد من قيادات قطاع السيارات وممثلي كبرى الشركات والوكلاء، إلى جانب ممثلي 32 علامة تجارية، حيث […] المقال قمة «EVs Electrify Egypt» تك",
+   "id": "56bd6953e69e",
+   "title": "“كريدى أجريكول – مصر” يتصدر مؤشر التطور التكنولوجى",
+   "link": "https://alborsanews.com/2026/12/19/2014641",
+   "summary": "تصدر بنك كريدي أجريكول- مصر مؤشر “بزنس نيوز” لقياس التطور التكنولوجي في القطاع المصرفي خلال 2025، بوزن نسبي بلغ 67.36%، مدعومًا بتقدمه في مؤشرات الخدمات الرقمية ونسبة ماكينات الصراف الآلي إلى عدد الفروع، إلى جانب نمو قاعدة عملائه المسجلين في الخدمات المصرفية الرقمية. وجاء البنك التجاري الدولي- مصر في المركز الثاني بوزن نسبي 64.53%، فيما […] المقال “كريدى أجريكول – مصر” يتصدر مؤشر التطور التكنولوجى",
    "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "Investment & FDI",
-    "Markets"
+    "Banking sector"
    ],
-   "published": "2026-12-19T14:00:16+00:00",
+   "published": "2026-12-19T20:13:04+00:00",
    "sources": [
     "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 13.77,
-   "first_seen": "2026-12-19T14:37:15.863266+00:00",
-   "importance": 47,
+   "base": 12.05,
+   "first_seen": "2026-12-19T20:38:06.923492+00:00",
+   "importance": 42,
+   "rank": 1.82
+  },
+  {
+   "id": "f6d092fc1c0b",
+   "title": "“أبوظبى الإسلامى – مصر” يواصل إدارة الميزانية العمومية بكفاءة خلال 2027",
+   "link": "https://alborsanews.com/2026/12/19/2014657",
+   "summary": "نشاط المصرف يرتكز على الحد من الأثر البيئي للعمليات التشغيلية تستند استراتيجية “مصرف أبوظبي الإسلامي- مصر”، لعام 2027 ، إلى مواصلة تعزيز مكانته الرائدة في السوق المصرفي المصري، من خلال تحقيق نمو مستدام وتعظيم القيمة المضافة للعملاء والمساهمين والزملاء العاملين بالمصرف، مع الحفاظ على قوة المركز المالي والمرونة اللازمة للتعامل مع المتغيرات الاقتصادية والتحولات في […] المقال “أبوظبى الإسلامى – مصر” ي",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-19T20:04:14+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.05,
+   "first_seen": "2026-12-19T20:38:06.923492+00:00",
+   "importance": 42,
    "rank": 1.81
   },
   {
@@ -4909,27 +4994,50 @@
    "rank": 1.8
   },
   {
-   "id": "e6a7c2ecb88f",
-   "title": "Travel Pulse يحلل الإنفاق السياحي في مصر: من ينفق؟ ومتى؟",
-   "link": "https://enterpriseam.com/egypt-ar/2026/12/20/travel-pulse-%d9%8a%d8%ad%d9%84%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d9%81%d8%a7%d9%82-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%ad%d9%8a-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d9%85%d9%86-%d9%8a%d9%86%d9%81%d9%82%d8%9f/",
-   "summary": "قد تنفق الفنادق مبالغ طائلة للترويج لغرف مضمونة الحجز؛ لذلك فإن تحديد الأسواق المستهدفة والتوقيت الأمثل لطرح العروض يحدث فارقا ملموسا في كفاءة الميزانيات ...",
-   "source": "Enterprise",
+   "id": "6040a8123362",
+   "title": "من 10 آلاف جنيه.. كيف تستثمر أموالك في ودائع فليكس بلس بنك مصر؟",
+   "link": "https://www.almasryalyoum.com/news/details/4443173",
+   "summary": "تصدر البحث عن ودائع «فليكس بلس» من بنك مصر اهتمام المستخدمين، مع تنوع أسعار العائد على الودائع بين 15.75% و17.50%، بحسب مدة الوديعة وطريقة صرف العائد والشريحة المصرفية للعميل، ...",
+   "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
-    "Investment & FDI",
-    "Fiscal & budget"
+    "IMF & financing",
+    "Banking sector"
    ],
-   "published": "2026-12-19T20:40:00+00:00",
+   "published": "2026-12-19T14:08:00+00:00",
    "sources": [
-    "Enterprise"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.2,
-   "first_seen": "2026-12-20T08:45:29.979495+00:00",
-   "importance": 40,
-   "rank": 1.78
+   "base": 13.97,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 47,
+   "rank": 1.77
+  },
+  {
+   "id": "b941e6a79ecc",
+   "title": "قمة «EVs Electrify Egypt» تكرم جريدة «البورصة» لإسهاماتها في قطاع السيارات",
+   "link": "https://alborsanews.com/2026/12/19/2014646",
+   "summary": "كرمت إدارة معرض وقمة «EVs Electrify Egypt 2026»، في دورته الثالثة، الزميلة دينا محمد، رئيسة قسم السيارات بجريدة وموقع «البورصة»، تقديرًا لإسهاماتها المهنية في تغطية أخبار وملفات قطاع السيارات، ومتابعة تطورات السوق والاستثمارات وخطط التصنيع المحلي. وجاء التكريم بحضور عدد من قيادات قطاع السيارات وممثلي كبرى الشركات والوكلاء، إلى جانب ممثلي 32 علامة تجارية، حيث […] المقال قمة «EVs Electrify Egypt» تك",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI",
+    "Markets"
+   ],
+   "published": "2026-12-19T14:00:16+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.77,
+   "first_seen": "2026-12-19T14:37:15.863266+00:00",
+   "importance": 47,
+   "rank": 1.74
   },
   {
    "id": "b6eb216a8388",
@@ -5001,6 +5109,29 @@
    "rank": 1.74
   },
   {
+   "id": "e6a7c2ecb88f",
+   "title": "Travel Pulse يحلل الإنفاق السياحي في مصر: من ينفق؟ ومتى؟",
+   "link": "https://enterpriseam.com/egypt-ar/2026/12/20/travel-pulse-%d9%8a%d8%ad%d9%84%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d9%81%d8%a7%d9%82-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%ad%d9%8a-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d9%85%d9%86-%d9%8a%d9%86%d9%81%d9%82%d8%9f/",
+   "summary": "قد تنفق الفنادق مبالغ طائلة للترويج لغرف مضمونة الحجز؛ لذلك فإن تحديد الأسواق المستهدفة والتوقيت الأمثل لطرح العروض يحدث فارقا ملموسا في كفاءة الميزانيات ...",
+   "source": "Enterprise",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI",
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-19T20:40:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.2,
+   "first_seen": "2026-12-20T08:45:29.979495+00:00",
+   "importance": 40,
+   "rank": 1.71
+  },
+  {
    "id": "f4fa0af64824",
    "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",
    "link": "https://www.almasryalyoum.com/news/details/4443038",
@@ -5045,28 +5176,6 @@
    "base": 13.9,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 47,
-   "rank": 1.68
-  },
-  {
-   "id": "46392e665be6",
-   "title": "كيف تحسب العائد الفعلي للشهادة بين الشهري والسنوي والمقدم؟",
-   "link": "https://www.almasryalyoum.com/news/details/4443871",
-   "summary": "مع تنوع شهادات الادخار التي تطرحها البنوك المصرية واختلاف دورية صرف العائد بين الشهري والسنوي والمدفوع مقدمًا، يقع بعض العملاء في حيرة عند اختيار الشهادة الأنسب ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-20T05:11:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 8.2,
-   "first_seen": "2026-12-21T02:37:48.325234+00:00",
-   "importance": 31,
    "rank": 1.67
   },
   {
@@ -5090,28 +5199,6 @@
    "first_seen": "2026-12-19T12:05:08.229514+00:00",
    "importance": 47,
    "rank": 1.67
-  },
-  {
-   "id": "ef099a220b78",
-   "title": "وزير الكهرباء يشهد توقيع عقد إنشاء مركز تحكم المنيا",
-   "link": "https://alborsanews.com/2026/12/19/2014677",
-   "summary": "شهد الدكتور محمود عصمت، وزير الكهرباء والطاقة المتجددة، بمقر الوزارة بالعاصمة الجديدة مراسم توقيع عقد مشروع إنشاء وتطوير مركز التحكم بمدينة المنيا، التابع لشركة مصر الوسطى لتوزيع الكهرباء، وشركة شنيدر إلكتريك، وذلك ضمن المرحلة الثانية من خطة تطوير مراكز التحكم بشركات توزيع الكهرباء. وقام بالتوقيع على العقد، المهندسة نجوى محمود القائم بأعمال رئيس شركة مصر […] المقال وزير الكهرباء يشهد توقيع عقد إنش",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-19T15:00:54+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.05,
-   "first_seen": "2026-12-19T15:10:58.363541+00:00",
-   "importance": 42,
-   "rank": 1.63
   },
   {
    "id": "4d8602a938c8",
@@ -5204,48 +5291,48 @@
    "rank": 1.61
   },
   {
-   "id": "2a883e76fb53",
-   "title": "Taking Egypt’s Travel Pulse: who’s spending, and when?",
-   "link": "https://enterpriseam.com/egypt/2026/12/20/taking-egypts-travel-pulse-whos-spending-and-when/",
-   "summary": "A hotel can spend good money advertising rooms it would have filled anyway. For Egyptian businesses catering to international travelers, knowing which markets to ...",
-   "source": "Enterprise",
-   "lang": "en",
+   "id": "46392e665be6",
+   "title": "كيف تحسب العائد الفعلي للشهادة بين الشهري والسنوي والمقدم؟",
+   "link": "https://www.almasryalyoum.com/news/details/4443871",
+   "summary": "مع تنوع شهادات الادخار التي تطرحها البنوك المصرية واختلاف دورية صرف العائد بين الشهري والسنوي والمدفوع مقدمًا، يقع بعض العملاء في حيرة عند اختيار الشهادة الأنسب ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
    "topics": [
-    "Fiscal & budget"
+    "Banking sector"
    ],
-   "published": "2026-12-19T16:00:00+00:00",
+   "published": "2026-12-20T05:11:00+00:00",
    "sources": [
-    "Enterprise"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.2,
-   "first_seen": "2026-12-20T04:43:45.589137+00:00",
-   "importance": 40,
-   "rank": 1.56
+   "base": 8.2,
+   "first_seen": "2026-12-21T02:37:48.325234+00:00",
+   "importance": 31,
+   "rank": 1.6
   },
   {
-   "id": "59c055193d1c",
-   "title": "Planning minister discusses startup investment fund with eFinance",
-   "link": "https://dailynewsegypt.com/2026/12/19/planning-minister-discusses-startup-investment-fund-with-efinance/",
-   "summary": "Planning and Economic Development Minister Ahmed Rostom visited the headquarters of eFinance Investment Group, where he met with Ibrahim Sarhan, the Group’s Chairperson and Managing Director, to discuss cooperation on digital transformation, financial services and support for Egypt’s entrepreneurship and startup ecosystem. The visit forms part of ongoing coordination to expand the use of digital [",
-   "source": "Daily News Egypt",
-   "lang": "en",
+   "id": "ef099a220b78",
+   "title": "وزير الكهرباء يشهد توقيع عقد إنشاء مركز تحكم المنيا",
+   "link": "https://alborsanews.com/2026/12/19/2014677",
+   "summary": "شهد الدكتور محمود عصمت، وزير الكهرباء والطاقة المتجددة، بمقر الوزارة بالعاصمة الجديدة مراسم توقيع عقد مشروع إنشاء وتطوير مركز التحكم بمدينة المنيا، التابع لشركة مصر الوسطى لتوزيع الكهرباء، وشركة شنيدر إلكتريك، وذلك ضمن المرحلة الثانية من خطة تطوير مراكز التحكم بشركات توزيع الكهرباء. وقام بالتوقيع على العقد، المهندسة نجوى محمود القائم بأعمال رئيس شركة مصر […] المقال وزير الكهرباء يشهد توقيع عقد إنش",
+   "source": "البورصة",
+   "lang": "ar",
    "topics": [
-    "Investment & FDI"
+    "Energy & commodities"
    ],
-   "published": "2026-12-19T17:53:59+00:00",
+   "published": "2026-12-19T15:00:54+00:00",
    "sources": [
-    "Daily News Egypt"
+    "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-19T18:09:57.131307+00:00",
-   "importance": 38,
-   "rank": 1.56
+   "base": 12.05,
+   "first_seen": "2026-12-19T15:10:58.363541+00:00",
+   "importance": 42,
+   "rank": 1.57
   },
   {
    "id": "964f7fd2e53c",
@@ -5293,27 +5380,48 @@
    "rank": 1.56
   },
   {
-   "id": "9210700210b3",
-   "title": "سعر الذهب اليوم الاثنين 21 ديسمبر 2026 في مصر.. عيار 21 يحافظ على مستوياته وارتفاع الأوقية عالميًا",
-   "link": "https://www.almasryalyoum.com/news/details/4444055",
-   "summary": "استقرت أسعار الذهب اليوم الاثنين 21 ديسمبر 2026 في الأسواق المحلية، محافظة على مستوياتها المسجلة أمس الأحد، بالتزامن مع تحركات محدودة في أسعار المعدن الأصفر بالأسواق ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
+   "id": "2a883e76fb53",
+   "title": "Taking Egypt’s Travel Pulse: who’s spending, and when?",
+   "link": "https://enterpriseam.com/egypt/2026/12/20/taking-egypts-travel-pulse-whos-spending-and-when/",
+   "summary": "A hotel can spend good money advertising rooms it would have filled anyway. For Egyptian businesses catering to international travelers, knowing which markets to ...",
+   "source": "Enterprise",
+   "lang": "en",
    "topics": [
-    "Energy & commodities"
+    "Fiscal & budget"
    ],
-   "published": "2026-12-19T15:27:00+00:00",
+   "published": "2026-12-19T16:00:00+00:00",
    "sources": [
-    "المصري اليوم",
-    "اليوم السابع"
+    "Enterprise"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-20T11:36:49.195224+00:00",
+   "base": 11.2,
+   "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 40,
-   "rank": 1.55
+   "rank": 1.5
+  },
+  {
+   "id": "59c055193d1c",
+   "title": "Planning minister discusses startup investment fund with eFinance",
+   "link": "https://dailynewsegypt.com/2026/12/19/planning-minister-discusses-startup-investment-fund-with-efinance/",
+   "summary": "Planning and Economic Development Minister Ahmed Rostom visited the headquarters of eFinance Investment Group, where he met with Ibrahim Sarhan, the Group’s Chairperson and Managing Director, to discuss cooperation on digital transformation, financial services and support for Egypt’s entrepreneurship and startup ecosystem. The visit forms part of ongoing coordination to expand the use of digital [",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-19T17:53:59+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-19T18:09:57.131307+00:00",
+   "importance": 38,
+   "rank": 1.5
   },
   {
    "id": "6c687bcbe9e2",
@@ -5339,70 +5447,27 @@
    "rank": 1.5
   },
   {
-   "id": "808c64e90a34",
-   "title": "البورصة ترتفع على استحياء.. 1.7 مليار جنيه فقط في ساعتين والمصريون وحدهم يشترون",
-   "link": "https://www.youm7.com/story/2026/12/20/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%AD%D9%8A%D8%A7%D8%A1-1-7-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%82%D8%B7-%D9%81%D9%8A/7662004",
-   "summary": "واصلت مؤشرات البورصة المصرية، ارتفاعها بمنتصف تعاملات جلسة اليوم الأحد، بداية جلسات الأسبوع، مدفوعة بعمليات شراء من المتعاملين المصريين..",
-   "source": "اليوم السابع",
+   "id": "9210700210b3",
+   "title": "سعر الذهب اليوم الاثنين 21 ديسمبر 2026 في مصر.. عيار 21 يحافظ على مستوياته وارتفاع الأوقية عالميًا",
+   "link": "https://www.almasryalyoum.com/news/details/4444055",
+   "summary": "استقرت أسعار الذهب اليوم الاثنين 21 ديسمبر 2026 في الأسواق المحلية، محافظة على مستوياتها المسجلة أمس الأحد، بالتزامن مع تحركات محدودة في أسعار المعدن الأصفر بالأسواق ...",
+   "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
-    "Markets"
+    "Energy & commodities"
    ],
-   "published": "2026-12-20T04:17:00+00:00",
+   "published": "2026-12-19T15:27:00+00:00",
    "sources": [
+    "المصري اليوم",
     "اليوم السابع"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 7.5,
-   "first_seen": "2026-12-21T01:30:20.010961+00:00",
-   "importance": 29,
+   "base": 11.35,
+   "first_seen": "2026-12-20T11:36:49.195224+00:00",
+   "importance": 40,
    "rank": 1.49
-  },
-  {
-   "id": "d38752edf2c5",
-   "title": "Hisham Talaat Moustafa: Noor investment reached EGP 240bn in four years",
-   "link": "https://dailynewsegypt.com/2026/12/19/hisham-talaat-moustafa-noor-investment-reached-egp-240bn-in-four-years/",
-   "summary": "Hisham Talaat Moustafa, CEO and managing director of Talaat Moustafa Group Holding, said investment in Noor reached EGP 240bn over four years. He spoke at a press conference after Prime Minister Mostafa Madbouly opened the city in Capital Gardens, a partnership between the state and the private sector. He said the project has created 50,000 […] The post Hisham Talaat Moustafa: Noor investment reac",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-19T16:14:13+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-19T17:24:48.561216+00:00",
-   "importance": 38,
-   "rank": 1.48
-  },
-  {
-   "id": "009ac9f74daf",
-   "title": "سعر الدولار في مصر يتراجع مجدداً",
-   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/20/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-",
-   "summary": "سجل سعر الدولار في مصر مقابل الجنيه تراجعاً جديداً خلال تعاملات، اليوم الأحد، لتواصل العملة الأميركية سلسلة الخسائر التي بدأتها خلال تعاملات الأسبوع الماضي ...",
-   "source": "العربية",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-19T17:08:00+00:00",
-   "sources": [
-    "العربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-20T09:39:09.898713+00:00",
-   "importance": 37,
-   "rank": 1.48
   },
   {
    "id": "cab7d5360fd9",
@@ -5427,48 +5492,70 @@
    "rank": 1.44
   },
   {
-   "id": "3ff4fcc73c23",
-   "title": "سقف 10% للزيادة ورد رسوم التقديم.. «أمهات مصر» ترحب بقرارات «التعليم» الجديدة بشأن مصروفات ...",
-   "link": "https://www.almasryalyoum.com/news/details/4443273",
-   "summary": "أشادت عبير أحمد، مؤسس اتحاد أمهات مصر للنهوض بالتعليم وائتلاف أولياء الأمور، بالتعديلات الجديدة التي أقرتها وزارة التربية والتعليم والتعليم الفني على القرار ...",
-   "source": "المصري اليوم",
+   "id": "808c64e90a34",
+   "title": "البورصة ترتفع على استحياء.. 1.7 مليار جنيه فقط في ساعتين والمصريون وحدهم يشترون",
+   "link": "https://www.youm7.com/story/2026/12/20/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%AD%D9%8A%D8%A7%D8%A1-1-7-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%82%D8%B7-%D9%81%D9%8A/7662004",
+   "summary": "واصلت مؤشرات البورصة المصرية، ارتفاعها بمنتصف تعاملات جلسة اليوم الأحد، بداية جلسات الأسبوع، مدفوعة بعمليات شراء من المتعاملين المصريين..",
+   "source": "اليوم السابع",
    "lang": "ar",
    "topics": [
-    "Regulation"
+    "Markets"
    ],
-   "published": "2026-12-19T15:59:00+00:00",
+   "published": "2026-12-20T04:17:00+00:00",
    "sources": [
-    "المصري اليوم"
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.5,
+   "first_seen": "2026-12-21T01:30:20.010961+00:00",
+   "importance": 29,
+   "rank": 1.43
+  },
+  {
+   "id": "d38752edf2c5",
+   "title": "Hisham Talaat Moustafa: Noor investment reached EGP 240bn in four years",
+   "link": "https://dailynewsegypt.com/2026/12/19/hisham-talaat-moustafa-noor-investment-reached-egp-240bn-in-four-years/",
+   "summary": "Hisham Talaat Moustafa, CEO and managing director of Talaat Moustafa Group Holding, said investment in Noor reached EGP 240bn over four years. He spoke at a press conference after Prime Minister Mostafa Madbouly opened the city in Capital Gardens, a partnership between the state and the private sector. He said the project has created 50,000 […] The post Hisham Talaat Moustafa: Noor investment reac",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-19T16:14:13+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.6,
+   "first_seen": "2026-12-19T17:24:48.561216+00:00",
+   "importance": 38,
+   "rank": 1.43
+  },
+  {
+   "id": "009ac9f74daf",
+   "title": "سعر الدولار في مصر يتراجع مجدداً",
+   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/20/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-",
+   "summary": "سجل سعر الدولار في مصر مقابل الجنيه تراجعاً جديداً خلال تعاملات، اليوم الأحد، لتواصل العملة الأميركية سلسلة الخسائر التي بدأتها خلال تعاملات الأسبوع الماضي ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-19T17:08:00+00:00",
+   "sources": [
+    "العربية"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
    "base": 10.3,
-   "first_seen": "2026-12-20T12:09:36.040752+00:00",
+   "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 37,
-   "rank": 1.43
-  },
-  {
-   "id": "ba1da2537d57",
-   "title": "أحمد عز: استثمارنا في «الدخيلة» كان تمصيرًا عزز قيمة المال العام",
-   "link": "https://alborsanews.com/2026/12/19/2014636",
-   "summary": "عز: تحديد سعر السهم تم من خلال الجهاز المركزي للمحاسبات قال أحمد عز إن استثمار مجموعته في شركة «الدخيلة» كان عملية تمصير للشركة وليس خصخصة، مؤكدًا أن الاستحواذ على حصص المستثمرين الأجانب لم يتضمن شراء أي أسهم مملوكة للمال العام، وأن تحديد سعر السهم تم من خلال الجهاز المركزي للمحاسبات. وأوضح عز، خلال الجزء الثاني […] المقال أحمد عز: استثمارنا في «الدخيلة» كان تمصيرًا عزز قيمة المال العام تم كتابته ",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-19T13:25:54+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-19T13:43:13.224845+00:00",
-   "importance": 39,
-   "rank": 1.41
+   "rank": 1.42
   },
   {
    "id": "f8b65e84833d",
@@ -5495,10 +5582,32 @@
    "rank": 1.4
   },
   {
+   "id": "3ff4fcc73c23",
+   "title": "سقف 10% للزيادة ورد رسوم التقديم.. «أمهات مصر» ترحب بقرارات «التعليم» الجديدة بشأن مصروفات ...",
+   "link": "https://www.almasryalyoum.com/news/details/4443273",
+   "summary": "أشادت عبير أحمد، مؤسس اتحاد أمهات مصر للنهوض بالتعليم وائتلاف أولياء الأمور، بالتعديلات الجديدة التي أقرتها وزارة التربية والتعليم والتعليم الفني على القرار ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Regulation"
+   ],
+   "published": "2026-12-19T15:59:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-20T12:09:36.040752+00:00",
+   "importance": 37,
+   "rank": 1.38
+  },
+  {
    "id": "042e7e2f89ad",
-   "title": "سعر الذهب عيار 24 اليوم الثلاثاء 22 ديسمبر 2026 في مصر يستقر عند 6560 جنيها",
-   "link": "https://www.youm7.com/story/2026/12/22/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%B9%D9%8A%D8%A7%D8%B1-24-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-22-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%8A/7663942",
-   "summary": "استقر سعر الذهب عيار 24 اليوم في مصر خلال مستهل تعاملات الثلاثاء 22 ديسمبر 2026، ليسجل نحو 6560 جنيها للجرام، دون تغيير مقارنة بمستويات إغلاق تعاملات أمس الاثنين ...",
+   "title": "سعر الذهب اليوم في مصر الثلاثاء 22 ديسمبر.. استقرار عيار 21 عند 5740 جنيها",
+   "link": "https://www.youm7.com/story/2026/12/22/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-22-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1/7663935",
+   "summary": "استقرت أسعار الذهب اليوم في مصر خلال مستهل تعاملات الثلاثاء 22 ديسمبر 2026، دون تغيير مقارنة بمستويات إغلاق تعاملات أمس الاثنين، ليسجل جرام الذهب ...",
    "source": "اليوم السابع",
    "lang": "ar",
    "topics": [
@@ -5509,12 +5618,7 @@
     "اليوم السابع"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "اليوم السابع",
-     "link": "https://www.youm7.com/story/2026/12/22/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-22-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1/7663935"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 11.46,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
@@ -5769,51 +5873,25 @@
    "rank": 1.36
   },
   {
-   "id": "b56c92e8f885",
-   "title": "سعر الذهب اليوم في مصر.. شعبة المعادن تكشف أسباب تراجع الأسعار عالميا ومحليا",
-   "link": "https://www.youm7.com/story/2026/12/20/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%AA%D9%83%D8%B4%D9%81-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9/7662329",
-   "summary": "كشف إيهاب واصف، رئيس شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، عن استمرار الضغوط على أسواق الذهب العالمية والمحلية خلال تعاملات الأسبوع الماضي.",
-   "source": "اليوم السابع",
+   "id": "ba1da2537d57",
+   "title": "أحمد عز: استثمارنا في «الدخيلة» كان تمصيرًا عزز قيمة المال العام",
+   "link": "https://alborsanews.com/2026/12/19/2014636",
+   "summary": "عز: تحديد سعر السهم تم من خلال الجهاز المركزي للمحاسبات قال أحمد عز إن استثمار مجموعته في شركة «الدخيلة» كان عملية تمصير للشركة وليس خصخصة، مؤكدًا أن الاستحواذ على حصص المستثمرين الأجانب لم يتضمن شراء أي أسهم مملوكة للمال العام، وأن تحديد سعر السهم تم من خلال الجهاز المركزي للمحاسبات. وأوضح عز، خلال الجزء الثاني […] المقال أحمد عز: استثمارنا في «الدخيلة» كان تمصيرًا عزز قيمة المال العام تم كتابته ",
+   "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "Energy & commodities"
+    "Investment & FDI"
    ],
-   "published": "2026-12-19T14:59:00+00:00",
+   "published": "2026-12-19T13:25:54+00:00",
    "sources": [
-    "اليوم السابع"
+    "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.0,
-   "first_seen": "2026-12-20T11:36:49.195224+00:00",
-   "importance": 37,
-   "rank": 1.35
-  },
-  {
-   "id": "a3ee4fff0189",
-   "title": "بالتزامن مع موسم العمرة.. سعر الريال السعودي أمام الجنيه في البنوك اليوم الأحد 20 ديسمبر 2026",
-   "link": "https://www.almasryalyoum.com/news/details/4443221",
-   "summary": "يتصدر سعر الريال السعودي مقابل الجنيه المصري اهتمامات المواطنين، بالتزامن مع موسم رحلات العمرة وزيادة متابعة الراغبين في السفر إلى المملكة العربية السعودية لأسعار ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Banking sector"
-   ],
-   "published": "2026-12-19T14:55:00+00:00",
-   "sources": [
-    "Amwal Al Ghad",
-    "البورصة",
-    "المصري اليوم",
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.99,
-   "first_seen": "2026-12-20T11:36:49.195224+00:00",
-   "importance": 36,
+   "base": 10.9,
+   "first_seen": "2026-12-19T13:43:13.224845+00:00",
+   "importance": 39,
    "rank": 1.35
   },
   {
@@ -5863,26 +5941,26 @@
    "rank": 1.32
   },
   {
-   "id": "a16e7f2e5023",
-   "title": "الذهب في مصر يترقب تحركات الأسواق العالمية.. أسعار عياري 21 و24 اليوم الأحد 20 ديسمبر 2026",
-   "link": "https://www.almasryalyoum.com/news/details/4443363",
-   "summary": "سجلت أسعار الذهب في السوق المحلية اليوم الأحد 20 ديسمبر 2026، مستوياتها وفق آخر تحديث لبيانات شعبة الذهب، وسط متابعة لتحركات المعدن الأصفر في الأسواق العالمية، وتأثير ...",
-   "source": "المصري اليوم",
+   "id": "b56c92e8f885",
+   "title": "سعر الذهب اليوم في مصر.. شعبة المعادن تكشف أسباب تراجع الأسعار عالميا ومحليا",
+   "link": "https://www.youm7.com/story/2026/12/20/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%AA%D9%83%D8%B4%D9%81-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9/7662329",
+   "summary": "كشف إيهاب واصف، رئيس شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، عن استمرار الضغوط على أسواق الذهب العالمية والمحلية خلال تعاملات الأسبوع الماضي.",
+   "source": "اليوم السابع",
    "lang": "ar",
    "topics": [
     "Energy & commodities"
    ],
-   "published": "2026-12-19T17:34:00+00:00",
+   "published": "2026-12-19T14:59:00+00:00",
    "sources": [
-    "المصري اليوم"
+    "اليوم السابع"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 9.01,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 34,
-   "rank": 1.31
+   "base": 10.0,
+   "first_seen": "2026-12-20T11:36:49.195224+00:00",
+   "importance": 37,
+   "rank": 1.3
   },
   {
    "id": "2d6c9db68dbb",
@@ -5906,6 +5984,32 @@
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 39,
    "rank": 1.3
+  },
+  {
+   "id": "a3ee4fff0189",
+   "title": "بالتزامن مع موسم العمرة.. سعر الريال السعودي أمام الجنيه في البنوك اليوم الأحد 20 ديسمبر 2026",
+   "link": "https://www.almasryalyoum.com/news/details/4443221",
+   "summary": "يتصدر سعر الريال السعودي مقابل الجنيه المصري اهتمامات المواطنين، بالتزامن مع موسم رحلات العمرة وزيادة متابعة الراغبين في السفر إلى المملكة العربية السعودية لأسعار ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector"
+   ],
+   "published": "2026-12-19T14:55:00+00:00",
+   "sources": [
+    "Amwal Al Ghad",
+    "البورصة",
+    "المصري اليوم",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.99,
+   "first_seen": "2026-12-20T11:36:49.195224+00:00",
+   "importance": 36,
+   "rank": 1.29
   },
   {
    "id": "78054160257d",
@@ -5975,25 +6079,25 @@
    "rank": 1.27
   },
   {
-   "id": "87c46956720a",
-   "title": "القيمة السوقية لبورصة مصر تربح 35.9 مليار جنيه.. قرابة 4 تريليون جنيه",
-   "link": "https://www.mubasher.info/news/21593885/%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%82%D9%8A%D8%A9-%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B1%D8%A8%D8%AD-35-9-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%82%D8%B1%D8%A7%D8%A8%D8%A9-4-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87",
-   "summary": "ارتفعت مؤشرات البورصة المصرية في ختام التعاملات اليوم الأحد، حيث ارتفع المؤشر الرئيسي EGX30 بنسبة 0.55% ليصل إلى 50302 نقطة، وقفز مؤشر الشركات ...",
-   "source": "مباشر",
+   "id": "a16e7f2e5023",
+   "title": "الذهب في مصر يترقب تحركات الأسواق العالمية.. أسعار عياري 21 و24 اليوم الأحد 20 ديسمبر 2026",
+   "link": "https://www.almasryalyoum.com/news/details/4443363",
+   "summary": "سجلت أسعار الذهب في السوق المحلية اليوم الأحد 20 ديسمبر 2026، مستوياتها وفق آخر تحديث لبيانات شعبة الذهب، وسط متابعة لتحركات المعدن الأصفر في الأسواق العالمية، وتأثير ...",
+   "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
-    "Markets"
+    "Energy & commodities"
    ],
-   "published": "2026-12-20T05:07:00+00:00",
+   "published": "2026-12-19T17:34:00+00:00",
    "sources": [
-    "مباشر"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 6.2,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 25,
+   "base": 9.01,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 34,
    "rank": 1.26
   },
   {
@@ -6086,29 +6190,6 @@
    "rank": 1.24
   },
   {
-   "id": "764b9091da4d",
-   "title": "اليورو يواصل التراجع بمنتصف تعاملات اليوم الأحد 20 ديسمبر 2026 بالبنوك المصرية",
-   "link": "https://www.youm7.com/story/2026/12/20/اليورو-يواصل-التراجع-بمنتصف-تعاملات-اليوم-الأحد-20-ديسمبر-2026/7662183",
-   "summary": "واصل سعر اليورو التراجع في منتصف تعاملات اليوم الأحد 20 ديسمبر 2026، أمام الجنيه فى البنوك المصرية. وبلغ سعر اليورو في البنك المركزي المصري 57.85 جنيه للشراء، 58.01 جنيه للبيع، وفي البنك الأهلى المصري ...",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Banking sector"
-   ],
-   "published": "2026-12-19T15:34:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 8.96,
-   "first_seen": "2026-12-20T11:36:49.195224+00:00",
-   "importance": 33,
-   "rank": 1.23
-  },
-  {
    "id": "5e051340de12",
    "title": "أسعار اليورو في البنوك المصرية اليوم السبت 19-12-2026",
    "link": "https://almalnews.com/2154805/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA/",
@@ -6156,26 +6237,26 @@
    "rank": 1.22
   },
   {
-   "id": "558510e881b6",
-   "title": "مصر تجذب استثمارات أجنبية لتوطين صناعة البطاريات وتعزيز قدرات تخزين الطاقة",
-   "link": "https://alborsanews.com/2026/12/20/2014808",
-   "summary": "تكثّف مصر جهودها لتوطين صناعة بطاريات الليثيوم أيون؛ ما ساهم في جذب سلسلةٍ من الاستثمارات الأجنبية خلال عام 2026، في ظلّ تنامي الطلب المرتبط بخطط التوسّع في مشروعات الطاقة المتجدّدة، وسعي الدولة إلى تعزيز مكانتها في سوق هذه البطاريات. وذكرت وكالة إيكوفين، المتخصّصة في تغطية الأسواق والقطاعات الاستراتيجية في القارّة الأفريقية، اليوم الأحد، أن مصر […] المقال مصر تجذب استثمارات أجنبية لتوطين صناعة ال",
-   "source": "البورصة",
+   "id": "87c46956720a",
+   "title": "القيمة السوقية لبورصة مصر تربح 35.9 مليار جنيه.. قرابة 4 تريليون جنيه",
+   "link": "https://www.mubasher.info/news/21593885/%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%82%D9%8A%D8%A9-%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B1%D8%A8%D8%AD-35-9-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%82%D8%B1%D8%A7%D8%A8%D8%A9-4-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87",
+   "summary": "ارتفعت مؤشرات البورصة المصرية في ختام التعاملات اليوم الأحد، حيث ارتفع المؤشر الرئيسي EGX30 بنسبة 0.55% ليصل إلى 50302 نقطة، وقفز مؤشر الشركات ...",
+   "source": "مباشر",
    "lang": "ar",
    "topics": [
-    "Investment & FDI"
+    "Markets"
    ],
-   "published": "2026-12-20T09:47:37+00:00",
+   "published": "2026-12-20T05:07:00+00:00",
    "sources": [
-    "البورصة"
+    "مباشر"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 5.15,
-   "first_seen": "2026-12-20T10:37:18.210115+00:00",
-   "importance": 21,
-   "rank": 1.2
+   "base": 6.2,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 25,
+   "rank": 1.21
   },
   {
    "id": "5a5f53cfd2cc",
@@ -6201,6 +6282,51 @@
    "rank": 1.2
   },
   {
+   "id": "764b9091da4d",
+   "title": "اليورو يواصل التراجع بمنتصف تعاملات اليوم الأحد 20 ديسمبر 2026 بالبنوك المصرية",
+   "link": "https://www.youm7.com/story/2026/12/20/اليورو-يواصل-التراجع-بمنتصف-تعاملات-اليوم-الأحد-20-ديسمبر-2026/7662183",
+   "summary": "واصل سعر اليورو التراجع في منتصف تعاملات اليوم الأحد 20 ديسمبر 2026، أمام الجنيه فى البنوك المصرية. وبلغ سعر اليورو في البنك المركزي المصري 57.85 جنيه للشراء، 58.01 جنيه للبيع، وفي البنك الأهلى المصري ...",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector"
+   ],
+   "published": "2026-12-19T15:34:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 8.96,
+   "first_seen": "2026-12-20T11:36:49.195224+00:00",
+   "importance": 33,
+   "rank": 1.18
+  },
+  {
+   "id": "558510e881b6",
+   "title": "مصر تجذب استثمارات أجنبية لتوطين صناعة البطاريات وتعزيز قدرات تخزين الطاقة",
+   "link": "https://alborsanews.com/2026/12/20/2014808",
+   "summary": "تكثّف مصر جهودها لتوطين صناعة بطاريات الليثيوم أيون؛ ما ساهم في جذب سلسلةٍ من الاستثمارات الأجنبية خلال عام 2026، في ظلّ تنامي الطلب المرتبط بخطط التوسّع في مشروعات الطاقة المتجدّدة، وسعي الدولة إلى تعزيز مكانتها في سوق هذه البطاريات. وذكرت وكالة إيكوفين، المتخصّصة في تغطية الأسواق والقطاعات الاستراتيجية في القارّة الأفريقية، اليوم الأحد، أن مصر […] المقال مصر تجذب استثمارات أجنبية لتوطين صناعة ال",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-20T09:47:37+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.15,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 21,
+   "rank": 1.15
+  },
+  {
    "id": "d518c11a5b5f",
    "title": "رئيس الوزراء يتفقّد مصنع الثلاجات التابع لمجموعة العربي في “قويسنا”",
    "link": "https://alborsanews.com/2026/12/20/2014793",
@@ -6220,7 +6346,7 @@
    "base": 5.15,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 21,
-   "rank": 1.18
+   "rank": 1.14
   },
   {
    "id": "c64caf609dbf",
@@ -6242,7 +6368,7 @@
    "base": 5.15,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 21,
-   "rank": 1.17
+   "rank": 1.13
   },
   {
    "id": "b297963cde13",
@@ -6264,7 +6390,7 @@
    "base": 9.0,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 34,
-   "rank": 1.15
+   "rank": 1.1
   },
   {
    "id": "2b8fd4ee2126",
@@ -6287,7 +6413,7 @@
    "base": 9.01,
    "first_seen": "2026-12-20T08:45:29.979495+00:00",
    "importance": 34,
-   "rank": 1.14
+   "rank": 1.09
   },
   {
    "id": "bb165c0df3f6",
@@ -6332,7 +6458,7 @@
    "base": 5.1,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 21,
-   "rank": 1.04
+   "rank": 1.0
   },
   {
    "id": "d552d8b21cee",
@@ -6355,7 +6481,7 @@
    "base": 7.3,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 28,
-   "rank": 1.02
+   "rank": 0.98
   },
   {
    "id": "09d44bafc40a",
@@ -6422,7 +6548,7 @@
    "base": 5.05,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 21,
-   "rank": 0.78
+   "rank": 0.75
   },
   {
    "id": "d737bf56f418",

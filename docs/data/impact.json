@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:53:09.270628+00:00",
+ "updated": "2026-12-22T07:04:30.480216+00:00",
  "net": -26,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 38,
+   "stories": 37,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -72,19 +72,19 @@
      "signal": "neutral"
     },
     {
+     "title": "الدولار يستقر قرب أعلى مستوياته في 21 شهرا قبيل صدور بيانات التضخم الأمريكية",
+     "link": "https://qna.org.qa/ar-QA/News-Area/News/2026-12/22/الدولار-يستقر-قرب-اعلى-مستوياته-في-21-شهرا-قبيل-صدور-بيانات-التضخم-الامريكية",
+     "source": "Qatar News Agency",
+     "lang": "ar",
+     "published": "2026-12-21T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
      "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-21T06:45:29+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "Japan bond yields rise with US rates on tightening bets",
-     "link": "https://www.zawya.com/en/capital-markets/japan-bond-yields-rise-with-us-rates-on-tightening-bets-3086585",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-21T20:12:00+00:00",
      "signal": "bad"
     }
    ]
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 97,
-   "stories": 42,
+   "strength": 98,
+   "stories": 43,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "الدولار يستقر قرب أعلى مستوياته في 21 شهرا قبيل صدور بيانات التضخم الأمريكية",
+     "link": "https://qna.org.qa/ar-QA/News-Area/News/2026-12/22/الدولار-يستقر-قرب-اعلى-مستوياته-في-21-شهرا-قبيل-صدور-بيانات-التضخم-الامريكية",
+     "source": "Qatar News Agency",
+     "lang": "ar",
+     "published": "2026-12-21T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold hits near three-week low; U.S. inflation data in focus",
      "link": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-21T16:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-     "link": "https://www.msn.com/en-us/news/other/gold-falls-as-yields-climb-on-rate-hike-bets-us-inflation-data-awaited/ar-AA2k3dew",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-21T06:45:29+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 105,
+   "stories": 108,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -193,17 +193,9 @@
      "signal": "neutral"
     },
     {
-     "title": "Oil holds steady as Middle East risks offset rising supply",
-     "link": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-21T16:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Oil holds steady as Middle East risks offset rising supply",
-     "link": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
-     "source": "CNBC",
+     "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
+     "link": "https://www.msn.com/en-us/money/economy/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks/ar-AA2k6mRJ",
+     "source": "Reuters",
      "lang": "en",
      "published": "2026-12-21T16:00:00+00:00",
      "signal": "neutral"
@@ -215,6 +207,14 @@
      "lang": "en",
      "published": "2026-12-21T20:29:38+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "إنتاج النفط في روسيا عند أدنى مستوى في 23 عاماً وسط قصف المصافي",
+     "link": "https://alborsanews.com/2026/12/21/2015169",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-21T13:03:39+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 45,
+   "stories": 47,
    "evidence": [
     {
      "title": "Pertamina buys 9mln barrels of crude, including rare Saudi Jafurah condensate, traders say",
@@ -252,12 +252,12 @@
      "signal": "neutral"
     },
     {
-     "title": "عمومية “المنصورة للدواجن” تُقر زيادة رأسمالها إلى 395 مليون جنيه لتمويل 3 مشروعات",
-     "link": "https://alborsanews.com/2026/12/21/2015076",
-     "source": "البورصة",
+     "title": "أريكا تدخل السوق الأردنية عبر أول اتفاقية امتياز تجاري مع عربنا التابعة للعميد للقهوة",
+     "link": "https://enterpriseam.com/egypt-ar/2026/12/22/%d8%a3%d8%b1%d9%8a%d9%83%d8%a7-%d8%aa%d8%af%d8%ae%d9%84-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86%d9%8a%d8%a9-%d8%b9%d8%a8%d8%b1-%d8%a3%d9%88%d9%84-%d8%a7%d8%aa%d9%81%d8%a7/",
+     "source": "Enterprise",
      "lang": "ar",
-     "published": "2026-12-21T09:48:47+00:00",
-     "signal": "neutral"
+     "published": "2026-12-21T16:00:00+00:00",
+     "signal": "good"
     }
    ]
   },

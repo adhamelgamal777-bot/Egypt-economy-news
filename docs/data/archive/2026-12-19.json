@@ -24,7 +24,7 @@
    "base": 29.87,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 74,
-   "rank": 3.61
+   "rank": 3.58
   },
   {
    "id": "4373b8b5defd",
@@ -145,7 +145,7 @@
    "base": 24.49,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 67,
-   "rank": 3.01
+   "rank": 2.94
   },
   {
    "id": "dc41ad6e8979",
@@ -193,7 +193,7 @@
    "base": 22.97,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 65,
-   "rank": 2.87
+   "rank": 2.78
   },
   {
    "id": "47d69461fb3f",
@@ -263,7 +263,7 @@
    "base": 21.82,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 63,
-   "rank": 2.66
+   "rank": 2.62
   },
   {
    "id": "1a713233bc37",
@@ -356,7 +356,7 @@
    "base": 19.52,
    "first_seen": "2026-12-19T22:05:51.302938+00:00",
    "importance": 59,
-   "rank": 2.44
+   "rank": 2.37
   },
   {
    "id": "64c8326e4df5",
@@ -379,7 +379,7 @@
    "base": 19.5,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 59,
-   "rank": 2.42
+   "rank": 2.35
   },
   {
    "id": "7aa672fda54b",
@@ -405,7 +405,7 @@
    "base": 18.95,
    "first_seen": "2026-12-19T21:34:44.600632+00:00",
    "importance": 58,
-   "rank": 2.32
+   "rank": 2.27
   },
   {
    "id": "6b3c25864e3a",
@@ -427,7 +427,7 @@
    "base": 18.37,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 57,
-   "rank": 2.23
+   "rank": 2.2
   },
   {
    "id": "abc3d43b7e83",
@@ -797,6 +797,35 @@
    "rank": 1.86
   },
   {
+   "id": "dfb1267c7cee",
+   "title": "سعر الدولار اليوم الثلاثاء مقابل الجنيه المصري داخل البنوك (آخر تحديث)",
+   "link": "https://www.almasryalyoum.com/news/details/4445610",
+   "summary": "استقر سعر الدولار اليوم الثلاثاء 22-12-2026 مقابل الجنيه المصري داخل قطاع البنوك العاملة في مصر وفقا لآخر تحديثات صرف العملة الخضراء، حيث استقر عند 53.88 جنيها في البنك ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector"
+   ],
+   "published": "2026-12-19T16:00:00+00:00",
+   "sources": [
+    "المصري اليوم",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/22/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-53-87-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D9%81%D9%8A/7663876"
+    }
+   ],
+   "rumor": null,
+   "base": 15.67,
+   "first_seen": "2026-12-20T02:43:42.766603+00:00",
+   "importance": 51,
+   "rank": 1.88
+  },
+  {
    "id": "4dbdbacc3d8e",
    "title": "Hospitality leads international investor interest in Egypt: EBRD",
    "link": "https://dailynewsegypt.com/2026/12/19/hospitality-leads-international-investor-interest-in-egypt-ebrd/",
@@ -909,30 +938,7 @@
    "base": 14.35,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 48,
-   "rank": 1.78
-  },
-  {
-   "id": "dfb1267c7cee",
-   "title": "تحديث سعر الدولار مقابل الجنيه.. 53.87 شراء الأخضر في بنك مصر",
-   "link": "https://www.youm7.com/story/2026/12/22/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-53-87-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D9%81%D9%8A/7663876",
-   "summary": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الثلاثاء 22 ديسمبر 2026، في بنك مصر عند 53.87 جنيه للشراء، و 53,97 جنيه للبيع.",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Banking sector"
-   ],
-   "published": "2026-12-19T16:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.46,
-   "first_seen": "2026-12-20T02:43:42.766603+00:00",
-   "importance": 48,
-   "rank": 1.74
+   "rank": 1.72
   },
   {
    "id": "5b81d34165ea",
@@ -1315,7 +1321,7 @@
    "base": 11.2,
    "first_seen": "2026-12-20T08:45:29.979495+00:00",
    "importance": 40,
-   "rank": 1.36
+   "rank": 1.34
   },
   {
    "id": "8fe7dc4be1a5",

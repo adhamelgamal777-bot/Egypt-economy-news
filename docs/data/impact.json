@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:53:23.775719+00:00",
+ "updated": "2026-12-22T17:47:34.527461+00:00",
  "net": -2,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 46,
+   "stories": 47,
    "evidence": [
     {
      "title": "Why Gold Could Rebound in 2027",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 55,
+   "stories": 54,
    "evidence": [
     {
      "title": "انخفاض الذهب مع توقعات تشديد السياسة النقدية في أمريكا",
@@ -64,19 +64,19 @@
      "signal": "neutral"
     },
     {
-     "title": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices",
-     "link": "https://www.msn.com/en-ca/news/other/canadian-dollar-hits-11-day-high-as-middle-east-attacks-boost-oil-prices/ar-AA2k8pI6",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-22T06:43:00+00:00",
-     "signal": "neutral"
-    },
-    {
      "title": "الجنيه الإسترلينى يرتفع أمام الدولار ويتراجع مقابل اليورو",
      "link": "https://alborsanews.com/2026/12/22/2015518",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-22T15:14:01+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices",
+     "link": "https://www.msn.com/en-ca/news/other/canadian-dollar-hits-11-day-high-as-middle-east-attacks-boost-oil-prices/ar-AA2k8pI6",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-22T06:43:00+00:00",
      "signal": "neutral"
     },
     {
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 86,
-   "stories": 12,
+   "strength": 88,
+   "stories": 13,
    "evidence": [
     {
      "title": "الاتحاد الأوروبي يخفض الرسوم الجمركية على صادرات فنزويلا غير النفطية",
@@ -147,6 +147,14 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-22T08:23:01+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Costco Lowering Prices on Certain Items After Accumulating $489 Million in Tariff Refunds",
+     "link": "https://finance.yahoo.com/economy/policy/articles/costco-lowering-prices-certain-items-163834776.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-22T08:37:00+00:00",
      "signal": "neutral"
     },
     {
@@ -164,14 +172,6 @@
      "lang": "en",
      "published": "2026-12-21T17:49:26+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Carney Says a Tariff Deal Is Near Despite Trump’s “$90 Billion a Year” Complaint. That Would Spare GM and Ford",
-     "link": "https://finance.yahoo.com/economy/policy/articles/carney-says-tariff-deal-near-063919524.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-21T22:39:00+00:00",
-     "signal": "good"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 124,
+   "stories": 125,
    "evidence": [
     {
      "title": "Why Gold Could Rebound in 2027",
@@ -209,11 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold hits more than three-week low as oil-driven inflation fears lift yields",
-     "link": "https://www.msn.com/en-us/news/other/gold-hits-more-than-three-week-low-as-oil-driven-inflation-fears-lift-yields/ar-AA2k7PxZ",
+     "title": "توقعات بقاء أسعار شحن الناقلات العملاقة مرتفعة في 2027",
+     "link": "https://www.msn.com/ar-ae/money/news/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D9%82%D8%A7%D8%A1-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%B4%D8%AD%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82%D8%A9-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A9-%D9%81%D9%8A-2027/ar-AA2k96py",
      "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-21T16:00:00+00:00",
+     "lang": "ar",
+     "published": "2026-12-22T09:12:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 42,
+   "stories": 43,
    "evidence": [
     {
      "title": "«التموين» تدمج 29 منفذًا لـ«حياة كريمة» في «كاري أون»",
@@ -244,19 +244,19 @@
      "signal": "neutral"
     },
     {
+     "title": "السعودية تمنح سيتي بنك ترخيصا للأعمال المصرفية",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/22/%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%b3%d9%8a%d8%aa%d9%8a-%d8%a8%d9%86%d9%83-%d8%aa%d8%b1%d8%ae%d9%8a%d8%b5%d8%a7-%d9%84%d9%84%d8%a3%d8%b9%d9%85%d8%a7%d9%84",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-22T08:52:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Pertamina buys 9mln barrels of crude, including rare Saudi Jafurah condensate, traders say",
      "link": "https://www.zawya.com/en/business/pertamina-buys-9mln-barrels-of-crude-including-rare-saudi-jafurah-condensate-traders-say-3086648",
      "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-21T20:54:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "«مور إيجيبت» للاستشارات يتوسع فى خدمات التعهيد والمراجعة الداخلية 2027",
-     "link": "https://alborsanews.com/2026/12/21/2015190",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-21T18:55:55+00:00",
      "signal": "neutral"
     }
    ]
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 21,
+   "stories": 20,
    "evidence": [
     {
      "title": "إصدارات الدين الخليجية تتجه للتعافي في 2027 مع تزايد احتياجات إعادة التمويل",

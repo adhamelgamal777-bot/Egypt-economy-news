@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:54:12.554062+00:00",
+ "updated": "2026-12-22T15:51:43.710340+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,8 +85,40 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 67,
+ "count": 65,
  "stories": [
+  {
+   "id": "1327cd11612e",
+   "title": "ارتفاع عوائد سندات منطقة اليورو وسط توقعات برفع الفائدة",
+   "link": "https://alborsanews.com/2026/12/22/2015519",
+   "summary": "ارتفعت عوائد السندات الحكومية في منطقة اليورو، اليوم، مع ترقب المستثمرين لمسار أسعار الفائدة من قِبَل البنك المركزي الأوروبي، بالتزامن مع تحقيق الأسهم الأوروبية مكاسب محدودة رغم التوترات الجديدة حول قطاع الذكاء الاصطناعي. وبحلول الساعة 11:36 بتوقيت جرينتش، صعد عائد السندات الألمانية القياسية لأجل 10 سنوات بمقدار 3 نقاط أساس ليصل إلى 3.2331%، مسجلاً أعلى […] المقال ارتفاع عوائد سندات منطقة اليورو و",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Reserves & debt",
+    "Investment & FDI",
+    "Markets"
+   ],
+   "published": "2026-12-22T14:46:57+00:00",
+   "sources": [
+    "البورصة",
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 36.2,
+   "plausibility": 65,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-22T14:54:12.554062+00:00",
+   "importance": 81,
+   "rank": 35.09
+  },
   {
    "id": "fcf28ac78ca8",
    "title": "“شيفرون” تدرس رفع استثمارات تطوير حقل نرجس المصري إلى 500 مليون دولار",
@@ -116,38 +148,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 68,
-   "rank": 20.45
-  },
-  {
-   "id": "1327cd11612e",
-   "title": "ارتفاع عوائد سندات منطقة اليورو وسط توقعات بمزيد من رفع الفائدة الأوروبية",
-   "link": "https://www.elbalad.news/7227980",
-   "summary": "ارتفعت عوائد السندات الحكومية في منطقة اليورو، اليوم الثلاثاء، مع ترقب المستثمرين لمسار أسعار الفائدة من قِبَل البنك المركزي الأوروبي، بالتزامن مع تحقيق الأسهم الأوروبية مكاسب محدودة رغم التوترات. صدى البلد : المصدر ارتفاع عوائد سندات منطقة اليورو وسط توقعات بمزيد من رفع الفائدة الأوروبية",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Reserves & debt",
-    "Investment & FDI",
-    "Markets"
-   ],
-   "published": "2026-12-22T14:46:57+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 19.3,
-   "plausibility": 35,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-22T14:54:12.554062+00:00",
-   "importance": 58,
-   "rank": 19.23
+   "rank": 19.89
   },
   {
    "id": "7b25c025a548",
@@ -175,7 +176,7 @@
    "social": false,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 58,
-   "rank": 16.69
+   "rank": 16.23
   },
   {
    "id": "cfc33b9a764e",
@@ -212,7 +213,7 @@
    "social": false,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 64,
-   "rank": 16.54
+   "rank": 16.09
   },
   {
    "id": "0b709e2af025",
@@ -242,7 +243,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 70,
-   "rank": 15.24
+   "rank": 14.82
   },
   {
    "id": "00c84a0ee50b",
@@ -272,7 +273,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 54,
-   "rank": 13.05
+   "rank": 12.7
   },
   {
    "id": "a87871ac7a64",
@@ -300,7 +301,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 49,
-   "rank": 11.49
+   "rank": 11.17
   },
   {
    "id": "30616cc17221",
@@ -330,7 +331,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 63,
-   "rank": 10.43
+   "rank": 10.15
   },
   {
    "id": "ac50331d3027",
@@ -359,7 +360,7 @@
    "social": false,
    "first_seen": "2026-12-21T19:48:03.718148+00:00",
    "importance": 55,
-   "rank": 10.0
+   "rank": 9.73
   },
   {
    "id": "fad257c708ee",
@@ -387,7 +388,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 39,
-   "rank": 9.22
+   "rank": 8.97
   },
   {
    "id": "1dbf382f5546",
@@ -415,7 +416,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 44,
-   "rank": 9.02
+   "rank": 8.78
   },
   {
    "id": "f77633f1f8b5",
@@ -442,7 +443,38 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 45,
-   "rank": 8.87
+   "rank": 8.63
+  },
+  {
+   "id": "ed76eaf87e29",
+   "title": "البنك المركزي: ندرس إمكانية إتاحة شراء الذهب للأفراد من خلال البنوك",
+   "link": "https://www.almasryalyoum.com/news/details/4445497",
+   "summary": "قال خالد بسيوني، مدير عام الشمول المالي في البنك المركزي المصري، إن البنك يدرس منذ عدة سنوات إمكانية طرح منتجات مصرفية تتيح للأفراد شراء الذهب من خلال البنوك بمبالغ ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-21T15:44:00+00:00",
+   "sources": [
+    "القاهرة 24",
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 17.12,
+   "plausibility": 50,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (المصري اليوم): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-22T12:18:47.478292+00:00",
+   "importance": 54,
+   "rank": 8.53
   },
   {
    "id": "66105daeffd2",
@@ -473,7 +505,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 64,
-   "rank": 7.89
+   "rank": 7.67
   },
   {
    "id": "64f8920e00d1",
@@ -502,7 +534,7 @@
    "social": false,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 48,
-   "rank": 7.23
+   "rank": 7.03
   },
   {
    "id": "b2066f9aa7a7",
@@ -530,7 +562,7 @@
    "social": false,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 48,
-   "rank": 7.2
+   "rank": 7.0
   },
   {
    "id": "b481233f006f",
@@ -564,7 +596,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 58,
-   "rank": 7.02
+   "rank": 6.83
   },
   {
    "id": "efba1f20977c",
@@ -595,7 +627,7 @@
    "social": false,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 73,
-   "rank": 6.98
+   "rank": 6.79
   },
   {
    "id": "1494c023c523",
@@ -623,36 +655,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 34,
-   "rank": 6.28
-  },
-  {
-   "id": "ed76eaf87e29",
-   "title": "البنك المركزي يدرس إتاحة شراء الذهب من البنوك بأوزان تبدأ من ربع جرام",
-   "link": "https://www.cairo24.com/2552120",
-   "summary": "كشف خالد بسيوني، مدير عام الشمول المالي بالبنك المركزي المصري، عن أن البنك يدرس منذ عدة سنوات إمكانية إتاحة منتجات مصرفية ...",
-   "source": "القاهرة 24",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-21T15:44:00+00:00",
-   "sources": [
-    "القاهرة 24"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 11.6,
-   "plausibility": 25,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (القاهرة 24): +-20"
-   ],
-   "social": false,
-   "first_seen": "2026-12-22T12:18:47.478292+00:00",
-   "importance": 41,
-   "rank": 5.94
+   "rank": 6.11
   },
   {
    "id": "864246e56313",
@@ -688,7 +691,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 55,
-   "rank": 5.85
+   "rank": 5.69
   },
   {
    "id": "178174a3ba1e",
@@ -726,7 +729,7 @@
    "social": false,
    "first_seen": "2026-12-20T23:43:43.181154+00:00",
    "importance": 67,
-   "rank": 5.74
+   "rank": 5.59
   },
   {
    "id": "4bbdc8be9c34",
@@ -755,7 +758,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 41,
-   "rank": 5.34
+   "rank": 5.2
   },
   {
    "id": "1a78b6f6641b",
@@ -789,7 +792,7 @@
    "social": false,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 59,
-   "rank": 5.06
+   "rank": 4.92
   },
   {
    "id": "9444cf67b8a0",
@@ -820,7 +823,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 81,
-   "rank": 4.85
+   "rank": 4.71
   },
   {
    "id": "f0fdec57c504",
@@ -848,7 +851,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 39,
-   "rank": 4.52
+   "rank": 4.39
   },
   {
    "id": "b7c39baa3375",
@@ -876,7 +879,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 34,
-   "rank": 4.3
+   "rank": 4.18
   },
   {
    "id": "41b8c4f2a280",
@@ -904,7 +907,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 26,
-   "rank": 4.29
+   "rank": 4.17
   },
   {
    "id": "8c50198fab13",
@@ -932,7 +935,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 36,
-   "rank": 4.23
+   "rank": 4.11
   },
   {
    "id": "9ffb54f3607c",
@@ -960,7 +963,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 36,
-   "rank": 4.06
+   "rank": 3.95
   },
   {
    "id": "9e5eda3035f1",
@@ -992,7 +995,7 @@
    "social": false,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 65,
-   "rank": 4.0
+   "rank": 3.89
   },
   {
    "id": "4c61c785653e",
@@ -1022,7 +1025,7 @@
    "social": false,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 65,
-   "rank": 3.97
+   "rank": 3.86
   },
   {
    "id": "6224775499cd",
@@ -1052,7 +1055,7 @@
    "social": false,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 64,
-   "rank": 3.89
+   "rank": 3.79
   },
   {
    "id": "4a7dd3de1c20",
@@ -1081,7 +1084,7 @@
    "social": false,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 47,
-   "rank": 3.82
+   "rank": 3.72
   },
   {
    "id": "6d91103f355e",
@@ -1115,7 +1118,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 65,
-   "rank": 3.8
+   "rank": 3.7
   },
   {
    "id": "3f1ff77d3593",
@@ -1147,7 +1150,7 @@
    "social": false,
    "first_seen": "2026-12-19T20:38:06.923492+00:00",
    "importance": 69,
-   "rank": 3.72
+   "rank": 3.61
   },
   {
    "id": "104a09b12e6c",
@@ -1176,7 +1179,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 48,
-   "rank": 3.68
+   "rank": 3.58
   },
   {
    "id": "e70e8a9a19b3",
@@ -1206,7 +1209,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 71,
-   "rank": 3.54
+   "rank": 3.44
   },
   {
    "id": "f1055e30091b",
@@ -1234,7 +1237,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 31,
-   "rank": 3.43
+   "rank": 3.34
   },
   {
    "id": "bf542b1334b5",
@@ -1262,7 +1265,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 41,
-   "rank": 3.37
+   "rank": 3.28
   },
   {
    "id": "2757da0119ce",
@@ -1290,7 +1293,7 @@
    "social": false,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 23,
-   "rank": 3.37
+   "rank": 3.28
   },
   {
    "id": "ef88b088e424",
@@ -1318,7 +1321,7 @@
    "social": false,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 39,
-   "rank": 3.3
+   "rank": 3.21
   },
   {
    "id": "46676feb0a21",
@@ -1346,7 +1349,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 29,
-   "rank": 3.21
+   "rank": 3.13
   },
   {
    "id": "b3190240afeb",
@@ -1375,7 +1378,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 57,
-   "rank": 3.15
+   "rank": 3.06
   },
   {
    "id": "0333fabf5134",
@@ -1403,7 +1406,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 45,
-   "rank": 3.14
+   "rank": 3.05
   },
   {
    "id": "31a7dde288e5",
@@ -1434,7 +1437,7 @@
    "social": false,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 42,
-   "rank": 3.09
+   "rank": 3.0
   },
   {
    "id": "c06d64587c3d",
@@ -1464,7 +1467,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 57,
-   "rank": 3.08
+   "rank": 3.0
   },
   {
    "id": "d59fc216bd0d",
@@ -1492,7 +1495,7 @@
    "social": false,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 36,
-   "rank": 3.03
+   "rank": 2.95
   },
   {
    "id": "f2ccb2ab8d9f",
@@ -1521,7 +1524,7 @@
    "social": false,
    "first_seen": "2026-12-19T17:24:48.561216+00:00",
    "importance": 64,
-   "rank": 2.98
+   "rank": 2.9
   },
   {
    "id": "0f5e777c5177",
@@ -1549,7 +1552,7 @@
    "social": false,
    "first_seen": "2026-12-21T06:40:06.231703+00:00",
    "importance": 36,
-   "rank": 2.95
+   "rank": 2.87
   },
   {
    "id": "fd9da7bc8886",
@@ -1577,7 +1580,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 53,
-   "rank": 2.93
+   "rank": 2.85
   },
   {
    "id": "2d13f9103482",
@@ -1606,7 +1609,7 @@
    "social": false,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 49,
-   "rank": 2.88
+   "rank": 2.8
   },
   {
    "id": "5265589a2b44",
@@ -1635,7 +1638,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 41,
-   "rank": 2.79
+   "rank": 2.71
   },
   {
    "id": "5bffb4acaa23",
@@ -1664,7 +1667,7 @@
    "social": false,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 58,
-   "rank": 2.69
+   "rank": 2.62
   },
   {
    "id": "0ae0eb79b90e",
@@ -1692,7 +1695,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 34,
-   "rank": 2.63
+   "rank": 2.56
   },
   {
    "id": "04e301da14c4",
@@ -1720,7 +1723,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 34,
-   "rank": 2.36
+   "rank": 2.3
   },
   {
    "id": "c6d667b461c4",
@@ -1748,7 +1751,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 44,
-   "rank": 2.34
+   "rank": 2.28
   },
   {
    "id": "4cd6932f7614",
@@ -1776,7 +1779,7 @@
    "social": false,
    "first_seen": "2026-12-20T03:43:50.017264+00:00",
    "importance": 43,
-   "rank": 2.22
+   "rank": 2.16
   },
   {
    "id": "0d0635d3f79f",
@@ -1806,7 +1809,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 46,
-   "rank": 2.18
+   "rank": 2.12
   },
   {
    "id": "b952cd33e90f",
@@ -1834,35 +1837,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 1.95
-  },
-  {
-   "id": "b46dbe3960e4",
-   "title": "“إيديتا”.. توسعات مرتقبة تدفع النمو",
-   "link": "https://alborsanews.com/2026/12/19/2014665",
-   "summary": "تعتزم شركة «إيديتا للصناعات الغذائية» تشغيل مصنعها الجديد بمدينة السادس من أكتوبر بنهاية الربع الأول من 2027، ويضم 4 خطوط إنتاج، بما يرفع الطاقة الإنتاجية الإجمالية بنحو 10%. كما بدأت الشركة التصنيع فى العراق، وتخطط لإضافة 7 إلى 8 خطوط إنتاج جديدة عبر أسواقها الثلاثة مصر والعراق والمغرب خلال 2027. ارتفع سهم شركة «إيديتا للصناعات […] المقال “إيديتا”.. توسعات مرتقبة تدفع النمو تم كتابته في جريدة الب",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Growth & data"
-   ],
-   "published": "2026-12-19T15:07:08+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 14.35,
-   "plausibility": 65,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (البورصة): +15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-19T15:10:58.363541+00:00",
-   "importance": 48,
-   "rank": 1.8
+   "rank": 1.89
   },
   {
    "id": "8469dc821b31",
@@ -1890,36 +1865,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 1.71
-  },
-  {
-   "id": "50b4c8e14492",
-   "title": "«الرعاية الصحية»: قانون المنشآت الطبية الخاصة يعالج معوقات الاستثمار ويختصر الإجراءات",
-   "link": "https://www.almasryalyoum.com/news/details/4443243",
-   "summary": "أكدت غرفة مقدمي خدمات الرعاية الصحية والمستشفيات الخاصة، باتحاد الصناعات المصرية، دعمها لمشروع قانون المنشآت الطبية الخاصة، مؤكدة أنه يستهدف معالجة المشكلات ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Regulation",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-19T15:23:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 13.45,
-   "plausibility": 50,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (المصري اليوم): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T11:36:49.195224+00:00",
-   "importance": 46,
-   "rank": 1.7
+   "rank": 1.66
   },
   {
    "id": "e9e931b69d9d",
@@ -1947,7 +1893,7 @@
    "social": false,
    "first_seen": "2026-12-19T22:38:07.528424+00:00",
    "importance": 39,
-   "rank": 1.68
+   "rank": 1.63
   },
   {
    "id": "16248525a647",
@@ -1975,7 +1921,7 @@
    "social": false,
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 34,
-   "rank": 1.66
+   "rank": 1.62
   },
   {
    "id": "8b1cb41d2c50",
@@ -2002,7 +1948,7 @@
    "social": false,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 20,
-   "rank": 1.46
+   "rank": 1.42
   },
   {
    "id": "d5c7b9c08fcb",
@@ -2030,7 +1976,7 @@
    "social": false,
    "first_seen": "2026-12-19T19:38:15.552443+00:00",
    "importance": 38,
-   "rank": 1.45
+   "rank": 1.41
   },
   {
    "id": "3cf86bd82b31",
@@ -2058,7 +2004,7 @@
    "social": false,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 30,
-   "rank": 1.29
+   "rank": 1.25
   }
  ]
 }

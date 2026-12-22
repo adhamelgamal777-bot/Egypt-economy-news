@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T11:19:03.497812+00:00",
- "net": -26,
- "overall": "Overall, outside news is putting pressure on Egypt's economy.",
+ "updated": "2026-12-22T12:18:47.478292+00:00",
+ "net": -1,
+ "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 40,
+   "stories": 41,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -37,11 +37,11 @@
      "signal": "bad"
     },
     {
-     "title": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-22T09:51:19+00:00",
+     "title": "هل تصمد أسهم التكنولوجيا أمام قيود الرقائق وتوقعات الفائدة؟",
+     "link": "https://www.skynewsarabia.com/business/1912922-%D8%AA%D8%B5%D9%85%D8%AF-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A3%D9%85%D8%A7%D9%85-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-22T12:15:57+00:00",
      "signal": "neutral"
     }
    ]
@@ -136,10 +136,10 @@
    "channel": "US trade policy and tariffs → Egypt's exports",
    "region": "us",
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
-   "direction": "negative",
-   "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 72,
-   "stories": 12,
+   "direction": "positive",
+   "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
+   "strength": 91,
+   "stories": 14,
    "evidence": [
     {
      "title": "الاتحاد الأوروبي يخفض الرسوم الجمركية على صادرات فنزويلا غير النفطية",
@@ -151,7 +151,7 @@
     },
     {
      "title": "Analysis-Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
-     "link": "https://www.msn.com/en-ca/news/other/analysis-canada-diversifies-trade-in-tariff-free-sectors-while-manufacturers-struggle/ar-AA2k79vH",
+     "link": "https://www.msn.com/en-ca/money/economy/analysis-canada-diversifies-trade-in-tariff-free-sectors-while-manufacturers-struggle/ar-AA2k79vH",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-22T03:03:30+00:00",
@@ -166,12 +166,12 @@
      "signal": "neutral"
     },
     {
-     "title": "Trump imposes 100% tariff on US anthracite coal imports",
-     "link": "https://www.msn.com/en-us/money/companies/trump-imposes-100-tariff-on-us-anthracite-coal-imports/ar-AA2k4oik",
-     "source": "Reuters",
+     "title": "Carney Says a Tariff Deal Is Near Despite Trump’s “$90 Billion a Year” Complaint. That Would Spare GM and Ford",
+     "link": "https://finance.yahoo.com/economy/policy/articles/carney-says-tariff-deal-near-063919524.html",
+     "source": "Yahoo Finance",
      "lang": "en",
-     "published": "2026-12-21T14:04:39+00:00",
-     "signal": "bad"
+     "published": "2026-12-21T22:39:00+00:00",
+     "signal": "good"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 117,
+   "stories": 120,
    "evidence": [
     {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 49,
+   "stories": 48,
    "evidence": [
     {
      "title": "«التموين» تدمج 29 منفذًا لـ«حياة كريمة» في «كاري أون»",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 23,
+   "stories": 22,
    "evidence": [
     {
      "title": "إصدارات الدين الخليجية تتجه للتعافي في 2027 مع تزايد احتياجات إعادة التمويل",

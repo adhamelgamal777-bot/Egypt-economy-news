@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:26:28.867269+00:00",
+ "updated": "2026-12-23T11:19:48.114123+00:00",
  "net": -2,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -22,7 +22,7 @@
     },
     {
      "title": "Treasury yields are little changed ahead of PCE inflation data",
-     "link": "https://www.msn.com/en-us/money/markets/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
+     "link": "https://www.msn.com/en-us/money/general/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-23T02:06:04+00:00",
@@ -53,11 +53,11 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 72,
+   "stories": 74,
    "evidence": [
     {
      "title": "Treasury yields are little changed ahead of PCE inflation data",
-     "link": "https://www.msn.com/en-us/money/markets/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
+     "link": "https://www.msn.com/en-us/money/general/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-23T02:06:04+00:00",
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 58,
+   "stories": 59,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -108,7 +108,7 @@
     },
     {
      "title": "Treasury yields are little changed ahead of PCE inflation data",
-     "link": "https://www.msn.com/en-us/money/markets/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
+     "link": "https://www.msn.com/en-us/money/general/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-23T02:06:04+00:00",
@@ -225,8 +225,16 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 38,
+   "stories": 40,
    "evidence": [
+    {
+     "title": "“أصول القابضة” تخفض حصتها في “مينا للاستثمار” إلى 5.09%",
+     "link": "https://alborsanews.com/2026/12/23/2015681",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-23T11:17:38+00:00",
+     "signal": "good"
+    },
     {
      "title": "التعاملات الداخلية وأسهم الخزينة",
      "link": "https://www.mubasher.info/news/eg/pulse/stocks",
@@ -249,14 +257,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-23T06:51:58+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Abu Dhabi AI start-up seeks valuation of $3bn",
-     "link": "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "lang": "en",
-     "published": "2026-12-23T05:00:12+00:00",
      "signal": "neutral"
     }
    ]

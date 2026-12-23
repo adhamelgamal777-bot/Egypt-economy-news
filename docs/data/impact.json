@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:52:26.441663+00:00",
+ "updated": "2026-12-23T07:03:34.344972+00:00",
  "net": -2,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 49,
+   "stories": 47,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 70,
+   "stories": 71,
    "evidence": [
+    {
+     "title": "Oil prices fall after Trump says no immediate plan on Iran",
+     "link": "https://www.msn.com/en-us/money/economy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran/ar-AA2kb4ZY",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-22T16:01:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Japan’s megabanks are betting billions on India’s credit boom",
      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
@@ -78,14 +86,6 @@
      "lang": "ar",
      "published": "2026-12-22T16:01:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "هيمنة الدولار في 2026.. العملة الأميركية تتمتع بحصانة قوية لكنها فقدت مناعتها",
-     "link": "https://www.msn.com/ar-sa/money/news/%D9%87%D9%8A%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-2026-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%AA%D9%85%D8%AA%D8%B9-%D8%A8%D8%AD%D8%B5%D8%A7%D9%86%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D9%84%D9%83%D9%86%D9%87%D8%A7-%D9%81%D9%82%D8%AF%D8%AA-%D9%85%D9%86%D8%A7%D8%B9%D8%AA%D9%87%D8%A7/ar-AA2kaCbQ",
-     "source": "CNBC عربية",
-     "lang": "ar",
-     "published": "2026-12-22T18:20:52+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 57,
+   "stories": 56,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -201,20 +201,20 @@
      "signal": "neutral"
     },
     {
+     "title": "Oil prices fall after Trump says no immediate plan on Iran",
+     "link": "https://www.msn.com/en-us/money/economy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran/ar-AA2kb4ZY",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-22T16:01:00+00:00",
+     "signal": "good"
+    },
+    {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-21T23:45:50+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-22T22:05:38+00:00",
-     "signal": "good"
     }
    ]
   },
@@ -225,8 +225,16 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 35,
+   "stories": 36,
    "evidence": [
+    {
+     "title": "Dubai Developer Azizi Said to Explore $900M Financing",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-23/dubai-developer-azizi-said-to-explore-900m-financing-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T06:51:58+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Abu Dhabi AI start-up seeks valuation of $3bn",
      "link": "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1",
@@ -249,14 +257,6 @@
      "source": "Enterprise",
      "lang": "en",
      "published": "2026-12-22T16:01:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "مجلس الوزراء السعودي يوافق على الترخيص لـ«سيتي بنك» الأميركي",
-     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5355610-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5-%D9%84%D9%80%D8%B3%D9%8A%D8%AA%D9%8A-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A",
-     "source": "الشرق الأوسط",
-     "lang": "ar",
-     "published": "2026-12-22T04:56:00+00:00",
      "signal": "neutral"
     }
    ]

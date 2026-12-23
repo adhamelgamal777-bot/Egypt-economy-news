@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:49:39.839212+00:00",
+ "updated": "2026-12-23T20:44:47.352854+00:00",
  "net": -2,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 73,
+   "stories": 72,
    "evidence": [
+    {
+     "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T20:19:34+00:00",
+     "signal": "good"
+    },
     {
      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
@@ -19,14 +27,6 @@
      "lang": "en",
      "published": "2026-12-23T05:48:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "US Inflation Data Key for Fed Bets, Dollar",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T12:11:08+00:00",
-     "signal": "neutral"
     },
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -53,22 +53,22 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 78,
+   "stories": 76,
    "evidence": [
+    {
+     "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T20:19:34+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-23T05:48:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "US Inflation Data Key for Fed Bets, Dollar",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T12:11:08+00:00",
      "signal": "neutral"
     },
     {
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 77,
+   "stories": 75,
    "evidence": [
     {
      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
@@ -104,14 +104,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-23T05:48:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "US Inflation Data Key for Fed Bets, Dollar",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T12:11:08+00:00",
      "signal": "neutral"
     },
     {
@@ -128,6 +120,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-23T06:53:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "صعود الدولار مع دعم بيانات التضخم والنمو توقعات رفع الفائدة",
+     "link": "https://www.msn.com/ar-ae/money/news/%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%B9-%D8%AF%D8%B9%D9%85-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/ar-AA2kd49A",
+     "source": "Reuters",
+     "lang": "ar",
+     "published": "2026-12-23T08:47:43+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 143,
+   "stories": 141,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:53:06.843462+00:00",
+ "updated": "2026-12-23T04:55:48.248233+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 58,
+ "count": 57,
  "stories": [
   {
    "id": "7d9619316bc7",
@@ -117,7 +117,7 @@
    "social": false,
    "first_seen": "2026-12-22T20:48:04.363596+00:00",
    "importance": 79,
-   "rank": 27.54
+   "rank": 26.73
   },
   {
    "id": "1327cd11612e",
@@ -149,7 +149,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 81,
-   "rank": 24.79
+   "rank": 24.06
   },
   {
    "id": "bda13959410a",
@@ -178,7 +178,36 @@
    "social": false,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 67,
-   "rank": 20.49
+   "rank": 19.88
+  },
+  {
+   "id": "88b3db912982",
+   "title": "QNB Egypt to issue debut EGP 15bln sustainability bonds",
+   "link": "https://www.zawya.com/en/business/bonds/qnb-egypt-to-issue-debut-egp-15bln-sustainability-bonds-3137411",
+   "summary": "QNB Egypt plans to issue sustainability bonds worth up to EGP 15 billion ($311 million), with the European Bank for Reconstruction and Development (EBRD) subscribing to the issuance. Create a free ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Reserves & debt",
+    "Banking sector"
+   ],
+   "published": "2026-12-22T19:15:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 23.17,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (Zawya (LSEG)): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-23T04:55:48.248233+00:00",
+   "importance": 65,
+   "rank": 17.52
   },
   {
    "id": "757030c3cdc1",
@@ -208,7 +237,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 72,
-   "rank": 15.9
+   "rank": 15.43
   },
   {
    "id": "edbc085cfb7f",
@@ -239,7 +268,7 @@
    "social": false,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 61,
-   "rank": 14.89
+   "rank": 14.45
   },
   {
    "id": "fcf28ac78ca8",
@@ -270,7 +299,36 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 68,
-   "rank": 14.05
+   "rank": 13.64
+  },
+  {
+   "id": "356a870eec7f",
+   "title": "The EBRD is set to buy all EGP 15 bn of QNB Egypt’s sustainability bonds",
+   "link": "https://enterpriseam.com/egypt/2026/12/23/the-ebrd-is-set-to-buy-all-egp-15-bn-of-qnb-egypts-sustainability-bonds/",
+   "summary": "It’s the EBRD’s largest local-currency investment in Egypt and the first issue under a QNB Egypt program worth up to EGP 50 bn ...",
+   "source": "Enterprise",
+   "lang": "en",
+   "topics": [
+    "Reserves & debt",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-22T16:01:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 19.7,
+   "plausibility": 65,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (Enterprise): +20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-23T04:55:48.248233+00:00",
+   "importance": 59,
+   "rank": 13.57
   },
   {
    "id": "1444cc1a61dc",
@@ -299,7 +357,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 54,
-   "rank": 13.56
+   "rank": 13.16
   },
   {
    "id": "3547d7b55956",
@@ -328,7 +386,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 63,
-   "rank": 12.78
+   "rank": 12.4
   },
   {
    "id": "7b25c025a548",
@@ -356,7 +414,7 @@
    "social": false,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 58,
-   "rank": 11.47
+   "rank": 11.13
   },
   {
    "id": "cfc33b9a764e",
@@ -393,7 +451,7 @@
    "social": false,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 64,
-   "rank": 11.37
+   "rank": 11.03
   },
   {
    "id": "0b709e2af025",
@@ -423,7 +481,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 70,
-   "rank": 10.47
+   "rank": 10.16
   },
   {
    "id": "00c84a0ee50b",
@@ -453,7 +511,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 54,
-   "rank": 8.97
+   "rank": 8.71
   },
   {
    "id": "a87871ac7a64",
@@ -481,7 +539,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 49,
-   "rank": 7.89
+   "rank": 7.66
   },
   {
    "id": "753b8d541fe3",
@@ -509,7 +567,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 36,
-   "rank": 7.39
+   "rank": 7.17
   },
   {
    "id": "30616cc17221",
@@ -539,7 +597,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 63,
-   "rank": 7.17
+   "rank": 6.96
   },
   {
    "id": "a34aadf381e6",
@@ -568,7 +626,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 34,
-   "rank": 6.99
+   "rank": 6.79
   },
   {
    "id": "ac50331d3027",
@@ -597,7 +655,7 @@
    "social": false,
    "first_seen": "2026-12-21T19:48:03.718148+00:00",
    "importance": 55,
-   "rank": 6.87
+   "rank": 6.67
   },
   {
    "id": "fad257c708ee",
@@ -625,7 +683,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 39,
-   "rank": 6.34
+   "rank": 6.15
   },
   {
    "id": "1dbf382f5546",
@@ -653,7 +711,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 44,
-   "rank": 6.2
+   "rank": 6.02
   },
   {
    "id": "f77633f1f8b5",
@@ -680,7 +738,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 45,
-   "rank": 6.1
+   "rank": 5.92
   },
   {
    "id": "ed76eaf87e29",
@@ -711,7 +769,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 54,
-   "rank": 6.03
+   "rank": 5.85
   },
   {
    "id": "84c137b72ffb",
@@ -740,7 +798,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 46,
-   "rank": 5.93
+   "rank": 5.75
   },
   {
    "id": "66105daeffd2",
@@ -771,7 +829,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 64,
-   "rank": 5.42
+   "rank": 5.26
   },
   {
    "id": "f544a4224a73",
@@ -806,7 +864,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 42,
-   "rank": 5.28
+   "rank": 5.12
   },
   {
    "id": "64f8920e00d1",
@@ -835,7 +893,7 @@
    "social": false,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 48,
-   "rank": 4.97
+   "rank": 4.82
   },
   {
    "id": "b2066f9aa7a7",
@@ -863,7 +921,7 @@
    "social": false,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 48,
-   "rank": 4.95
+   "rank": 4.8
   },
   {
    "id": "b481233f006f",
@@ -897,7 +955,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 58,
-   "rank": 4.83
+   "rank": 4.68
   },
   {
    "id": "efba1f20977c",
@@ -928,7 +986,7 @@
    "social": false,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 73,
-   "rank": 4.8
+   "rank": 4.66
   },
   {
    "id": "1494c023c523",
@@ -956,7 +1014,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 34,
-   "rank": 4.32
+   "rank": 4.19
   },
   {
    "id": "864246e56313",
@@ -992,7 +1050,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 55,
-   "rank": 4.02
+   "rank": 3.9
   },
   {
    "id": "178174a3ba1e",
@@ -1030,7 +1088,7 @@
    "social": false,
    "first_seen": "2026-12-20T23:43:43.181154+00:00",
    "importance": 67,
-   "rank": 3.95
+   "rank": 3.83
   },
   {
    "id": "4bbdc8be9c34",
@@ -1059,7 +1117,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 41,
-   "rank": 3.67
+   "rank": 3.56
   },
   {
    "id": "1a78b6f6641b",
@@ -1093,7 +1151,7 @@
    "social": false,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 59,
-   "rank": 3.48
+   "rank": 3.37
   },
   {
    "id": "f0fdec57c504",
@@ -1121,7 +1179,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 39,
-   "rank": 3.1
+   "rank": 3.01
   },
   {
    "id": "b7c39baa3375",
@@ -1149,7 +1207,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 34,
-   "rank": 2.95
+   "rank": 2.87
   },
   {
    "id": "41b8c4f2a280",
@@ -1177,7 +1235,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 26,
-   "rank": 2.95
+   "rank": 2.86
   },
   {
    "id": "8c50198fab13",
@@ -1205,7 +1263,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 36,
-   "rank": 2.91
+   "rank": 2.82
   },
   {
    "id": "9ffb54f3607c",
@@ -1233,7 +1291,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 36,
-   "rank": 2.79
+   "rank": 2.71
   },
   {
    "id": "4a7dd3de1c20",
@@ -1262,7 +1320,7 @@
    "social": false,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 47,
-   "rank": 2.63
+   "rank": 2.55
   },
   {
    "id": "104a09b12e6c",
@@ -1291,7 +1349,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 48,
-   "rank": 2.53
+   "rank": 2.46
   },
   {
    "id": "f1055e30091b",
@@ -1319,7 +1377,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 31,
-   "rank": 2.36
+   "rank": 2.29
   },
   {
    "id": "bf542b1334b5",
@@ -1347,7 +1405,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 41,
-   "rank": 2.32
+   "rank": 2.25
   },
   {
    "id": "2757da0119ce",
@@ -1375,7 +1433,7 @@
    "social": false,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 23,
-   "rank": 2.31
+   "rank": 2.25
   },
   {
    "id": "ef88b088e424",
@@ -1403,7 +1461,7 @@
    "social": false,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 39,
-   "rank": 2.27
+   "rank": 2.2
   },
   {
    "id": "46676feb0a21",
@@ -1431,7 +1489,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 29,
-   "rank": 2.21
+   "rank": 2.14
   },
   {
    "id": "0333fabf5134",
@@ -1459,7 +1517,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 45,
-   "rank": 2.16
+   "rank": 2.09
   },
   {
    "id": "31a7dde288e5",
@@ -1490,7 +1548,7 @@
    "social": false,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 42,
-   "rank": 2.12
+   "rank": 2.06
   },
   {
    "id": "d59fc216bd0d",
@@ -1518,7 +1576,7 @@
    "social": false,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 36,
-   "rank": 2.08
+   "rank": 2.02
   },
   {
    "id": "0f5e777c5177",
@@ -1546,7 +1604,7 @@
    "social": false,
    "first_seen": "2026-12-21T06:40:06.231703+00:00",
    "importance": 36,
-   "rank": 2.03
+   "rank": 1.96
   },
   {
    "id": "2d13f9103482",
@@ -1575,7 +1633,7 @@
    "social": false,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 49,
-   "rank": 1.98
+   "rank": 1.92
   },
   {
    "id": "5265589a2b44",
@@ -1604,7 +1662,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 41,
-   "rank": 1.92
+   "rank": 1.86
   },
   {
    "id": "0ae0eb79b90e",
@@ -1632,7 +1690,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 34,
-   "rank": 1.81
+   "rank": 1.76
   },
   {
    "id": "04e301da14c4",
@@ -1660,35 +1718,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 34,
-   "rank": 1.62
-  },
-  {
-   "id": "c6d667b461c4",
-   "title": "إتش سي تتوقع 3.07 مليار دولار متوسط ترسيات أوراسكوم كونستراكشون سنوياً",
-   "link": "https://www.mubasher.info/news/21593868/%D8%A5%D8%AA%D8%B4-%D8%B3%D9%8A-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-3-07-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D8%B3%D9%8A%D8%A7%D8%AA-%D8%A3%D9%88%D8%B1%D8%A7%D8%B3%D9%83%D9%88%D9%85-%D9%83%D9%88%D9%86%D8%B3%D8%AA%D8%B1%D8%A7%D9%83%D8%B4%D9%88%D9%86-%D8%B3%D9%86%D9%88%D9%8A%D8%A7",
-   "summary": "أصدرت اتش سي لتداول الأوراق المالية تقريراً بحثياً يسلط الضوء على فرص النمو في قطاع التشييد بمصر والأسواق الإقليمية، خاصة في مشروعات البنية التحتية ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Growth & data"
-   ],
-   "published": "2026-12-20T04:04:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 12.8,
-   "plausibility": 60,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (مباشر): +10"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 44,
-   "rank": 1.61
+   "rank": 1.58
   },
   {
    "id": "b952cd33e90f",
@@ -1716,63 +1746,7 @@
    "social": false,
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 34,
-   "rank": 1.34
-  },
-  {
-   "id": "8469dc821b31",
-   "title": "أيام قرطاج السينمائية.. \"التانيت الذهبي\" لـ\"خروج آمن\" من مصر",
-   "link": "https://www.skynewsarabia.com/varieties/1912416-%D8%A3%D9%8A%D8%A7%D9%85-%D9%82%D8%B1%D8%B7%D8%A7%D8%AC-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A%D8%AA-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A-%D9%84-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A2%D9%85%D9%86-%D9%85%D8%B5%D8%B1",
-   "summary": "فاز الفيلم المصري \"خروج آمن\" للمخرج محمد حماد بجائزة \"التانيت الذهبي\" في مسابقة الأفلام الروائية الطويلة بالدورة السابعة والثلاثين لأيام قرطاج السينمائية التي اختتمت يوم السبت في تونس، كما حصد الفيلم جائزة أفضل سيناريو، وتقاسمت بطلته نهى فؤاد جائزة أفضل ممثلة مع الفلسطينية هيام عباس عن دورها في الفيلم الجزائري \"العربي\".",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-20T04:21:52+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 9.25,
-   "plausibility": 55,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (سكاي نيوز عربية): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T04:43:45.589137+00:00",
-   "importance": 34,
-   "rank": 1.17
-  },
-  {
-   "id": "16248525a647",
-   "title": "مفاجأة في المريكاتو الشتوي.. بيراميدز يقترب من ضم أحمد حسن كوكا | تفاصيل المفاوضات",
-   "link": "https://www.elbalad.news/7223774",
-   "summary": "كشف الإعلامي أحمد عبد الباسط عن وجود احتمالية لإتمام صفقة خلال الساعات المقبلة لصالح نادي بيراميدز، تتمثل في التعاقد مع أحمد حسن كوكا، مهاجم منتخب مصر. صدى البلد : المصدر مفاجأة في المريكاتو الشتوي.. بيراميدز يقترب من ضم أحمد حسن كوكا | تفاصيل المفاوضات",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-20T04:00:00+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 9.1,
-   "plausibility": 30,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T04:43:45.589137+00:00",
-   "importance": 34,
-   "rank": 1.14
+   "rank": 1.3
   },
   {
    "id": "8b1cb41d2c50",
@@ -1799,7 +1773,7 @@
    "social": false,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 20,
-   "rank": 1.0
+   "rank": 0.97
   }
  ]
 }

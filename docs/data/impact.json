@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:03:41.012079+00:00",
+ "updated": "2026-12-23T02:03:48.588316+00:00",
  "net": -2,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 48,
+   "stories": 49,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -29,19 +29,19 @@
      "signal": "neutral"
     },
     {
+     "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
+     "link": "https://www.youm7.com/story/2026/12/23/أسعار-الذهب-فى-قطر-تتراجع-وسط-ضغوط-الأسواق-العالمية-وترقب/7665248",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-22T16:01:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-21T23:45:50+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "انخفاض العقود الآجلة لمؤشر ناسداك مع هبوط أسهم التكنولوجيا",
-     "link": "https://alborsanews.com/2026/12/22/2015332",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-22T08:05:11+00:00",
      "signal": "neutral"
     }
    ]
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 63,
+   "stories": 64,
    "evidence": [
+    {
+     "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
+     "link": "https://www.youm7.com/story/2026/12/23/أسعار-الذهب-فى-قطر-تتراجع-وسط-ضغوط-الأسواق-العالمية-وترقب/7665248",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-22T16:01:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "الدولار يهبط مع ترقب التضخم الأمريكي وتوقعات الفائدة",
      "link": "https://www.okaz.com.sa/economy/international/2282157",
@@ -78,14 +86,6 @@
      "lang": "ar",
      "published": "2026-12-22T12:42:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "أسعار “ياميش رمضان” تختبر القوة الشرائية فى الموسم الجديد",
-     "link": "https://alborsanews.com/2026/12/22/2015496",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-22T19:14:04+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 55,
+   "stories": 56,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
+     "link": "https://www.youm7.com/story/2026/12/23/أسعار-الذهب-فى-قطر-تتراجع-وسط-ضغوط-الأسواق-العالمية-وترقب/7665248",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-22T16:01:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-21T23:45:50+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "انخفاض العقود الآجلة لمؤشر ناسداك مع هبوط أسهم التكنولوجيا",
-     "link": "https://alborsanews.com/2026/12/22/2015332",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-22T08:05:11+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 130,
+   "stories": 127,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -209,12 +209,12 @@
      "signal": "neutral"
     },
     {
-     "title": "الاتحاد الأوروبي يخفض الرسوم الجمركية على صادرات فنزويلا غير النفطية",
-     "link": "https://alborsanews.com/2026/12/22/2015340",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-22T08:23:01+00:00",
-     "signal": "neutral"
+     "title": "Oil prices fall slightly after Trump says no Iran attack plan",
+     "link": "https://www.msn.com/en-us/money/economy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/ar-AA2kamyA",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-22T17:57:46+00:00",
+     "signal": "good"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 36,
+   "stories": 35,
    "evidence": [
     {
      "title": "«التموين» تدمج 29 منفذًا لـ«حياة كريمة» في «كاري أون»",
@@ -271,6 +271,14 @@
    "stories": 16,
    "evidence": [
     {
+     "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
+     "link": "https://www.youm7.com/story/2026/12/23/أسعار-الذهب-فى-قطر-تتراجع-وسط-ضغوط-الأسواق-العالمية-وترقب/7665248",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-22T16:01:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "إصدارات الدين الخليجية تتجه للتعافي في 2027 مع تزايد احتياجات إعادة التمويل",
      "link": "https://enterpriseam.com/egypt-ar/2026/12/22/%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d8%ac%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d9%84%d9%84%d8%aa%d8%b9%d8%a7%d9%81%d9%8a-%d9%81/",
      "source": "Enterprise",
@@ -292,14 +300,6 @@
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-22T00:29:18+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Qatar among GCC’s fastest-growing economies in 2027 with projected 10.9% surge: Fitch",
-     "link": "https://www.zawya.com/en/economy/qatar-among-gccs-fastest-growing-economies-in-2027-with-projected-10.9-surge-fitch-3088885",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-21T17:19:00+00:00",
      "signal": "neutral"
     }
    ]

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T01:03:41.012079+00:00",
+ "updated": "2026-12-23T02:03:48.588316+00:00",
  "title": "US economy",
- "count": 390,
+ "count": 394,
  "stories": [
   {
    "id": "4734b3a68506",
@@ -25,7 +25,7 @@
    "base": 39.84,
    "first_seen": "2026-12-23T01:03:41.012079+00:00",
    "importance": 84,
-   "rank": 38.56
+   "rank": 37.46
   },
   {
    "id": "7b7a99a31ec4",
@@ -49,7 +49,31 @@
    "base": 32.12,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 77,
-   "rank": 25.23
+   "rank": 24.51
+  },
+  {
+   "id": "886cf3cb808f",
+   "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
+   "link": "https://www.youm7.com/story/2026/12/23/أسعار-الذهب-فى-قطر-تتراجع-وسط-ضغوط-الأسواق-العالمية-وترقب/7665248",
+   "summary": "انخفضت أسعار الذهب في قطر بالتزامن مع تراجع المعدن النفيس في الأسواق العالمية، وسط استمرار الضغوط الناتجة عن ارتفاع عوائد السندات الأمريكية وصعود الدولار، مع اتجاه المستثمرين إلى متابعة مؤشرات التضخم ...",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates",
+    "US inflation",
+    "Dollar & yields"
+   ],
+   "published": "2026-12-22T16:01:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 28.0,
+   "first_seen": "2026-12-23T02:03:48.588316+00:00",
+   "importance": 72,
+   "rank": 20.95
   },
   {
    "id": "203e75f5066a",
@@ -73,7 +97,7 @@
    "base": 39.0,
    "first_seen": "2026-12-22T01:00:28.352322+00:00",
    "importance": 83,
-   "rank": 18.78
+   "rank": 18.25
   },
   {
    "id": "cfaf60ccdeed",
@@ -97,7 +121,7 @@
    "base": 29.87,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 74,
-   "rank": 18.29
+   "rank": 17.77
   },
   {
    "id": "82c8b54608ca",
@@ -121,7 +145,7 @@
    "base": 24.5,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 67,
-   "rank": 17.64
+   "rank": 17.13
   },
   {
    "id": "1ecb13cdbf89",
@@ -145,7 +169,29 @@
    "base": 28.15,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 72,
-   "rank": 17.33
+   "rank": 16.83
+  },
+  {
+   "id": "22846f2f1040",
+   "title": "Oil prices fall slightly after Trump says no Iran attack plan",
+   "link": "https://www.msn.com/en-us/money/economy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/ar-AA2kamyA",
+   "summary": "Dec 23 (Reuters) - Oil prices fell on Wednesday after US President Donald Trump said there were no plans to attack Iran, a day after violence in the Middle East triggered a surge in prices to ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-22T17:57:46+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 20.25,
+   "first_seen": "2026-12-23T02:03:48.588316+00:00",
+   "importance": 60,
+   "rank": 16.03
   },
   {
    "id": "25c665583580",
@@ -168,7 +214,7 @@
    "base": 22.78,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 64,
-   "rank": 15.74
+   "rank": 15.29
   },
   {
    "id": "7a19cdf89eee",
@@ -191,7 +237,7 @@
    "base": 25.27,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 68,
-   "rank": 15.61
+   "rank": 15.17
   },
   {
    "id": "ad3e73c05d5d",
@@ -214,7 +260,7 @@
    "base": 22.2,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 64,
-   "rank": 15.53
+   "rank": 15.09
   },
   {
    "id": "dccccc34a99c",
@@ -237,7 +283,7 @@
    "base": 16.65,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 53,
-   "rank": 14.91
+   "rank": 14.49
   },
   {
    "id": "cdd3d93b7568",
@@ -260,7 +306,7 @@
    "base": 21.5,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 62,
-   "rank": 14.88
+   "rank": 14.45
   },
   {
    "id": "ae3f9b340ea6",
@@ -294,7 +340,30 @@
    "base": 38.42,
    "first_seen": "2026-12-22T03:52:49.659015+00:00",
    "importance": 83,
-   "rank": 14.79
+   "rank": 14.36
+  },
+  {
+   "id": "6268c6e2d692",
+   "title": "Dollar steadies near 21-month high as US inflation test looms",
+   "link": "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
+   "summary": "The dollar steadied near a 21-month high against major currencies on Wednesday in holiday-thinned trading, ​which investors awaiting US inflation data that may offer the final significant signal this ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "US inflation",
+    "Dollar & yields"
+   ],
+   "published": "2026-12-22T16:01:00+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.0,
+   "first_seen": "2026-12-23T02:03:48.588316+00:00",
+   "importance": 58,
+   "rank": 14.21
   },
   {
    "id": "c4f401b08476",
@@ -316,7 +385,7 @@
    "base": 22.75,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 64,
-   "rank": 14.39
+   "rank": 13.98
   },
   {
    "id": "7af0a23ac438",
@@ -338,7 +407,7 @@
    "base": 16.65,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 53,
-   "rank": 14.07
+   "rank": 13.67
   },
   {
    "id": "4396b134acac",
@@ -361,7 +430,7 @@
    "base": 24.0,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 66,
-   "rank": 13.97
+   "rank": 13.57
   },
   {
    "id": "7890f10d1f5c",
@@ -384,7 +453,30 @@
    "base": 21.5,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 62,
-   "rank": 13.86
+   "rank": 13.46
+  },
+  {
+   "id": "b3debdfd26c8",
+   "title": "Turkish Finance Chief Says Disinflation Hinges on Oil Prices",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/turkish-finance-chief-says-disinflation-hinges-on-oil-prices",
+   "summary": "Turkey can bring inflation down to around 20% by the end of next year if oil prices drop as much as markets expect, Treasury and Finance Minister Mehmet Simsek said.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "US inflation",
+    "Oil & energy"
+   ],
+   "published": "2026-12-22T10:44:35+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 20.88,
+   "first_seen": "2026-12-22T11:19:03.497812+00:00",
+   "importance": 61,
+   "rank": 13.41
   },
   {
    "id": "d64083d48142",
@@ -406,7 +498,7 @@
    "base": 18.2,
    "first_seen": "2026-12-22T15:51:43.710340+00:00",
    "importance": 56,
-   "rank": 13.7
+   "rank": 13.31
   },
   {
    "id": "df085c4a55a1",
@@ -428,7 +520,7 @@
    "base": 16.5,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 53,
-   "rank": 12.92
+   "rank": 12.55
   },
   {
    "id": "0a00b9ac76f7",
@@ -450,7 +542,35 @@
    "base": 16.5,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 53,
-   "rank": 12.89
+   "rank": 12.52
+  },
+  {
+   "id": "6fe522995d58",
+   "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices",
+   "link": "https://www.msn.com/en-us/money/top-stocks/stocks-slide-as-ai-sentiment-falters-again-middle-east-attacks-push-up-oil-prices/ar-AA2k9trV",
+   "summary": "By Shashwat Chauhan and Pete Schroeder Dec 22 (Reuters) - Wall Street retreated on Tuesday on worries about the AI trade after the US House of Representatives approved broad chip export-control ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Oil & energy",
+    "Markets"
+   ],
+   "published": "2026-12-22T09:19:35+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "Reuters",
+     "link": "https://www.msn.com/en-gb/money/economy/oil-prices-up-more-than-3-on-escalating-middle-east-attacks/ar-AA2k9rOt"
+    }
+   ],
+   "rumor": null,
+   "base": 19.84,
+   "first_seen": "2026-12-22T19:53:10.990323+00:00",
+   "importance": 59,
+   "rank": 12.24
   },
   {
    "id": "8bffd5954bfd",
@@ -472,7 +592,7 @@
    "base": 20.1,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 60,
-   "rank": 12.56
+   "rank": 12.2
   },
   {
    "id": "880b7e68e956",
@@ -494,7 +614,7 @@
    "base": 18.0,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 56,
-   "rank": 12.53
+   "rank": 12.17
   },
   {
    "id": "f9c94fba7615",
@@ -517,21 +637,22 @@
    "base": 20.88,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 61,
-   "rank": 12.5
+   "rank": 12.14
   },
   {
    "id": "4fd1cd29485a",
-   "title": "Oil prices up more than 3% on escalating Middle East attacks",
-   "link": "https://www.msn.com/en-gb/money/economy/oil-prices-up-more-than-3-on-escalating-middle-east-attacks/ar-AA2k9rOt",
-   "summary": "By Seher Dareen and Laila Kearney LONDON/NEW YORK, Dec 22 (Reuters) - Oil prices jumped by more than 3% on Tuesday after Yemen's Houthis said they had attacked Saudi energy facilities, while Iran's ...",
-   "source": "Reuters",
+   "title": "Escalation of Tanker Attacks in the Middle East Supports Crude Oil Prices",
+   "link": "https://finance.yahoo.com/energy/articles/escalation-tanker-attacks-middle-east-163227188.html",
+   "summary": "February WTI crude oil (CLG27 ) is up +2.80 (+3.43%) today, and February RBOB gasoline (RBG27 ) is up +0.0408 (+1.65%). Crude oil and gasoline prices are soaring today, posting 2.5-week highs.",
+   "source": "Yahoo Finance",
    "lang": "en",
    "topics": [
     "Oil & energy"
    ],
    "published": "2026-12-22T06:43:00+00:00",
    "sources": [
-    "Reuters"
+    "Reuters",
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
@@ -539,7 +660,7 @@
    "base": 20.88,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 61,
-   "rank": 12.29
+   "rank": 11.94
   },
   {
    "id": "e2e0337b2108",
@@ -562,30 +683,7 @@
    "base": 25.46,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 69,
-   "rank": 12.26
-  },
-  {
-   "id": "b3debdfd26c8",
-   "title": "Turkish Finance Chief Says Disinflation Hinges on Oil Prices",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/turkish-finance-chief-says-disinflation-hinges-on-oil-prices",
-   "summary": "Turkey can bring inflation down to around 20% by the end of next year if oil prices drop as much as markets expect, Treasury and Finance Minister Mehmet Simsek said.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "US inflation",
-    "Oil & energy"
-   ],
-   "published": "2026-12-22T10:44:35+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 18.38,
-   "first_seen": "2026-12-22T11:19:03.497812+00:00",
-   "importance": 57,
-   "rank": 12.15
+   "rank": 11.91
   },
   {
    "id": "9256e3e95a37",
@@ -607,13 +705,13 @@
    "base": 16.5,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 53,
-   "rank": 12.14
+   "rank": 11.8
   },
   {
    "id": "6e995fb4e0fa",
-   "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
+   "title": "Asian Stocks Swing on Uncertainty Over Chip Curbs: Markets Wrap",
    "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-   "summary": "Asian stocks opened higher and US equity futures rose after President Donald Trump signaled skepticism toward a congressional bill tightening US chip export controls.",
+   "summary": "Asian stocks were mixed after President Donald Trump signaled skepticism toward a congressional bill tightening US chip export controls.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
@@ -629,39 +727,7 @@
    "base": 12.75,
    "first_seen": "2026-12-23T01:03:41.012079+00:00",
    "importance": 44,
-   "rank": 11.7
-  },
-  {
-   "id": "6fe522995d58",
-   "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices",
-   "link": "https://www.msn.com/en-us/money/top-stocks/stocks-slide-as-ai-sentiment-falters-again-middle-east-attacks-push-up-oil-prices/ar-AA2k9trV",
-   "summary": "By Shashwat Chauhan and Pete Schroeder Dec 22 (Reuters) - Wall Street retreated on Tuesday on worries about the AI trade after the US House of Representatives approved broad chip export-control ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Oil & energy",
-    "Markets"
-   ],
-   "published": "2026-12-22T09:19:35+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-ca/money/economy/oil-prices-jump-3-on-escalating-middle-east-attacks/ar-AA2k8EAo"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-ca/news/other/oil-prices-up-more-than-3-on-escalating-middle-east-attacks/ar-AA2k97lX"
-    }
-   ],
-   "rumor": null,
-   "base": 18.38,
-   "first_seen": "2026-12-22T19:53:10.990323+00:00",
-   "importance": 57,
-   "rank": 11.67
+   "rank": 11.37
   },
   {
    "id": "5ce37f23d3ad",
@@ -684,7 +750,7 @@
    "base": 23.55,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 66,
-   "rank": 10.81
+   "rank": 10.5
   },
   {
    "id": "ab3138a6a75b",
@@ -706,7 +772,7 @@
    "base": 17.0,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 54,
-   "rank": 10.57
+   "rank": 10.27
   },
   {
    "id": "c33d3b958b98",
@@ -729,7 +795,7 @@
    "base": 14.5,
    "first_seen": "2026-12-22T22:42:48.253550+00:00",
    "importance": 48,
-   "rank": 10.53
+   "rank": 10.23
   },
   {
    "id": "b530f71b3b23",
@@ -752,7 +818,7 @@
    "base": 18.7,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 57,
-   "rank": 10.48
+   "rank": 10.18
   },
   {
    "id": "8d6a5402fe75",
@@ -774,7 +840,7 @@
    "base": 16.65,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 53,
-   "rank": 10.35
+   "rank": 10.05
   },
   {
    "id": "0b71adb7e4ee",
@@ -797,7 +863,7 @@
    "base": 20.3,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 60,
-   "rank": 10.05
+   "rank": 9.76
   },
   {
    "id": "fb322e154f74",
@@ -827,7 +893,7 @@
    "base": 26.09,
    "first_seen": "2026-12-22T02:04:06.891382+00:00",
    "importance": 69,
-   "rank": 10.04
+   "rank": 9.75
   },
   {
    "id": "6df0f13eed88",
@@ -850,7 +916,7 @@
    "base": 18.38,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 57,
-   "rank": 9.92
+   "rank": 9.64
   },
   {
    "id": "52d4f597562c",
@@ -872,7 +938,7 @@
    "base": 14.0,
    "first_seen": "2026-12-22T20:48:04.363596+00:00",
    "importance": 47,
-   "rank": 9.74
+   "rank": 9.47
   },
   {
    "id": "19484f0da702",
@@ -894,7 +960,7 @@
    "base": 16.0,
    "first_seen": "2026-12-22T22:42:48.253550+00:00",
    "importance": 52,
-   "rank": 9.65
+   "rank": 9.37
   },
   {
    "id": "55b97c793dde",
@@ -917,7 +983,7 @@
    "base": 16.5,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 53,
-   "rank": 9.64
+   "rank": 9.37
   },
   {
    "id": "9c50af1de3e8",
@@ -941,7 +1007,7 @@
    "base": 26.5,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 70,
-   "rank": 9.63
+   "rank": 9.35
   },
   {
    "id": "764ab2d71d44",
@@ -963,7 +1029,7 @@
    "base": 12.75,
    "first_seen": "2026-12-22T15:51:43.710340+00:00",
    "importance": 44,
-   "rank": 9.56
+   "rank": 9.29
   },
   {
    "id": "8898688469d5",
@@ -992,7 +1058,7 @@
    "base": 24.7,
    "first_seen": "2026-12-22T07:04:30.480216+00:00",
    "importance": 67,
-   "rank": 9.51
+   "rank": 9.24
   },
   {
    "id": "e7f72bbbaa46",
@@ -1014,7 +1080,7 @@
    "base": 21.5,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 62,
-   "rank": 9.42
+   "rank": 9.15
   },
   {
    "id": "b7f095c51183",
@@ -1036,7 +1102,7 @@
    "base": 15.55,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 51,
-   "rank": 9.41
+   "rank": 9.14
   },
   {
    "id": "380853316af8",
@@ -1058,7 +1124,7 @@
    "base": 26.05,
    "first_seen": "2026-12-21T13:08:02.954135+00:00",
    "importance": 69,
-   "rank": 9.21
+   "rank": 8.95
   },
   {
    "id": "55522f2c6a9d",
@@ -1081,7 +1147,7 @@
    "base": 17.12,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 54,
-   "rank": 9.07
+   "rank": 8.81
   },
   {
    "id": "2f79019f37db",
@@ -1105,7 +1171,7 @@
    "base": 30.46,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 75,
-   "rank": 8.98
+   "rank": 8.72
   },
   {
    "id": "328970a60987",
@@ -1127,7 +1193,7 @@
    "base": 15.5,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 51,
-   "rank": 8.97
+   "rank": 8.71
   },
   {
    "id": "d978a9af6e75",
@@ -1149,7 +1215,7 @@
    "base": 15.0,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 49,
-   "rank": 8.9
+   "rank": 8.65
   },
   {
    "id": "f70c8717e348",
@@ -1172,7 +1238,7 @@
    "base": 26.5,
    "first_seen": "2026-12-21T21:44:15.345859+00:00",
    "importance": 70,
-   "rank": 8.79
+   "rank": 8.54
   },
   {
    "id": "e11c2a5db9b3",
@@ -1195,7 +1261,7 @@
    "base": 20.1,
    "first_seen": "2026-12-22T05:53:09.270628+00:00",
    "importance": 60,
-   "rank": 8.73
+   "rank": 8.48
   },
   {
    "id": "acf86dab2888",
@@ -1217,7 +1283,7 @@
    "base": 19.6,
    "first_seen": "2026-12-21T21:44:15.345859+00:00",
    "importance": 59,
-   "rank": 8.72
+   "rank": 8.47
   },
   {
    "id": "d6770dd07072",
@@ -1239,7 +1305,7 @@
    "base": 12.75,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 44,
-   "rank": 8.71
+   "rank": 8.46
   },
   {
    "id": "6e6575f49e31",
@@ -1261,7 +1327,7 @@
    "base": 17.75,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 55,
-   "rank": 8.59
+   "rank": 8.34
   },
   {
    "id": "6b179d7d9b2f",
@@ -1284,7 +1350,7 @@
    "base": 11.47,
    "first_seen": "2026-12-22T15:51:43.710340+00:00",
    "importance": 41,
-   "rank": 8.58
+   "rank": 8.33
   },
   {
    "id": "233f6e4e5525",
@@ -1307,7 +1373,7 @@
    "base": 19.0,
    "first_seen": "2026-12-22T05:53:09.270628+00:00",
    "importance": 58,
-   "rank": 8.55
+   "rank": 8.3
   },
   {
    "id": "a802449058dc",
@@ -1330,7 +1396,7 @@
    "base": 18.38,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 57,
-   "rank": 8.44
+   "rank": 8.2
   },
   {
    "id": "0a2943100aa0",
@@ -1353,7 +1419,7 @@
    "base": 19.0,
    "first_seen": "2026-12-21T21:44:15.345859+00:00",
    "importance": 58,
-   "rank": 8.41
+   "rank": 8.17
   },
   {
    "id": "436d86ac0dd6",
@@ -1375,7 +1441,7 @@
    "base": 11.7,
    "first_seen": "2026-12-22T20:48:04.363596+00:00",
    "importance": 41,
-   "rank": 8.14
+   "rank": 7.91
   },
   {
    "id": "f18d67a0c9e0",
@@ -1397,7 +1463,7 @@
    "base": 12.25,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 43,
-   "rank": 8.08
+   "rank": 7.85
   },
   {
    "id": "824493a89862",
@@ -1419,7 +1485,7 @@
    "base": 12.0,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 42,
-   "rank": 8.0
+   "rank": 7.77
   },
   {
    "id": "2ae5c108f485",
@@ -1442,7 +1508,7 @@
    "base": 14.5,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 48,
-   "rank": 7.96
+   "rank": 7.73
   },
   {
    "id": "16e308de62f0",
@@ -1466,7 +1532,7 @@
    "base": 25.46,
    "first_seen": "2026-12-22T02:04:06.891382+00:00",
    "importance": 69,
-   "rank": 7.91
+   "rank": 7.68
   },
   {
    "id": "8c6547ec6230",
@@ -1488,7 +1554,7 @@
    "base": 10.25,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 37,
-   "rank": 7.8
+   "rank": 7.58
   },
   {
    "id": "36a4e37eae9e",
@@ -1510,7 +1576,7 @@
    "base": 12.0,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 42,
-   "rank": 7.79
+   "rank": 7.57
   },
   {
    "id": "3d58c1f0c91b",
@@ -1534,7 +1600,7 @@
    "base": 24.7,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 67,
-   "rank": 7.75
+   "rank": 7.53
   },
   {
    "id": "56207787bc42",
@@ -1556,7 +1622,7 @@
    "base": 11.0,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 39,
-   "rank": 7.71
+   "rank": 7.49
   },
   {
    "id": "0de76f148fca",
@@ -1578,7 +1644,7 @@
    "base": 11.35,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 40,
-   "rank": 7.41
+   "rank": 7.2
   },
   {
    "id": "401c9a367a74",
@@ -1602,7 +1668,7 @@
    "base": 21.9,
    "first_seen": "2026-12-21T19:48:03.718148+00:00",
    "importance": 63,
-   "rank": 7.4
+   "rank": 7.19
   },
   {
    "id": "3d8eace43bbf",
@@ -1625,7 +1691,7 @@
    "base": 21.5,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 62,
-   "rank": 7.37
+   "rank": 7.16
   },
   {
    "id": "dafd6dc9ae56",
@@ -1648,7 +1714,7 @@
    "base": 15.88,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 51,
-   "rank": 7.29
+   "rank": 7.08
   },
   {
    "id": "6c0b72f3af36",
@@ -1670,7 +1736,7 @@
    "base": 10.25,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 37,
-   "rank": 7.27
+   "rank": 7.06
   },
   {
    "id": "6e540df01ac8",
@@ -1692,7 +1758,7 @@
    "base": 11.5,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 41,
-   "rank": 7.26
+   "rank": 7.05
   },
   {
    "id": "23c52a7ee26b",
@@ -1714,7 +1780,7 @@
    "base": 17.75,
    "first_seen": "2026-12-21T18:52:31.468501+00:00",
    "importance": 55,
-   "rank": 7.2
+   "rank": 7.0
   },
   {
    "id": "5430c36f3454",
@@ -1738,7 +1804,7 @@
    "base": 22.15,
    "first_seen": "2026-12-21T18:52:31.468501+00:00",
    "importance": 63,
-   "rank": 7.19
+   "rank": 6.98
   },
   {
    "id": "e1928ce3d144",
@@ -1760,7 +1826,7 @@
    "base": 11.35,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 40,
-   "rank": 7.17
+   "rank": 6.97
   },
   {
    "id": "92c94af99e83",
@@ -1782,7 +1848,7 @@
    "base": 12.8,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 44,
-   "rank": 7.03
+   "rank": 6.83
   },
   {
    "id": "34e16a70d7c3",
@@ -1804,7 +1870,7 @@
    "base": 12.0,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 42,
-   "rank": 6.95
+   "rank": 6.75
   },
   {
    "id": "66c622ad2951",
@@ -1827,7 +1893,7 @@
    "base": 19.62,
    "first_seen": "2026-12-21T13:08:02.954135+00:00",
    "importance": 59,
-   "rank": 6.88
+   "rank": 6.68
   },
   {
    "id": "6ea3aab1c427",
@@ -1849,7 +1915,7 @@
    "base": 12.25,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 43,
-   "rank": 6.8
+   "rank": 6.6
   },
   {
    "id": "ebebe5d0353c",
@@ -1872,7 +1938,7 @@
    "base": 12.75,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 44,
-   "rank": 6.79
+   "rank": 6.59
   },
   {
    "id": "3f327e654ba7",
@@ -1894,7 +1960,7 @@
    "base": 17.75,
    "first_seen": "2026-12-21T17:44:48.413967+00:00",
    "importance": 55,
-   "rank": 6.74
+   "rank": 6.54
   },
   {
    "id": "00ec363d8815",
@@ -1916,7 +1982,29 @@
    "base": 11.5,
    "first_seen": "2026-12-22T15:51:43.710340+00:00",
    "importance": 41,
-   "rank": 6.62
+   "rank": 6.43
+  },
+  {
+   "id": "14c81f3b99ea",
+   "title": "أسهم الرقائق الأمريكية تهبط 6% وسط مخاوف قيود التصدير إلى الصين",
+   "link": "https://alborsanews.com/2026/12/22/2015536",
+   "summary": "تراجعت أسهم شركات الرقائق في بورصة “وول ستريت” خلال تعاملات اليوم الثلاثاء، وسط مخاوف المستثمرين من تداعيات تشديد القيود الأمريكية على صادرات أشباه الموصلات المتقدمة إلى الصين. وهبط مؤشر “فيلادلفيا لأشباه الموصلات” (SOX) –الذي يتتبع أداء كبرى شركات صناعة وتصميم الرقائق في السوق الأمريكية– بنسبة 5.9% ليصل إلى مستوى 9531 نقطة. وتصدر سهم “مارفيل تكنولوجي” […] المقال أسهم الرقائق الأمريكية تهبط 6% وسط",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-22T09:38:34+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.26,
+   "first_seen": "2026-12-22T10:24:47.334334+00:00",
+   "importance": 37,
+   "rank": 6.39
   },
   {
    "id": "0cebfa8bae1b",
@@ -1938,7 +2026,7 @@
    "base": 10.25,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 37,
-   "rank": 6.57
+   "rank": 6.38
   },
   {
    "id": "ff661ebb7b4f",
@@ -1960,7 +2048,7 @@
    "base": 14.0,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 47,
-   "rank": 6.53
+   "rank": 6.34
   },
   {
    "id": "37f7c39ece5b",
@@ -1982,7 +2070,7 @@
    "base": 11.0,
    "first_seen": "2026-12-22T15:51:43.710340+00:00",
    "importance": 39,
-   "rank": 6.46
+   "rank": 6.28
   },
   {
    "id": "31a023f2b4a5",
@@ -2001,29 +2089,12 @@
     "Yahoo Finance"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-ca/news/other/oil-prices-up-more-than-3-on-escalating-middle-east-attacks/ar-AA2k97lX"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-gb/money/economy/oil-prices-up-more-than-3-on-escalating-middle-east-attacks/ar-AA2k9rOt"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-us/money/top-stocks/wall-street-lower-on-ai-worries-middle-east-attacks-push-up-oil-prices/ar-AA2k8MSG"
-    },
-    {
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/energy/articles/escalation-tanker-attacks-middle-east-163227188.html"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 20.65,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 61,
-   "rank": 6.42
+   "rank": 6.23
   },
   {
    "id": "78b7e6dfacd3",
@@ -2045,7 +2116,7 @@
    "base": 9.0,
    "first_seen": "2026-12-22T22:42:48.253550+00:00",
    "importance": 34,
-   "rank": 6.41
+   "rank": 6.23
   },
   {
    "id": "f3daca0753d0",
@@ -2068,7 +2139,7 @@
    "base": 29.21,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 73,
-   "rank": 6.38
+   "rank": 6.2
   },
   {
    "id": "e2ee7c718248",
@@ -2090,7 +2161,7 @@
    "base": 11.0,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 39,
-   "rank": 6.26
+   "rank": 6.09
   },
   {
    "id": "28ea41a15e15",
@@ -2112,7 +2183,7 @@
    "base": 11.0,
    "first_seen": "2026-12-22T15:51:43.710340+00:00",
    "importance": 39,
-   "rank": 6.25
+   "rank": 6.07
   },
   {
    "id": "9df60b038020",
@@ -2134,29 +2205,7 @@
    "base": 11.0,
    "first_seen": "2026-12-22T20:48:04.363596+00:00",
    "importance": 39,
-   "rank": 6.25
-  },
-  {
-   "id": "14c81f3b99ea",
-   "title": "أسهم الرقائق الأمريكية تهبط 6% وسط مخاوف قيود التصدير إلى الصين",
-   "link": "https://alborsanews.com/2026/12/22/2015536",
-   "summary": "تراجعت أسهم شركات الرقائق في بورصة “وول ستريت” خلال تعاملات اليوم الثلاثاء، وسط مخاوف المستثمرين من تداعيات تشديد القيود الأمريكية على صادرات أشباه الموصلات المتقدمة إلى الصين. وهبط مؤشر “فيلادلفيا لأشباه الموصلات” (SOX) –الذي يتتبع أداء كبرى شركات صناعة وتصميم الرقائق في السوق الأمريكية– بنسبة 5.9% ليصل إلى مستوى 9531 نقطة. وتصدر سهم “مارفيل تكنولوجي” […] المقال أسهم الرقائق الأمريكية تهبط 6% وسط",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-22T09:38:34+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-22T10:24:47.334334+00:00",
-   "importance": 36,
-   "rank": 6.25
+   "rank": 6.07
   },
   {
    "id": "9ab8f8e0b82f",
@@ -2180,7 +2229,7 @@
    "base": 19.52,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 59,
-   "rank": 6.21
+   "rank": 6.04
   },
   {
    "id": "68ca5089ae8d",
@@ -2202,7 +2251,7 @@
    "base": 11.0,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 39,
-   "rank": 6.21
+   "rank": 6.03
   },
   {
    "id": "17738b1b7411",
@@ -2224,7 +2273,7 @@
    "base": 16.5,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 53,
-   "rank": 6.13
+   "rank": 5.96
   },
   {
    "id": "46146025882b",
@@ -2246,7 +2295,7 @@
    "base": 16.01,
    "first_seen": "2026-12-22T07:04:30.480216+00:00",
    "importance": 52,
-   "rank": 6.11
+   "rank": 5.93
   },
   {
    "id": "49944b6b1b96",
@@ -2270,7 +2319,7 @@
    "base": 28.66,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 73,
-   "rank": 6.03
+   "rank": 5.86
   },
   {
    "id": "12bf5c99ccc4",
@@ -2292,7 +2341,7 @@
    "base": 11.7,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 41,
-   "rank": 6.01
+   "rank": 5.84
   },
   {
    "id": "bc16e8a5ae2b",
@@ -2318,7 +2367,7 @@
    "base": 31.2,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 76,
-   "rank": 6.0
+   "rank": 5.83
   },
   {
    "id": "110de909b90a",
@@ -2341,7 +2390,7 @@
    "base": 17.12,
    "first_seen": "2026-12-21T21:44:15.345859+00:00",
    "importance": 54,
-   "rank": 5.99
+   "rank": 5.82
   },
   {
    "id": "fc25956749d5",
@@ -2363,7 +2412,7 @@
    "base": 10.25,
    "first_seen": "2026-12-22T07:04:30.480216+00:00",
    "importance": 37,
-   "rank": 5.95
+   "rank": 5.78
   },
   {
    "id": "84c137b72ffb",
@@ -2385,7 +2434,7 @@
    "base": 12.4,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 43,
-   "rank": 5.93
+   "rank": 5.76
   },
   {
    "id": "2cf87685310d",
@@ -2408,7 +2457,7 @@
    "base": 15.5,
    "first_seen": "2026-12-22T05:53:09.270628+00:00",
    "importance": 51,
-   "rank": 5.81
+   "rank": 5.64
   },
   {
    "id": "0429a474046a",
@@ -2430,7 +2479,7 @@
    "base": 11.35,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 40,
-   "rank": 5.8
+   "rank": 5.63
   },
   {
    "id": "de8f0ba8a16f",
@@ -2452,7 +2501,7 @@
    "base": 17.05,
    "first_seen": "2026-12-21T11:39:49.822255+00:00",
    "importance": 54,
-   "rank": 5.76
+   "rank": 5.6
   },
   {
    "id": "66105daeffd2",
@@ -2478,7 +2527,7 @@
    "base": 22.0,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 63,
-   "rank": 5.75
+   "rank": 5.59
   },
   {
    "id": "166ccef4bf2c",
@@ -2503,7 +2552,7 @@
    "base": 27.2,
    "first_seen": "2026-12-21T17:44:48.413967+00:00",
    "importance": 71,
-   "rank": 5.72
+   "rank": 5.56
   },
   {
    "id": "b30416fc6341",
@@ -2528,7 +2577,7 @@
    "base": 26.5,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 70,
-   "rank": 5.72
+   "rank": 5.56
   },
   {
    "id": "3c2f333dd664",
@@ -2551,7 +2600,7 @@
    "base": 20.25,
    "first_seen": "2026-12-21T14:05:00.486382+00:00",
    "importance": 60,
-   "rank": 5.64
+   "rank": 5.48
   },
   {
    "id": "0c403121e5a8",
@@ -2574,7 +2623,7 @@
    "base": 21.71,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 63,
-   "rank": 5.64
+   "rank": 5.48
   },
   {
    "id": "84d5867e41ec",
@@ -2596,7 +2645,7 @@
    "base": 9.0,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 34,
-   "rank": 5.63
+   "rank": 5.47
   },
   {
    "id": "517b98254a0d",
@@ -2618,7 +2667,7 @@
    "base": 9.75,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 36,
-   "rank": 5.56
+   "rank": 5.4
   },
   {
    "id": "712101857f20",
@@ -2640,7 +2689,7 @@
    "base": 15.25,
    "first_seen": "2026-12-22T01:00:28.352322+00:00",
    "importance": 50,
-   "rank": 5.55
+   "rank": 5.39
   },
   {
    "id": "34a0d0460ed6",
@@ -2663,7 +2712,7 @@
    "base": 15.6,
    "first_seen": "2026-12-21T22:43:39.450194+00:00",
    "importance": 51,
-   "rank": 5.38
+   "rank": 5.23
   },
   {
    "id": "1833f3f39969",
@@ -2686,7 +2735,7 @@
    "base": 17.22,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 54,
-   "rank": 5.36
+   "rank": 5.2
   },
   {
    "id": "9fb9a033c0f1",
@@ -2708,7 +2757,7 @@
    "base": 12.05,
    "first_seen": "2026-12-22T05:53:09.270628+00:00",
    "importance": 42,
-   "rank": 5.34
+   "rank": 5.19
   },
   {
    "id": "f7f9ecd8f6a8",
@@ -2731,7 +2780,7 @@
    "base": 19.5,
    "first_seen": "2026-12-21T13:08:02.954135+00:00",
    "importance": 59,
-   "rank": 5.31
+   "rank": 5.16
   },
   {
    "id": "5a55a6856d35",
@@ -2753,7 +2802,7 @@
    "base": 12.4,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 43,
-   "rank": 5.29
+   "rank": 5.14
   },
   {
    "id": "2edf8e14d5aa",
@@ -2775,7 +2824,7 @@
    "base": 12.75,
    "first_seen": "2026-12-22T02:56:05.579074+00:00",
    "importance": 44,
-   "rank": 5.26
+   "rank": 5.11
   },
   {
    "id": "9af82797a037",
@@ -2797,7 +2846,7 @@
    "base": 6.2,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 25,
-   "rank": 5.18
+   "rank": 5.04
   },
   {
    "id": "85b0841fa686",
@@ -2819,7 +2868,7 @@
    "base": 10.06,
    "first_seen": "2026-12-22T22:42:48.253550+00:00",
    "importance": 37,
-   "rank": 5.17
+   "rank": 5.03
   },
   {
    "id": "bd3284b40290",
@@ -2841,7 +2890,29 @@
    "base": 11.0,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 39,
-   "rank": 5.13
+   "rank": 4.99
+  },
+  {
+   "id": "603f32fb3e74",
+   "title": "\"ناسداك\" يتراجع وسط موجة بيع لأسهم الرقائق الأمريكية",
+   "link": "https://www.mubasher.info/news/4719701/%D9%86%D8%A7%D8%B3%D8%AF%D8%A7%D9%83-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B3%D8%B7-%D9%85%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D8%B9-%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+   "summary": "مباشر- تراجعت مؤشرات الأسهم الأمريكية في مستهل تعاملات اليوم الثلاثاء، مع اتجاه المستثمرين إلى التخارج من أسهم شركات أشباه الموصلات، وسط مخاوف بشأن قيود تصدير ...",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-22T06:43:00+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 8.7,
+   "first_seen": "2026-12-23T02:03:48.588316+00:00",
+   "importance": 33,
+   "rank": 4.98
   },
   {
    "id": "3bb08aa03eea",
@@ -2865,7 +2936,7 @@
    "base": 20.52,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 61,
-   "rank": 5.12
+   "rank": 4.97
   },
   {
    "id": "c5e146cadb15",
@@ -2887,7 +2958,7 @@
    "base": 11.0,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 39,
-   "rank": 5.1
+   "rank": 4.95
   },
   {
    "id": "6fedc32414d2",
@@ -2910,7 +2981,7 @@
    "base": 15.5,
    "first_seen": "2026-12-22T03:52:49.659015+00:00",
    "importance": 51,
-   "rank": 5.06
+   "rank": 4.92
   },
   {
    "id": "417cfa67be88",
@@ -2933,7 +3004,7 @@
    "base": 14.5,
    "first_seen": "2026-12-22T03:52:49.659015+00:00",
    "importance": 48,
-   "rank": 5.05
+   "rank": 4.91
   },
   {
    "id": "f6b721e743a4",
@@ -2955,7 +3026,7 @@
    "base": 9.0,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 34,
-   "rank": 5.04
+   "rank": 4.9
   },
   {
    "id": "8e70c351f03d",
@@ -2983,7 +3054,7 @@
    "base": 13.34,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 45,
-   "rank": 5.03
+   "rank": 4.89
   },
   {
    "id": "92be3c911878",
@@ -3005,7 +3076,7 @@
    "base": 11.0,
    "first_seen": "2026-12-22T07:04:30.480216+00:00",
    "importance": 39,
-   "rank": 5.01
+   "rank": 4.87
   },
   {
    "id": "4d678d7f351b",
@@ -3028,7 +3099,7 @@
    "base": 14.17,
    "first_seen": "2026-12-22T03:52:49.659015+00:00",
    "importance": 47,
-   "rank": 4.97
+   "rank": 4.83
   },
   {
    "id": "1b5a56216695",
@@ -3052,7 +3123,7 @@
    "base": 25.88,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 69,
-   "rank": 4.95
+   "rank": 4.81
   },
   {
    "id": "1ebcfa9e8521",
@@ -3075,7 +3146,7 @@
    "base": 14.35,
    "first_seen": "2026-12-21T11:50:07.033973+00:00",
    "importance": 48,
-   "rank": 4.9
+   "rank": 4.76
   },
   {
    "id": "adf84539d1dc",
@@ -3097,7 +3168,7 @@
    "base": 20.0,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 60,
-   "rank": 4.86
+   "rank": 4.72
   },
   {
    "id": "e060d6a70408",
@@ -3120,7 +3191,7 @@
    "base": 17.5,
    "first_seen": "2026-12-21T16:51:22.433293+00:00",
    "importance": 55,
-   "rank": 4.83
+   "rank": 4.69
   },
   {
    "id": "b0f71a2a4b86",
@@ -3143,7 +3214,7 @@
    "base": 26.5,
    "first_seen": "2026-12-20T14:28:43.818916+00:00",
    "importance": 70,
-   "rank": 4.74
+   "rank": 4.61
   },
   {
    "id": "66b88aa789de",
@@ -3166,7 +3237,7 @@
    "base": 23.38,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 65,
-   "rank": 4.71
+   "rank": 4.57
   },
   {
    "id": "88fa322a8133",
@@ -3188,7 +3259,7 @@
    "base": 8.2,
    "first_seen": "2026-12-22T05:53:09.270628+00:00",
    "importance": 31,
-   "rank": 4.66
+   "rank": 4.53
   },
   {
    "id": "e37c9b9d4f5c",
@@ -3212,7 +3283,7 @@
    "base": 22.96,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 65,
-   "rank": 4.66
+   "rank": 4.53
   },
   {
    "id": "17b29d07ec72",
@@ -3235,7 +3306,7 @@
    "base": 18.0,
    "first_seen": "2026-12-21T14:05:00.486382+00:00",
    "importance": 56,
-   "rank": 4.65
+   "rank": 4.52
   },
   {
    "id": "7d07a1ec6ff6",
@@ -3257,7 +3328,7 @@
    "base": 16.1,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 52,
-   "rank": 4.65
+   "rank": 4.51
   },
   {
    "id": "438fd6920f2a",
@@ -3280,7 +3351,7 @@
    "base": 17.75,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 55,
-   "rank": 4.64
+   "rank": 4.51
   },
   {
    "id": "c0309b541a8d",
@@ -3302,7 +3373,7 @@
    "base": 13.2,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 45,
-   "rank": 4.58
+   "rank": 4.45
   },
   {
    "id": "6076827e25ac",
@@ -3325,7 +3396,7 @@
    "base": 17.59,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 55,
-   "rank": 4.52
+   "rank": 4.39
   },
   {
    "id": "a7e247d7e6d5",
@@ -3347,7 +3418,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 44,
-   "rank": 4.44
+   "rank": 4.31
   },
   {
    "id": "4ca0fe3e01c6",
@@ -3369,7 +3440,7 @@
    "base": 16.5,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 53,
-   "rank": 4.39
+   "rank": 4.27
   },
   {
    "id": "1bd6c7b1463c",
@@ -3391,7 +3462,7 @@
    "base": 10.25,
    "first_seen": "2026-12-21T19:48:03.718148+00:00",
    "importance": 37,
-   "rank": 4.35
+   "rank": 4.22
   },
   {
    "id": "dd4301f1ac9e",
@@ -3413,7 +3484,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 44,
-   "rank": 4.29
+   "rank": 4.16
   },
   {
    "id": "d8aa37dfa826",
@@ -3436,7 +3507,7 @@
    "base": 17.8,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 55,
-   "rank": 4.28
+   "rank": 4.15
   },
   {
    "id": "42e5a45fc059",
@@ -3458,7 +3529,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 44,
-   "rank": 4.27
+   "rank": 4.15
   },
   {
    "id": "d9b5656d80e9",
@@ -3480,7 +3551,7 @@
    "base": 15.0,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 49,
-   "rank": 4.2
+   "rank": 4.08
   },
   {
    "id": "a8222ac5b83f",
@@ -3502,7 +3573,7 @@
    "base": 25.85,
    "first_seen": "2026-12-20T10:37:18.210115+00:00",
    "importance": 69,
-   "rank": 4.18
+   "rank": 4.06
   },
   {
    "id": "8065124692a1",
@@ -3525,7 +3596,7 @@
    "base": 28.15,
    "first_seen": "2026-12-20T07:52:11.002655+00:00",
    "importance": 72,
-   "rank": 4.18
+   "rank": 4.06
   },
   {
    "id": "5929f6cdc1f4",
@@ -3548,7 +3619,7 @@
    "base": 21.5,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 62,
-   "rank": 4.14
+   "rank": 4.02
   },
   {
    "id": "3cb4ac3f1208",
@@ -3573,7 +3644,7 @@
    "base": 19.1,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 58,
-   "rank": 4.13
+   "rank": 4.01
   },
   {
    "id": "ced4301110f6",
@@ -3595,7 +3666,7 @@
    "base": 13.2,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 45,
-   "rank": 4.12
+   "rank": 4.01
   },
   {
    "id": "3f977e46c44d",
@@ -3617,7 +3688,7 @@
    "base": 12.05,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 42,
-   "rank": 4.1
+   "rank": 3.99
   },
   {
    "id": "0cbf8110328e",
@@ -3639,7 +3710,7 @@
    "base": 17.75,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 55,
-   "rank": 4.06
+   "rank": 3.95
   },
   {
    "id": "6710e247bfdd",
@@ -3662,7 +3733,7 @@
    "base": 10.25,
    "first_seen": "2026-12-22T02:56:05.579074+00:00",
    "importance": 37,
-   "rank": 3.95
+   "rank": 3.84
   },
   {
    "id": "3c8e62c3c0d3",
@@ -3684,7 +3755,7 @@
    "base": 12.56,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 43,
-   "rank": 3.93
+   "rank": 3.82
   },
   {
    "id": "656b799806d5",
@@ -3707,7 +3778,7 @@
    "base": 17.12,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 54,
-   "rank": 3.93
+   "rank": 3.81
   },
   {
    "id": "5457b4514bd3",
@@ -3729,7 +3800,7 @@
    "base": 10.25,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 37,
-   "rank": 3.89
+   "rank": 3.78
   },
   {
    "id": "b5a81df0defb",
@@ -3751,7 +3822,7 @@
    "base": 12.75,
    "first_seen": "2026-12-21T16:51:22.433293+00:00",
    "importance": 44,
-   "rank": 3.82
+   "rank": 3.71
   },
   {
    "id": "5d5b99d69102",
@@ -3774,7 +3845,7 @@
    "base": 19.0,
    "first_seen": "2026-12-21T01:30:20.010961+00:00",
    "importance": 58,
-   "rank": 3.8
+   "rank": 3.7
   },
   {
    "id": "a3a756db36d4",
@@ -3796,7 +3867,7 @@
    "base": 10.65,
    "first_seen": "2026-12-21T21:44:15.345859+00:00",
    "importance": 38,
-   "rank": 3.79
+   "rank": 3.68
   },
   {
    "id": "e80266c6d2ff",
@@ -3820,7 +3891,7 @@
    "base": 17.59,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 55,
-   "rank": 3.72
+   "rank": 3.61
   },
   {
    "id": "9d8359917010",
@@ -3842,185 +3913,7 @@
    "base": 10.25,
    "first_seen": "2026-12-21T16:51:22.433293+00:00",
    "importance": 37,
-   "rank": 3.7
-  },
-  {
-   "id": "2d54b71793e5",
-   "title": "النفط يستقر مع تبديد مخاطر الشرق الأوسط لأثر ارتفاع المعروض",
-   "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%85%D8%B9-%D8%AA%D8%A8%D8%AF%D9%8A%D8%AF-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D9%84%D8%A3%D8%AB%D8%B1-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%88%D8%B6/ar-AA2k5ntX",
-   "summary": "22 ديسمبر كانون الأول (رويترز) - استقرت أسعار النفط اليوم الثلاثاء فيما أدت الهجمات على سفن في مضيق هرمز لتبديد أثر ارتفاع حاد في صادرات النفط الخام السعودية، التي سجلت أعلى مستوى لها منذ فبراير شباط.",
-   "source": "Reuters",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-21T18:14:54+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-22T12:18:47.478292+00:00",
-   "importance": 34,
-   "rank": 3.7
-  },
-  {
-   "id": "7390021c12da",
-   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "link": "https://www.msn.com/en-us/money/markets/jim-cramer-breaks-down-the-catalysts-behind-wall-street-s-remarkable-turnaround/ar-AA2k4kKm",
-   "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-21T15:25:01+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-21T23:39:20.544667+00:00",
-   "importance": 36,
-   "rank": 3.69
-  },
-  {
-   "id": "c046aa0cd93f",
-   "title": "النفط يستقر مع استمرار الحذر... والخام الأميركي عند 80 دولاراً",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5355181-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%85%D8%B9-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%B0%D8%B1-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%B9%D9%86%D8%AF-80-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D9%8B",
-   "summary": "استقرت أسعار النفط خلال تعاملات جلسة الاثنين، بداية تعاملات الأسبوع، مع استمرار حذر المستثمرين وسط تصاعد التوترات في الشرق الأوسط.",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-21T03:13:00+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.85,
-   "first_seen": "2026-12-21T11:39:49.822255+00:00",
-   "importance": 47,
-   "rank": 3.68
-  },
-  {
-   "id": "245406806c3c",
-   "title": "هبوط إنتاج روسيا النفطي لأدنى مستوى منذ 23 عاماً",
-   "link": "https://www.okaz.com.sa/economy/na/2281868",
-   "summary": "تراجع إنتاج روسيا من النفط الخام إلى أدنى مستوى في نحو ربع قرن خلال نوفمبر 2026، مع تصاعد الهجمات الأوكرانية على مصافي التكرير، وصعوبة تصدير أو تخزين فائض الخام.",
-   "source": "عكاظ",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T20:05:00+00:00",
-   "sources": [
-    "سكاي نيوز عربية",
-    "عكاظ"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.0,
-   "first_seen": "2026-12-21T14:05:00.486382+00:00",
-   "importance": 54,
-   "rank": 3.68
-  },
-  {
-   "id": "fd40d33adfc5",
-   "title": "Trump Wants The Fed To Cut Rates By 3 Percentage Points – And Says It Could Save America $20T",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trump-wants-fed-cut-rates-020058748.html",
-   "summary": "In a Truth Social post, President Donald Trump shared a graphic showing $20 trillion in savings for the U.S. economy over 10 years from interest rate cuts.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-20T18:01:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 18.0,
-   "first_seen": "2026-12-21T11:39:49.822255+00:00",
-   "importance": 56,
-   "rank": 3.67
-  },
-  {
-   "id": "4b78c30c48c3",
-   "title": "Nasdaq futures fall as investors assess the tech rally's staying power: Live updates",
-   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "summary": "In regular trading, the blue-chip Dow rose 225.20 points, or 0.5%. The broad market S&P 500 jumped 0.7%, and the tech-heavy Nasdaq Composite gained 0.5%. Tech stocks extended their gains, with Apple ...",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-21T15:03:00+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-22T10:24:47.334334+00:00",
-   "importance": 36,
-   "rank": 3.65
-  },
-  {
-   "id": "aaa79a5820cc",
-   "title": "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
-   "summary": "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week helped boost sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Oil & energy",
-    "Markets"
-   ],
-   "published": "2026-12-20T22:04:44+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.88,
-   "first_seen": "2026-12-21T01:30:20.010961+00:00",
-   "importance": 51,
-   "rank": 3.64
-  },
-  {
-   "id": "0069b51a0c81",
-   "title": "Dollar Slips on Stock Strength",
-   "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-slips-stock-strength-153447011.html",
-   "summary": "The dollar index (DXY00 ) is down by -0.15% today. The dollar is under pressure today from stock strength, which has reduced demand for dollar liquidity. Also, today’s US economic news that showed the ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Dollar & yields"
-   ],
-   "published": "2026-12-21T07:33:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.0,
-   "first_seen": "2026-12-21T22:43:39.450194+00:00",
-   "importance": 42,
-   "rank": 3.62
+   "rank": 3.6
   },
   {
    "id": "660440d74810",
@@ -4046,6 +3939,184 @@
    "rank": 3.6
   },
   {
+   "id": "2d54b71793e5",
+   "title": "النفط يستقر مع تبديد مخاطر الشرق الأوسط لأثر ارتفاع المعروض",
+   "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%85%D8%B9-%D8%AA%D8%A8%D8%AF%D9%8A%D8%AF-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D9%84%D8%A3%D8%AB%D8%B1-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%88%D8%B6/ar-AA2k5ntX",
+   "summary": "22 ديسمبر كانون الأول (رويترز) - استقرت أسعار النفط اليوم الثلاثاء فيما أدت الهجمات على سفن في مضيق هرمز لتبديد أثر ارتفاع حاد في صادرات النفط الخام السعودية، التي سجلت أعلى مستوى لها منذ فبراير شباط.",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-21T18:14:54+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-22T12:18:47.478292+00:00",
+   "importance": 34,
+   "rank": 3.59
+  },
+  {
+   "id": "7390021c12da",
+   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "link": "https://www.msn.com/en-us/money/markets/jim-cramer-breaks-down-the-catalysts-behind-wall-street-s-remarkable-turnaround/ar-AA2k4kKm",
+   "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-21T15:25:01+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-21T23:39:20.544667+00:00",
+   "importance": 36,
+   "rank": 3.58
+  },
+  {
+   "id": "c046aa0cd93f",
+   "title": "النفط يستقر مع استمرار الحذر... والخام الأميركي عند 80 دولاراً",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5355181-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%85%D8%B9-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%B0%D8%B1-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%B9%D9%86%D8%AF-80-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D9%8B",
+   "summary": "استقرت أسعار النفط خلال تعاملات جلسة الاثنين، بداية تعاملات الأسبوع، مع استمرار حذر المستثمرين وسط تصاعد التوترات في الشرق الأوسط.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-21T03:13:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.85,
+   "first_seen": "2026-12-21T11:39:49.822255+00:00",
+   "importance": 47,
+   "rank": 3.58
+  },
+  {
+   "id": "245406806c3c",
+   "title": "هبوط إنتاج روسيا النفطي لأدنى مستوى منذ 23 عاماً",
+   "link": "https://www.okaz.com.sa/economy/na/2281868",
+   "summary": "تراجع إنتاج روسيا من النفط الخام إلى أدنى مستوى في نحو ربع قرن خلال نوفمبر 2026، مع تصاعد الهجمات الأوكرانية على مصافي التكرير، وصعوبة تصدير أو تخزين فائض الخام.",
+   "source": "عكاظ",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T20:05:00+00:00",
+   "sources": [
+    "سكاي نيوز عربية",
+    "عكاظ"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-21T14:05:00.486382+00:00",
+   "importance": 54,
+   "rank": 3.58
+  },
+  {
+   "id": "fd40d33adfc5",
+   "title": "Trump Wants The Fed To Cut Rates By 3 Percentage Points – And Says It Could Save America $20T",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-wants-fed-cut-rates-020058748.html",
+   "summary": "In a Truth Social post, President Donald Trump shared a graphic showing $20 trillion in savings for the U.S. economy over 10 years from interest rate cuts.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-20T18:01:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 18.0,
+   "first_seen": "2026-12-21T11:39:49.822255+00:00",
+   "importance": 56,
+   "rank": 3.57
+  },
+  {
+   "id": "4b78c30c48c3",
+   "title": "Nasdaq futures fall as investors assess the tech rally's staying power: Live updates",
+   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "summary": "In regular trading, the blue-chip Dow rose 225.20 points, or 0.5%. The broad market S&P 500 jumped 0.7%, and the tech-heavy Nasdaq Composite gained 0.5%. Tech stocks extended their gains, with Apple ...",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-21T15:03:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-22T10:24:47.334334+00:00",
+   "importance": 36,
+   "rank": 3.55
+  },
+  {
+   "id": "aaa79a5820cc",
+   "title": "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+   "summary": "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week helped boost sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Oil & energy",
+    "Markets"
+   ],
+   "published": "2026-12-20T22:04:44+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.88,
+   "first_seen": "2026-12-21T01:30:20.010961+00:00",
+   "importance": 51,
+   "rank": 3.54
+  },
+  {
+   "id": "0069b51a0c81",
+   "title": "Dollar Slips on Stock Strength",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-slips-stock-strength-153447011.html",
+   "summary": "The dollar index (DXY00 ) is down by -0.15% today. The dollar is under pressure today from stock strength, which has reduced demand for dollar liquidity. Also, today’s US economic news that showed the ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-21T07:33:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.0,
+   "first_seen": "2026-12-21T22:43:39.450194+00:00",
+   "importance": 42,
+   "rank": 3.52
+  },
+  {
    "id": "fe77b159e01a",
    "title": "UAE-Qatar: Economic partnership spanning generations",
    "link": "https://www.zawya.com/en/economy/uae-qatar-economic-partnership-spanning-generations-3080558",
@@ -4065,7 +4136,7 @@
    "base": 15.5,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 51,
-   "rank": 3.56
+   "rank": 3.46
   },
   {
    "id": "06387a39d70c",
@@ -4087,7 +4158,7 @@
    "base": 11.35,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 40,
-   "rank": 3.54
+   "rank": 3.44
   },
   {
    "id": "229125075709",
@@ -4110,7 +4181,30 @@
    "base": 13.9,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 47,
-   "rank": 3.49
+   "rank": 3.39
+  },
+  {
+   "id": "74a96b1d717e",
+   "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+   "summary": "The European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve as monetary officials in the world’s top economies aim to curb inflation.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "US inflation"
+   ],
+   "published": "2026-12-19T10:00:00+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 27.75,
+   "first_seen": "2026-12-19T10:36:58.036712+00:00",
+   "importance": 72,
+   "rank": 3.33
   },
   {
    "id": "fef318f395e1",
@@ -4140,7 +4234,7 @@
    "base": 17.59,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 55,
-   "rank": 3.38
+   "rank": 3.29
   },
   {
    "id": "9ae9038fd2dc",
@@ -4165,30 +4259,7 @@
    "base": 16.05,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 52,
-   "rank": 3.34
-  },
-  {
-   "id": "74a96b1d717e",
-   "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-   "summary": "The European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve as monetary officials in the world’s top economies aim to curb inflation.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates",
-    "US inflation"
-   ],
-   "published": "2026-12-19T10:00:00+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 27.75,
-   "first_seen": "2026-12-19T10:36:58.036712+00:00",
-   "importance": 72,
-   "rank": 3.33
+   "rank": 3.24
   },
   {
    "id": "d7b11d2d5fe3",
@@ -4211,7 +4282,7 @@
    "base": 13.38,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 46,
-   "rank": 3.31
+   "rank": 3.22
   },
   {
    "id": "97f7931ec5ae",
@@ -4234,7 +4305,7 @@
    "base": 21.6,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 63,
-   "rank": 3.31
+   "rank": 3.21
   },
   {
    "id": "395b7d1d7fea",
@@ -4262,7 +4333,7 @@
    "base": 15.3,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 50,
-   "rank": 3.3
+   "rank": 3.21
   },
   {
    "id": "2ddb166268a8",
@@ -4284,7 +4355,7 @@
    "base": 9.25,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 34,
-   "rank": 3.3
+   "rank": 3.2
   },
   {
    "id": "e0556680b026",
@@ -4307,7 +4378,7 @@
    "base": 13.5,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 46,
-   "rank": 3.24
+   "rank": 3.15
   },
   {
    "id": "377119a1ef98",
@@ -4330,95 +4401,6 @@
    "base": 19.75,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 59,
-   "rank": 3.2
-  },
-  {
-   "id": "b4983b86885f",
-   "title": "النحاس يتجاوز 12 ألف دولار بعد توقف منجم في تشيلي",
-   "link": "https://alborsanews.com/2026/12/21/2015080",
-   "summary": "تجاوزت أسعار النحاس مستوى 12 ألف دولار للطن، مسجلة أعلى مستوياتها منذ نحو أسبوعين، بدعم من قرار تشيلي تعليق العمليات في منجم “لوس برونسيس” التابع لشركة “أنجلو أمريكان”، إلى جانب تحسن ثقة المستثمرين مع تعافي أسواق الأسهم العالمية. وخلال تعاملات الإثنين، ارتفعت العقود الآجلة للنحاس تسليم ثلاثة أشهر في بورصة لندن للمعادن بنسبة 1.1% إلى […] المقال النحاس يتجاوز 12 ألف دولار بعد توقف منجم في تشيلي تم ك",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-21T10:10:33+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-21T10:56:13.889879+00:00",
-   "importance": 36,
-   "rank": 3.17
-  },
-  {
-   "id": "3be4dedced2a",
-   "title": "النفط يتماسك وسط مخاوف الإمدادات واستمرار الهجمات في الشرق الأوسط",
-   "link": "https://www.aljazeera.net/ebusiness/2026/12/21/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d8%aa%d9%85%d8%a7%d8%b3%d9%83-%d9%88%d8%b3%d8%b7-%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d8%a7%d9%84%d8%a5%d9%85%d8%af%d8%a7%d8%af%d8%a7%d8%aa",
-   "summary": "استقرت أسعار النفط قرب مستوياتها السابقة في التعاملات الآسيوية، وسط مخاوف من اضطراب الإمدادات بسبب الهجمات على ناقلات النفط والمنشآت في الشرق الأوسط، وتقلب حركة الشحن عبر مضيق هرمز.",
-   "source": "الجزيرة نت",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T16:00:00+00:00",
-   "sources": [
-    "الجزيرة نت"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.45,
-   "first_seen": "2026-12-21T08:41:33.003069+00:00",
-   "importance": 53,
-   "rank": 3.17
-  },
-  {
-   "id": "492254916ba0",
-   "title": "اضطرابات هرمز ترفع تكلفة نقل النفط وتأمينه",
-   "link": "https://www.almasryalyoum.com/news/details/4443844",
-   "summary": "فرضت تطورات الحرب الأمريكية- الإيرانية واقعًا معقدًا على الملاحة فى مضيق هرمز، مما تسبب فى قفزات قياسية بتكاليف الشحن والتأمين وأسعار الطاقة، وهو ما يضع الاقتصاد المصرى ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T17:48:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-21T17:44:48.413967+00:00",
-   "importance": 51,
-   "rank": 3.15
-  },
-  {
-   "id": "19882a549c2e",
-   "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
-   "link": "https://alborsanews.com/2026/12/20/2014745",
-   "summary": "رفعت وزارة الخزانة الأمريكية العقوبات عن ست شركات ​وتسع ناقلات نفط كانت ربطتها بشبكة متهمة بتهريب النفط الإيراني تحت غطاء أنه نفط عراقي. وحذف مكتب مراقبة الأصول الأجنبية التابع لوزارة الخزانة الجمعة ‌شركة بابيلون نافيجيشن ‌دي.إم.سي.سي، ​التي ‌تتخذ من ⁠دبي ​مقرا، وخمس شركات ⁠مرتبطة بها تتخذ من جزر مارشال مقرا، من قائمة العقوبات. ولم يذكر […] المقال وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Trade & tariffs",
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T07:19:33+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 20.67,
-   "first_seen": "2026-12-20T07:52:11.002655+00:00",
-   "importance": 61,
    "rank": 3.1
   },
   {
@@ -4445,48 +4427,70 @@
    "rank": 3.1
   },
   {
-   "id": "421f91a38740",
-   "title": "European natural gas prices drop as mild weather eases storage drawdown worries",
-   "link": "https://finance.yahoo.com/energy/articles/european-natural-gas-prices-drop-123819388.html",
-   "summary": "Investing.com - European natural-gas prices slumped on Friday, as milder-than-anticipated weather slowed storage withdrawals, helping offset the threat of disrupted Middle East oil exports following ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
+   "id": "b4983b86885f",
+   "title": "النحاس يتجاوز 12 ألف دولار بعد توقف منجم في تشيلي",
+   "link": "https://alborsanews.com/2026/12/21/2015080",
+   "summary": "تجاوزت أسعار النحاس مستوى 12 ألف دولار للطن، مسجلة أعلى مستوياتها منذ نحو أسبوعين، بدعم من قرار تشيلي تعليق العمليات في منجم “لوس برونسيس” التابع لشركة “أنجلو أمريكان”، إلى جانب تحسن ثقة المستثمرين مع تعافي أسواق الأسهم العالمية. وخلال تعاملات الإثنين، ارتفعت العقود الآجلة للنحاس تسليم ثلاثة أشهر في بورصة لندن للمعادن بنسبة 1.1% إلى […] المقال النحاس يتجاوز 12 ألف دولار بعد توقف منجم في تشيلي تم ك",
+   "source": "البورصة",
+   "lang": "ar",
    "topics": [
-    "Oil & energy"
+    "Markets"
    ],
-   "published": "2026-12-21T04:38:00+00:00",
+   "published": "2026-12-21T10:10:33+00:00",
    "sources": [
-    "Yahoo Finance"
+    "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-21T13:00:42.259360+00:00",
-   "importance": 39,
-   "rank": 3.05
+   "base": 9.75,
+   "first_seen": "2026-12-21T10:56:13.889879+00:00",
+   "importance": 36,
+   "rank": 3.08
   },
   {
-   "id": "000d8592f4f4",
-   "title": "\"هيرميس\": النفط قرب 80 دولاراً و5 عوامل ترسم اقتصاد الشرق الأوسط في 2027",
-   "link": "https://www.alarabiya.net/aswaq/economy/2026/12/21/هيرميس-النفط-قرب-80-دولارا-و5-عوامل-ترسم-اقتصاد-الشرق-الاوسط-في-2027",
-   "summary": "قالت شركة \"إي إف جي هيرميس\" (EFG Hermes) في تقريرها السنوي، إن 5 محاور رئيسية سترسم المشهد الاقتصادي في منطقة الشرق الأوسط خلال عام 2027.وأضافت أن أبرز هذه ...",
-   "source": "العربية",
+   "id": "3be4dedced2a",
+   "title": "النفط يتماسك وسط مخاوف الإمدادات واستمرار الهجمات في الشرق الأوسط",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/21/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d8%aa%d9%85%d8%a7%d8%b3%d9%83-%d9%88%d8%b3%d8%b7-%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d8%a7%d9%84%d8%a5%d9%85%d8%af%d8%a7%d8%af%d8%a7%d8%aa",
+   "summary": "استقرت أسعار النفط قرب مستوياتها السابقة في التعاملات الآسيوية، وسط مخاوف من اضطراب الإمدادات بسبب الهجمات على ناقلات النفط والمنشآت في الشرق الأوسط، وتقلب حركة الشحن عبر مضيق هرمز.",
+   "source": "الجزيرة نت",
    "lang": "ar",
    "topics": [
     "Oil & energy"
    ],
-   "published": "2026-12-20T14:53:00+00:00",
+   "published": "2026-12-20T16:00:00+00:00",
    "sources": [
-    "العربية"
+    "الجزيرة نت"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 16.35,
-   "first_seen": "2026-12-21T10:00:31.959825+00:00",
-   "importance": 52,
-   "rank": 3.05
+   "base": 16.45,
+   "first_seen": "2026-12-21T08:41:33.003069+00:00",
+   "importance": 53,
+   "rank": 3.08
+  },
+  {
+   "id": "492254916ba0",
+   "title": "اضطرابات هرمز ترفع تكلفة نقل النفط وتأمينه",
+   "link": "https://www.almasryalyoum.com/news/details/4443844",
+   "summary": "فرضت تطورات الحرب الأمريكية- الإيرانية واقعًا معقدًا على الملاحة فى مضيق هرمز، مما تسبب فى قفزات قياسية بتكاليف الشحن والتأمين وأسعار الطاقة، وهو ما يضع الاقتصاد المصرى ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T17:48:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-21T17:44:48.413967+00:00",
+   "importance": 51,
+   "rank": 3.06
   },
   {
    "id": "655058423e97",
@@ -4512,92 +4516,71 @@
    "rank": 3.05
   },
   {
-   "id": "26d4088b7050",
-   "title": "النفط يقفز بأكثر من 3% على وقع تصاعد الهجمات في الشرق الأوسط",
-   "link": "https://www.msn.com/ar-ae/money/investment/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%82%D9%81%D8%B2-%D8%A8%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-3-%D8%B9%D9%84%D9%89-%D9%88%D9%82%D8%B9-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/ar-AA2k7TXU",
-   "summary": "لندن 22 ديسمبر كانون الأول (رويترز) - قفزت أسعار النفط بأكثر من ثلاثة بالمئة اليوم الثلاثاء مدفوعة بتجدد الهجمات التي يشنها الحوثيون على مرافق طاقة سعودية، في حين أفاد الحرس الثوري الإيراني بأن أربع ن ...",
-   "source": "Reuters",
+   "id": "19882a549c2e",
+   "title": "وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و9 ناقلات",
+   "link": "https://alborsanews.com/2026/12/20/2014745",
+   "summary": "رفعت وزارة الخزانة الأمريكية العقوبات عن ست شركات ​وتسع ناقلات نفط كانت ربطتها بشبكة متهمة بتهريب النفط الإيراني تحت غطاء أنه نفط عراقي. وحذف مكتب مراقبة الأصول الأجنبية التابع لوزارة الخزانة الجمعة ‌شركة بابيلون نافيجيشن ‌دي.إم.سي.سي، ​التي ‌تتخذ من ⁠دبي ​مقرا، وخمس شركات ⁠مرتبطة بها تتخذ من جزر مارشال مقرا، من قائمة العقوبات. ولم يذكر […] المقال وزارة الخزانة الأمريكية ترفع العقوبات عن 6 شركات و",
+   "source": "البورصة",
    "lang": "ar",
    "topics": [
+    "Trade & tariffs",
     "Oil & energy"
    ],
-   "published": "2026-12-22T05:50:49+00:00",
+   "published": "2026-12-20T07:19:33+00:00",
    "sources": [
-    "Reuters"
+    "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 5.25,
-   "first_seen": "2026-12-22T20:48:04.363596+00:00",
-   "importance": 21,
+   "base": 20.67,
+   "first_seen": "2026-12-20T07:52:11.002655+00:00",
+   "importance": 61,
    "rank": 3.01
   },
   {
-   "id": "0625011f351e",
-   "title": "Latest Oil Market News and Analysis for Dec. 23",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
-   "summary": "Oil steadied — after surging more than 3% on Tuesday — as a rise in attacks on shipping in the Middle East threatened to curtail supplies.",
-   "source": "Bloomberg",
+   "id": "421f91a38740",
+   "title": "European natural gas prices drop as mild weather eases storage drawdown worries",
+   "link": "https://finance.yahoo.com/energy/articles/european-natural-gas-prices-drop-123819388.html",
+   "summary": "Investing.com - European natural-gas prices slumped on Friday, as milder-than-anticipated weather slowed storage withdrawals, helping offset the threat of disrupted Middle East oil exports following ...",
+   "source": "Yahoo Finance",
    "lang": "en",
    "topics": [
     "Oil & energy"
-   ],
-   "published": "2026-12-20T23:05:12+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-20T23:43:43.181154+00:00",
-   "importance": 44,
-   "rank": 3.01
-  },
-  {
-   "id": "a6447f7b716c",
-   "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
-   "summary": "El entusiasmo por los mercados emergentes dio paso a la cautela. Con el dólar fuerte y la Fed elevando las tasas, seis grandes gestores revelan sus apuestas y los riesgos que ven para 2027.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-20T13:30:12+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.5,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 53,
-   "rank": 2.95
-  },
-  {
-   "id": "63450f59a0d2",
-   "title": "إيران مباشر.. طهران تعدّ إجراءات لمواجهة الحصار البحري وبكين تعارض العقوبات الأمريكية",
-   "link": "https://www.aljazeera.net/news/liveblog/2026/12/21/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%86%d8%a7%d9%82%d9%84%d8%aa%d9%8a-%d9%86%d9%81%d8%b7-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2",
-   "summary": "أعلن الحرس الثوري الإيراني انفجار ناقلتي نفط مخالفتين في مضيق هرمز، فيما قُتل مدير شركة تقنية وسائقه جراء انفجار سيارتهما بضواحي طهران في حادثة تشتبه السلطات الأمنية بأنها قد تكون عملية اغتيال.",
-   "source": "الجزيرة نت",
-   "lang": "ar",
-   "topics": [
-    "Trade & tariffs"
    ],
    "published": "2026-12-21T04:38:00+00:00",
    "sources": [
-    "الجزيرة نت"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.65,
+   "base": 11.0,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
-   "importance": 38,
-   "rank": 2.95
+   "importance": 39,
+   "rank": 2.96
+  },
+  {
+   "id": "000d8592f4f4",
+   "title": "\"هيرميس\": النفط قرب 80 دولاراً و5 عوامل ترسم اقتصاد الشرق الأوسط في 2027",
+   "link": "https://www.alarabiya.net/aswaq/economy/2026/12/21/هيرميس-النفط-قرب-80-دولارا-و5-عوامل-ترسم-اقتصاد-الشرق-الاوسط-في-2027",
+   "summary": "قالت شركة \"إي إف جي هيرميس\" (EFG Hermes) في تقريرها السنوي، إن 5 محاور رئيسية سترسم المشهد الاقتصادي في منطقة الشرق الأوسط خلال عام 2027.وأضافت أن أبرز هذه ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T14:53:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.35,
+   "first_seen": "2026-12-21T10:00:31.959825+00:00",
+   "importance": 52,
+   "rank": 2.96
   },
   {
    "id": "4b4c783ee9f8",
@@ -4624,71 +4607,48 @@
    "rank": 2.95
   },
   {
-   "id": "e446f012eb9c",
-   "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
-   "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "summary": "Stock futures were relatively unchanged on Sunday evening ahead of a holiday-shortened trading week after the three major averages posted weekly gains. S&P 500 futures traded up 0.1%, while Nasdaq-100 ...",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-20T15:04:00+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.7,
-   "first_seen": "2026-12-21T17:44:48.413967+00:00",
-   "importance": 51,
-   "rank": 2.94
-  },
-  {
-   "id": "a6d43f84a35c",
-   "title": "AMERICA BUSINESS FORUM CLOSES IN MIAMI WITH TRUMP ON INVESTMENT, MILEI ON FREEDOM, BESSENT ON GROWTH AND SHAKIRA ON 33 SCHOOLS FOR COLOMBIA",
-   "link": "https://finance.yahoo.com/economy/policy/articles/america-business-forum-closes-miami-110500724.html",
-   "summary": "America Business Forum (ABF) closed its 2026 edition at Kaseya Center on Thursday, ending two days of conversations broadcast worldwide after the G20 Leaders' Summit. The final day brought President ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Jobs & growth"
-   ],
-   "published": "2026-12-21T03:05:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-21T11:25:19.545802+00:00",
-   "importance": 39,
-   "rank": 2.92
-  },
-  {
-   "id": "c0156de92a26",
-   "title": "أسعار الذهب في مصر 21-12-2026 تواصل النزيف.. عيار 21 يخسر 25 جنيهًا",
-   "link": "https://almalnews.com/2155381/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-21-12-2026/",
-   "summary": "تراجعت أسعار الذهب في مصر خلال تعاملات الاثنين 21 ديسمبر، ليسجل عيار 21 نحو 5775 جنيهًا، وسط ضغوط الفائدة الأمريكية وقوة الدولار وتذبذب الأوقية عالميًا.",
-   "source": "المال",
+   "id": "26d4088b7050",
+   "title": "النفط يقفز بأكثر من 3% على وقع تصاعد الهجمات في الشرق الأوسط",
+   "link": "https://www.msn.com/ar-ae/money/investment/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%82%D9%81%D8%B2-%D8%A8%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-3-%D8%B9%D9%84%D9%89-%D9%88%D9%82%D8%B9-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/ar-AA2k7TXU",
+   "summary": "لندن 22 ديسمبر كانون الأول (رويترز) - قفزت أسعار النفط بأكثر من ثلاثة بالمئة اليوم الثلاثاء مدفوعة بتجدد الهجمات التي يشنها الحوثيون على مرافق طاقة سعودية، في حين أفاد الحرس الثوري الإيراني بأن أربع ن ...",
+   "source": "Reuters",
    "lang": "ar",
    "topics": [
-    "Fed & interest rates",
-    "Dollar & yields"
+    "Oil & energy"
    ],
-   "published": "2026-12-20T17:43:00+00:00",
+   "published": "2026-12-22T05:50:49+00:00",
    "sources": [
-    "المال"
+    "Reuters"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-21T13:00:42.259360+00:00",
-   "importance": 48,
-   "rank": 2.9
+   "base": 5.25,
+   "first_seen": "2026-12-22T20:48:04.363596+00:00",
+   "importance": 21,
+   "rank": 2.93
+  },
+  {
+   "id": "0625011f351e",
+   "title": "Latest Oil Market News and Analysis for Dec. 23",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+   "summary": "Oil steadied after five days of gains, as a rise in attacks on shipping in the Middle East threatened to curtail energy supplies.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T23:05:12+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-20T23:43:43.181154+00:00",
+   "importance": 44,
+   "rank": 2.92
   },
   {
    "id": "b5aa97d2b8cb",
@@ -4760,6 +4720,117 @@
    "rank": 2.88
   },
   {
+   "id": "a6447f7b716c",
+   "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+   "summary": "El entusiasmo por los mercados emergentes dio paso a la cautela. Con el dólar fuerte y la Fed elevando las tasas, seis grandes gestores revelan sus apuestas y los riesgos que ven para 2027.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-20T13:30:12+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.5,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 53,
+   "rank": 2.87
+  },
+  {
+   "id": "63450f59a0d2",
+   "title": "إيران مباشر.. طهران تعدّ إجراءات لمواجهة الحصار البحري وبكين تعارض العقوبات الأمريكية",
+   "link": "https://www.aljazeera.net/news/liveblog/2026/12/21/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%86%d8%a7%d9%82%d9%84%d8%aa%d9%8a-%d9%86%d9%81%d8%b7-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2",
+   "summary": "أعلن الحرس الثوري الإيراني انفجار ناقلتي نفط مخالفتين في مضيق هرمز، فيما قُتل مدير شركة تقنية وسائقه جراء انفجار سيارتهما بضواحي طهران في حادثة تشتبه السلطات الأمنية بأنها قد تكون عملية اغتيال.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Trade & tariffs"
+   ],
+   "published": "2026-12-21T04:38:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.65,
+   "first_seen": "2026-12-21T13:00:42.259360+00:00",
+   "importance": 38,
+   "rank": 2.87
+  },
+  {
+   "id": "e446f012eb9c",
+   "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+   "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "summary": "Stock futures were relatively unchanged on Sunday evening ahead of a holiday-shortened trading week after the three major averages posted weekly gains. S&P 500 futures traded up 0.1%, while Nasdaq-100 ...",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T15:04:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.7,
+   "first_seen": "2026-12-21T17:44:48.413967+00:00",
+   "importance": 51,
+   "rank": 2.86
+  },
+  {
+   "id": "a6d43f84a35c",
+   "title": "AMERICA BUSINESS FORUM CLOSES IN MIAMI WITH TRUMP ON INVESTMENT, MILEI ON FREEDOM, BESSENT ON GROWTH AND SHAKIRA ON 33 SCHOOLS FOR COLOMBIA",
+   "link": "https://finance.yahoo.com/economy/policy/articles/america-business-forum-closes-miami-110500724.html",
+   "summary": "America Business Forum (ABF) closed its 2026 edition at Kaseya Center on Thursday, ending two days of conversations broadcast worldwide after the G20 Leaders' Summit. The final day brought President ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Jobs & growth"
+   ],
+   "published": "2026-12-21T03:05:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.0,
+   "first_seen": "2026-12-21T11:25:19.545802+00:00",
+   "importance": 39,
+   "rank": 2.83
+  },
+  {
+   "id": "c0156de92a26",
+   "title": "أسعار الذهب في مصر 21-12-2026 تواصل النزيف.. عيار 21 يخسر 25 جنيهًا",
+   "link": "https://almalnews.com/2155381/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-21-12-2026/",
+   "summary": "تراجعت أسعار الذهب في مصر خلال تعاملات الاثنين 21 ديسمبر، ليسجل عيار 21 نحو 5775 جنيهًا، وسط ضغوط الفائدة الأمريكية وقوة الدولار وتذبذب الأوقية عالميًا.",
+   "source": "المال",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates",
+    "Dollar & yields"
+   ],
+   "published": "2026-12-20T17:43:00+00:00",
+   "sources": [
+    "المال"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-21T13:00:42.259360+00:00",
+   "importance": 48,
+   "rank": 2.82
+  },
+  {
    "id": "579299408daa",
    "title": "سعر الدولار في مصر اليوم الثلاثاء 22/12/2026.. ختام التعاملات",
    "link": "https://alborsanews.com/2026/12/22/2015525",
@@ -4782,7 +4853,7 @@
    "base": 16.25,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 52,
-   "rank": 2.87
+   "rank": 2.79
   },
   {
    "id": "f9d8e2707d8c",
@@ -4804,7 +4875,7 @@
    "base": 12.96,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 45,
-   "rank": 2.85
+   "rank": 2.77
   },
   {
    "id": "268269e87b5e",
@@ -4826,7 +4897,7 @@
    "base": 14.0,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 47,
-   "rank": 2.83
+   "rank": 2.74
   },
   {
    "id": "bf16e47f2912",
@@ -4848,7 +4919,7 @@
    "base": 14.55,
    "first_seen": "2026-12-21T02:37:48.325234+00:00",
    "importance": 48,
-   "rank": 2.8
+   "rank": 2.72
   },
   {
    "id": "4719e69aeac0",
@@ -4870,7 +4941,7 @@
    "base": 11.05,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 39,
-   "rank": 2.8
+   "rank": 2.72
   },
   {
    "id": "f8cf5c23e984",
@@ -4893,7 +4964,7 @@
    "base": 14.5,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 48,
-   "rank": 2.79
+   "rank": 2.71
   },
   {
    "id": "f3702479dd67",
@@ -4914,95 +4985,6 @@
    "rumor": null,
    "base": 11.0,
    "first_seen": "2026-12-21T22:43:39.450194+00:00",
-   "importance": 39,
-   "rank": 2.79
-  },
-  {
-   "id": "4bec53bf81df",
-   "title": "Wall Street’s China Stock Bets Go Awry in 2026",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/wall-street-s-china-stock-bets-go-awry-in-2026-video",
-   "summary": "Wall Street keeps betting on a revival in Chinese stocks. And while much of what underpinned that optimism has failed to materialize, JPMorgan, Goldman Sachs, and Morgan Stanley are still forecasting gains in 2027. Bloomberg’s Winnie Hsu has more. (Source: Bloomberg)",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-21T03:54:03+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.25,
-   "first_seen": "2026-12-21T03:56:57.260355+00:00",
-   "importance": 37,
-   "rank": 2.78
-  },
-  {
-   "id": "36386fd47c9a",
-   "title": "HSBC Sees Few Near-Term Drivers for a Sustained Recovery in Equity Market Sentiment",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-few-near-term-153842579.html",
-   "summary": "HSBC believes a sustained improvement in equity market sentiment is unlikely before the end of the year, as concerns surrounding artificial intelligence investment, inflation and Federal Reserve ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates",
-    "US inflation"
-   ],
-   "published": "2026-12-20T07:38:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 18.0,
-   "first_seen": "2026-12-20T16:25:00.181310+00:00",
-   "importance": 56,
-   "rank": 2.72
-  },
-  {
-   "id": "2afa8f0a97c6",
-   "title": "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
-   "link": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-mixed-dollar-retreats-053433456.html",
-   "summary": "Asian currencies traded mixed on Monday as the U.S. dollar eased from recent 21-month highs, with the Australian and New Zealand dollars recovering, while South Korea’s won weakened amid persistent ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Dollar & yields"
-   ],
-   "published": "2026-12-20T21:34:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.0,
-   "first_seen": "2026-12-21T06:00:14.357026+00:00",
-   "importance": 42,
-   "rank": 2.71
-  },
-  {
-   "id": "bfa7965d145f",
-   "title": "Faraday Future Announces Sale of Its Vehicle Business Going Well; FFR to Attend CES 2027 with Major Launches Including Education Brain, Physical AI ProToken, Shared Cloud and ...",
-   "link": "https://uk.finance.yahoo.com/news/faraday-future-announces-sale-vehicle-133000792.html",
-   "summary": "Faraday Future Intelligent Electric Inc. (NASDAQ: FFAI) (\"Faraday Future\", \"FF\" or the \"Company\"), a California-based global Embodied AI (EAI) ecosystem company, today shared a weekly business update ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-21T00:30:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 39,
    "rank": 2.71
   },
@@ -5050,6 +5032,28 @@
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 64,
    "rank": 2.71
+  },
+  {
+   "id": "4bec53bf81df",
+   "title": "Wall Street’s China Stock Bets Go Awry in 2026",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/wall-street-s-china-stock-bets-go-awry-in-2026-video",
+   "summary": "Wall Street keeps betting on a revival in Chinese stocks. And while much of what underpinned that optimism has failed to materialize, JPMorgan, Goldman Sachs, and Morgan Stanley are still forecasting gains in 2027. Bloomberg’s Winnie Hsu has more. (Source: Bloomberg)",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-21T03:54:03+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.25,
+   "first_seen": "2026-12-21T03:56:57.260355+00:00",
+   "importance": 37,
+   "rank": 2.7
   },
   {
    "id": "5bffb4acaa23",
@@ -5122,52 +5126,6 @@
    "rank": 2.69
   },
   {
-   "id": "67446786283f",
-   "title": "Get Ready for Kevin Warsh to Decide the 10-Year Bond’s Fate in 2027 — and How You Can Succeed No Matter What",
-   "link": "https://finance.yahoo.com/markets/options/articles/ready-kevin-warsh-decide-10-150003078.html",
-   "summary": "Rather than betting the farm on a single Fed press conference or a break of a trendline, I treat yields near 5% as an attractive starting foundation and manage the two-way rate risk around it.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates",
-    "Dollar & yields"
-   ],
-   "published": "2026-12-20T07:00:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 18.0,
-   "first_seen": "2026-12-20T21:50:14.467971+00:00",
-   "importance": 56,
-   "rank": 2.67
-  },
-  {
-   "id": "c7e4bf89d14a",
-   "title": "Wall Street Is Pricing in Nearly 45% Recession Risk, Far Above Economists’ 26% Forecast, JPMorgan Says — Here's What Bank Stocks Signal",
-   "link": "https://finance.yahoo.com/economy/articles/wall-street-pricing-nearly-45-190007901.html",
-   "summary": "Quick Read JPMorgan strategists estimate that stock and commodity markets are pricing in a 40% to 45% chance of a U.S. recession, well above the 26% probability projected by economists in the latest ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Jobs & growth",
-    "Markets"
-   ],
-   "published": "2026-12-20T11:01:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.0,
-   "first_seen": "2026-12-21T01:30:20.010961+00:00",
-   "importance": 52,
-   "rank": 2.67
-  },
-  {
    "id": "69802899683f",
    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -5191,113 +5149,116 @@
    "rank": 2.66
   },
   {
-   "id": "a5ddf35954b5",
-   "title": "الذهب يصعد مع ترقب الأسواق لبيانات التضخم الأمريكية",
-   "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%B5%D8%B9%D8%AF-%D9%85%D8%B9-%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/ar-AA2k0Vnf",
-   "summary": "21 ديسمبر كانون الأول (رويترز) - ارتفعت أسعار الذهب في بداية المعاملات الآسيوية اليوم الاثنين، متعافية من انخفاض بنسبة واحد بالمئة في الجلسة السابقة، في الوقت الذي يترقب فيه المستثمرون صدور بيانات الت ...",
-   "source": "Reuters",
-   "lang": "ar",
+   "id": "36386fd47c9a",
+   "title": "HSBC Sees Few Near-Term Drivers for a Sustained Recovery in Equity Market Sentiment",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-few-near-term-153842579.html",
+   "summary": "HSBC believes a sustained improvement in equity market sentiment is unlikely before the end of the year, as concerns surrounding artificial intelligence investment, inflation and Federal Reserve ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
    "topics": [
+    "Fed & interest rates",
     "US inflation"
    ],
-   "published": "2026-12-20T18:31:31+00:00",
+   "published": "2026-12-20T07:38:00+00:00",
    "sources": [
-    "Reuters"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-21T03:56:57.260355+00:00",
-   "importance": 44,
+   "base": 18.0,
+   "first_seen": "2026-12-20T16:25:00.181310+00:00",
+   "importance": 56,
    "rank": 2.64
   },
   {
-   "id": "7fd2b0a261af",
-   "title": "Rupee likely to weaken on return of oil risks, trading activity set to thin",
-   "link": "https://www.msn.com/en-us/money/economy/rupee-likely-to-weaken-on-return-of-oil-risks-trading-activity-set-to-thin/ar-AA2k0Ll5",
-   "summary": "By Nimesh Vora MUMBAI, Dec 21 (Reuters) - The Indian rupee is set to come under pressure at the open on Monday following a resurgence in oil-related risks, though holiday-thinned trading volumes are ...",
-   "source": "Reuters",
+   "id": "2afa8f0a97c6",
+   "title": "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-mixed-dollar-retreats-053433456.html",
+   "summary": "Asian currencies traded mixed on Monday as the U.S. dollar eased from recent 21-month highs, with the Australian and New Zealand dollars recovering, while South Korea’s won weakened amid persistent ...",
+   "source": "Yahoo Finance",
    "lang": "en",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T18:11:23+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-21T02:37:48.325234+00:00",
-   "importance": 44,
-   "rank": 2.61
-  },
-  {
-   "id": "cfb6867a9ddf",
-   "title": "الدولار يحافظ على قوته قبيل قراءة رئيسية للتضخم الأمريكي",
-   "link": "https://www.msn.com/ar-ae/news/other/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D9%82%D9%88%D8%AA%D9%87-%D9%82%D8%A8%D9%8A%D9%84-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A/ar-AA2k5zZ0",
-   "summary": "سنغافورة 22 ديسمبر كانون الأول (رويترز) - استقر الدولار الأمريكي اليوم الثلاثاء بعد موجة من عمليات جني الأرباح، وظل قريبا من أعلى مستوى في 21 شهرا، إذ حافظ المستثمرون على تفاؤلهم حيال التوقعات قصيرة ا ...",
-   "source": "Reuters",
-   "lang": "ar",
    "topics": [
     "Dollar & yields"
    ],
-   "published": "2026-12-21T17:29:24+00:00",
+   "published": "2026-12-20T21:34:00+00:00",
    "sources": [
-    "Reuters"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 6.5,
-   "first_seen": "2026-12-22T02:04:06.891382+00:00",
-   "importance": 26,
-   "rank": 2.61
+   "base": 12.0,
+   "first_seen": "2026-12-21T06:00:14.357026+00:00",
+   "importance": 42,
+   "rank": 2.63
   },
   {
-   "id": "4cc3a9fbdf57",
-   "title": "وفاة أميركي قضى 27 عاما بالسجن رغم علم \"إف بي آي\" ببراءته",
-   "link": "https://www.skynewsarabia.com/world/1912466-%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%82%D8%B6%D9%89-27-%D8%B9%D8%A7%D9%85%D8%A7-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%B1%D8%BA%D9%85-%D8%B9%D9%84%D9%85-%D8%A5%D9%81-%D8%A2%D9%8A-%D8%A8%D8%A8%D8%B1%D8%A7%D8%A1%D8%AA%D9%87",
-   "summary": "توفي الأميركي جو سالفاتي، الذي أمضى 27 عاما في السجن بتهمة قتل لم يرتكبها، بعدما لفّق مكتب التحقيقات الفيدرالي (إف بي آي) أدلة ضده لحماية مخبرين مرتبطين بعصابات الجريمة المنظمة، قبل أن تكشف تحقيقات لاحقة تفاصيل القضية وتنتهي بحصوله على تعويض قدره 29 مليون دولار من الحكومة الأميركية، عن عمر ناهز 94 عاما.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-20T13:31:29+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 48,
-   "rank": 2.6
-  },
-  {
-   "id": "b9d0fc31d1ef",
-   "title": "Atkins’ stock-trading gambit",
-   "link": "https://www.politico.com/newsletters/morning-money/2026/12/21/atkins-stock-trading-gambit-01222639",
-   "summary": "Wall Street just got what was supposed to be an early Christmas present from SEC Chair Paul Atkins: a 578-page rule change that could remake the U.S. stock market.",
-   "source": "Politico",
+   "id": "bfa7965d145f",
+   "title": "Faraday Future Announces Sale of Its Vehicle Business Going Well; FFR to Attend CES 2027 with Major Launches Including Education Brain, Physical AI ProToken, Shared Cloud and ...",
+   "link": "https://uk.finance.yahoo.com/news/faraday-future-announces-sale-vehicle-133000792.html",
+   "summary": "Faraday Future Intelligent Electric Inc. (NASDAQ: FFAI) (\"Faraday Future\", \"FF\" or the \"Company\"), a California-based global Embodied AI (EAI) ecosystem company, today shared a weekly business update ...",
+   "source": "Yahoo Finance",
    "lang": "en",
    "topics": [
     "Markets"
    ],
-   "published": "2026-12-21T05:00:00+00:00",
+   "published": "2026-12-21T00:30:00+00:00",
    "sources": [
-    "Politico"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 9.25,
-   "first_seen": "2026-12-21T13:31:33.657457+00:00",
-   "importance": 34,
+   "base": 11.0,
+   "first_seen": "2026-12-21T14:57:34.835767+00:00",
+   "importance": 39,
+   "rank": 2.63
+  },
+  {
+   "id": "67446786283f",
+   "title": "Get Ready for Kevin Warsh to Decide the 10-Year Bond’s Fate in 2027 — and How You Can Succeed No Matter What",
+   "link": "https://finance.yahoo.com/markets/options/articles/ready-kevin-warsh-decide-10-150003078.html",
+   "summary": "Rather than betting the farm on a single Fed press conference or a break of a trendline, I treat yields near 5% as an attractive starting foundation and manage the two-way rate risk around it.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates",
+    "Dollar & yields"
+   ],
+   "published": "2026-12-20T07:00:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 18.0,
+   "first_seen": "2026-12-20T21:50:14.467971+00:00",
+   "importance": 56,
+   "rank": 2.59
+  },
+  {
+   "id": "c7e4bf89d14a",
+   "title": "Wall Street Is Pricing in Nearly 45% Recession Risk, Far Above Economists’ 26% Forecast, JPMorgan Says — Here's What Bank Stocks Signal",
+   "link": "https://finance.yahoo.com/economy/articles/wall-street-pricing-nearly-45-190007901.html",
+   "summary": "Quick Read JPMorgan strategists estimate that stock and commodity markets are pricing in a 40% to 45% chance of a U.S. recession, well above the 26% probability projected by economists in the latest ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Jobs & growth",
+    "Markets"
+   ],
+   "published": "2026-12-20T11:01:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.0,
+   "first_seen": "2026-12-21T01:30:20.010961+00:00",
+   "importance": 52,
    "rank": 2.59
   },
   {
@@ -5393,46 +5354,112 @@
    "rank": 2.58
   },
   {
-   "id": "07f63de47a6b",
-   "title": "Stock futures tick higher after Wall Street posts winning week",
-   "link": "https://www.cnbc.com/video/2026/12/21/stock-futures-tick-higher-after-wall-street-posts-winning-week.html",
-   "summary": "Global Business and Financial News, Stock Quotes, and Market Data and Analysis. Data also provided by ...",
-   "source": "CNBC",
-   "lang": "en",
+   "id": "a5ddf35954b5",
+   "title": "الذهب يصعد مع ترقب الأسواق لبيانات التضخم الأمريكية",
+   "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%B5%D8%B9%D8%AF-%D9%85%D8%B9-%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/ar-AA2k0Vnf",
+   "summary": "21 ديسمبر كانون الأول (رويترز) - ارتفعت أسعار الذهب في بداية المعاملات الآسيوية اليوم الاثنين، متعافية من انخفاض بنسبة واحد بالمئة في الجلسة السابقة، في الوقت الذي يترقب فيه المستثمرون صدور بيانات الت ...",
+   "source": "Reuters",
+   "lang": "ar",
    "topics": [
-    "Markets"
+    "US inflation"
    ],
-   "published": "2026-12-20T15:04:00+00:00",
+   "published": "2026-12-20T18:31:31+00:00",
    "sources": [
-    "CNBC"
+    "Reuters"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 13.71,
-   "first_seen": "2026-12-21T08:41:33.003069+00:00",
-   "importance": 46,
-   "rank": 2.57
+   "base": 12.75,
+   "first_seen": "2026-12-21T03:56:57.260355+00:00",
+   "importance": 44,
+   "rank": 2.56
   },
   {
-   "id": "70af556ac014",
-   "title": "Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-   "summary": "The comments from China's Foreign Ministry came as a bill to tighten US restrictions advanced on Capitol Hill and could soon be sent to President Trump for his signature. The Senate passed the measure ...",
-   "source": "Yahoo Finance",
+   "id": "7fd2b0a261af",
+   "title": "Rupee likely to weaken on return of oil risks, trading activity set to thin",
+   "link": "https://www.msn.com/en-us/money/economy/rupee-likely-to-weaken-on-return-of-oil-risks-trading-activity-set-to-thin/ar-AA2k0Ll5",
+   "summary": "By Nimesh Vora MUMBAI, Dec 21 (Reuters) - The Indian rupee is set to come under pressure at the open on Monday following a resurgence in oil-related risks, though holiday-thinned trading volumes are ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T18:11:23+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-21T02:37:48.325234+00:00",
+   "importance": 44,
+   "rank": 2.54
+  },
+  {
+   "id": "cfb6867a9ddf",
+   "title": "الدولار يحافظ على قوته قبيل قراءة رئيسية للتضخم الأمريكي",
+   "link": "https://www.msn.com/ar-ae/money/general/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D9%82%D9%88%D8%AA%D9%87-%D9%82%D8%A8%D9%8A%D9%84-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A/ar-AA2k5zZ0",
+   "summary": "سنغافورة 22 ديسمبر كانون الأول (رويترز) - استقر الدولار الأمريكي اليوم الثلاثاء بعد موجة من عمليات جني الأرباح، وظل قريبا من أعلى مستوى في 21 شهرا، إذ حافظ المستثمرون على تفاؤلهم حيال التوقعات قصيرة ا ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-21T17:29:24+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 6.5,
+   "first_seen": "2026-12-22T02:04:06.891382+00:00",
+   "importance": 26,
+   "rank": 2.54
+  },
+  {
+   "id": "4cc3a9fbdf57",
+   "title": "وفاة أميركي قضى 27 عاما بالسجن رغم علم \"إف بي آي\" ببراءته",
+   "link": "https://www.skynewsarabia.com/world/1912466-%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%82%D8%B6%D9%89-27-%D8%B9%D8%A7%D9%85%D8%A7-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%B1%D8%BA%D9%85-%D8%B9%D9%84%D9%85-%D8%A5%D9%81-%D8%A2%D9%8A-%D8%A8%D8%A8%D8%B1%D8%A7%D8%A1%D8%AA%D9%87",
+   "summary": "توفي الأميركي جو سالفاتي، الذي أمضى 27 عاما في السجن بتهمة قتل لم يرتكبها، بعدما لفّق مكتب التحقيقات الفيدرالي (إف بي آي) أدلة ضده لحماية مخبرين مرتبطين بعصابات الجريمة المنظمة، قبل أن تكشف تحقيقات لاحقة تفاصيل القضية وتنتهي بحصوله على تعويض قدره 29 مليون دولار من الحكومة الأميركية، عن عمر ناهز 94 عاما.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-20T13:31:29+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 48,
+   "rank": 2.52
+  },
+  {
+   "id": "b9d0fc31d1ef",
+   "title": "Atkins’ stock-trading gambit",
+   "link": "https://www.politico.com/newsletters/morning-money/2026/12/21/atkins-stock-trading-gambit-01222639",
+   "summary": "Wall Street just got what was supposed to be an early Christmas present from SEC Chair Paul Atkins: a 578-page rule change that could remake the U.S. stock market.",
+   "source": "Politico",
    "lang": "en",
    "topics": [
     "Markets"
    ],
    "published": "2026-12-21T05:00:00+00:00",
    "sources": [
-    "Yahoo Finance"
+    "Politico"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-21T17:44:48.413967+00:00",
+   "base": 9.25,
+   "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 34,
    "rank": 2.52
   },
@@ -5459,70 +5486,26 @@
    "rank": 2.52
   },
   {
-   "id": "aaa9bd2f5059",
-   "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
-   "link": "https://finance.yahoo.com/energy/articles/oil-prices-rise-houthis-target-054500647.html",
-   "summary": "Oil prices rose as fresh Houthi attacks and persistent shipping risks outweighed forecasts of a global crude surplus in 2027.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T21:45:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-21T17:44:48.413967+00:00",
-   "importance": 39,
-   "rank": 2.5
-  },
-  {
-   "id": "84130f42ea92",
-   "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
-   "link": "https://finance.yahoo.com/economy/policy/articles/president-trump-picked-kevin-warsh-102501885.html",
-   "summary": "President Donald Trump announced his intention to nominate Kevin Warsh to replace Jerome Powell as Federal Reserve chair on Jan. 30, 2026. The nomination was submitted to the U.S. Senate on March 4, ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Fed & interest rates"
-   ],
-   "published": "2026-12-20T02:25:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 19.0,
-   "first_seen": "2026-12-20T10:37:18.210115+00:00",
-   "importance": 58,
-   "rank": 2.47
-  },
-  {
-   "id": "7ce8a61ba4cf",
-   "title": "What It Takes to Rebuild Black Wall Street",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
-   "summary": "More than a century after the destruction of Black Wall Street, North Tulsa is trying to reverse generations of disinvestment through housing, business development, philanthropy and entrepreneurship. The Greenwood Trust aims to raise $105 million for housing, business loans, scholarships and cultural preservation, while other public and private investments are bringing new housing, businesses and ",
-   "source": "Bloomberg",
+   "id": "07f63de47a6b",
+   "title": "Stock futures tick higher after Wall Street posts winning week",
+   "link": "https://www.cnbc.com/video/2026/12/21/stock-futures-tick-higher-after-wall-street-posts-winning-week.html",
+   "summary": "Global Business and Financial News, Stock Quotes, and Market Data and Analysis. Data also provided by ...",
+   "source": "CNBC",
    "lang": "en",
    "topics": [
     "Markets"
    ],
-   "published": "2026-12-20T16:02:45+00:00",
+   "published": "2026-12-20T15:04:00+00:00",
    "sources": [
-    "Bloomberg"
+    "CNBC"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-20T16:25:00.181310+00:00",
-   "importance": 44,
-   "rank": 2.46
+   "base": 13.71,
+   "first_seen": "2026-12-21T08:41:33.003069+00:00",
+   "importance": 46,
+   "rank": 2.49
   },
   {
    "id": "ffd3db7a9d54",
@@ -5547,75 +5530,47 @@
    "rank": 2.46
   },
   {
-   "id": "0547e799785e",
-   "title": "البرميل أقل من 90 دولارًا.. أسعار النفط العالمية اليوم الاثنين 21-12-2026",
-   "link": "https://www.almasryalyoum.com/news/details/4444271",
-   "summary": "استقرت أسعار النفط العالمية خلال تعاملات اليوم الاثنين 21-12-2026، عند آخر انخفاض بمقدار 15 سنتًا مسجلًا 89.87 دولار للبرميل مع استمرار حذر المستثمرين عقب هجمات على منشآت نفط ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T15:11:00+00:00",
-   "sources": [
-    "المصري اليوم",
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [
-    {
-     "source": "اليوم السابع",
-     "link": "https://www.youm7.com/story/2026/12/21/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%81%D9%89-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86/7663317"
-    }
-   ],
-   "rumor": null,
-   "base": 13.04,
-   "first_seen": "2026-12-21T11:25:19.545802+00:00",
-   "importance": 45,
-   "rank": 2.45
-  },
-  {
-   "id": "77f5eef5037e",
-   "title": "“وول ستريت” تتجه للارتفاع بدعم من مكاسب الشركات الكبرى",
-   "link": "https://alborsanews.com/2026/12/21/2015278",
-   "summary": "اتجهت مؤشرات الأسهم الأمريكية إلى الارتفاع، اليوم الاثنين، مدعومة بمكاسب أسهم الشركات التكنولوجية الكبرى وقطاع الذكاء الاصطناعي، وسط تزايد آمال المستثمرين باستمرار موجة الصعود في نهاية العام، وذلك مع بدء أسبوع تداول أقصر بسبب عطلات الأعياد. وسجلت العقود الآجلة لمؤشر ناسداك 100 أعلى مستوياتها في خمسة أسابيع، بعدما ارتفعت أسهم ألفابت بنسبة 3.4% في تعاملات […] المقال “وول ستريت” تتجه للارتفاع بدعم من",
-   "source": "البورصة",
-   "lang": "ar",
+   "id": "70af556ac014",
+   "title": "Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
+   "summary": "The comments from China's Foreign Ministry came as a bill to tighten US restrictions advanced on Capitol Hill and could soon be sent to President Trump for his signature. The Senate passed the measure ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
    "topics": [
     "Markets"
    ],
-   "published": "2026-12-21T16:12:55+00:00",
+   "published": "2026-12-21T05:00:00+00:00",
    "sources": [
-    "البورصة"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 6.3,
-   "first_seen": "2026-12-21T16:51:22.433293+00:00",
-   "importance": 25,
-   "rank": 2.44
+   "base": 9.0,
+   "first_seen": "2026-12-21T17:44:48.413967+00:00",
+   "importance": 34,
+   "rank": 2.45
   },
   {
-   "id": "2fc30d2d5c09",
-   "title": "معارضة تسليح إسرائيل تصل إلى قيادة الكونغرس المقبل",
-   "link": "https://www.skynewsarabia.com/world/1912440-%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%AA%D8%B3%D9%84%D9%8A%D8%AD-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B5%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-   "summary": "انتقلت معارضة صفقات الأسلحة الأميركية لإسرائيل إلى مستوى جديد داخل الكونغرس، بعدما انضم زعيم الديمقراطيين في مجلس النواب، حكيم جيفريز، والمرشح الأبرز لرئاسة المجلس اعتبارا من يناير المقبل، إلى معارضي صفقة أسلحة هجومية تعتزم إدارة الرئيس دونالد ترامب بيعها لإسرائيل، بمليارات الدولارات.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
+   "id": "aaa9bd2f5059",
+   "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-rise-houthis-target-054500647.html",
+   "summary": "Oil prices rose as fresh Houthi attacks and persistent shipping risks outweighed forecasts of a global crude surplus in 2027.",
+   "source": "Yahoo Finance",
+   "lang": "en",
    "topics": [
-    "Dollar & yields"
+    "Oil & energy"
    ],
-   "published": "2026-12-20T08:46:43+00:00",
+   "published": "2026-12-20T21:45:00+00:00",
    "sources": [
-    "سكاي نيوز عربية"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-20T09:39:09.898713+00:00",
-   "importance": 51,
+   "base": 11.0,
+   "first_seen": "2026-12-21T17:44:48.413967+00:00",
+   "importance": 39,
    "rank": 2.43
   },
   {
@@ -5663,6 +5618,28 @@
    "rank": 2.43
   },
   {
+   "id": "84130f42ea92",
+   "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
+   "link": "https://finance.yahoo.com/economy/policy/articles/president-trump-picked-kevin-warsh-102501885.html",
+   "summary": "President Donald Trump announced his intention to nominate Kevin Warsh to replace Jerome Powell as Federal Reserve chair on Jan. 30, 2026. The nomination was submitted to the U.S. Senate on March 4, ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Fed & interest rates"
+   ],
+   "published": "2026-12-20T02:25:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.0,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 58,
+   "rank": 2.4
+  },
+  {
    "id": "b176ba5e8757",
    "title": "Fed’s Williams Says Markets Are Not Signaling Recession Risks, Expects AI Investment To Be ‘Very Strong’ In 2027",
    "link": "https://finance.yahoo.com/economy/policy/articles/fed-williams-says-markets-not-152538614.html",
@@ -5686,6 +5663,100 @@
    "rank": 2.4
   },
   {
+   "id": "7ce8a61ba4cf",
+   "title": "What It Takes to Rebuild Black Wall Street",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
+   "summary": "More than a century after the destruction of Black Wall Street, North Tulsa is trying to reverse generations of disinvestment through housing, business development, philanthropy and entrepreneurship. The Greenwood Trust aims to raise $105 million for housing, business loans, scholarships and cultural preservation, while other public and private investments are bringing new housing, businesses and ",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T16:02:45+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-20T16:25:00.181310+00:00",
+   "importance": 44,
+   "rank": 2.39
+  },
+  {
+   "id": "0547e799785e",
+   "title": "البرميل أقل من 90 دولارًا.. أسعار النفط العالمية اليوم الاثنين 21-12-2026",
+   "link": "https://www.almasryalyoum.com/news/details/4444271",
+   "summary": "استقرت أسعار النفط العالمية خلال تعاملات اليوم الاثنين 21-12-2026، عند آخر انخفاض بمقدار 15 سنتًا مسجلًا 89.87 دولار للبرميل مع استمرار حذر المستثمرين عقب هجمات على منشآت نفط ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T15:11:00+00:00",
+   "sources": [
+    "المصري اليوم",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/21/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%81%D9%89-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86/7663317"
+    }
+   ],
+   "rumor": null,
+   "base": 13.04,
+   "first_seen": "2026-12-21T11:25:19.545802+00:00",
+   "importance": 45,
+   "rank": 2.38
+  },
+  {
+   "id": "77f5eef5037e",
+   "title": "“وول ستريت” تتجه للارتفاع بدعم من مكاسب الشركات الكبرى",
+   "link": "https://alborsanews.com/2026/12/21/2015278",
+   "summary": "اتجهت مؤشرات الأسهم الأمريكية إلى الارتفاع، اليوم الاثنين، مدعومة بمكاسب أسهم الشركات التكنولوجية الكبرى وقطاع الذكاء الاصطناعي، وسط تزايد آمال المستثمرين باستمرار موجة الصعود في نهاية العام، وذلك مع بدء أسبوع تداول أقصر بسبب عطلات الأعياد. وسجلت العقود الآجلة لمؤشر ناسداك 100 أعلى مستوياتها في خمسة أسابيع، بعدما ارتفعت أسهم ألفابت بنسبة 3.4% في تعاملات […] المقال “وول ستريت” تتجه للارتفاع بدعم من",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-21T16:12:55+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 6.3,
+   "first_seen": "2026-12-21T16:51:22.433293+00:00",
+   "importance": 25,
+   "rank": 2.37
+  },
+  {
+   "id": "2fc30d2d5c09",
+   "title": "معارضة تسليح إسرائيل تصل إلى قيادة الكونغرس المقبل",
+   "link": "https://www.skynewsarabia.com/world/1912440-%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%AA%D8%B3%D9%84%D9%8A%D8%AD-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B5%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
+   "summary": "انتقلت معارضة صفقات الأسلحة الأميركية لإسرائيل إلى مستوى جديد داخل الكونغرس، بعدما انضم زعيم الديمقراطيين في مجلس النواب، حكيم جيفريز، والمرشح الأبرز لرئاسة المجلس اعتبارا من يناير المقبل، إلى معارضي صفقة أسلحة هجومية تعتزم إدارة الرئيس دونالد ترامب بيعها لإسرائيل، بمليارات الدولارات.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Dollar & yields"
+   ],
+   "published": "2026-12-20T08:46:43+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-20T09:39:09.898713+00:00",
+   "importance": 51,
+   "rank": 2.36
+  },
+  {
    "id": "1c58f92ecc90",
    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
@@ -5706,28 +5777,6 @@
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 59,
    "rank": 2.35
-  },
-  {
-   "id": "95f1b28bc02d",
-   "title": "الذهب يبدأ الأسبوع على ارتفاع.. والأسواق تترقب بيانات التضخم الأمريكية",
-   "link": "https://www.alkhaleej.ae/2026-12-21/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
-   "summary": "ارتفعت أسعار الذهب في بداية المعاملات الآسيوية اليوم الاثنين، متعافية من انخفاض بنسبة واحد بالمئة في الجلسة السابقة، في ‌الوقت الذي يترقب فيه المستثمرون صدور بيانات التضخم الأمريكية الرئيسية ​هذا الأس ...",
-   "source": "الخليج",
-   "lang": "ar",
-   "topics": [
-    "US inflation"
-   ],
-   "published": "2026-12-20T09:00:00+00:00",
-   "sources": [
-    "الخليج"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.9,
-   "first_seen": "2026-12-21T03:56:57.260355+00:00",
-   "importance": 49,
-   "rank": 2.34
   },
   {
    "id": "9e05fb51eaef",
@@ -5798,92 +5847,25 @@
    "rank": 2.33
   },
   {
-   "id": "7cb7005e0191",
-   "title": "Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways",
-   "link": "https://finance.yahoo.com/energy/articles/iraq-clears-preliminary-oilfield-deals-105726352.html",
-   "summary": "Key TakeawaysIraq’s cabinet approved preliminary terms for ExxonMobil to develop the Majnoon field and for Chevron to develop West Qurna 2 and Nasiriyah. The new contracts share profits, which ties ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T02:57:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.5,
-   "first_seen": "2026-12-20T12:09:36.040752+00:00",
-   "importance": 55,
-   "rank": 2.31
-  },
-  {
-   "id": "36116f6a09e0",
-   "title": "Middle East latest: One killed and two injured in projectile attack on Saudi Arabia's Jazan port",
-   "link": "https://www.thenationalnews.com/news/mena/2026/12/21/live-iran-war-ship-attack/",
-   "summary": "Yesterday, maritime security sources said Iran hit at least eight oil tankers in incidents across the Middle ⁠East over 24 hours, marking the biggest number of strikes in a ⁠single day since the war ...",
-   "source": "The National",
-   "lang": "en",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T16:48:00+00:00",
-   "sources": [
-    "The National"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.7,
-   "first_seen": "2026-12-21T11:25:19.545802+00:00",
-   "importance": 41,
-   "rank": 2.3
-  },
-  {
-   "id": "9deba3e33c19",
-   "title": "بيانات التضخم تتصدر أسبوعاً قصيراً في «وول ستريت» بسبب العطلات",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5354891-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D8%A7%D9%8B-%D9%82%D8%B5%D9%8A%D8%B1%D8%A7%D9%8B-%D9%81%D9%8A-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%B9%D8%B7%D9%84%D8%A7%D8%AA",
-   "summary": "يترقب المستثمرون خلال الأسبوع المقبل بيانات جوهرية حول التضخم بالولايات المتحدة على أمل حدوث انتعاش في «وول ستريت» أو ما يُعرف بـ«صعود سانتا» ...",
-   "source": "الشرق الأوسط",
+   "id": "95f1b28bc02d",
+   "title": "الذهب يبدأ الأسبوع على ارتفاع.. والأسواق تترقب بيانات التضخم الأمريكية",
+   "link": "https://www.alkhaleej.ae/2026-12-21/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+   "summary": "ارتفعت أسعار الذهب في بداية المعاملات الآسيوية اليوم الاثنين، متعافية من انخفاض بنسبة واحد بالمئة في الجلسة السابقة، في ‌الوقت الذي يترقب فيه المستثمرون صدور بيانات التضخم الأمريكية الرئيسية ​هذا الأس ...",
+   "source": "الخليج",
    "lang": "ar",
    "topics": [
-    "US inflation",
-    "Markets"
+    "US inflation"
    ],
-   "published": "2026-12-20T07:48:00+00:00",
+   "published": "2026-12-20T09:00:00+00:00",
    "sources": [
-    "الشرق الأوسط"
+    "الخليج"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.03,
-   "first_seen": "2026-12-21T11:39:49.822255+00:00",
+   "base": 14.9,
+   "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 49,
-   "rank": 2.28
-  },
-  {
-   "id": "a217d4f28492",
-   "title": "خبير طاقة: مخاطر مضيق هرمز تبقي أسعار النفط عند مستويات مرتفعة",
-   "link": "https://www.youm7.com/story/2026/12/21/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%B7%D8%A7%D9%82%D8%A9-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%AA%D8%A8%D9%82%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%B9%D9%86%D8%AF-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA/7662555",
-   "summary": "حذر الدكتور هاشم عقل، خبير شؤون الطاقة والنفط، من استمرار التداعيات الاقتصادية للحرب الأمريكية الإيرانية على أسواق الطاقة العالمية، مؤكدًا أن المخاطر الأمنية في منطقة الخليج وارتفاع تكاليف التأمين وال ...",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T16:59:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-21T17:44:48.413967+00:00",
-   "importance": 41,
    "rank": 2.28
   },
   {
@@ -5998,27 +5980,48 @@
    "rank": 2.27
   },
   {
-   "id": "a025f2898fca",
-   "title": "خبير اقتصادي: ارتفاع تكاليف تأمين ناقلات النفط يهدد التضخم العالمي",
-   "link": "https://www.youm7.com/story/2026/12/21/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AA%D9%83%D8%A7%D9%84%D9%8A%D9%81-%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A/7662527",
-   "summary": "حذر الدكتور أحمد معطي، الخبير الاقتصادي، من تداعيات ارتفاع تكاليف نقل وتأمين شحنات النفط على معدلات التضخم العالمي، مؤكدًا أن أزمة الطاقة الحالية لم تعد مرتبطة فقط بتوافر الإمدادات، ...",
-   "source": "اليوم السابع",
-   "lang": "ar",
+   "id": "7cb7005e0191",
+   "title": "Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways",
+   "link": "https://finance.yahoo.com/energy/articles/iraq-clears-preliminary-oilfield-deals-105726352.html",
+   "summary": "Key TakeawaysIraq’s cabinet approved preliminary terms for ExxonMobil to develop the Majnoon field and for Chevron to develop West Qurna 2 and Nasiriyah. The new contracts share profits, which ties ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
    "topics": [
-    "US inflation",
     "Oil & energy"
    ],
-   "published": "2026-12-20T02:00:00+00:00",
+   "published": "2026-12-20T02:57:00+00:00",
    "sources": [
-    "اليوم السابع"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
    "base": 17.5,
-   "first_seen": "2026-12-20T22:48:36.881035+00:00",
+   "first_seen": "2026-12-20T12:09:36.040752+00:00",
    "importance": 55,
-   "rank": 2.25
+   "rank": 2.24
+  },
+  {
+   "id": "36116f6a09e0",
+   "title": "Middle East latest: One killed and two injured in projectile attack on Saudi Arabia's Jazan port",
+   "link": "https://www.thenationalnews.com/news/mena/2026/12/21/live-iran-war-ship-attack/",
+   "summary": "Yesterday, maritime security sources said Iran hit at least eight oil tankers in incidents across the Middle ⁠East over 24 hours, marking the biggest number of strikes in a ⁠single day since the war ...",
+   "source": "The National",
+   "lang": "en",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T16:48:00+00:00",
+   "sources": [
+    "The National"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.7,
+   "first_seen": "2026-12-21T11:25:19.545802+00:00",
+   "importance": 41,
+   "rank": 2.24
   },
   {
    "id": "59aa2599951c",
@@ -6044,6 +6047,29 @@
    "rank": 2.23
   },
   {
+   "id": "9deba3e33c19",
+   "title": "بيانات التضخم تتصدر أسبوعاً قصيراً في «وول ستريت» بسبب العطلات",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5354891-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D8%A7%D9%8B-%D9%82%D8%B5%D9%8A%D8%B1%D8%A7%D9%8B-%D9%81%D9%8A-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%B9%D8%B7%D9%84%D8%A7%D8%AA",
+   "summary": "يترقب المستثمرون خلال الأسبوع المقبل بيانات جوهرية حول التضخم بالولايات المتحدة على أمل حدوث انتعاش في «وول ستريت» أو ما يُعرف بـ«صعود سانتا» ...",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "US inflation",
+    "Markets"
+   ],
+   "published": "2026-12-20T07:48:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.03,
+   "first_seen": "2026-12-21T11:39:49.822255+00:00",
+   "importance": 49,
+   "rank": 2.22
+  },
+  {
    "id": "161c2ab4fd99",
    "title": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates",
    "link": "https://www.msn.com/en-us/news/other/trump-suggests-he-wants-to-try-again-to-fire-fed-s-cook-citing-interest-rates/ar-AA2jTttk",
@@ -6066,26 +6092,26 @@
    "rank": 2.22
   },
   {
-   "id": "ad605bcb8194",
-   "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
-   "summary": "In mid-September, as the S&P 500 Index was marching toward a high above 7,800, Jefferies LLC’s Jane Gibbons predicted the gauge would surge to 9,000 by the end of 2027 on the back of strong earnings.",
-   "source": "Bloomberg",
-   "lang": "en",
+   "id": "a217d4f28492",
+   "title": "خبير طاقة: مخاطر مضيق هرمز تبقي أسعار النفط عند مستويات مرتفعة",
+   "link": "https://www.youm7.com/story/2026/12/21/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%B7%D8%A7%D9%82%D8%A9-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%AA%D8%A8%D9%82%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%B9%D9%86%D8%AF-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA/7662555",
+   "summary": "حذر الدكتور هاشم عقل، خبير شؤون الطاقة والنفط، من استمرار التداعيات الاقتصادية للحرب الأمريكية الإيرانية على أسواق الطاقة العالمية، مؤكدًا أن المخاطر الأمنية في منطقة الخليج وارتفاع تكاليف التأمين وال ...",
+   "source": "اليوم السابع",
+   "lang": "ar",
    "topics": [
-    "Markets"
+    "Oil & energy"
    ],
-   "published": "2026-12-20T06:00:00+00:00",
+   "published": "2026-12-20T16:59:00+00:00",
    "sources": [
-    "Bloomberg"
+    "اليوم السابع"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 50,
-   "rank": 2.2
+   "base": 11.5,
+   "first_seen": "2026-12-21T17:44:48.413967+00:00",
+   "importance": 41,
+   "rank": 2.21
   },
   {
    "id": "e258593bc3dc",
@@ -6134,25 +6160,26 @@
    "rank": 2.2
   },
   {
-   "id": "b704e58775a5",
-   "title": "ألف دولار لكل مولود.. لماذا يرفض أميركيون أموال ترامب؟",
-   "link": "https://www.skynewsarabia.com/varieties/1912629-%D8%A3%D9%84%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%83%D9%84-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D9%88%D9%86-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-   "summary": "تقدم الحكومة الأميركية مبادرة يأمل مؤيدوها أن تمنح أطفالا بداية أفضل عند بلوغهم سن الرشد، تتمثل في استثمار ألف دولار مجانا في سوق الأسهم لكل طفل يولد خلال الفترة الممتدة بين عامي 2025 و2028.",
-   "source": "سكاي نيوز عربية",
+   "id": "a025f2898fca",
+   "title": "خبير اقتصادي: ارتفاع تكاليف تأمين ناقلات النفط يهدد التضخم العالمي",
+   "link": "https://www.youm7.com/story/2026/12/21/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AA%D9%83%D8%A7%D9%84%D9%8A%D9%81-%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A/7662527",
+   "summary": "حذر الدكتور أحمد معطي، الخبير الاقتصادي، من تداعيات ارتفاع تكاليف نقل وتأمين شحنات النفط على معدلات التضخم العالمي، مؤكدًا أن أزمة الطاقة الحالية لم تعد مرتبطة فقط بتوافر الإمدادات، ...",
+   "source": "اليوم السابع",
    "lang": "ar",
    "topics": [
-    "Markets"
+    "US inflation",
+    "Oil & energy"
    ],
-   "published": "2026-12-21T13:25:51+00:00",
+   "published": "2026-12-20T02:00:00+00:00",
    "sources": [
-    "سكاي نيوز عربية"
+    "اليوم السابع"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 6.1,
-   "first_seen": "2026-12-21T13:31:33.657457+00:00",
-   "importance": 24,
+   "base": 17.5,
+   "first_seen": "2026-12-20T22:48:36.881035+00:00",
+   "importance": 55,
    "rank": 2.18
   },
   {
@@ -6224,6 +6251,28 @@
    "rank": 2.16
   },
   {
+   "id": "ad605bcb8194",
+   "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
+   "summary": "In mid-September, as the S&P 500 Index was marching toward a high above 7,800, Jefferies LLC’s Jane Gibbons predicted the gauge would surge to 9,000 by the end of 2027 on the back of strong earnings.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T06:00:00+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 50,
+   "rank": 2.14
+  },
+  {
    "id": "260f44115925",
    "title": "Anthropic’s furious stock rally is outrunning Wall Street’s bulls",
    "link": "https://www.msn.com/en-us/money/top-stocks/anthropic-s-furious-stock-rally-is-outrunning-wall-street-s-bulls/ar-AA2jT86C",
@@ -6244,28 +6293,6 @@
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 56,
    "rank": 2.14
-  },
-  {
-   "id": "9d56794f32a7",
-   "title": "سعر الذهب اليوم في مصر وعالميًا.. تراجع عيار 21 والأوقية تقترب من أدنى مستوياتها في 3 أسابيع",
-   "link": "https://www.almasryalyoum.com/news/details/4445513",
-   "summary": "شهدت أسعار الذهب تراجعًا في الأسواق المحلية والعالمية خلال تعاملات اليوم الثلاثاء 22 ديسمبر 2026، وسط ضغوط تعرض لها المعدن الأصفر نتيجة ارتفاع الدولار الأمريكي وتزايد ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Dollar & yields"
-   ],
-   "published": "2026-12-21T19:09:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.05,
-   "first_seen": "2026-12-22T15:51:43.710340+00:00",
-   "importance": 21,
-   "rank": 2.13
   },
   {
    "id": "be050efd918c",
@@ -6291,25 +6318,25 @@
    "rank": 2.13
   },
   {
-   "id": "ed9cdf9517a9",
-   "title": "China, India refiners seek more flexibility in 2027 Gulf crude contracts",
-   "link": "https://finance.yahoo.com/energy/articles/china-india-refiners-seek-more-010614359.html",
-   "summary": "The Middle East's share of Asia's crude imports fell to about 51% in 2026 from 59% in 2025, according to Kpler. Saudi Aramco's January Arab Light price for Asia is $8 a barrel below Oman/Dubai, the ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
+   "id": "b704e58775a5",
+   "title": "ألف دولار لكل مولود.. لماذا يرفض أميركيون أموال ترامب؟",
+   "link": "https://www.skynewsarabia.com/varieties/1912629-%D8%A3%D9%84%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%83%D9%84-%D9%85%D9%88%D9%84%D9%88%D8%AF-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D9%88%D9%86-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+   "summary": "تقدم الحكومة الأميركية مبادرة يأمل مؤيدوها أن تمنح أطفالا بداية أفضل عند بلوغهم سن الرشد، تتمثل في استثمار ألف دولار مجانا في سوق الأسهم لكل طفل يولد خلال الفترة الممتدة بين عامي 2025 و2028.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
    "topics": [
-    "Oil & energy"
+    "Markets"
    ],
-   "published": "2026-12-20T16:00:00+00:00",
+   "published": "2026-12-21T13:25:51+00:00",
    "sources": [
-    "Yahoo Finance"
+    "سكاي نيوز عربية"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-21T01:30:20.010961+00:00",
-   "importance": 39,
+   "base": 6.1,
+   "first_seen": "2026-12-21T13:31:33.657457+00:00",
+   "importance": 24,
    "rank": 2.12
   },
   {
@@ -6426,49 +6453,26 @@
    "rank": 2.1
   },
   {
-   "id": "f5e4e4951dbf",
-   "title": "Running shoes are booming. Wall Street isn't sold",
-   "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-   "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Jobs & growth",
-    "Markets"
-   ],
-   "published": "2026-12-20T05:00:00+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.92,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 49,
-   "rank": 2.09
-  },
-  {
-   "id": "7d2ad791fd86",
-   "title": "استهداف ناقلة نفط بمسيّرة في المياه الإقليمية العراقية",
-   "link": "https://www.skynewsarabia.com/middle-east/1912473-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9",
-   "summary": "أعلنت خلية الإعلام الأمني العراقية، الأحد، استهداف ناقلة النفط \"SHT2\" بطائرة مسيّرة مجهولة المصدر في المياه الإقليمية العراقية، من دون تسجيل خسائر بشرية أو أضرار مادية، وفق بيان رسمي.",
-   "source": "سكاي نيوز عربية",
+   "id": "9d56794f32a7",
+   "title": "سعر الذهب اليوم في مصر وعالميًا.. تراجع عيار 21 والأوقية تقترب من أدنى مستوياتها في 3 أسابيع",
+   "link": "https://www.almasryalyoum.com/news/details/4445513",
+   "summary": "شهدت أسعار الذهب تراجعًا في الأسواق المحلية والعالمية خلال تعاملات اليوم الثلاثاء 22 ديسمبر 2026، وسط ضغوط تعرض لها المعدن الأصفر نتيجة ارتفاع الدولار الأمريكي وتزايد ...",
+   "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
-    "Oil & energy"
+    "Dollar & yields"
    ],
-   "published": "2026-12-20T14:22:32+00:00",
+   "published": "2026-12-21T19:09:00+00:00",
    "sources": [
-    "سكاي نيوز عربية"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 40,
-   "rank": 2.08
+   "base": 5.05,
+   "first_seen": "2026-12-22T15:51:43.710340+00:00",
+   "importance": 21,
+   "rank": 2.07
   },
   {
    "id": "25eaf46938c6",
@@ -6545,47 +6549,25 @@
    "rank": 2.07
   },
   {
-   "id": "ba8cef1bc0c9",
-   "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
-   "link": "https://www.skynewsarabia.com/world/1912423-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%87%D8%AF%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%B9%D9%85%D9%84%D9%87%D8%A7",
-   "summary": "تسابق المحكمة الجنائية الدولية الزمن للتوصل إلى اتفاق مع الأوروبيين يضمن استمرار معاملاتها المصرفية، قبل انتهاء مهلة مؤقتة منحتها إدارة الرئيس الأميركي دونالد ترامب في السابع من أبريل المقبل، وسط مخاوف من تعطل التحقيقات والمحاكمات وإجراءات تعويض ضحايا جرائم الحرب والجرائم ضد الإنسانية.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Trade & tariffs"
-   ],
-   "published": "2026-12-20T05:33:37+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-20T05:39:26.867446+00:00",
-   "importance": 48,
-   "rank": 2.06
-  },
-  {
-   "id": "ce0ef1f27ffd",
-   "title": "إيران في 2027.. اقتصاد تحت ضغط الحرب والحصار وتضخم مرشح للبقاء فوق 50%",
-   "link": "https://www.alarabiya.net/aswaq/special-stories/2026/12/20/%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-2027-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D9%88%D8%AA%D8%B6%D8%AE%D9%85-%D9%85%D8%B1%D8%B4%D8%AD-%D9%84%D9%84%D8%A8%D9%82%D8%A7%D8%A1-%D9%81%D9%88%D9%82-50",
-   "summary": "يدخل الاقتصاد الإيراني عام 2027 مثقلاً بتداعيات الحرب الأميركية الإسرائيلية، وتراجع صادرات النفط، والقيود المفروضة على الملاحة والتجارة، إلى جانب تضخم ...",
-   "source": "العربية",
-   "lang": "ar",
+   "id": "ed9cdf9517a9",
+   "title": "China, India refiners seek more flexibility in 2027 Gulf crude contracts",
+   "link": "https://finance.yahoo.com/energy/articles/china-india-refiners-seek-more-010614359.html",
+   "summary": "The Middle East's share of Asia's crude imports fell to about 51% in 2026 from 59% in 2025, according to Kpler. Saudi Aramco's January Arab Light price for Asia is $8 a barrel below Oman/Dubai, the ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
    "topics": [
     "Oil & energy"
    ],
-   "published": "2026-12-20T05:33:00+00:00",
+   "published": "2026-12-20T16:00:00+00:00",
    "sources": [
-    "العربية"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 48,
+   "base": 11.0,
+   "first_seen": "2026-12-21T01:30:20.010961+00:00",
+   "importance": 39,
    "rank": 2.06
   },
   {
@@ -6634,6 +6616,51 @@
    "rank": 2.04
   },
   {
+   "id": "f5e4e4951dbf",
+   "title": "Running shoes are booming. Wall Street isn't sold",
+   "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+   "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Jobs & growth",
+    "Markets"
+   ],
+   "published": "2026-12-20T05:00:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.92,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 49,
+   "rank": 2.03
+  },
+  {
+   "id": "7d2ad791fd86",
+   "title": "استهداف ناقلة نفط بمسيّرة في المياه الإقليمية العراقية",
+   "link": "https://www.skynewsarabia.com/middle-east/1912473-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9",
+   "summary": "أعلنت خلية الإعلام الأمني العراقية، الأحد، استهداف ناقلة النفط \"SHT2\" بطائرة مسيّرة مجهولة المصدر في المياه الإقليمية العراقية، من دون تسجيل خسائر بشرية أو أضرار مادية، وفق بيان رسمي.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T14:22:32+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 40,
+   "rank": 2.02
+  },
+  {
    "id": "6086373dba9a",
    "title": "اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي",
    "link": "https://www.aljazeera.net/ebusiness/2026/12/18/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%8a%d9%86%d9%83%d9%85%d8%b4-10-8-%d9%81%d9%8a-%d8%a7%d9%84%d9%86%d8%b5%d9%81-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%85%d9%86",
@@ -6657,6 +6684,28 @@
    "rank": 2.02
   },
   {
+   "id": "ba8cef1bc0c9",
+   "title": "عقوبات ترامب تهدد بشل عمل الجنائية الدولية",
+   "link": "https://www.skynewsarabia.com/world/1912423-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%87%D8%AF%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%B9%D9%85%D9%84%D9%87%D8%A7",
+   "summary": "تسابق المحكمة الجنائية الدولية الزمن للتوصل إلى اتفاق مع الأوروبيين يضمن استمرار معاملاتها المصرفية، قبل انتهاء مهلة مؤقتة منحتها إدارة الرئيس الأميركي دونالد ترامب في السابع من أبريل المقبل، وسط مخاوف من تعطل التحقيقات والمحاكمات وإجراءات تعويض ضحايا جرائم الحرب والجرائم ضد الإنسانية.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Trade & tariffs"
+   ],
+   "published": "2026-12-20T05:33:37+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-20T05:39:26.867446+00:00",
+   "importance": 48,
+   "rank": 2.01
+  },
+  {
    "id": "4306955dd1ea",
    "title": "Oil prices pull back after gains on Middle East tanker attacks",
    "link": "https://www.msn.com/en-us/money/economy/oil-prices-pull-back-after-gains-on-middle-east-tanker-attacks/ar-AA2jRQSx",
@@ -6677,6 +6726,28 @@
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 53,
    "rank": 2.01
+  },
+  {
+   "id": "ce0ef1f27ffd",
+   "title": "إيران في 2027.. اقتصاد تحت ضغط الحرب والحصار وتضخم مرشح للبقاء فوق 50%",
+   "link": "https://www.alarabiya.net/aswaq/special-stories/2026/12/20/%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-2027-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D9%88%D8%AA%D8%B6%D8%AE%D9%85-%D9%85%D8%B1%D8%B4%D8%AD-%D9%84%D9%84%D8%A8%D9%82%D8%A7%D8%A1-%D9%81%D9%88%D9%82-50",
+   "summary": "يدخل الاقتصاد الإيراني عام 2027 مثقلاً بتداعيات الحرب الأميركية الإسرائيلية، وتراجع صادرات النفط، والقيود المفروضة على الملاحة والتجارة، إلى جانب تضخم ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T05:33:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 48,
+   "rank": 2.0
   },
   {
    "id": "d58c06b0244b",
@@ -6809,7 +6880,7 @@
    "base": 12.4,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 43,
-   "rank": 1.95
+   "rank": 1.9
   },
   {
    "id": "e40c144eee7e",
@@ -6831,7 +6902,7 @@
    "base": 9.75,
    "first_seen": "2026-12-21T07:24:33.297730+00:00",
    "importance": 36,
-   "rank": 1.95
+   "rank": 1.9
   },
   {
    "id": "90f4c1c2228f",
@@ -6853,7 +6924,7 @@
    "base": 14.45,
    "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 48,
-   "rank": 1.93
+   "rank": 1.88
   },
   {
    "id": "11eb9d038251",
@@ -6875,7 +6946,7 @@
    "base": 10.0,
    "first_seen": "2026-12-21T06:00:14.357026+00:00",
    "importance": 37,
-   "rank": 1.92
+   "rank": 1.87
   },
   {
    "id": "5d27bc1e604f",
@@ -6897,96 +6968,7 @@
    "base": 15.55,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 51,
-   "rank": 1.9
-  },
-  {
-   "id": "a849acc8067b",
-   "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
-   "summary": "The US Senate confirmed a new head of the Consumer Financial Protection Bureau in addition to members of the Securities and Exchange Commission and the Commodity Futures Trading Commission, shoring up financial regulators that have been operating with some vacancies and temporary leadership.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-20T14:33:51+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.25,
-   "first_seen": "2026-12-20T15:17:11.090724+00:00",
-   "importance": 37,
-   "rank": 1.89
-  },
-  {
-   "id": "be765b829be7",
-   "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-   "link": "https://www.msn.com/en-us/money/top-stocks/holiday-lights-after-all-wall-street-eyes-odds-of-a-santa-claus-rally-amid-recent-ai-trade-shakiness/ar-AA2jZL4c",
-   "summary": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-20T10:29:42+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-20T19:21:36.578115+00:00",
-   "importance": 41,
-   "rank": 1.89
-  },
-  {
-   "id": "0161743fad6d",
-   "title": "Adnoc expands supplier financing programme to support UAE’s industrial growth",
-   "link": "https://www.msn.com/en-ae/news/other/adnoc-expands-supplier-financing-programme-to-support-uae-s-industrial-growth/ar-AA2jYJu2",
-   "summary": "Abu Dhabi National Oil Company (Adnoc) will expand its purchase order (PO) financing programme for UAE-based suppliers in an effort to support industrial growth in the country. The company signed a ...",
-   "source": "Khaleej Times",
-   "lang": "en",
-   "topics": [
-    "Jobs & growth",
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T01:13:24+00:00",
-   "sources": [
-    "Khaleej Times"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.03,
-   "first_seen": "2026-12-20T14:28:43.818916+00:00",
-   "importance": 49,
-   "rank": 1.89
-  },
-  {
-   "id": "7e4b0ef23ab3",
-   "title": "Inflation Rose Faster Than Expected — I Asked ChatGPT What It Means for Me",
-   "link": "https://finance.yahoo.com/economy/articles/inflation-rose-faster-expected-asked-170039953.html",
-   "summary": "ChatGPT cut through the clutter to outline what inflation means for day-to-day finances. The chatbot advised average Americans to concentrate on three areas.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "US inflation"
-   ],
-   "published": "2026-12-20T09:00:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.0,
-   "first_seen": "2026-12-20T18:18:56.528308+00:00",
-   "importance": 42,
-   "rank": 1.89
+   "rank": 1.87
   },
   {
    "id": "c5f6945e2d14",
@@ -7009,28 +6991,6 @@
    "first_seen": "2026-12-20T09:39:09.898713+00:00",
    "importance": 51,
    "rank": 1.87
-  },
-  {
-   "id": "8977cb898ed9",
-   "title": "ترامب يفرض رسومًا بنسبة 100% على واردات فحم الأنثراسيت",
-   "link": "https://www.mubasher.info/news/4719287/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%81%D8%B1%D8%B6-%D8%B1%D8%B3%D9%88%D9%85%D8%A7-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-100-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D9%81%D8%AD%D9%85-%D8%A7%D9%84%D8%A3%D9%86%D8%AB%D8%B1%D8%A7%D8%B3%D9%8A%D8%AA",
-   "summary": "مباشر- وقع الرئيس الأمريكي دونالد ترامب، اليوم الاثنين، إعلانًا بفرض رسوم جمركية بنسبة 100% على واردات الفحم الأنثراسيت، مستندًا إلى مخاوف تتعلق بالأمن ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Trade & tariffs"
-   ],
-   "published": "2026-12-21T14:04:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.1,
-   "first_seen": "2026-12-21T22:43:39.450194+00:00",
-   "importance": 21,
-   "rank": 1.86
   },
   {
    "id": "8841525a9e21",
@@ -7077,6 +7037,95 @@
    "rank": 1.86
   },
   {
+   "id": "a849acc8067b",
+   "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
+   "summary": "The US Senate confirmed a new head of the Consumer Financial Protection Bureau in addition to members of the Securities and Exchange Commission and the Commodity Futures Trading Commission, shoring up financial regulators that have been operating with some vacancies and temporary leadership.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T14:33:51+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.25,
+   "first_seen": "2026-12-20T15:17:11.090724+00:00",
+   "importance": 37,
+   "rank": 1.84
+  },
+  {
+   "id": "be765b829be7",
+   "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+   "link": "https://www.msn.com/en-us/money/top-stocks/holiday-lights-after-all-wall-street-eyes-odds-of-a-santa-claus-rally-amid-recent-ai-trade-shakiness/ar-AA2jZL4c",
+   "summary": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-20T10:29:42+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.5,
+   "first_seen": "2026-12-20T19:21:36.578115+00:00",
+   "importance": 41,
+   "rank": 1.83
+  },
+  {
+   "id": "0161743fad6d",
+   "title": "Adnoc expands supplier financing programme to support UAE’s industrial growth",
+   "link": "https://www.msn.com/en-ae/news/other/adnoc-expands-supplier-financing-programme-to-support-uae-s-industrial-growth/ar-AA2jYJu2",
+   "summary": "Abu Dhabi National Oil Company (Adnoc) will expand its purchase order (PO) financing programme for UAE-based suppliers in an effort to support industrial growth in the country. The company signed a ...",
+   "source": "Khaleej Times",
+   "lang": "en",
+   "topics": [
+    "Jobs & growth",
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T01:13:24+00:00",
+   "sources": [
+    "Khaleej Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.03,
+   "first_seen": "2026-12-20T14:28:43.818916+00:00",
+   "importance": 49,
+   "rank": 1.83
+  },
+  {
+   "id": "7e4b0ef23ab3",
+   "title": "Inflation Rose Faster Than Expected — I Asked ChatGPT What It Means for Me",
+   "link": "https://finance.yahoo.com/economy/articles/inflation-rose-faster-expected-asked-170039953.html",
+   "summary": "ChatGPT cut through the clutter to outline what inflation means for day-to-day finances. The chatbot advised average Americans to concentrate on three areas.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "US inflation"
+   ],
+   "published": "2026-12-20T09:00:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.0,
+   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "importance": 42,
+   "rank": 1.83
+  },
+  {
    "id": "9b1cfb632cbd",
    "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
    "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
@@ -7097,6 +7146,28 @@
    "first_seen": "2026-12-19T15:10:58.363541+00:00",
    "importance": 50,
    "rank": 1.83
+  },
+  {
+   "id": "8977cb898ed9",
+   "title": "ترامب يفرض رسومًا بنسبة 100% على واردات فحم الأنثراسيت",
+   "link": "https://www.mubasher.info/news/4719287/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%81%D8%B1%D8%B6-%D8%B1%D8%B3%D9%88%D9%85%D8%A7-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-100-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D9%81%D8%AD%D9%85-%D8%A7%D9%84%D8%A3%D9%86%D8%AB%D8%B1%D8%A7%D8%B3%D9%8A%D8%AA",
+   "summary": "مباشر- وقع الرئيس الأمريكي دونالد ترامب، اليوم الاثنين، إعلانًا بفرض رسوم جمركية بنسبة 100% على واردات الفحم الأنثراسيت، مستندًا إلى مخاوف تتعلق بالأمن ...",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Trade & tariffs"
+   ],
+   "published": "2026-12-21T14:04:00+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.1,
+   "first_seen": "2026-12-21T22:43:39.450194+00:00",
+   "importance": 21,
+   "rank": 1.8
   },
   {
    "id": "cc2f34f18367",
@@ -7141,28 +7212,6 @@
    "first_seen": "2026-12-19T08:42:35.838833+00:00",
    "importance": 49,
    "rank": 1.8
-  },
-  {
-   "id": "83d06cc7de2d",
-   "title": "البرلمان الإيراني يقر تعيين حميد بوفارد وزيرا للنفط",
-   "link": "https://www.aljazeera.net/news/2026/12/20/%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d9%8a%d9%82%d8%b1-%d8%aa%d8%b9%d9%8a%d9%8a%d9%86-%d8%ad%d9%85%d9%8a%d8%af",
-   "summary": "أقر البرلمان الإيراني تعيين حميد بوفارد وزيرا للنفط، وسط تراجع الإنتاج والصادرات جراء الحرب والحصار الأمريكي، فيما أعلن الرئيس مسعود بزشكيان مساعي بلاده لإيجاد مسارات بديلة لتصدير النفط.",
-   "source": "الجزيرة نت",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T02:58:00+00:00",
-   "sources": [
-    "الجزيرة نت"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.5,
-   "first_seen": "2026-12-20T11:36:49.195224+00:00",
-   "importance": 46,
-   "rank": 1.78
   },
   {
    "id": "f1b90b6d8b17",
@@ -7341,16 +7390,16 @@
    "rank": 1.74
   },
   {
-   "id": "391135d6783b",
-   "title": "إيران مباشر.. الحرس الثوري يتوعد بالرد في هرمز وبزشكيان يبحث بدائل لتصدير النفط",
-   "link": "https://www.aljazeera.net/news/liveblog/2026/12/20/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d8%ad%d8%aa%d8%b1%d8%a7%d9%82-%d9%86%d8%a7%d9%82%d9%84%d8%aa%d9%8a-%d9%86%d9%81%d8%b7",
-   "summary": "أعلنت بحرية الحرس الثوري الإيراني ارتفاع عدد ناقلات النفط المخالفة التي تعرضت لانفجارات في نطاق مضيق هرمز منذ فجر السبت، إلى 4 ناقلات.",
+   "id": "83d06cc7de2d",
+   "title": "البرلمان الإيراني يقر تعيين حميد بوفارد وزيرا للنفط",
+   "link": "https://www.aljazeera.net/news/2026/12/20/%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d9%8a%d9%82%d8%b1-%d8%aa%d8%b9%d9%8a%d9%8a%d9%86-%d8%ad%d9%85%d9%8a%d8%af",
+   "summary": "أقر البرلمان الإيراني تعيين حميد بوفارد وزيرا للنفط، وسط تراجع الإنتاج والصادرات جراء الحرب والحصار الأمريكي، فيما أعلن الرئيس مسعود بزشكيان مساعي بلاده لإيجاد مسارات بديلة لتصدير النفط.",
    "source": "الجزيرة نت",
    "lang": "ar",
    "topics": [
     "Oil & energy"
    ],
-   "published": "2026-12-20T01:52:00+00:00",
+   "published": "2026-12-20T02:58:00+00:00",
    "sources": [
     "الجزيرة نت"
    ],
@@ -7358,53 +7407,9 @@
    "also": [],
    "rumor": null,
    "base": 13.5,
-   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "first_seen": "2026-12-20T11:36:49.195224+00:00",
    "importance": 46,
    "rank": 1.73
-  },
-  {
-   "id": "952ca76ee6c2",
-   "title": "إيران تتعهد باستعادة أكثر من 80% من طاقتها النفطية المفقودة خلال 48 ساعة",
-   "link": "https://www.aljazeera.net/ebusiness/2026/12/20/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d8%b9%d9%87%d8%af-%d8%a8%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%af%d8%a9-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-80-%d9%85%d9%86",
-   "summary": "تعهد وزير النفط الإيراني باستعادة أكثر من 80% من الطاقة الإنتاجية المفقودة جراء الحرب خلال 48 ساعة، في حين تسعى طهران لتنويع مسارات تصدير النفط لمواجهة الحصار الأمريكي.",
-   "source": "الجزيرة نت",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T09:55:00+00:00",
-   "sources": [
-    "الجزيرة نت"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.65,
-   "first_seen": "2026-12-20T18:18:56.528308+00:00",
-   "importance": 38,
-   "rank": 1.72
-  },
-  {
-   "id": "0c24ae3b98b1",
-   "title": "تباين المؤشرات الصينية مع مكاسب أسهم شركات الدفاع والتكنولوجيا",
-   "link": "https://alborsanews.com/2026/12/21/2015108",
-   "summary": "تباين أداء مؤشرات الأسهم الصينية في ختام تعاملات اليوم الإثنين، بعدما أبقى البنك المركزي الصيني أسعار الإقراض المرجعية دون تغيير للشهر التاسع عشر على التوالي. واستقرت قيمة العملة الأمريكية أمام نظيرتها الصينية لتتداول عند 6.7061 يوان. وفي حين صعد مؤشر “تشاي نكست” للشركات الناشئة بنسبة 1.2%، ارتفعت أسهم شركات الذكاء الاصطناعي بنسبة 0.8%، وقفزت أسهم […] المقال تباين المؤشرات الصينية مع مكاسب أسهم شر",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-21T10:44:50+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.15,
-   "first_seen": "2026-12-21T10:56:13.889879+00:00",
-   "importance": 21,
-   "rank": 1.7
   },
   {
    "id": "724f8913cbe7",
@@ -7429,6 +7434,28 @@
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 47,
    "rank": 1.69
+  },
+  {
+   "id": "391135d6783b",
+   "title": "إيران مباشر.. الحرس الثوري يتوعد بالرد في هرمز وبزشكيان يبحث بدائل لتصدير النفط",
+   "link": "https://www.aljazeera.net/news/liveblog/2026/12/20/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d8%ad%d8%aa%d8%b1%d8%a7%d9%82-%d9%86%d8%a7%d9%82%d9%84%d8%aa%d9%8a-%d9%86%d9%81%d8%b7",
+   "summary": "أعلنت بحرية الحرس الثوري الإيراني ارتفاع عدد ناقلات النفط المخالفة التي تعرضت لانفجارات في نطاق مضيق هرمز منذ فجر السبت، إلى 4 ناقلات.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T01:52:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.5,
+   "first_seen": "2026-12-20T10:37:18.210115+00:00",
+   "importance": 46,
+   "rank": 1.68
   },
   {
    "id": "373e09184199",
@@ -7475,6 +7502,50 @@
    "rank": 1.68
   },
   {
+   "id": "952ca76ee6c2",
+   "title": "إيران تتعهد باستعادة أكثر من 80% من طاقتها النفطية المفقودة خلال 48 ساعة",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/20/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d8%b9%d9%87%d8%af-%d8%a8%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%af%d8%a9-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-80-%d9%85%d9%86",
+   "summary": "تعهد وزير النفط الإيراني باستعادة أكثر من 80% من الطاقة الإنتاجية المفقودة جراء الحرب خلال 48 ساعة، في حين تسعى طهران لتنويع مسارات تصدير النفط لمواجهة الحصار الأمريكي.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T09:55:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.65,
+   "first_seen": "2026-12-20T18:18:56.528308+00:00",
+   "importance": 38,
+   "rank": 1.67
+  },
+  {
+   "id": "0c24ae3b98b1",
+   "title": "تباين المؤشرات الصينية مع مكاسب أسهم شركات الدفاع والتكنولوجيا",
+   "link": "https://alborsanews.com/2026/12/21/2015108",
+   "summary": "تباين أداء مؤشرات الأسهم الصينية في ختام تعاملات اليوم الإثنين، بعدما أبقى البنك المركزي الصيني أسعار الإقراض المرجعية دون تغيير للشهر التاسع عشر على التوالي. واستقرت قيمة العملة الأمريكية أمام نظيرتها الصينية لتتداول عند 6.7061 يوان. وفي حين صعد مؤشر “تشاي نكست” للشركات الناشئة بنسبة 1.2%، ارتفعت أسهم شركات الذكاء الاصطناعي بنسبة 0.8%، وقفزت أسهم […] المقال تباين المؤشرات الصينية مع مكاسب أسهم شر",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-21T10:44:50+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.15,
+   "first_seen": "2026-12-21T10:56:13.889879+00:00",
+   "importance": 21,
+   "rank": 1.65
+  },
+  {
    "id": "d0da60c95f81",
    "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
    "link": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
@@ -7494,30 +7565,7 @@
    "base": 12.05,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 42,
-   "rank": 1.67
-  },
-  {
-   "id": "2bf3c40f9806",
-   "title": "بورصات العالم ترتفع بدعم من وول ستريت.. والنفط يتراجع",
-   "link": "https://www.alarabiya.net/aswaq/financial-markets/2026/12/21/بورصات-العالم-ترتفع-بدعم-من-وول-ستريت-والنفط-يتراجع",
-   "summary": "ارتفعت مؤشرات الأسواق العالمية، اليوم الاثنين، بعدما أنهت الأسهم الأميركية تعاملات الأسبوع الماضي بتحقيق أفضل أداء يومي على مدى ثلاثة أيام متتالية منذ ...",
-   "source": "العربية",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy",
-    "Markets"
-   ],
-   "published": "2026-12-20T19:45:00+00:00",
-   "sources": [
-    "العربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.68,
-   "first_seen": "2026-12-21T11:50:07.033973+00:00",
-   "importance": 29,
-   "rank": 1.65
+   "rank": 1.62
   },
   {
    "id": "dcb1b0aba352",
@@ -7564,6 +7612,51 @@
    "rank": 1.62
   },
   {
+   "id": "2bf3c40f9806",
+   "title": "بورصات العالم ترتفع بدعم من وول ستريت.. والنفط يتراجع",
+   "link": "https://www.alarabiya.net/aswaq/financial-markets/2026/12/21/بورصات-العالم-ترتفع-بدعم-من-وول-ستريت-والنفط-يتراجع",
+   "summary": "ارتفعت مؤشرات الأسواق العالمية، اليوم الاثنين، بعدما أنهت الأسهم الأميركية تعاملات الأسبوع الماضي بتحقيق أفضل أداء يومي على مدى ثلاثة أيام متتالية منذ ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy",
+    "Markets"
+   ],
+   "published": "2026-12-20T19:45:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.68,
+   "first_seen": "2026-12-21T11:50:07.033973+00:00",
+   "importance": 29,
+   "rank": 1.6
+  },
+  {
+   "id": "b8a621d08f19",
+   "title": "تراجع العقود الآجلة للأسهم الأمريكية قبل افتتاح وول ستريت",
+   "link": "https://alborsanews.com/2026/12/18/2014528",
+   "summary": "تراجعت العقود الآجلة للمؤشرات الأمريكية قبل افتتاح تعاملات الجمعة، بعد مكاسب قوية في الجلسة السابقة بدعم من أسهم شركات تصنيع الرقائق والحوسبة السحابية. المقال تراجع العقود الآجلة للأسهم الأمريكية قبل افتتاح وول ستريت تم كتابته في جريدة البورصة .",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-18T15:12:38+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.2,
+   "first_seen": "2026-12-19T08:07:14.035820+00:00",
+   "importance": 45,
+   "rank": 1.58
+  },
+  {
    "id": "db7ed286e6ce",
    "title": "نيجيريا تفعل مخزونها الاستراتيجى من النفط لتعزيز أمن الطاقة",
    "link": "https://alborsanews.com/2026/12/20/2014926",
@@ -7583,7 +7676,7 @@
    "base": 8.6,
    "first_seen": "2026-12-20T15:17:11.090724+00:00",
    "importance": 32,
-   "rank": 1.61
+   "rank": 1.57
   },
   {
    "id": "85cf8f4d5844",
@@ -7605,7 +7698,29 @@
    "base": 5.15,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 21,
-   "rank": 1.6
+   "rank": 1.56
+  },
+  {
+   "id": "3a5c9bca8cf4",
+   "title": "العالم يواجه أزمة طاقة.. مصطفى جمال يكشف تداعيات اضطراب إمدادات النفط",
+   "link": "https://www.youm7.com/story/2026/12/20/العالم-يواجه-أزمة-طاقة-مصطفى-جمال-يكشف-تداعيات-اضطراب-إمدادات/7661259",
+   "summary": "أوضح الخبير الاقتصادي مصطفى جمال، خلال استضافته عبر زوم بقناة إكسترا نيوز، أن العالم لا يعاني فقط من أزمة ارتفاع أسعار، بل يواجه أزمة حقيقية في \"أمن الطاقة\"..",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-19T16:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.0,
+   "first_seen": "2026-12-20T03:43:50.017264+00:00",
+   "importance": 45,
+   "rank": 1.56
   },
   {
    "id": "d5460bf85183",
@@ -7633,51 +7748,7 @@
    "base": 12.4,
    "first_seen": "2026-12-20T20:58:54.309008+00:00",
    "importance": 43,
-   "rank": 1.59
-  },
-  {
-   "id": "b8a621d08f19",
-   "title": "تراجع العقود الآجلة للأسهم الأمريكية قبل افتتاح وول ستريت",
-   "link": "https://alborsanews.com/2026/12/18/2014528",
-   "summary": "تراجعت العقود الآجلة للمؤشرات الأمريكية قبل افتتاح تعاملات الجمعة، بعد مكاسب قوية في الجلسة السابقة بدعم من أسهم شركات تصنيع الرقائق والحوسبة السحابية. المقال تراجع العقود الآجلة للأسهم الأمريكية قبل افتتاح وول ستريت تم كتابته في جريدة البورصة .",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-18T15:12:38+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.2,
-   "first_seen": "2026-12-19T08:07:14.035820+00:00",
-   "importance": 45,
-   "rank": 1.58
-  },
-  {
-   "id": "3a5c9bca8cf4",
-   "title": "العالم يواجه أزمة طاقة.. مصطفى جمال يكشف تداعيات اضطراب إمدادات النفط",
-   "link": "https://www.youm7.com/story/2026/12/20/العالم-يواجه-أزمة-طاقة-مصطفى-جمال-يكشف-تداعيات-اضطراب-إمدادات/7661259",
-   "summary": "أوضح الخبير الاقتصادي مصطفى جمال، خلال استضافته عبر زوم بقناة إكسترا نيوز، أن العالم لا يعاني فقط من أزمة ارتفاع أسعار، بل يواجه أزمة حقيقية في \"أمن الطاقة\"..",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-19T16:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.0,
-   "first_seen": "2026-12-20T03:43:50.017264+00:00",
-   "importance": 45,
-   "rank": 1.56
+   "rank": 1.55
   },
   {
    "id": "de026b6a6d30",
@@ -7810,28 +7881,6 @@
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 44,
    "rank": 1.53
-  },
-  {
-   "id": "ce4d27d18286",
-   "title": "العراق يفتح حقوله أمام \"إكسون\" و\"شيفرون\" بحوافز جديدة",
-   "link": "https://www.independentarabia.com/node/665600/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D9%88%D8%A7%D9%84%D8%BA%D8%A7%D8%B2/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D9%81%D8%AA%D8%AD-%D8%AD%D9%82%D9%88%D9%84%D9%87-%D8%A3%D9%85%D8%A7%D9%85-%D8%A5%D9%83%D8%B3%D9%88%D9%86-%D9%88%D8%B4%D9%8A%D9%81%D8%B1%D9%88%D9%86-%D8%A8%D8%AD%D9%88%D8%A7%D9%81%D8%B2-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-   "summary": "يعيد العراق صياغة عقوده النفطية لاستقطاب الشركات الأميركية الكبرى، مستهدفاً زيادة الإنتاج والصادرات وتنويع مسارات التصدير، وسط تحديات حصص \"أوبك\" والاستثمار.",
-   "source": "اندبندنت عربية",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T03:15:00+00:00",
-   "sources": [
-    "اندبندنت عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-20T16:25:00.181310+00:00",
-   "importance": 40,
-   "rank": 1.51
   },
   {
    "id": "084ee3a17fcb",
@@ -7973,6 +8022,28 @@
    "first_seen": "2026-12-19T08:10:22.937290+00:00",
    "importance": 43,
    "rank": 1.49
+  },
+  {
+   "id": "ce4d27d18286",
+   "title": "العراق يفتح حقوله أمام \"إكسون\" و\"شيفرون\" بحوافز جديدة",
+   "link": "https://www.independentarabia.com/node/665600/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D9%88%D8%A7%D9%84%D8%BA%D8%A7%D8%B2/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D9%81%D8%AA%D8%AD-%D8%AD%D9%82%D9%88%D9%84%D9%87-%D8%A3%D9%85%D8%A7%D9%85-%D8%A5%D9%83%D8%B3%D9%88%D9%86-%D9%88%D8%B4%D9%8A%D9%81%D8%B1%D9%88%D9%86-%D8%A8%D8%AD%D9%88%D8%A7%D9%81%D8%B2-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+   "summary": "يعيد العراق صياغة عقوده النفطية لاستقطاب الشركات الأميركية الكبرى، مستهدفاً زيادة الإنتاج والصادرات وتنويع مسارات التصدير، وسط تحديات حصص \"أوبك\" والاستثمار.",
+   "source": "اندبندنت عربية",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T03:15:00+00:00",
+   "sources": [
+    "اندبندنت عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-20T16:25:00.181310+00:00",
+   "importance": 40,
+   "rank": 1.47
   },
   {
    "id": "54a61cac7dfd",
@@ -8330,29 +8401,6 @@
    "rank": 1.32
   },
   {
-   "id": "ea5e551da612",
-   "title": "ارتفاع عالمي كبير الآن.. سعر الذهب اليوم الاثنين 21-12-2026",
-   "link": "https://www.almasryalyoum.com/news/details/4443935",
-   "summary": "ارتفعت أسعار الذهب اليوم الاثنين 21-12-2026، مدعومة بتراجع الدولار الأمريكي، في الوقت الذي يترقب فيه المستثمرون صدور بيانات التضخم الأمريكية الرئيسية المقرر إعلانها ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "US inflation",
-    "Dollar & yields"
-   ],
-   "published": "2026-12-20T07:44:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 8.6,
-   "first_seen": "2026-12-21T03:56:57.260355+00:00",
-   "importance": 32,
-   "rank": 1.3
-  },
-  {
    "id": "92dd95fea168",
    "title": "تراجع أسعار النفط اليوم عالميًا مع تصاعد الهجمات الإيرانية على الناقلات",
    "link": "https://www.almasryalyoum.com/news/details/4441494",
@@ -8373,6 +8421,29 @@
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 39,
    "rank": 1.28
+  },
+  {
+   "id": "ea5e551da612",
+   "title": "ارتفاع عالمي كبير الآن.. سعر الذهب اليوم الاثنين 21-12-2026",
+   "link": "https://www.almasryalyoum.com/news/details/4443935",
+   "summary": "ارتفعت أسعار الذهب اليوم الاثنين 21-12-2026، مدعومة بتراجع الدولار الأمريكي، في الوقت الذي يترقب فيه المستثمرون صدور بيانات التضخم الأمريكية الرئيسية المقرر إعلانها ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "US inflation",
+    "Dollar & yields"
+   ],
+   "published": "2026-12-20T07:44:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 8.6,
+   "first_seen": "2026-12-21T03:56:57.260355+00:00",
+   "importance": 32,
+   "rank": 1.27
   },
   {
    "id": "cf61eed20341",
@@ -8510,9 +8581,9 @@
   },
   {
    "id": "dfb1267c7cee",
-   "title": "تحديث سعر الدولار مقابل الجنيه.. 53.87 شراء الأخضر في بنك مصر",
-   "link": "https://www.youm7.com/story/2026/12/22/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-53-87-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D9%81%D9%8A/7663876",
-   "summary": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الثلاثاء 22 ديسمبر 2026، في بنك مصر عند 53.87 جنيه للشراء، و 53,97 جنيه للبيع.",
+   "title": "سعر الدولار على مدار الساعة.. 53.77 جنيه شراء الأخضر فى بنك مصر",
+   "link": "https://www.youm7.com/story/2026/12/23/سعر-الدولار-على-مدار-الساعة-53-77-جنيه-شراء-الأخضر/7665040",
+   "summary": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الأربعاء 23 ديسمبر 2026، فى بنك مصر عند 53.77 جنيه للشراء، و53.87 جنيه للبيع. وثبت سعر الدولار ...",
    "source": "اليوم السابع",
    "lang": "ar",
    "topics": [
@@ -8575,28 +8646,6 @@
    "rank": 1.17
   },
   {
-   "id": "af26ed536eaa",
-   "title": "النفط يرتفع مع تصاعد المخاوف من الهجمات على منشآت الطاقة وناقلات النفط",
-   "link": "https://www.msn.com/ar-sa/money/news/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D9%85%D8%B9-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7/ar-AA2k1FKr",
-   "summary": "ارتفعت أسعار النفط في بداية تعاملات اليوم الاثنين، وسط مخاوف مستمرة بشأن الهجمات التي تشنها إيران والحوثيون في اليمن على منشآت النفط والغاز وناقلات النفط. وبحلول الساعة 01:16 بتوقيت غرينتش، ارتفعت الع ...",
-   "source": "CNBC عربية",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T21:21:46+00:00",
-   "sources": [
-    "CNBC عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.15,
-   "first_seen": "2026-12-21T08:41:33.003069+00:00",
-   "importance": 21,
-   "rank": 1.16
-  },
-  {
    "id": "52bdce7835a9",
    "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
    "link": "https://www.msn.com/en-us/news/other/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit/ar-AA2jVTrT",
@@ -8617,6 +8666,28 @@
    "first_seen": "2026-12-20T04:43:45.589137+00:00",
    "importance": 35,
    "rank": 1.14
+  },
+  {
+   "id": "af26ed536eaa",
+   "title": "النفط يرتفع مع تصاعد المخاوف من الهجمات على منشآت الطاقة وناقلات النفط",
+   "link": "https://www.msn.com/ar-sa/money/news/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D9%85%D8%B9-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7/ar-AA2k1FKr",
+   "summary": "ارتفعت أسعار النفط في بداية تعاملات اليوم الاثنين، وسط مخاوف مستمرة بشأن الهجمات التي تشنها إيران والحوثيون في اليمن على منشآت النفط والغاز وناقلات النفط. وبحلول الساعة 01:16 بتوقيت غرينتش، ارتفعت الع ...",
+   "source": "CNBC عربية",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T21:21:46+00:00",
+   "sources": [
+    "CNBC عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.15,
+   "first_seen": "2026-12-21T08:41:33.003069+00:00",
+   "importance": 21,
+   "rank": 1.12
   },
   {
    "id": "009ac9f74daf",
@@ -8751,28 +8822,6 @@
    "rank": 0.92
   },
   {
-   "id": "b435de71392d",
-   "title": "بئرٌ جديدةٌ تعزز آمال ليبيا في زيادة إنتاج النفط والغاز",
-   "link": "https://alborsanews.com/2026/12/20/2014855",
-   "summary": "أعلنت شركة سرت لإنتاج وتصنيع النفط والغاز في ليبيا استكمال حفر بئرٍ جديدةٍ في حقل الخير، أظهرت الاختبارات قدرتها على إنتاج 2466 برميلًا من النفط و1.9 مليون قدمٍ مكعبةٍ من الغاز يوميًا، في خطوةٍ تستهدف دعم خطط زيادة الإنتاج وتعزيز الاحتياطيات النفطية. وقالت الشركة، التابعة للمؤسسة الوطنية للنفط في ليبيا، في بيانٍ اليوم الأحد، إن […] المقال بئرٌ جديدةٌ تعزز آمال ليبيا في زيادة إنتاج النفط والغاز تم ",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Oil & energy"
-   ],
-   "published": "2026-12-20T12:53:33+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.15,
-   "first_seen": "2026-12-20T13:25:19.289529+00:00",
-   "importance": 21,
-   "rank": 0.91
-  },
-  {
    "id": "26abfde14839",
    "title": "قبل عودة البنوك للعمل.. آخر سعر للدولار يسجل 54.43 جنيه للبيع",
    "link": "https://www.youm7.com/story/2026/12/19/%D9%82%D8%A8%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D8%A2%D8%AE%D8%B1-%D8%B3%D8%B9%D8%B1-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B3%D8%AC%D9%84-54-43/7659647",
@@ -8793,6 +8842,28 @@
    "first_seen": "2026-12-19T08:07:14.035820+00:00",
    "importance": 29,
    "rank": 0.9
+  },
+  {
+   "id": "b435de71392d",
+   "title": "بئرٌ جديدةٌ تعزز آمال ليبيا في زيادة إنتاج النفط والغاز",
+   "link": "https://alborsanews.com/2026/12/20/2014855",
+   "summary": "أعلنت شركة سرت لإنتاج وتصنيع النفط والغاز في ليبيا استكمال حفر بئرٍ جديدةٍ في حقل الخير، أظهرت الاختبارات قدرتها على إنتاج 2466 برميلًا من النفط و1.9 مليون قدمٍ مكعبةٍ من الغاز يوميًا، في خطوةٍ تستهدف دعم خطط زيادة الإنتاج وتعزيز الاحتياطيات النفطية. وقالت الشركة، التابعة للمؤسسة الوطنية للنفط في ليبيا، في بيانٍ اليوم الأحد، إن […] المقال بئرٌ جديدةٌ تعزز آمال ليبيا في زيادة إنتاج النفط والغاز تم ",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Oil & energy"
+   ],
+   "published": "2026-12-20T12:53:33+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.15,
+   "first_seen": "2026-12-20T13:25:19.289529+00:00",
+   "importance": 21,
+   "rank": 0.88
   },
   {
    "id": "3024c2fe89f1",

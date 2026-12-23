@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:25:59.071481+00:00",
+ "updated": "2026-12-23T10:26:28.867269+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 57,
+ "count": 60,
  "stories": [
   {
    "id": "7d9619316bc7",
@@ -117,7 +117,7 @@
    "social": false,
    "first_seen": "2026-12-22T20:48:04.363596+00:00",
    "importance": 79,
-   "rank": 23.47
+   "rank": 22.79
   },
   {
    "id": "1327cd11612e",
@@ -149,7 +149,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 81,
-   "rank": 21.12
+   "rank": 20.52
   },
   {
    "id": "bda13959410a",
@@ -178,7 +178,44 @@
    "social": false,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 67,
-   "rank": 17.45
+   "rank": 16.95
+  },
+  {
+   "id": "dacf609cfc10",
+   "title": "سعر الدولار اليوم في مصر الأربعاء 23 ديسمبر 2026.. آخر تحديث بالبنوك",
+   "link": "https://www.alkhaleej.ae/2026-12-23/عرب-وعالم/العالم/سعر-الدولار-اليوم-في-مصر-الأربعاء-23-ديسمبر-2026-آخر-تحديث-بالبنوك",
+   "summary": "استقرار الدولار في مصر الأربعاء 23 ديسمبر 2026 قرب 53.75 للشراء و53.89 للبيع مع توقعات 2027 بين 52 و57 وارتفاع الاحتياطي إلى 57.57 مليار دولار استقر سعر الدولار مقابل الجنيه المصري في بداية تعاملات ال ...",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Reserves & debt",
+    "Banking sector"
+   ],
+   "published": "2026-12-22T15:40:00+00:00",
+   "sources": [
+    "الخليج",
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4445801"
+    }
+   ],
+   "rumor": "Analyst forecast",
+   "base": 26.16,
+   "plausibility": 63,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الخليج): +5",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-23T10:26:28.867269+00:00",
+   "importance": 70,
+   "rank": 15.21
   },
   {
    "id": "88b3db912982",
@@ -207,7 +244,36 @@
    "social": false,
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 65,
-   "rank": 15.38
+   "rank": 14.94
+  },
+  {
+   "id": "64b375bd8854",
+   "title": "صندوق مصر السيادي يدرس الاستثمار في نشاط أبراج الاتصالات التشاركية",
+   "link": "https://alborsanews.com/2026/12/23/2015649",
+   "summary": "وقع الصندوق الفرعي للبنية التحتية والمرافق التابع لصندوق مصر السيادي للاستثمار والتنمية، مذكرة تفاهمٍ مع شركة «بنية تاورز»، التابعة لمجموعة «بنية» لحلول البنية التحتية الرقمية؛ لدراسة فرص الاستثمار في نشاط أبراج الاتصالات التشاركية. وبموجب مذكرة التفاهم، يدرس الصندوق سبل الاستثمار في نشاط أبراج الاتصالات التشاركية، وتتضمن الإجراءات فحصًا نافيًا للجهالة للشركة من النواحي القانونية والمالية […] المق",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Regulation",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-23T09:36:10+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 14.35,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-23T10:26:28.867269+00:00",
+   "importance": 48,
+   "rank": 14.01
   },
   {
    "id": "757030c3cdc1",
@@ -237,7 +303,39 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 72,
-   "rank": 13.55
+   "rank": 13.16
+  },
+  {
+   "id": "8739160463fa",
+   "title": "بعد انخفاضه أمس لأدنى مستوى، تطور جديد في أسعار الذهب اليوم مع ترقب بيانات التضخم الأمريكية",
+   "link": "https://www.vetogate.com/5797071",
+   "summary": "استقرت أسعار الذهب، اليوم الأربعاء، في ظل ترقب المستثمرين لبيانات التضخم في الولايات المتحدة بحثًا عن مؤشرات على توقعات السياسة النقدية لمجلس الاحتياطي الاتحادي (البنك المركزي الأمريكي). ولم يطرأ تغير ...",
+   "source": "فيتو",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Inflation",
+    "Reserves & debt",
+    "Investment & FDI",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-22T21:59:00+00:00",
+   "sources": [
+    "فيتو"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 18.5,
+   "plausibility": 30,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (فيتو): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-23T10:26:28.867269+00:00",
+   "importance": 57,
+   "rank": 12.91
   },
   {
    "id": "edbc085cfb7f",
@@ -268,7 +366,7 @@
    "social": false,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 61,
-   "rank": 12.69
+   "rank": 12.32
   },
   {
    "id": "fcf28ac78ca8",
@@ -299,7 +397,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 68,
-   "rank": 11.97
+   "rank": 11.63
   },
   {
    "id": "356a870eec7f",
@@ -328,7 +426,7 @@
    "social": false,
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 59,
-   "rank": 11.91
+   "rank": 11.57
   },
   {
    "id": "1444cc1a61dc",
@@ -357,7 +455,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 54,
-   "rank": 11.55
+   "rank": 11.22
   },
   {
    "id": "3547d7b55956",
@@ -386,7 +484,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 63,
-   "rank": 10.89
+   "rank": 10.58
   },
   {
    "id": "7b25c025a548",
@@ -414,7 +512,7 @@
    "social": false,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 58,
-   "rank": 9.77
+   "rank": 9.49
   },
   {
    "id": "98c0fae2c9fc",
@@ -442,7 +540,7 @@
    "social": false,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 53,
-   "rank": 9.1
+   "rank": 8.84
   },
   {
    "id": "0b709e2af025",
@@ -472,7 +570,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 70,
-   "rank": 8.92
+   "rank": 8.67
   },
   {
    "id": "cfc33b9a764e",
@@ -503,7 +601,7 @@
    "social": false,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 64,
-   "rank": 8.76
+   "rank": 8.51
   },
   {
    "id": "00c84a0ee50b",
@@ -533,7 +631,48 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 54,
-   "rank": 7.64
+   "rank": 7.43
+  },
+  {
+   "id": "cc619dccb392",
+   "title": "سعر الذهب اليوم في مصر الأربعاء 23 ديسمبر 2026.. استمرار تراجع عيار 21",
+   "link": "https://www.alkhaleej.ae/2026-12-23/الإمارات/أخبار-الدار/سعر-الذهب-اليوم-في-مصر-الأربعاء-23-ديسمبر-2026-استمرار-تراجع-عيار-21",
+   "summary": "تراجعت أسعار الذهب في مصر خلال تعاملات اليوم الأربعاء 23 ديسمبر 2026، مقارنة بمستوياتها المسجلة أمس، وسط تحركات محدودة في السوق المحلية، بالتزامن مع استقرار المعدن النفيس عالمياً، وترقب المستثمرين بيا ...",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-22T15:39:00+00:00",
+   "sources": [
+    "الخليج",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/23/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/7665246"
+    },
+    {
+     "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/23/%D8%B3%D8%B9%D8%B1-%D8%AC%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%B9%D9%8A%D8%A7%D8%B1-21/7665252"
+    }
+   ],
+   "rumor": "Denied by officials",
+   "base": 11.35,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (الخليج): +5",
+    "Reported by 2 independent outlets: +8",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-23T10:26:28.867269+00:00",
+   "importance": 40,
+   "rank": 6.6
   },
   {
    "id": "a87871ac7a64",
@@ -561,7 +700,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 49,
-   "rank": 6.73
+   "rank": 6.53
   },
   {
    "id": "753b8d541fe3",
@@ -589,7 +728,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 36,
-   "rank": 6.29
+   "rank": 6.11
   },
   {
    "id": "30616cc17221",
@@ -619,7 +758,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 63,
-   "rank": 6.11
+   "rank": 5.93
   },
   {
    "id": "a34aadf381e6",
@@ -648,7 +787,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 34,
-   "rank": 5.96
+   "rank": 5.79
   },
   {
    "id": "ac50331d3027",
@@ -677,7 +816,7 @@
    "social": false,
    "first_seen": "2026-12-21T19:48:03.718148+00:00",
    "importance": 55,
-   "rank": 5.85
+   "rank": 5.69
   },
   {
    "id": "fad257c708ee",
@@ -705,7 +844,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 39,
-   "rank": 5.4
+   "rank": 5.24
   },
   {
    "id": "1dbf382f5546",
@@ -733,7 +872,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 44,
-   "rank": 5.28
+   "rank": 5.13
   },
   {
    "id": "f77633f1f8b5",
@@ -760,7 +899,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 45,
-   "rank": 5.2
+   "rank": 5.05
   },
   {
    "id": "ed76eaf87e29",
@@ -791,7 +930,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 54,
-   "rank": 5.13
+   "rank": 4.99
   },
   {
    "id": "84c137b72ffb",
@@ -820,7 +959,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 46,
-   "rank": 5.05
+   "rank": 4.91
   },
   {
    "id": "66105daeffd2",
@@ -851,7 +990,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 64,
-   "rank": 4.62
+   "rank": 4.49
   },
   {
    "id": "f544a4224a73",
@@ -886,7 +1025,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 42,
-   "rank": 4.5
+   "rank": 4.37
   },
   {
    "id": "64f8920e00d1",
@@ -915,7 +1054,7 @@
    "social": false,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 48,
-   "rank": 4.23
+   "rank": 4.11
   },
   {
    "id": "b2066f9aa7a7",
@@ -943,7 +1082,7 @@
    "social": false,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 48,
-   "rank": 4.21
+   "rank": 4.09
   },
   {
    "id": "b481233f006f",
@@ -977,7 +1116,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 58,
-   "rank": 4.11
+   "rank": 3.99
   },
   {
    "id": "efba1f20977c",
@@ -1008,7 +1147,7 @@
    "social": false,
    "first_seen": "2026-12-21T03:56:57.260355+00:00",
    "importance": 73,
-   "rank": 4.09
+   "rank": 3.97
   },
   {
    "id": "1494c023c523",
@@ -1036,7 +1175,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 34,
-   "rank": 3.68
+   "rank": 3.57
   },
   {
    "id": "864246e56313",
@@ -1072,7 +1211,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 55,
-   "rank": 3.42
+   "rank": 3.33
   },
   {
    "id": "178174a3ba1e",
@@ -1110,7 +1249,7 @@
    "social": false,
    "first_seen": "2026-12-20T23:43:43.181154+00:00",
    "importance": 67,
-   "rank": 3.36
+   "rank": 3.27
   },
   {
    "id": "4bbdc8be9c34",
@@ -1139,7 +1278,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 41,
-   "rank": 3.13
+   "rank": 3.04
   },
   {
    "id": "1a78b6f6641b",
@@ -1173,7 +1312,7 @@
    "social": false,
    "first_seen": "2026-12-21T05:00:35.456698+00:00",
    "importance": 59,
-   "rank": 2.96
+   "rank": 2.88
   },
   {
    "id": "f0fdec57c504",
@@ -1201,7 +1340,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 39,
-   "rank": 2.64
+   "rank": 2.57
   },
   {
    "id": "b7c39baa3375",
@@ -1229,7 +1368,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 34,
-   "rank": 2.52
+   "rank": 2.44
   },
   {
    "id": "41b8c4f2a280",
@@ -1257,7 +1396,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 26,
-   "rank": 2.51
+   "rank": 2.44
   },
   {
    "id": "8c50198fab13",
@@ -1285,7 +1424,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 36,
-   "rank": 2.48
+   "rank": 2.4
   },
   {
    "id": "9ffb54f3607c",
@@ -1313,7 +1452,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 36,
-   "rank": 2.38
+   "rank": 2.31
   },
   {
    "id": "4a7dd3de1c20",
@@ -1342,7 +1481,7 @@
    "social": false,
    "first_seen": "2026-12-20T19:21:36.578115+00:00",
    "importance": 47,
-   "rank": 2.24
+   "rank": 2.17
   },
   {
    "id": "104a09b12e6c",
@@ -1371,7 +1510,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 48,
-   "rank": 2.16
+   "rank": 2.1
   },
   {
    "id": "f1055e30091b",
@@ -1399,7 +1538,7 @@
    "social": false,
    "first_seen": "2026-12-21T08:41:33.003069+00:00",
    "importance": 31,
-   "rank": 2.01
+   "rank": 1.95
   },
   {
    "id": "bf542b1334b5",
@@ -1427,7 +1566,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 41,
-   "rank": 1.97
+   "rank": 1.92
   },
   {
    "id": "2757da0119ce",
@@ -1455,7 +1594,7 @@
    "social": false,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 23,
-   "rank": 1.97
+   "rank": 1.92
   },
   {
    "id": "ef88b088e424",
@@ -1483,7 +1622,7 @@
    "social": false,
    "first_seen": "2026-12-20T21:50:14.467971+00:00",
    "importance": 39,
-   "rank": 1.93
+   "rank": 1.88
   },
   {
    "id": "46676feb0a21",
@@ -1511,7 +1650,7 @@
    "social": false,
    "first_seen": "2026-12-21T10:00:31.959825+00:00",
    "importance": 29,
-   "rank": 1.88
+   "rank": 1.83
   },
   {
    "id": "0333fabf5134",
@@ -1539,7 +1678,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 45,
-   "rank": 1.84
+   "rank": 1.78
   },
   {
    "id": "31a7dde288e5",
@@ -1570,7 +1709,7 @@
    "social": false,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 42,
-   "rank": 1.81
+   "rank": 1.76
   },
   {
    "id": "d59fc216bd0d",
@@ -1598,7 +1737,7 @@
    "social": false,
    "first_seen": "2026-12-21T11:25:19.545802+00:00",
    "importance": 36,
-   "rank": 1.77
+   "rank": 1.72
   },
   {
    "id": "0f5e777c5177",
@@ -1626,7 +1765,7 @@
    "social": false,
    "first_seen": "2026-12-21T06:40:06.231703+00:00",
    "importance": 36,
-   "rank": 1.73
+   "rank": 1.68
   },
   {
    "id": "5265589a2b44",
@@ -1655,7 +1794,7 @@
    "social": false,
    "first_seen": "2026-12-20T13:25:19.289529+00:00",
    "importance": 41,
-   "rank": 1.63
+   "rank": 1.59
   },
   {
    "id": "0ae0eb79b90e",
@@ -1683,7 +1822,7 @@
    "social": false,
    "first_seen": "2026-12-20T20:05:30.252677+00:00",
    "importance": 34,
-   "rank": 1.54
+   "rank": 1.5
   },
   {
    "id": "04e301da14c4",
@@ -1711,35 +1850,7 @@
    "social": false,
    "first_seen": "2026-12-20T16:25:00.181310+00:00",
    "importance": 34,
-   "rank": 1.38
-  },
-  {
-   "id": "b952cd33e90f",
-   "title": "بدعم نقدي وتسهيلات متنوعة.. وزارة الإسكان تستعد لطرح وحدات «سكن لكل المصريين» في 2027",
-   "link": "https://www.elbalad.news/7224019",
-   "summary": "في خطوة مرتقبة تلبي تطلعات آلاف الأسر المصرية، تستعد وزارة الإسكان والمرافق والمجتمعات العمرانية لإطلاق طرح جديد للوحدات السكنية لمحدودي الدخل خلال عام 2027 صدى البلد : المصدر بدعم نقدي وتسهيلات متنوعة.. وزارة الإسكان تستعد لطرح وحدات «سكن لكل المصريين» في 2027",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-20T09:29:56+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 9.1,
-   "plausibility": 35,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-20T09:39:09.898713+00:00",
-   "importance": 34,
-   "rank": 1.14
+   "rank": 1.34
   },
   {
    "id": "8b1cb41d2c50",
@@ -1766,7 +1877,7 @@
    "social": false,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 20,
-   "rank": 0.85
+   "rank": 0.83
   }
  ]
 }

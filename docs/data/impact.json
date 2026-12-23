@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:53:50.206193+00:00",
+ "updated": "2026-12-23T03:53:06.843462+00:00",
  "net": -2,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 66,
+   "stories": 67,
    "evidence": [
     {
      "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
@@ -61,6 +61,14 @@
      "source": "اليوم السابع",
      "lang": "ar",
      "published": "2026-12-22T16:01:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "هيمنة الدولار في 2026.. العملة الأميركية تتمتع بحصانة قوية لكنها فقدت مناعتها",
+     "link": "https://www.msn.com/ar-sa/money/news/%D9%87%D9%8A%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-2026-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%AA%D9%85%D8%AA%D8%B9-%D8%A8%D8%AD%D8%B5%D8%A7%D9%86%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D9%84%D9%83%D9%86%D9%87%D8%A7-%D9%81%D9%82%D8%AF%D8%AA-%D9%85%D9%86%D8%A7%D8%B9%D8%AA%D9%87%D8%A7/ar-AA2kaCbQ",
+     "source": "CNBC عربية",
+     "lang": "ar",
+     "published": "2026-12-22T18:20:52+00:00",
      "signal": "neutral"
     },
     {
@@ -77,14 +85,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-22T08:15:31+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الدولار يتراجع أمام اليورو وسط ترقب بيانات التضخم الأمريكي",
-     "link": "https://www.mubasher.info/news/4719773/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A",
-     "source": "مباشر",
-     "lang": "ar",
-     "published": "2026-12-22T12:42:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -209,12 +209,12 @@
      "signal": "neutral"
     },
     {
-     "title": "Oil prices fall slightly after Trump says no Iran attack plan",
-     "link": "https://www.msn.com/en-us/money/economy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/ar-AA2kamyA",
-     "source": "Reuters",
+     "title": "Philippines Plans 62% Increase in First-Quarter Debt Sales",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/philippines-plans-62-increase-in-first-quarter-debt-sales",
+     "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-22T17:57:46+00:00",
-     "signal": "good"
+     "published": "2026-12-23T02:56:31+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 34,
+   "stories": 33,
    "evidence": [
     {
      "title": "«التموين» تدمج 29 منفذًا لـ«حياة كريمة» في «كاري أون»",

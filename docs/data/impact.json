@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:53:35.873482+00:00",
+ "updated": "2026-12-23T19:49:39.839212+00:00",
  "net": -2,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 79,
+   "stories": 78,
    "evidence": [
     {
      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 80,
+   "stories": 77,
    "evidence": [
     {
      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 86,
-   "stories": 12,
+   "strength": 88,
+   "stories": 13,
    "evidence": [
     {
      "title": "An Economists' Festivus Against Tariffs",
@@ -158,19 +158,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Trump's 50% Auto Tariff Threat Puts 2027 Car Prices at Risk",
+     "link": "https://finance.yahoo.com/economy/policy/articles/trumps-50-auto-tariff-threat-144500834.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-23T06:46:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Costco Lowering Prices on Certain Items After Accumulating $489 Million in Tariff Refunds",
      "link": "https://finance.yahoo.com/economy/policy/articles/costco-lowering-prices-certain-items-163834776.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-22T08:37:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Analysis-Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
-     "link": "https://www.msn.com/en-ca/news/other/analysis-canada-diversifies-trade-in-tariff-free-sectors-while-manufacturers-struggle/ar-AA2k9mPi",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-22T03:03:30+00:00",
      "signal": "neutral"
     }
    ]

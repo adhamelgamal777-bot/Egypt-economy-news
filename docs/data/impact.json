@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T14:56:30.852933+00:00",
- "net": 13,
- "overall": "Overall, outside news is balanced for Egypt's economy.",
+ "updated": "2026-12-23T15:51:48.528028+00:00",
+ "net": -17,
+ "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,23 +10,15 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 64,
+   "stories": 65,
    "evidence": [
     {
      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
      "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-23T11:33:12+00:00",
+     "published": "2026-12-23T05:48:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T13:53:40+00:00",
-     "signal": "neutral"
     },
     {
      "title": "US Inflation Data Key for Fed Bets, Dollar",
@@ -42,6 +34,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-22T23:55:51+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T06:53:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -60,7 +60,7 @@
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
      "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-23T11:33:12+00:00",
+     "published": "2026-12-23T05:48:00+00:00",
      "signal": "neutral"
     },
     {
@@ -93,8 +93,8 @@
    "channel": "US inflation → path of US rates",
    "region": "us",
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
-   "direction": "positive",
-   "assessment": "Supportive: cooling US inflation raises the chance of Fed cuts later.",
+   "direction": "negative",
+   "assessment": "Pressure: hot US inflation keeps Fed rates high for longer.",
    "strength": 100,
    "stories": 78,
    "evidence": [
@@ -103,15 +103,7 @@
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
      "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-23T11:33:12+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T13:53:40+00:00",
+     "published": "2026-12-23T05:48:00+00:00",
      "signal": "neutral"
     },
     {
@@ -128,6 +120,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-22T23:55:51+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T06:53:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -185,20 +185,20 @@
    "stories": 152,
    "evidence": [
     {
-     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T13:53:40+00:00",
-     "signal": "neutral"
-    },
-    {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-22T23:55:51+00:00",
      "signal": "bad"
+    },
+    {
+     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T06:53:00+00:00",
+     "signal": "neutral"
     },
     {
      "title": "Philippine First-Quarter Debt Sales to Rise as Growth Slumps",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 40,
+   "stories": 38,
    "evidence": [
     {
      "title": "Dubai Deepens Bank Shakeup With $4.8 Billion Emirates NBD Deal",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 20,
+   "stories": 19,
    "evidence": [
     {
      "title": "تحقيق-بين مخاوف الوافدين وآمال العاطلين.. الأردن يسعى لإعادة تنظيم سوق العمل",

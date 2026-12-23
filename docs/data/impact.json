@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T13:39:29.825628+00:00",
- "net": -2,
+ "updated": "2026-12-23T14:56:30.852933+00:00",
+ "net": 13,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -10,8 +10,24 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 55,
+   "stories": 64,
    "evidence": [
+    {
+     "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T11:33:12+00:00",
+     "signal": "bad"
+    },
+    {
+     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T13:53:40+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "US Inflation Data Key for Fed Bets, Dollar",
      "link": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
@@ -26,22 +42,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-22T23:55:51+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Treasury yields are little changed ahead of PCE inflation data",
-     "link": "https://www.msn.com/en-us/money/general/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-23T02:06:04+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الذهب يتحول للارتفاع قبيل صدور بيانات التضخم في أمريكا",
-     "link": "https://alborsanews.com/2026/12/23/2015709",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-23T12:35:34+00:00",
      "signal": "neutral"
     }
    ]
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 79,
+   "stories": 80,
    "evidence": [
+    {
+     "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T11:33:12+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "US Inflation Data Key for Fed Bets, Dollar",
      "link": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
@@ -78,14 +86,6 @@
      "lang": "ar",
      "published": "2026-12-23T12:35:34+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "ارتفاع مؤشر الدولار قرب أعلى مستوى في 21 شهرًا",
-     "link": "https://alborsanews.com/2026/12/23/2015686",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-23T11:52:39+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -93,11 +93,27 @@
    "channel": "US inflation → path of US rates",
    "region": "us",
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "direction": "positive",
+   "assessment": "Supportive: cooling US inflation raises the chance of Fed cuts later.",
    "strength": 100,
-   "stories": 66,
+   "stories": 78,
    "evidence": [
+    {
+     "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T11:33:12+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T13:53:40+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "US Inflation Data Key for Fed Bets, Dollar",
      "link": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
@@ -112,22 +128,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-22T23:55:51+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Treasury yields are little changed ahead of PCE inflation data",
-     "link": "https://www.msn.com/en-us/money/general/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-23T02:06:04+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الذهب يتحول للارتفاع قبيل صدور بيانات التضخم في أمريكا",
-     "link": "https://alborsanews.com/2026/12/23/2015709",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-23T12:35:34+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,8 +182,16 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 147,
+   "stories": 152,
    "evidence": [
+    {
+     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T13:53:40+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
@@ -201,19 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Why Gold Could Rebound in 2027",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video",
+     "title": "Abu Dhabi’s IRH to Invest $1.25 Billion in Essar Energy Business",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-energy-business",
      "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-22T16:41:44+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Canada Economy Tracking Decline After October Expansion",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-23/canada-economy-tracking-decline-after-october-expansion",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T13:30:01+00:00",
+     "published": "2026-12-23T13:41:37+00:00",
      "signal": "neutral"
     }
    ]
@@ -227,6 +227,14 @@
    "strength": 100,
    "stories": 40,
    "evidence": [
+    {
+     "title": "Dubai Deepens Bank Shakeup With $4.8 Billion Emirates NBD Deal",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/dubai-consolidates-stake-in-top-lender-in-4-8-billion-deal",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T14:14:51+00:00",
+     "signal": "good"
+    },
     {
      "title": "“أصول القابضة” تخفض حصتها في “مينا للاستثمار” إلى 5.09%",
      "link": "https://alborsanews.com/2026/12/23/2015681",
@@ -250,14 +258,6 @@
      "lang": "ar",
      "published": "2026-12-23T00:08:00+00:00",
      "signal": "good"
-    },
-    {
-     "title": "Dubai Developer Azizi Said to Explore $900M Financing",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/dubai-developer-azizi-said-to-explore-900m-financing-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T06:51:58+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -268,8 +268,16 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 19,
+   "stories": 20,
    "evidence": [
+    {
+     "title": "تحقيق-بين مخاوف الوافدين وآمال العاطلين.. الأردن يسعى لإعادة تنظيم سوق العمل",
+     "link": "https://www.msn.com/ar-ae/money/news/%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A8%D9%8A%D9%86-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D9%88%D8%A7%D9%81%D8%AF%D9%8A%D9%86-%D9%88%D8%A2%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84/ar-AA2kcmLT",
+     "source": "Reuters",
+     "lang": "ar",
+     "published": "2026-12-23T06:44:37+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
      "link": "https://www.youm7.com/story/2026/12/23/أسعار-الذهب-فى-قطر-تتراجع-وسط-ضغوط-الأسواق-العالمية-وترقب/7665248",
@@ -291,15 +299,7 @@
      "link": "https://www.msn.com/en-ae/money/economy/saudi-arabia-provides-over-sar224-million-in-new-budget-support-for-yemen/ar-AA2kctBG",
      "source": "الشرق الأوسط",
      "lang": "en",
-     "published": "2026-12-23T04:02:35+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "UAE President declares 2027 the ‘Year of Resilience’",
-     "link": "https://www.zawya.com/en/economy/uae-president-declares-2027-the-year-of-resilience-3137459",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-22T21:34:00+00:00",
+     "published": "2026-12-22T19:28:00+00:00",
      "signal": "neutral"
     }
    ]

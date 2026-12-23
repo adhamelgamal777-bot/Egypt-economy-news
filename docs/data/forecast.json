@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T13:41:36.112514+00:00",
+ "updated": "2026-12-23T14:58:39.573728+00:00",
  "window_days": 30,
- "stories_read": 410,
+ "stories_read": 418,
  "items": [
   {
    "key": "interest",
@@ -9,12 +9,12 @@
    "target": "Next CBE rate decision",
    "unit": "%",
    "latest": 20,
-   "previous": 19.0,
+   "previous": 20.0,
    "forecast": 21.0,
    "low": 21.0,
    "high": 22.0,
    "call": "Hike",
-   "signal": 0.436,
+   "signal": 0.435,
    "confidence": "Low to medium",
    "stories": 6,
    "reasoning": [
@@ -29,7 +29,7 @@
      "source": "مباشر",
      "published": "2026-12-23T00:03:00+00:00",
      "dir": "up",
-     "weight": 0.711
+     "weight": 0.709
     },
     {
      "title": "الفائدة المرتفعة لا تكبح الغلاء.. هل يدفع الاستثمار الخاص ثمن مواجهة التضخم؟",
@@ -37,7 +37,7 @@
      "source": "مصراوي",
      "published": "2026-12-22T14:05:00+00:00",
      "dir": "up",
-     "weight": 0.663
+     "weight": 0.661
     },
     {
      "title": "\"كايرو كابيتال\": البورصة المصرية ستستفيد من تثبيت سعر الفائدة",
@@ -45,7 +45,7 @@
      "source": "العربية",
      "published": "2026-12-19T19:46:00+00:00",
      "dir": "steady",
-     "weight": 0.532
+     "weight": 0.53
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -53,7 +53,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.475
+     "weight": 0.473
     },
     {
      "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
@@ -61,7 +61,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
      "dir": "steady",
-     "weight": 0.475
+     "weight": 0.473
     },
     {
      "title": "بعوائد حتى 21٪.. خريطة الشهادات متغيرة العائد في 15 بنكًا بعد تثبيت الفائدة",
@@ -69,7 +69,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T02:01:00+00:00",
      "dir": "steady",
-     "weight": 0.454
+     "weight": 0.453
     }
    ],
    "imf": null
@@ -81,25 +81,33 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 14.845242315838455,
-   "low": 13.947145389503074,
-   "high": 15.743339242173835,
+   "forecast": 15.070910842086906,
+   "low": 14.082546505252145,
+   "high": 16.05927517892167,
    "call": "Up",
-   "signal": -0.255,
+   "signal": -0.029,
    "confidence": "Low to medium",
-   "stories": 3,
+   "stories": 4,
    "reasoning": [
     "Last move was +1.60 pts; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 2 down, 1 steady (weighted by importance and age). Net signal -0.25 on a -1 to +1 scale."
+    "News in the last 30 days: 1 stories point up, 2 down, 1 steady (weighted by importance and age). Net signal -0.03 on a -1 to +1 scale."
    ],
    "evidence": [
+    {
+     "title": "مؤشر التضخم المفضل للفيدرالي يرتفع 3.8% في نوفمبر",
+     "link": "https://www.skynewsarabia.com/business/1913191-%D9%85%D8%A4%D8%B4%D8%B1-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84-%D9%84%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-3-8-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
+     "source": "سكاي نيوز عربية",
+     "published": "2026-12-23T14:13:54+00:00",
+     "dir": "up",
+     "weight": 0.579
+    },
     {
      "title": "الدولار يستقر وسط تراجع نشاط التداول قبيل العطلات",
      "link": "https://www.mubasher.info/news/4718908/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%86%D8%B4%D8%A7%D8%B7-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D9%82%D8%A8%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D8%B7%D9%84%D8%A7%D8%AA",
      "source": "مباشر",
      "published": "2026-12-21T01:11:00+00:00",
      "dir": "down",
-     "weight": 0.487
+     "weight": 0.485
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -107,7 +115,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.475
+     "weight": 0.473
     },
     {
      "title": "“سى آى كابيتال”: 2027.. عام استعادة القيمة السوقية للأسهم المصرية",
@@ -115,7 +123,7 @@
      "source": "البورصة",
      "published": "2026-12-22T20:41:48+00:00",
      "dir": "down",
-     "weight": 0.188
+     "weight": 0.187
     }
    ],
    "imf": null
@@ -127,11 +135,11 @@
    "unit": "usd",
    "latest": 57570000000,
    "previous": 57500000000.0,
-   "forecast": 57664204160.6064,
-   "low": 57087885824.84896,
-   "high": 58240522496.36384,
+   "forecast": 57664006524.2897,
+   "low": 57087609134.005585,
+   "high": 58240403914.57382,
    "call": "Up",
-   "signal": 0.099,
+   "signal": 0.098,
    "confidence": "Low",
    "stories": 1,
    "reasoning": [
@@ -157,11 +165,11 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.559701655804578,
-   "low": 4.273820993482747,
-   "high": 4.845582318126409,
+   "forecast": 4.559767188183631,
+   "low": 4.2738603129101795,
+   "high": 4.845674063457083,
    "call": "Down",
-   "signal": -0.118,
+   "signal": -0.117,
    "confidence": "Low to medium",
    "stories": 4,
    "reasoning": [
@@ -175,7 +183,7 @@
      "source": "Daily News Egypt",
      "published": "2026-12-20T20:44:03+00:00",
      "dir": "up",
-     "weight": 0.497
+     "weight": 0.496
     },
     {
      "title": "“عمر مهنا”: القطاع الخاص يوفر 80% من فرص العمل",
@@ -183,7 +191,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.463
+     "weight": 0.461
     },
     {
      "title": "المالية المصرية: تراجع دين أجهزة الموازنة من 96% إلى أقل من 82% من الناتج المحلي",
@@ -191,7 +199,7 @@
      "source": "مباشر",
      "published": "2026-12-20T07:06:00+00:00",
      "dir": "down",
-     "weight": 0.462
+     "weight": 0.461
     },
     {
      "title": "CBE forecasts Egypt’s GDP growth at 5.1% in FY2026/27",
@@ -199,7 +207,7 @@
      "source": "Zawya (LSEG)",
      "published": "2026-12-20T21:28:00+00:00",
      "dir": "up",
-     "weight": 0.075
+     "weight": 0.074
     }
    ],
    "imf": null
@@ -209,18 +217,18 @@
    "label": "USD to EGP",
    "target": "Exchange rate in about one month",
    "unit": "egp_rate",
-   "latest": 53.85,
-   "previous": 53.76,
-   "forecast": 53.895,
-   "low": 53.087250000000004,
-   "high": 54.70275,
+   "latest": 53.83,
+   "previous": 53.760000000000005,
+   "forecast": 53.864999999999995,
+   "low": 53.05754999999999,
+   "high": 54.67245,
    "call": "Steady",
    "signal": 0.0,
    "confidence": "Low to medium",
-   "stories": 8,
+   "stories": 7,
    "reasoning": [
-    "Last move was +0.09 EGP; half of it is carried forward as momentum.",
-    "News in the last 30 days: 0 stories point up, 0 down, 8 steady (weighted by importance and age). Net signal +0.00 on a -1 to +1 scale."
+    "Last move was +0.07 EGP; half of it is carried forward as momentum.",
+    "News in the last 30 days: 0 stories point up, 0 down, 7 steady (weighted by importance and age). Net signal +0.00 on a -1 to +1 scale."
    ],
    "evidence": [
     {
@@ -229,7 +237,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-20T09:05:00+00:00",
      "dir": "steady",
-     "weight": 0.497
+     "weight": 0.495
     },
     {
      "title": "اليورو يختتم تعاملات اليوم الثلاثاء 22 ديسمبر 2026 على استقرار أمام الجنيه بالبنوك",
@@ -237,7 +245,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-21T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.464
+     "weight": 0.463
     },
     {
      "title": "استقرار سعر الدولار في بنوك الأهلي ومصر وCIB والإسكندرية عند 54.1 جنيه",
@@ -245,7 +253,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.413
+     "weight": 0.411
     },
     {
      "title": "سعر الجنيه الإسترليني يتراجع في أغلب البنوك اليوم الاثنين 21-12-2026",
@@ -253,7 +261,7 @@
      "source": "المال",
      "published": "2026-12-20T04:56:00+00:00",
      "dir": "steady",
-     "weight": 0.38
+     "weight": 0.379
     },
     {
      "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",
@@ -261,7 +269,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T04:38:00+00:00",
      "dir": "steady",
-     "weight": 0.354
+     "weight": 0.353
     },
     {
      "title": "اليورو يختتم تعاملات اليوم الثلاثاء 22 ديسمبر 2026 على استقرار أمام الجنيه بالبنوك",
@@ -269,7 +277,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-21T01:55:00+00:00",
      "dir": "steady",
-     "weight": 0.345
+     "weight": 0.344
     }
    ],
    "imf": null

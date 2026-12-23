@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:18:09.093215+00:00",
+ "updated": "2026-12-23T13:39:29.825628+00:00",
  "net": -2,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 56,
+   "stories": 55,
    "evidence": [
     {
      "title": "US Inflation Data Key for Fed Bets, Dollar",
@@ -37,11 +37,11 @@
      "signal": "neutral"
     },
     {
-     "title": "ارتفاع مؤشر الدولار قرب أعلى مستوى في 21 شهرًا",
-     "link": "https://alborsanews.com/2026/12/23/2015686",
+     "title": "الذهب يتحول للارتفاع قبيل صدور بيانات التضخم في أمريكا",
+     "link": "https://alborsanews.com/2026/12/23/2015709",
      "source": "البورصة",
      "lang": "ar",
-     "published": "2026-12-23T11:52:39+00:00",
+     "published": "2026-12-23T12:35:34+00:00",
      "signal": "neutral"
     }
    ]
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 80,
+   "stories": 79,
    "evidence": [
     {
      "title": "US Inflation Data Key for Fed Bets, Dollar",
@@ -72,19 +72,19 @@
      "signal": "neutral"
     },
     {
+     "title": "الذهب يتحول للارتفاع قبيل صدور بيانات التضخم في أمريكا",
+     "link": "https://alborsanews.com/2026/12/23/2015709",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-23T12:35:34+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "ارتفاع مؤشر الدولار قرب أعلى مستوى في 21 شهرًا",
      "link": "https://alborsanews.com/2026/12/23/2015686",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-23T11:52:39+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الصينيون يضخون 12 مليار دولار في الأسهم الأمريكية خلال 10 أشهر",
-     "link": "https://alborsanews.com/2026/12/23/2015661",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-23T10:22:53+00:00",
      "signal": "neutral"
     }
    ]
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 63,
+   "stories": 66,
    "evidence": [
     {
      "title": "US Inflation Data Key for Fed Bets, Dollar",
@@ -123,11 +123,11 @@
      "signal": "neutral"
     },
     {
-     "title": "ارتفاع مؤشر الدولار قرب أعلى مستوى في 21 شهرًا",
-     "link": "https://alborsanews.com/2026/12/23/2015686",
+     "title": "الذهب يتحول للارتفاع قبيل صدور بيانات التضخم في أمريكا",
+     "link": "https://alborsanews.com/2026/12/23/2015709",
      "source": "البورصة",
      "lang": "ar",
-     "published": "2026-12-23T11:52:39+00:00",
+     "published": "2026-12-23T12:35:34+00:00",
      "signal": "neutral"
     }
    ]
@@ -138,9 +138,17 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 84,
-   "stories": 11,
+   "strength": 86,
+   "stories": 12,
    "evidence": [
+    {
+     "title": "An Economists' Festivus Against Tariffs",
+     "link": "https://finance.yahoo.com/economy/policy/articles/economists-festivus-against-tariffs-123007852.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-23T04:30:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "الاتحاد الأوروبي يخفض الرسوم الجمركية على صادرات فنزويلا غير النفطية",
      "link": "https://alborsanews.com/2026/12/22/2015340",
@@ -164,14 +172,6 @@
      "lang": "en",
      "published": "2026-12-22T03:03:30+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-21T17:49:26+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 143,
+   "stories": 147,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -209,12 +209,12 @@
      "signal": "neutral"
     },
     {
-     "title": "Oil prices fall after Trump says no immediate plan on Iran",
-     "link": "https://www.msn.com/en-us/money/economy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran/ar-AA2kbvgS",
-     "source": "Reuters",
+     "title": "Canada Economy Tracking Decline After October Expansion",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/canada-economy-tracking-decline-after-october-expansion",
+     "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-22T16:01:00+00:00",
-     "signal": "good"
+     "published": "2026-12-23T13:30:01+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 41,
+   "stories": 40,
    "evidence": [
     {
      "title": "“أصول القابضة” تخفض حصتها في “مينا للاستثمار” إلى 5.09%",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 18,
+   "stories": 19,
    "evidence": [
     {
      "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
@@ -287,19 +287,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Saudi Arabia provides over SAR224 million in new budget support for Yemen",
+     "link": "https://www.msn.com/en-ae/money/economy/saudi-arabia-provides-over-sar224-million-in-new-budget-support-for-yemen/ar-AA2kctBG",
+     "source": "الشرق الأوسط",
+     "lang": "en",
+     "published": "2026-12-23T04:02:35+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "UAE President declares 2027 the ‘Year of Resilience’",
      "link": "https://www.zawya.com/en/economy/uae-president-declares-2027-the-year-of-resilience-3137459",
      "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-22T21:34:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "إصدارات الدين الخليجية تتجه للتعافي في 2027 مع تزايد احتياجات إعادة التمويل",
-     "link": "https://enterpriseam.com/egypt-ar/2026/12/22/%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d8%ac%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d9%84%d9%84%d8%aa%d8%b9%d8%a7%d9%81%d9%8a-%d9%81/",
-     "source": "Enterprise",
-     "lang": "ar",
-     "published": "2026-12-21T16:00:00+00:00",
      "signal": "neutral"
     }
    ]

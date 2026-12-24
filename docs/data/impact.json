@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:19:40.529922+00:00",
+ "updated": "2026-12-24T13:38:56.797576+00:00",
  "net": 29,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,8 +10,24 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 77,
+   "stories": 81,
    "evidence": [
+    {
+     "title": "Stocks get Christmas lift from US-China trade truce, dollar firm",
+     "link": "https://www.msn.com/en-us/news/other/stocks-get-christmas-lift-from-us-china-trade-truce-dollar-firm/ar-AA2kheMh",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-24T05:19:07+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "5 عوامل تحرك الأسواق العالمية عشية عيد الميلاد",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/24/5-%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%aa%d8%ad%d8%b1%d9%83-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%b9%d8%b4%d9%8a%d8%a9-%d8%b9%d9%8a%d8%af",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-24T05:21:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
      "link": "https://www.msn.com/en-us/news/other/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgd0v",
@@ -21,28 +37,12 @@
      "signal": "bad"
     },
     {
-     "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-     "link": "https://www.msn.com/en-us/news/other/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh/ar-AA2keZ1H",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-23T21:10:00+00:00",
+     "title": "ارتفاع عوائد السندات الأمريكية مع توقعات التشديد النقدي",
+     "link": "https://alborsanews.com/2026/12/24/2015977",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-24T13:07:51+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
-     "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-23T16:00:00+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T20:19:34+00:00",
-     "signal": "good"
     }
    ]
   },
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 80,
+   "stories": 81,
    "evidence": [
+    {
+     "title": "Stocks get Christmas lift from US-China trade truce, dollar firm",
+     "link": "https://www.msn.com/en-us/news/other/stocks-get-christmas-lift-from-us-china-trade-truce-dollar-firm/ar-AA2kheMh",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-24T05:19:07+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
      "link": "https://www.msn.com/en-us/news/other/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgd0v",
@@ -64,27 +72,19 @@
      "signal": "neutral"
     },
     {
+     "title": "ارتفاع عوائد السندات الأمريكية مع توقعات التشديد النقدي",
+     "link": "https://alborsanews.com/2026/12/24/2015977",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-24T13:07:51+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-23T20:19:34+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "صعود الدولار مع دعم بيانات التضخم والنمو توقعات رفع الفائدة",
-     "link": "https://www.msn.com/ar-ae/money/news/%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%B9-%D8%AF%D8%B9%D9%85-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/ar-AA2kd49A",
-     "source": "Reuters",
-     "lang": "ar",
-     "published": "2026-12-23T08:47:43+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T05:48:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -96,8 +96,24 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 71,
+   "stories": 73,
    "evidence": [
+    {
+     "title": "Stocks get Christmas lift from US-China trade truce, dollar firm",
+     "link": "https://www.msn.com/en-us/news/other/stocks-get-christmas-lift-from-us-china-trade-truce-dollar-firm/ar-AA2kheMh",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-24T05:19:07+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "5 عوامل تحرك الأسواق العالمية عشية عيد الميلاد",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/24/5-%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%aa%d8%ad%d8%b1%d9%83-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%b9%d8%b4%d9%8a%d8%a9-%d8%b9%d9%8a%d8%af",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-24T05:21:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
      "link": "https://www.msn.com/en-us/news/other/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgd0v",
@@ -107,27 +123,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-     "link": "https://www.msn.com/en-us/news/other/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh/ar-AA2keZ1H",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-23T21:10:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
-     "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-23T16:00:00+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "صعود الدولار مع دعم بيانات التضخم والنمو توقعات رفع الفائدة",
-     "link": "https://www.msn.com/ar-ae/money/news/%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%B9-%D8%AF%D8%B9%D9%85-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/ar-AA2kd49A",
-     "source": "Reuters",
+     "title": "ارتفاع عوائد السندات الأمريكية مع توقعات التشديد النقدي",
+     "link": "https://alborsanews.com/2026/12/24/2015977",
+     "source": "البورصة",
      "lang": "ar",
-     "published": "2026-12-23T08:47:43+00:00",
+     "published": "2026-12-24T13:07:51+00:00",
      "signal": "neutral"
     }
    ]
@@ -158,20 +158,20 @@
      "signal": "neutral"
     },
     {
+     "title": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T22:23:07+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "واشنطن وبكين تمدّدان الهدنة التجارية وسط خلاف الرقائق",
      "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356361-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%A8%D9%83%D9%8A%D9%86-%D8%AA%D9%85%D8%AF%D9%91%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
      "source": "الشرق الأوسط",
      "lang": "ar",
      "published": "2026-12-24T00:26:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "تمديد هدنة «اتفاق بوسان» بين واشنطن وبكين إلى 10 يوليو",
-     "link": "https://www.alkhaleej.ae/2026-12-24/اقتصاد/أسواق-عربية-وعالمية/تمديد-هدنة-اتفاق-بوسان-بين-واشنطن-وبكين-إلى-10-يوليو",
-     "source": "الخليج",
-     "lang": "ar",
-     "published": "2026-12-23T09:57:00+00:00",
-     "signal": "good"
     }
    ]
   },
@@ -182,8 +182,16 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 140,
+   "stories": 137,
    "evidence": [
+    {
+     "title": "5 عوامل تحرك الأسواق العالمية عشية عيد الميلاد",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/24/5-%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%aa%d8%ad%d8%b1%d9%83-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%b9%d8%b4%d9%8a%d8%a9-%d8%b9%d9%8a%d8%af",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-24T05:21:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
@@ -201,19 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-22T23:55:51+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T06:53:00+00:00",
+     "title": "تداعيات الحرب على إيران تطاول مساعدات الأطفال الأكثر فقرا",
+     "link": "https://www.independent.co.uk/news/world/middle-east/iran-war-us-strait-hormuz-aid-b3105359.html?reloaded=1-restored",
+     "source": "اندبندنت عربية",
+     "lang": "ar",
+     "published": "2026-12-24T11:00:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 21,
+   "stories": 22,
    "evidence": [
     {
      "title": "UAE economy set for strong 2027 rebound as non-oil sectors gain momentum",
@@ -276,6 +276,14 @@
      "source": "Khaleej Times",
      "lang": "en",
      "published": "2026-12-23T12:30:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "هل يقضي الذكاء الاصطناعي على الوظائف التي نجحنا في توطينها؟",
+     "link": "https://www.msn.com/ar-sa/technology/tech-companies/%D9%87%D9%84-%D9%8A%D9%82%D8%B6%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%A7%D9%84%D8%AA%D9%8A-%D9%86%D8%AC%D8%AD%D9%86%D8%A7-%D9%81%D9%8A-%D8%AA%D9%88%D8%B7%D9%8A%D9%86%D9%87%D8%A7/ar-AA2kgvsk",
+     "source": "الاقتصادية",
+     "lang": "ar",
+     "published": "2026-12-24T04:05:11+00:00",
      "signal": "neutral"
     },
     {
@@ -292,14 +300,6 @@
      "source": "اليوم السابع",
      "lang": "ar",
      "published": "2026-12-23T02:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Oman’s GDP grows 5.1% in Q3 as oil, services sectors expand",
-     "link": "https://www.zawya.com/en/economy/omans-gdp-grows-5.1-in-q3-as-oil-services-sectors-expand-3122797",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-22T23:33:00+00:00",
      "signal": "neutral"
     }
    ]

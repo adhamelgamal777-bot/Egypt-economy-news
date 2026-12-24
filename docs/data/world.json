@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T12:19:40.529922+00:00",
+ "updated": "2026-12-24T13:38:56.797576+00:00",
  "title": "World economy",
- "count": 44,
+ "count": 50,
  "stories": [
   {
    "id": "36b0ea1fa4b9",
@@ -24,7 +24,59 @@
    "base": 25.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 68,
-   "rank": 23.75
+   "rank": 22.86
+  },
+  {
+   "id": "f6ca848cd87e",
+   "title": "5 عوامل تحرك الأسواق العالمية عشية عيد الميلاد",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/24/5-%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%aa%d8%ad%d8%b1%d9%83-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d8%b9%d8%b4%d9%8a%d8%a9-%d8%b9%d9%8a%d8%af",
+   "summary": "تتأثر الأسواق العالمية عشية عيد الميلاد باستمرار الضغوط التضخمية الأمريكية وتمديد الهدنة التجارية بين واشنطن وبكين، وسط تراجع أسعار النفط وصعود العقود الآجلة للأسهم الأمريكية وتوقعات رفع الفائدة.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Inflation",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-24T05:21:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 28.82,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 73,
+   "rank": 22.68
+  },
+  {
+   "id": "117a5832a259",
+   "title": "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-opening-trade-12-24-2026-video",
+   "summary": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate thorny disagreements over tariffs even as the ongoing Nvidia scandal and a Congressional move to impose new export controls threaten to inflame tensions anew. US retail diesel dropped below $5 a gallon for the first time since July, offering significant inflation relief after s",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Inflation",
+    "Trade & shipping"
+   ],
+   "published": "2026-12-24T11:55:23+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video"
+    }
+   ],
+   "rumor": null,
+   "base": 22.34,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 64,
+   "rank": 21.25
   },
   {
    "id": "aeebd7a7a6ec",
@@ -47,7 +99,7 @@
    "base": 29.84,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 74,
-   "rank": 20.97
+   "rank": 20.19
   },
   {
    "id": "e39592a70397",
@@ -72,18 +124,19 @@
    "base": 28.58,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 73,
-   "rank": 20.59
+   "rank": 19.82
   },
   {
    "id": "2e8c16d423f4",
-   "title": "US, China trade truce lends Christmas lift to stocks",
-   "link": "https://www.msn.com/en-ca/news/other/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keapx",
-   "summary": "By Tom Westbrook SINGAPORE, Dec 24 (Reuters) - Stocks inched up on Christmas Eve, helped by the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in ...",
+   "title": "Stocks get Christmas lift from US-China trade truce, dollar firm",
+   "link": "https://www.msn.com/en-us/news/other/stocks-get-christmas-lift-from-us-china-trade-truce-dollar-firm/ar-AA2kheMh",
+   "summary": "By Tom Westbrook SINGAPORE/LONDON, Dec 24 (Reuters) - An extension of the US-China trade truce helped boost global stocks on Christmas Eve, while sticky US inflation and bets on interest rate hikes ...",
    "source": "Reuters",
    "lang": "en",
    "topics": [
     "Central banks",
     "Inflation",
+    "Bonds & currencies",
     "Stock markets"
    ],
    "published": "2026-12-23T17:58:21+00:00",
@@ -94,7 +147,7 @@
    "also": [
     {
      "source": "Reuters",
-     "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-gives-stocks-christmas-lift/ar-AA2kgpzH"
+     "link": "https://www.msn.com/en-ca/news/other/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keapx"
     },
     {
      "source": "Reuters",
@@ -102,10 +155,34 @@
     }
    ],
    "rumor": null,
-   "base": 32.96,
+   "base": 34.21,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 78,
-   "rank": 19.4
+   "importance": 79,
+   "rank": 19.38
+  },
+  {
+   "id": "7a9a9fd7c1f4",
+   "title": "ارتفاع عوائد السندات الأمريكية مع توقعات التشديد النقدي",
+   "link": "https://alborsanews.com/2026/12/24/2015977",
+   "summary": "ارتفعت عوائد سندات الخزانة الأمريكية خلال تعاملات اليوم الخميس، مع تقييم المستثمرين بيانات التضخم واستشراف مسار السياسة النقدية لمجلس الاحتياطي الفيدرالي. وأظهرت بيانات مقياس التضخم المفضل لدى الفيدرالي ارتفاع مؤشر أسعار نفقات الاستهلاك الشخصي الأساسي -الذي يستثني الغذاء والطاقة- بنسبة 3.4%، وهو أعلى مستوى له منذ ثلاث سنوات، متجاوزا توقعات الاقتصاديين الذين استطلعت آراءهم “داو […] المقال ارتفاع عو",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Inflation",
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T13:07:51+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 18.95,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 58,
+   "rank": 18.67
   },
   {
    "id": "ec810dddc48b",
@@ -128,12 +205,12 @@
    "base": 24.21,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 67,
-   "rank": 17.69
+   "rank": 17.03
   },
   {
    "id": "788da690907e",
    "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
-   "link": "https://www.msn.com/en-us/news/other/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kghE3",
+   "link": "https://www.msn.com/en-us/money/economy/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kghE3",
    "summary": "By Lefteris Papadimas ATHENS, Dec 24 (Reuters) - The European Central Bank is very likely to take a break from raising interest rates at its next meeting and sees no need for a more forceful response ...",
    "source": "Reuters",
    "lang": "en",
@@ -150,7 +227,35 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 17.48
+   "rank": 16.83
+  },
+  {
+   "id": "d365c3f06384",
+   "title": "اليابان تخطط لإنفاق 235 مليار دولار لتحفيز النمو خلال 5 سنوات",
+   "link": "https://alborsanews.com/2026/12/24/2015992",
+   "summary": "تخطط الحكومة اليابانية لإنفاق نحو 235 مليار دولار على مدار خمس سنوات، بدءًا من أبريل 2027، ضمن خطة استثمارية مشتركة بين القطاعين العام والخاص، تستهدف تعزيز النمو الاقتصادي وتطوير الصناعات الاستراتيجية. وتستهدف الحكومة اليابانية وصول إجمالي الاستثمارات العامة والخاصة إلى 160 تريليون ين (نحو 990 مليار دولار) خلال السنوات المالية الخمس المنتهية في مارس 2032، […] المقال اليابان تخطط لإنفاق 235 مليار د",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Growth"
+   ],
+   "published": "2026-12-24T11:22:27+00:00",
+   "sources": [
+    "البورصة",
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "سكاي نيوز عربية",
+     "link": "https://www.skynewsarabia.com/business/1913400-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%86%D8%AD%D9%88-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-5-%D8%B3%D9%86%D9%88%D8%A7%D8%AA"
+    }
+   ],
+   "rumor": null,
+   "base": 17.84,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 56,
+   "rank": 16.71
   },
   {
    "id": "c2020f1171fd",
@@ -174,7 +279,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 17.05
+   "rank": 16.41
   },
   {
    "id": "ac5f2e3d1c34",
@@ -197,7 +302,29 @@
    "base": 20.88,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 16.9
+   "rank": 16.27
+  },
+  {
+   "id": "2777ef5ae6a6",
+   "title": "Trump Says ‘The Biggest Problem We Have Isn’t China, It’s the Fed’ As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-says-biggest-problem-isn-123323273.html",
+   "summary": "Trump blames the Fed's rate hikes for the nation's borrowing costs, yet the central bank is run by his own handpicked chairman. Treasury and CBO numbers point to a different culprit behind the ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-24T04:33:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 21.0,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 62,
+   "rank": 16.15
   },
   {
    "id": "173bb8ffab40",
@@ -219,7 +346,30 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 16.46
+   "rank": 15.85
+  },
+  {
+   "id": "bcc545c7a8ed",
+   "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+   "summary": "US stock futures fell as a selloff in chipmakers put a drag on global equities in anticipation of tougher US curbs on semiconductor exports to China, interrupting a recovery in the run-up to Christmas. ASML warned that new US restrictions on exports of chipmaking equipment to China could worsen semiconductor shortages around the world as the European Union vowed to press Washington for exemptions.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T13:23:26+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 50,
+   "rank": 15.14
   },
   {
    "id": "cbc3b4f38746",
@@ -242,29 +392,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 15.1
-  },
-  {
-   "id": "d365c3f06384",
-   "title": "اليابان تخطط لاستثمارات بنحو تريليون دولار خلال 5 سنوات",
-   "link": "https://www.skynewsarabia.com/business/1913400-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%86%D8%AD%D9%88-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-5-%D8%B3%D9%86%D9%88%D8%A7%D8%AA",
-   "summary": "تعتزم الحكومة اليابانية إنفاق نحو 235 مليار دولار على مدى خمس سنوات اعتبارا من أبريل 2027، ضمن خطة استثمارية مشتركة بين القطاعين العام والخاص تقترب قيمتها من تريليون دولار، في إطار استراتيجية النمو الاقتصادي التي تقودها رئيسة الوزراء ساناي تاكايتشي.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Growth"
-   ],
-   "published": "2026-12-24T11:22:27+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 48,
-   "rank": 14.11
+   "rank": 14.53
   },
   {
    "id": "5e3fdbbb96eb",
@@ -286,7 +414,7 @@
    "base": 18.5,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 57,
-   "rank": 14.02
+   "rank": 13.5
   },
   {
    "id": "c84884f101ca",
@@ -310,7 +438,7 @@
    "base": 25.47,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 13.36
+   "rank": 12.86
   },
   {
    "id": "65a50ef7847a",
@@ -333,7 +461,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 13.19
+   "rank": 12.7
   },
   {
    "id": "54c70bc8f918",
@@ -355,7 +483,7 @@
    "base": 17.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 12.8
+   "rank": 12.32
   },
   {
    "id": "2d61f64004e0",
@@ -377,7 +505,7 @@
    "base": 12.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 45,
-   "rank": 12.3
+   "rank": 11.84
   },
   {
    "id": "8d798a289cab",
@@ -400,7 +528,7 @@
    "base": 21.45,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 11.68
+   "rank": 11.24
   },
   {
    "id": "7569d890cce3",
@@ -422,7 +550,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 11.67
+   "rank": 11.24
   },
   {
    "id": "5a3f8c9e5df5",
@@ -444,7 +572,7 @@
    "base": 20.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 11.65
+   "rank": 11.22
   },
   {
    "id": "519a62c714b5",
@@ -466,7 +594,7 @@
    "base": 16.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 11.43
+   "rank": 11.0
   },
   {
    "id": "78a1b7a4f362",
@@ -489,7 +617,7 @@
    "base": 26.05,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 11.23
+   "rank": 10.81
   },
   {
    "id": "e93c5d872e00",
@@ -511,7 +639,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 10.89
+   "rank": 10.48
   },
   {
    "id": "0fcd41e48daf",
@@ -533,7 +661,7 @@
    "base": 13.9,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 10.47
+   "rank": 10.07
   },
   {
    "id": "43e2a8bae8f2",
@@ -557,7 +685,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 55,
-   "rank": 9.66
+   "rank": 9.3
   },
   {
    "id": "4a140f4f7f86",
@@ -579,7 +707,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 9.45
+   "rank": 9.1
   },
   {
    "id": "48035009a576",
@@ -601,7 +729,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 9.27
+   "rank": 8.92
   },
   {
    "id": "31cd0646e7e5",
@@ -624,7 +752,52 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 9.21
+   "rank": 8.86
+  },
+  {
+   "id": "979cbca57414",
+   "title": "رغم التحديات الجيوسياسية... الصادرات السعودية تواصل تدفقها إلى الأسواق العالمية",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356474-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%AF%D9%81%D9%82%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
+   "summary": "في ظل تصاعد التحديات الجيوسياسية والاضطرابات التي تشهدها المنطقة، تبرز قدرة الاقتصاد السعودي للمحافظة على تدفقات صادراته وتعزيز حضوره في الأسواق العالمية.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-24T04:45:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 40,
+   "rank": 8.78
+  },
+  {
+   "id": "3edf93eaf260",
+   "title": "الذهب يترقب تحركات الأسواق العالمية.. المعدن الأصفر تحت تأثير عوامل اقتصادية متشابكة",
+   "link": "https://www.almasryalyoum.com/news/details/4446595",
+   "summary": "واصلت أسعار الذهب جذب اهتمام المستثمرين والمتعاملين في الأسواق، بالتزامن مع متابعة التطورات الاقتصادية العالمية وتحركات الدولار وعوائد السندات، وسط ترقب لاتجاهات ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities",
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-23T11:58:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 54,
+   "rank": 8.1
   },
   {
    "id": "0f54d946a880",
@@ -647,7 +820,7 @@
    "base": 19.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 8.38
+   "rank": 8.06
   },
   {
    "id": "049e7a39cf89",
@@ -670,7 +843,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 8.26
+   "rank": 7.95
   },
   {
    "id": "1880589a412f",
@@ -693,7 +866,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 8.24
+   "rank": 7.93
   },
   {
    "id": "df26db829ff3",
@@ -715,7 +888,7 @@
    "base": 14.8,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 49,
-   "rank": 8.23
+   "rank": 7.92
   },
   {
    "id": "ece2942cb520",
@@ -737,7 +910,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 8.05
+   "rank": 7.75
   },
   {
    "id": "1ea1fd68dae4",
@@ -759,7 +932,7 @@
    "base": 10.3,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 37,
-   "rank": 7.96
+   "rank": 7.66
   },
   {
    "id": "279cae3c7b7b",
@@ -781,7 +954,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 7.91
+   "rank": 7.61
   },
   {
    "id": "0ca2f24ea7b3",
@@ -804,29 +977,6 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 7.44
-  },
-  {
-   "id": "3edf93eaf260",
-   "title": "الذهب يترقب تحركات الأسواق العالمية.. المعدن الأصفر تحت تأثير عوامل اقتصادية متشابكة",
-   "link": "https://www.almasryalyoum.com/news/details/4446595",
-   "summary": "واصلت أسعار الذهب جذب اهتمام المستثمرين والمتعاملين في الأسواق، بالتزامن مع متابعة التطورات الاقتصادية العالمية وتحركات الدولار وعوائد السندات، وسط ترقب لاتجاهات ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities",
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-23T11:58:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 48,
    "rank": 7.17
   },
   {
@@ -849,7 +999,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 6.58
+   "rank": 6.34
   },
   {
    "id": "1305aad7ba3e",
@@ -871,7 +1021,7 @@
    "base": 14.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 5.83
+   "rank": 5.61
   },
   {
    "id": "622595538f9c",
@@ -894,7 +1044,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 5.52
+   "rank": 5.32
   },
   {
    "id": "906058103250",
@@ -916,7 +1066,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 21,
-   "rank": 5.11
+   "rank": 4.92
   },
   {
    "id": "62acd79fac85",
@@ -938,7 +1088,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 4.81
+   "rank": 4.63
   },
   {
    "id": "e9bc3c757eef",
@@ -960,7 +1110,7 @@
    "base": 11.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 39,
-   "rank": 4.68
+   "rank": 4.5
   },
   {
    "id": "0a00b9ac76f7",
@@ -982,7 +1132,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
-   "rank": 4.3
+   "rank": 4.14
   },
   {
    "id": "ec257714891e",
@@ -999,17 +1149,12 @@
     "المصري اليوم"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "المصري اليوم",
-     "link": "https://www.almasryalyoum.com/news/details/4446313"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 8.2,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
-   "rank": 3.52
+   "rank": 3.39
   }
  ]
 }

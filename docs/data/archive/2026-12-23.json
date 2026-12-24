@@ -22,7 +22,7 @@
    "base": 29.35,
    "first_seen": "2026-12-23T08:13:13.648471+00:00",
    "importance": 74,
-   "rank": 14.83
+   "rank": 14.27
   },
   {
    "id": "7186e3dfe5a8",
@@ -47,7 +47,7 @@
    "base": 29.5,
    "first_seen": "2026-12-23T14:56:30.852933+00:00",
    "importance": 74,
-   "rank": 22.83
+   "rank": 21.97
   },
   {
    "id": "82b54231c7e1",
@@ -70,7 +70,7 @@
    "base": 25.27,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 68,
-   "rank": 17.51
+   "rank": 16.86
   },
   {
    "id": "bcaa9df73c32",
@@ -94,7 +94,7 @@
    "base": 24.35,
    "first_seen": "2026-12-23T19:49:39.839212+00:00",
    "importance": 67,
-   "rank": 21.3
+   "rank": 20.51
   },
   {
    "id": "ebe8c6195581",
@@ -113,12 +113,17 @@
     "مباشر"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "مباشر",
+     "link": "https://www.mubasher.info/news/21594536/%D9%87%D9%84-%D8%AA%D8%A4%D8%AF%D9%8A-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF%D9%8A-%D9%84%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A8%D9%85%D8%B5%D8%B1"
+    }
+   ],
    "rumor": null,
    "base": 23.25,
    "first_seen": "2026-12-23T12:18:09.093215+00:00",
    "importance": 65,
-   "rank": 13.12
+   "rank": 12.62
   },
   {
    "id": "a9ccd5f641f7",
@@ -143,7 +148,7 @@
    "base": 21.25,
    "first_seen": "2026-12-23T14:56:30.852933+00:00",
    "importance": 62,
-   "rank": 16.45
+   "rank": 15.83
   },
   {
    "id": "e9450a7d716a",
@@ -165,7 +170,7 @@
    "base": 21.25,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 62,
-   "rank": 19.33
+   "rank": 18.6
   },
   {
    "id": "57e0818cfd81",
@@ -188,7 +193,7 @@
    "base": 20.5,
    "first_seen": "2026-12-23T20:44:47.352854+00:00",
    "importance": 61,
-   "rank": 18.78
+   "rank": 18.07
   },
   {
    "id": "21e9241b4e48",
@@ -211,7 +216,7 @@
    "base": 18.95,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 58,
-   "rank": 9.15
+   "rank": 8.81
   },
   {
    "id": "b9b3392b6c18",
@@ -234,7 +239,7 @@
    "base": 19.23,
    "first_seen": "2026-12-23T14:56:30.852933+00:00",
    "importance": 58,
-   "rank": 14.63
+   "rank": 14.09
   },
   {
    "id": "0c3c6c857cf5",
@@ -256,7 +261,7 @@
    "base": 18.95,
    "first_seen": "2026-12-23T17:48:40.224998+00:00",
    "importance": 58,
-   "rank": 15.68
+   "rank": 15.09
   },
   {
    "id": "98880bd14f94",
@@ -279,7 +284,7 @@
    "base": 18.0,
    "first_seen": "2026-12-23T15:51:48.528028+00:00",
    "importance": 56,
-   "rank": 14.15
+   "rank": 13.62
   },
   {
    "id": "ecda2f95c84f",
@@ -301,7 +306,7 @@
    "base": 17.8,
    "first_seen": "2026-12-23T14:56:30.852933+00:00",
    "importance": 55,
-   "rank": 13.35
+   "rank": 12.85
   },
   {
    "id": "28dcd7ff7102",
@@ -324,7 +329,7 @@
    "base": 17.22,
    "first_seen": "2026-12-23T14:56:30.852933+00:00",
    "importance": 54,
-   "rank": 13.38
+   "rank": 12.87
   },
   {
    "id": "63e652abada8",
@@ -346,7 +351,7 @@
    "base": 16.1,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 52,
-   "rank": 8.15
+   "rank": 7.85
   },
   {
    "id": "7095c1043606",
@@ -370,7 +375,7 @@
    "base": 15.85,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 51,
-   "rank": 8.03
+   "rank": 7.73
   },
   {
    "id": "175a8da00772",
@@ -392,20 +397,41 @@
    "base": 15.7,
    "first_seen": "2026-12-23T12:18:09.093215+00:00",
    "importance": 51,
-   "rank": 11.01
+   "rank": 10.6
+  },
+  {
+   "id": "5e81267bf614",
+   "title": "«النيل للصناعات الغذائية» تستهدف زيادة صادراتها إلى 15 مليون دولار",
+   "link": "https://alborsanews.com/2026/12/23/2015717",
+   "summary": "تستهدف شركة النيل المصرية للصناعات الغذائية زيادة صادراتها بنسبة 25% لتصل إلى 15 مليون دولار العام المقبل، مقابل 12 مليون دولار حققتها العام الحالى، مدفوعة بارتفاع الطلب الخارجى على منتجات الخضراوات والفاكهة المجمدة، وزيادة احتياجات الأسواق العالمية من المنتجات الغذائية المصرية. قال محمود هندى، رئيس مجلس الإدارة، لـ«البورصة»، إن الشركة تسعى إلى تعزيز حجم صادراتها، […] المقال «النيل للصناعات الغذائ",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Markets"
+   ],
+   "published": "2026-12-23T17:21:21+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.7,
+   "first_seen": "2026-12-23T17:48:40.224998+00:00",
+   "importance": 51,
+   "rank": 12.59
   },
   {
    "id": "b937a11cd353",
    "title": "FRA seeks stronger ties with British institutions in carbon markets, green economy: Chairperson",
    "link": "https://dailynewsegypt.com/2026/12/23/fra-seeks-stronger-ties-with-british-institutions-in-carbon-markets-green-economy-chairperson/",
-   "summary": "Islam Azzam, Chairperson of the Financial Regulatory Authority (FRA), received British Ambassador to Egypt Mark Bryson-Richardson and the embassy’s Senior Economic Adviser Emma Zahedi to discuss ongoing economic cooperation between the two countries. The meeting reflected the British side’s interest in developments in Egypt’s non-banking financial sector, as well as the regulatory and legislative ",
+   "summary": "Islam Azzam, Chairperson of the Financial Regulatory Authority (FRA), received British Ambassador to Egypt Mark Bryson-Richardson and the embassy’s Senior Economic Adviser Emma Zahedi to discuss ...",
    "source": "Daily News Egypt",
    "lang": "en",
    "topics": [
-    "Banking sector",
     "Regulation"
    ],
-   "published": "2026-12-23T18:31:36+00:00",
+   "published": "2026-12-23T12:31:00+00:00",
    "sources": [
     "Daily News Egypt"
    ],
@@ -415,7 +441,7 @@
    "base": 15.0,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 49,
-   "rank": 12.92
+   "rank": 10.46
   },
   {
    "id": "92787de2b09c",
@@ -438,7 +464,7 @@
    "base": 14.2,
    "first_seen": "2026-12-23T13:39:29.825628+00:00",
    "importance": 48,
-   "rank": 8.33
+   "rank": 8.02
   },
   {
    "id": "1d1635ceb998",
@@ -460,7 +486,7 @@
    "base": 14.26,
    "first_seen": "2026-12-23T15:51:48.528028+00:00",
    "importance": 48,
-   "rank": 8.42
+   "rank": 8.1
   },
   {
    "id": "dbd58afb5f52",
@@ -483,7 +509,7 @@
    "base": 13.77,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 47,
-   "rank": 8.89
+   "rank": 8.55
   },
   {
    "id": "435817fbf666",
@@ -505,7 +531,7 @@
    "base": 13.9,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 47,
-   "rank": 9.1
+   "rank": 8.76
   },
   {
    "id": "a880fe6537d4",
@@ -527,7 +553,7 @@
    "base": 13.45,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 46,
-   "rank": 6.78
+   "rank": 6.53
   },
   {
    "id": "e6618f8bb79e",
@@ -549,7 +575,7 @@
    "base": 13.4,
    "first_seen": "2026-12-23T12:18:09.093215+00:00",
    "importance": 46,
-   "rank": 9.61
+   "rank": 9.25
   },
   {
    "id": "ad74605fb3a4",
@@ -571,7 +597,7 @@
    "base": 13.4,
    "first_seen": "2026-12-23T13:39:29.825628+00:00",
    "importance": 46,
-   "rank": 9.79
+   "rank": 9.42
   },
   {
    "id": "77e7ba297c73",
@@ -593,7 +619,7 @@
    "base": 13.45,
    "first_seen": "2026-12-23T20:44:47.352854+00:00",
    "importance": 46,
-   "rank": 6.86
+   "rank": 6.6
   },
   {
    "id": "50da8133690f",
@@ -643,7 +669,7 @@
    "base": 13.1,
    "first_seen": "2026-12-23T13:39:29.825628+00:00",
    "importance": 45,
-   "rank": 7.6
+   "rank": 7.31
   },
   {
    "id": "f44e3990d789",
@@ -665,29 +691,7 @@
    "base": 13.2,
    "first_seen": "2026-12-23T16:52:51.114253+00:00",
    "importance": 45,
-   "rank": 10.77
-  },
-  {
-   "id": "5e81267bf614",
-   "title": "«النيل للصناعات الغذائية» تستهدف زيادة صادراتها إلى 15 مليون دولار",
-   "link": "https://alborsanews.com/2026/12/23/2015717",
-   "summary": "تستهدف شركة النيل المصرية للصناعات الغذائية زيادة صادراتها بنسبة 25% لتصل إلى 15 مليون دولار العام المقبل، مقابل 12 مليون دولار حققتها العام الحالى، مدفوعة بارتفاع الطلب الخارجى على منتجات الخضراوات والفاكهة المجمدة، وزيادة احتياجات الأسواق العالمية من المنتجات الغذائية المصرية. قال محمود هندى، رئيس مجلس الإدارة، لـ«البورصة»، إن الشركة تسعى إلى تعزيز حجم صادراتها، […] المقال «النيل للصناعات الغذائ",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Markets"
-   ],
-   "published": "2026-12-23T17:21:21+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.2,
-   "first_seen": "2026-12-23T17:48:40.224998+00:00",
-   "importance": 45,
-   "rank": 10.99
+   "rank": 10.37
   },
   {
    "id": "9b05ad486acc",
@@ -709,7 +713,7 @@
    "base": 13.2,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 45,
-   "rank": 11.18
+   "rank": 10.76
   },
   {
    "id": "ecf6b6b2623b",
@@ -731,7 +735,7 @@
    "base": 13.2,
    "first_seen": "2026-12-23T20:44:47.352854+00:00",
    "importance": 45,
-   "rank": 12.13
+   "rank": 11.68
   },
   {
    "id": "b6f5b4a26cf0",
@@ -754,7 +758,7 @@
    "base": 12.93,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 44,
-   "rank": 8.44
+   "rank": 8.12
   },
   {
    "id": "38b7a46488a5",
@@ -776,7 +780,7 @@
    "base": 12.05,
    "first_seen": "2026-12-23T23:41:17.622570+00:00",
    "importance": 42,
-   "rank": 9.2
+   "rank": 8.86
   },
   {
    "id": "a0c20d816e4a",
@@ -799,7 +803,7 @@
    "base": 11.47,
    "first_seen": "2026-12-23T19:49:39.839212+00:00",
    "importance": 41,
-   "rank": 10.25
+   "rank": 9.86
   },
   {
    "id": "b8401af17c60",
@@ -821,7 +825,7 @@
    "base": 10.9,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 39,
-   "rank": 7.14
+   "rank": 6.87
   },
   {
    "id": "0c92c457eb03",
@@ -843,7 +847,7 @@
    "base": 10.9,
    "first_seen": "2026-12-23T15:51:48.528028+00:00",
    "importance": 39,
-   "rank": 8.49
+   "rank": 8.17
   },
   {
    "id": "ff02cba49221",
@@ -865,7 +869,7 @@
    "base": 10.9,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 39,
-   "rank": 10.25
+   "rank": 9.87
   },
   {
    "id": "ad1514817fb0",
@@ -887,7 +891,7 @@
    "base": 10.9,
    "first_seen": "2026-12-23T22:43:31.875787+00:00",
    "importance": 39,
-   "rank": 10.18
+   "rank": 9.8
   },
   {
    "id": "398f49f2f966",
@@ -909,7 +913,7 @@
    "base": 10.6,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 38,
-   "rank": 5.37
+   "rank": 5.17
   },
   {
    "id": "9a612d7efe18",
@@ -931,7 +935,7 @@
    "base": 10.6,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 38,
-   "rank": 5.77
+   "rank": 5.56
   },
   {
    "id": "19f21d9a9061",
@@ -953,7 +957,7 @@
    "base": 10.6,
    "first_seen": "2026-12-23T12:18:09.093215+00:00",
    "importance": 38,
-   "rank": 5.78
+   "rank": 5.57
   },
   {
    "id": "c5ff49701a19",
@@ -975,7 +979,7 @@
    "base": 10.6,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 38,
-   "rank": 9.09
+   "rank": 8.75
   },
   {
    "id": "ba8708dde34d",
@@ -997,7 +1001,7 @@
    "base": 10.6,
    "first_seen": "2026-12-23T19:49:39.839212+00:00",
    "importance": 38,
-   "rank": 9.2
+   "rank": 8.85
   },
   {
    "id": "8b6b901be22d",
@@ -1019,7 +1023,7 @@
    "base": 10.0,
    "first_seen": "2026-12-23T14:56:30.852933+00:00",
    "importance": 37,
-   "rank": 6.1
+   "rank": 5.88
   },
   {
    "id": "066612ebcf14",
@@ -1041,7 +1045,7 @@
    "base": 10.3,
    "first_seen": "2026-12-23T15:51:48.528028+00:00",
    "importance": 37,
-   "rank": 8.05
+   "rank": 7.75
   },
   {
    "id": "6dc939044b1f",
@@ -1063,7 +1067,7 @@
    "base": 9.75,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 36,
-   "rank": 6.33
+   "rank": 6.09
   },
   {
    "id": "a6a0c0e10635",
@@ -1085,7 +1089,7 @@
    "base": 9.75,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 36,
-   "rank": 4.7
+   "rank": 4.53
   },
   {
    "id": "4fd178491621",
@@ -1107,7 +1111,30 @@
    "base": 9.75,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 36,
-   "rank": 6.78
+   "rank": 6.52
+  },
+  {
+   "id": "57e9787dd3b1",
+   "title": "لماذا قفزت تحويلات المصريين بالخارج؟.. خبير اقتصادي يكشف",
+   "link": "https://www.almasryalyoum.com/news/details/4446524",
+   "summary": "أكد الدكتور أحمد خطاب، الخبير الاقتصادي، وعضو مجلس الأعمال المصري الكندي، أن المرحلة التالية لبرنامج الإصلاح الاقتصادي المرتبط بصندوق النقد الدولي تتطلب انتقالاً ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "External sector"
+   ],
+   "published": "2026-12-23T11:10:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 8.2,
+   "first_seen": "2026-12-24T01:00:38.805570+00:00",
+   "importance": 31,
+   "rank": 5.5
   },
   {
    "id": "30eaea6d2644",
@@ -1130,7 +1157,7 @@
    "base": 7.45,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 29,
-   "rank": 5.18
+   "rank": 4.99
   },
   {
    "id": "52a3764a97ce",
@@ -1159,7 +1186,7 @@
    "base": 7.39,
    "first_seen": "2026-12-23T22:43:31.875787+00:00",
    "importance": 29,
-   "rank": 3.95
+   "rank": 3.8
   }
  ]
 }

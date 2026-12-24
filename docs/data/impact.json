@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T23:41:17.622570+00:00",
- "net": -2,
+ "updated": "2026-12-24T01:00:38.805570+00:00",
+ "net": -1,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 75,
+   "stories": 77,
    "evidence": [
     {
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 77,
+   "stories": 76,
    "evidence": [
     {
      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
@@ -138,9 +138,17 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 88,
-   "stories": 13,
+   "strength": 91,
+   "stories": 14,
    "evidence": [
+    {
+     "title": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
+     "link": "https://finance.yahoo.com/economy/policy/articles/us-china-buy-six-more-235822387.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-23T15:59:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "An Economists' Festivus Against Tariffs",
      "link": "https://finance.yahoo.com/economy/policy/articles/economists-festivus-against-tariffs-123007852.html",
@@ -164,14 +172,6 @@
      "lang": "en",
      "published": "2026-12-23T06:46:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Costco Lowering Prices on Certain Items After Accumulating $489 Million in Tariff Refunds",
-     "link": "https://finance.yahoo.com/economy/policy/articles/costco-lowering-prices-certain-items-163834776.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-22T08:37:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 135,
+   "stories": 136,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -268,8 +268,24 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 17,
+   "stories": 19,
    "evidence": [
+    {
+     "title": "أسعار الذهب فى الإمارات تتراجع مع ضغوط الدولار وارتفاع عوائد السندات الأمريكية",
+     "link": "https://www.youm7.com/story/2026/12/23/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%B6%D8%BA%D9%88%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B9%D9%88%D8%A7%D8%A6%D8%AF/7665254",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-23T02:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Oman’s GDP grows 5.1% in Q3 as oil, services sectors expand",
+     "link": "https://www.zawya.com/en/economy/omans-gdp-grows-5.1-in-q3-as-oil-services-sectors-expand-3122797",
+     "source": "Zawya (LSEG)",
+     "lang": "en",
+     "published": "2026-12-22T23:33:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "تحقيق-بين مخاوف الوافدين وآمال العاطلين.. الأردن يسعى لإعادة تنظيم سوق العمل",
      "link": "https://www.msn.com/ar-ae/money/news/%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A8%D9%8A%D9%86-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D9%88%D8%A7%D9%81%D8%AF%D9%8A%D9%86-%D9%88%D8%A2%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84/ar-AA2kcmLT",
@@ -284,22 +300,6 @@
      "source": "اليوم السابع",
      "lang": "ar",
      "published": "2026-12-22T16:01:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "As venture rounds slow, Saudi startups borrow to grow and avoid diluting at low valuations",
-     "link": "https://enterpriseam.com/ksa/2026/12/23/as-venture-rounds-slow-saudi-startups-borrow-to-grow-and-avoid-diluting-at-low-valuations/",
-     "source": "Enterprise",
-     "lang": "en",
-     "published": "2026-12-22T16:01:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Saudi Arabia allocates over SR224 million in new budget support for Yemen",
-     "link": "https://www.msn.com/en-ae/news/featured/saudi-arabia-allocates-over-sr224-million-in-new-budget-support-for-yemen/ar-AA2kcx3b",
-     "source": "Saudi Gazette",
-     "lang": "en",
-     "published": "2026-12-22T19:28:00+00:00",
      "signal": "neutral"
     }
    ]

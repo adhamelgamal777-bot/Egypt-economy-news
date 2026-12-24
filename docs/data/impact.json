@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T02:04:00.867386+00:00",
- "net": -1,
+ "updated": "2026-12-24T02:55:07.876228+00:00",
+ "net": 13,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 75,
+   "stories": 77,
    "evidence": [
+    {
+     "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
+     "link": "https://www.msn.com/en-us/news/other/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets/ar-AA2kf3sM",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-23T18:40:44+00:00",
+     "signal": "bad"
+    },
     {
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-22T23:55:51+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T06:53:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 76,
+   "stories": 75,
    "evidence": [
     {
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
@@ -96,8 +96,16 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 75,
+   "stories": 74,
    "evidence": [
+    {
+     "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
+     "link": "https://www.msn.com/en-us/news/other/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets/ar-AA2kf3sM",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-23T18:40:44+00:00",
+     "signal": "bad"
+    },
     {
      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
@@ -120,14 +128,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-23T06:53:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "صعود الدولار مع دعم بيانات التضخم والنمو توقعات رفع الفائدة",
-     "link": "https://www.msn.com/ar-ae/money/news/%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%B9-%D8%AF%D8%B9%D9%85-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/ar-AA2kd49A",
-     "source": "Reuters",
-     "lang": "ar",
-     "published": "2026-12-23T08:47:43+00:00",
      "signal": "neutral"
     }
    ]
@@ -179,10 +179,10 @@
    "channel": "Oil prices → Egypt's import bill and fuel subsidies",
    "region": "both",
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
-   "direction": "negative",
-   "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 132,
+   "stories": 130,
    "evidence": [
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 40,
+   "stories": 39,
    "evidence": [
     {
      "title": "باقات الـ«VIP» تقود أرباح الترفيه فى حفلات رأس السنة",

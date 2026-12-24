@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:05:52.530986+00:00",
+ "updated": "2026-12-24T02:56:56.922152+00:00",
  "source": "TradingView",
  "rows": [
   {
@@ -8,8 +8,8 @@
    "unit": "%",
    "group": "Egypt",
    "value": 20,
-   "previous": 20.0,
-   "change_pct": 0,
+   "previous": 19.0,
+   "change_pct": 5.263157894736842,
    "description": "Egypt Interest Rate"
   },
   {
@@ -57,9 +57,9 @@
    "label": "GDP",
    "unit": "usd",
    "group": "Egypt",
-   "value": 365254631390.544,
-   "previous": 389059911003.566,
-   "change_pct": -6.118666801628859,
+   "value": 365254630179.737,
+   "previous": 389059910593.1,
+   "change_pct": -6.118667013795681,
    "description": "Egypt GDP"
   },
   {

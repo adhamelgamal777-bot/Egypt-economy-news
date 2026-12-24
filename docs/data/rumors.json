@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:53:32.659242+00:00",
+ "updated": "2026-12-24T15:51:21.105349+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 59,
+ "count": 58,
  "stories": [
   {
    "id": "cc6c3b7d24b2",
@@ -115,7 +115,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 78,
-   "rank": 28.71
+   "rank": 27.92
   },
   {
    "id": "0533a578eece",
@@ -145,7 +145,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 61,
-   "rank": 17.68
+   "rank": 17.2
   },
   {
    "id": "759924d3963a",
@@ -174,7 +174,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 54,
-   "rank": 14.29
+   "rank": 13.9
   },
   {
    "id": "0a9cb51dd107",
@@ -202,7 +202,7 @@
    "social": false,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 45,
-   "rank": 12.73
+   "rank": 12.39
   },
   {
    "id": "a167c06f2ffb",
@@ -230,7 +230,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 48,
-   "rank": 11.86
+   "rank": 11.54
   },
   {
    "id": "61836a52181a",
@@ -260,7 +260,7 @@
    "social": false,
    "first_seen": "2026-12-23T16:52:51.114253+00:00",
    "importance": 63,
-   "rank": 11.45
+   "rank": 11.13
   },
   {
    "id": "b2dedba80ac8",
@@ -289,7 +289,7 @@
    "social": false,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 54,
-   "rank": 10.3
+   "rank": 10.02
   },
   {
    "id": "7d9619316bc7",
@@ -321,7 +321,36 @@
    "social": false,
    "first_seen": "2026-12-22T20:48:04.363596+00:00",
    "importance": 79,
-   "rank": 10.02
+   "rank": 9.75
+  },
+  {
+   "id": "174f523ca447",
+   "title": "مصر: الحكومة تنفي تحريك أسعار البنزين والسولار في يناير وتكشف عن موعد القرار الجديد",
+   "link": "https://www.okaz.com.sa/economy/na/2282438",
+   "summary": "حسم رئيس مجلس الوزراء المصري الدكتور مصطفى مدبولي الجدل المثار بشأن احتمالات زيادة أسعار الوقود في مصر خلال يناير المقبل، مؤكداً عدم وجود أي زيادات مقررة خلال الشهر، ومشيراً إلى أن لجنة التسعير التلقا ...",
+   "source": "عكاظ",
+   "lang": "ar",
+   "topics": [
+    "Regulation",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-23T18:35:00+00:00",
+   "sources": [
+    "عكاظ"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Unverified rumor",
+   "base": 17.5,
+   "plausibility": 50,
+   "why": [
+    "Unverified rumor: base 25",
+    "Same subject also reported by news outlets (المصري اليوم): +25"
+   ],
+   "social": false,
+   "first_seen": "2026-12-24T14:53:32.659242+00:00",
+   "importance": 55,
+   "rank": 9.47
   },
   {
    "id": "98836eecf578",
@@ -349,7 +378,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 36,
-   "rank": 9.51
+   "rank": 9.24
   },
   {
    "id": "9b8585fd21a5",
@@ -379,7 +408,47 @@
    "social": false,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 61,
-   "rank": 9.37
+   "rank": 9.11
+  },
+  {
+   "id": "e2857cd951ca",
+   "title": "زيادة الوقود في يناير.. مصر تكشف موعد مراجعة أسعار البنزين في 2027",
+   "link": "https://www.alkhaleej.ae/2026-12-24/منوعات/محطات/زيادة-الوقود-في-يناير-مصر-تكشف-موعد-مراجعة-أسعار-البنزين-في-2027",
+   "summary": "حسم مصطفى مدبولي، رئيس مجلس الوزراء المصري، الجدل بشأن احتمالات زيادة أسعار الوقود خلال يناير 2027، مؤكداً عدم وجود أي زيادة في أسعار المنتجات البترولية خلال الشهر المقبل، وأعلن موعد اجتماع لجنة التسع ...",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-23T21:13:00+00:00",
+   "sources": [
+    "الخليج",
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "سكاي نيوز عربية",
+     "link": "https://www.msn.com/ar-ae/news/national/%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%8A-%D9%8A%D9%86%D9%81%D9%8A-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1/ar-AA2kgYgM"
+    },
+    {
+     "source": "سكاي نيوز عربية",
+     "link": "https://www.skynewsarabia.com/business/1913454-%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%8A-%D9%8A%D9%86%D9%81%D9%8A-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1"
+    }
+   ],
+   "rumor": "Denied by officials",
+   "base": 15.55,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (الخليج): +5",
+    "Reported by 2 independent outlets: +8",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-24T15:51:21.105349+00:00",
+   "importance": 51,
+   "rank": 9.08
   },
   {
    "id": "48035009a576",
@@ -407,7 +476,7 @@
    "social": false,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 9.12
+   "rank": 8.87
   },
   {
    "id": "1327cd11612e",
@@ -439,7 +508,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 81,
-   "rank": 9.02
+   "rank": 8.77
   },
   {
    "id": "c32aa66f4acc",
@@ -467,7 +536,7 @@
    "social": false,
    "first_seen": "2026-12-23T15:51:48.528028+00:00",
    "importance": 60,
-   "rank": 7.99
+   "rank": 7.77
   },
   {
    "id": "a482960eb9cf",
@@ -495,7 +564,7 @@
    "social": false,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 61,
-   "rank": 7.77
+   "rank": 7.56
   },
   {
    "id": "c19e35df4776",
@@ -523,7 +592,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 47,
-   "rank": 7.61
+   "rank": 7.4
   },
   {
    "id": "bda13959410a",
@@ -552,7 +621,35 @@
    "social": false,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 67,
-   "rank": 7.45
+   "rank": 7.25
+  },
+  {
+   "id": "7b0cf1927164",
+   "title": "مدبولي ينفي زيادة أسعار الوقود في يناير المقبل",
+   "link": "https://www.masrawy.com/news/news_egypt/details/2026/12/24/3098753/%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%8A-%D9%8A%D9%86%D9%81%D9%8A-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
+   "summary": "الدكتور مصطفى مدبولي رئيس مجلس الوزراء ينفي ما يتردد بشأن زيادة أسعار الوقود خلال شهر يناير المقبل موضح ا أن لجنة التسعير التلقائي للمنتجات البترولية | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-23T19:25:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 12.96,
+   "plausibility": 10,
+   "why": [
+    "Denied by officials: base 10",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 45,
+   "rank": 7.18
   },
   {
    "id": "2abb7bc6cfaa",
@@ -580,35 +677,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 49,
-   "rank": 7.19
-  },
-  {
-   "id": "174f523ca447",
-   "title": "مصر: الحكومة تنفي تحريك أسعار البنزين والسولار في يناير وتكشف عن موعد القرار الجديد",
-   "link": "https://www.okaz.com.sa/economy/na/2282438",
-   "summary": "حسم رئيس مجلس الوزراء المصري الدكتور مصطفى مدبولي الجدل المثار بشأن احتمالات زيادة أسعار الوقود في مصر خلال يناير المقبل، مؤكداً عدم وجود أي زيادات مقررة خلال الشهر، ومشيراً إلى أن لجنة التسعير التلقا ...",
-   "source": "عكاظ",
-   "lang": "ar",
-   "topics": [
-    "Regulation",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-23T18:35:00+00:00",
-   "sources": [
-    "عكاظ"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Unverified rumor",
-   "base": 12.5,
-   "plausibility": 25,
-   "why": [
-    "Unverified rumor: base 25"
-   ],
-   "social": false,
-   "first_seen": "2026-12-24T14:53:32.659242+00:00",
-   "importance": 43,
-   "rank": 6.95
+   "rank": 6.99
   },
   {
    "id": "dacf609cfc10",
@@ -645,7 +714,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 70,
-   "rank": 6.69
+   "rank": 6.5
   },
   {
    "id": "88b3db912982",
@@ -674,7 +743,7 @@
    "social": false,
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 65,
-   "rank": 6.57
+   "rank": 6.39
   },
   {
    "id": "343221154256",
@@ -704,7 +773,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 34,
-   "rank": 6.45
+   "rank": 6.27
   },
   {
    "id": "64b375bd8854",
@@ -733,7 +802,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 48,
-   "rank": 6.16
+   "rank": 5.99
   },
   {
    "id": "362e56cbf556",
@@ -763,7 +832,7 @@
    "social": false,
    "first_seen": "2026-12-23T22:43:31.875787+00:00",
    "importance": 54,
-   "rank": 5.9
+   "rank": 5.74
   },
   {
    "id": "757030c3cdc1",
@@ -793,7 +862,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 72,
-   "rank": 5.79
+   "rank": 5.63
   },
   {
    "id": "dd3de3fd2380",
@@ -821,7 +890,7 @@
    "social": false,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 36,
-   "rank": 5.69
+   "rank": 5.53
   },
   {
    "id": "8739160463fa",
@@ -853,7 +922,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 57,
-   "rank": 5.68
+   "rank": 5.52
   },
   {
    "id": "edbc085cfb7f",
@@ -884,7 +953,7 @@
    "social": false,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 61,
-   "rank": 5.42
+   "rank": 5.27
   },
   {
    "id": "457d3d659a3b",
@@ -911,35 +980,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 34,
-   "rank": 5.25
-  },
-  {
-   "id": "7b0cf1927164",
-   "title": "مدبولي ينفي زيادة أسعار الوقود في يناير المقبل",
-   "link": "https://www.masrawy.com/news/news_egypt/details/2026/12/24/3098753/%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%8A-%D9%8A%D9%86%D9%81%D9%8A-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-   "summary": "الدكتور مصطفى مدبولي رئيس مجلس الوزراء ينفي ما يتردد بشأن زيادة أسعار الوقود خلال شهر يناير المقبل موضح ا أن لجنة التسعير التلقائي للمنتجات البترولية | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-23T19:25:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Denied by officials",
-   "base": 9.0,
-   "plausibility": 10,
-   "why": [
-    "Denied by officials: base 10",
-    "Officially denied: capped at 15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-24T13:38:56.797576+00:00",
-   "importance": 34,
-   "rank": 5.13
+   "rank": 5.1
   },
   {
    "id": "fcf28ac78ca8",
@@ -970,7 +1011,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 68,
-   "rank": 5.11
+   "rank": 4.97
   },
   {
    "id": "356a870eec7f",
@@ -999,7 +1040,7 @@
    "social": false,
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 59,
-   "rank": 5.09
+   "rank": 4.95
   },
   {
    "id": "1444cc1a61dc",
@@ -1028,7 +1069,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 54,
-   "rank": 4.93
+   "rank": 4.8
   },
   {
    "id": "3547d7b55956",
@@ -1057,7 +1098,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 63,
-   "rank": 4.65
+   "rank": 4.52
   },
   {
    "id": "7b25c025a548",
@@ -1085,7 +1126,7 @@
    "social": false,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 58,
-   "rank": 4.17
+   "rank": 4.06
   },
   {
    "id": "980f73e4fce9",
@@ -1114,7 +1155,7 @@
    "social": false,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 62,
-   "rank": 4.05
+   "rank": 3.94
   },
   {
    "id": "98c0fae2c9fc",
@@ -1142,7 +1183,7 @@
    "social": false,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 53,
-   "rank": 3.89
+   "rank": 3.78
   },
   {
    "id": "0b709e2af025",
@@ -1172,7 +1213,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 70,
-   "rank": 3.81
+   "rank": 3.71
   },
   {
    "id": "cfc33b9a764e",
@@ -1203,7 +1244,7 @@
    "social": false,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 64,
-   "rank": 3.74
+   "rank": 3.64
   },
   {
    "id": "c10589359d90",
@@ -1231,7 +1272,7 @@
    "social": false,
    "first_seen": "2026-12-23T13:39:29.825628+00:00",
    "importance": 45,
-   "rank": 3.73
+   "rank": 3.63
   },
   {
    "id": "45a5490e7f90",
@@ -1259,7 +1300,7 @@
    "social": false,
    "first_seen": "2026-12-23T20:44:47.352854+00:00",
    "importance": 40,
-   "rank": 3.7
+   "rank": 3.6
   },
   {
    "id": "00c84a0ee50b",
@@ -1289,7 +1330,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 54,
-   "rank": 3.26
+   "rank": 3.18
   },
   {
    "id": "f2567935634b",
@@ -1317,7 +1358,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 40,
-   "rank": 3.03
+   "rank": 2.94
   },
   {
    "id": "cc619dccb392",
@@ -1355,7 +1396,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 41,
-   "rank": 2.95
+   "rank": 2.87
   },
   {
    "id": "a87871ac7a64",
@@ -1383,38 +1424,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 49,
-   "rank": 2.87
-  },
-  {
-   "id": "ed76eaf87e29",
-   "title": "البنك المركزي: ندرس إمكانية إتاحة شراء الذهب للأفراد من خلال البنوك",
-   "link": "https://www.almasryalyoum.com/news/details/4445497",
-   "summary": "قال خالد بسيوني، مدير عام الشمول المالي في البنك المركزي المصري، إن البنك يدرس منذ عدة سنوات إمكانية طرح منتجات مصرفية تتيح للأفراد شراء الذهب من خلال البنوك بمبالغ ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Investment & FDI",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-21T15:44:00+00:00",
-   "sources": [
-    "القاهرة 24",
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 21.08,
-   "plausibility": 50,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (المصري اليوم): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-22T12:18:47.478292+00:00",
-   "importance": 62,
-   "rank": 2.7
+   "rank": 2.79
   },
   {
    "id": "753b8d541fe3",
@@ -1442,7 +1452,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 36,
-   "rank": 2.69
+   "rank": 2.61
   },
   {
    "id": "a4a9d6bd359e",
@@ -1470,7 +1480,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 31,
-   "rank": 2.57
+   "rank": 2.5
   },
   {
    "id": "a34aadf381e6",
@@ -1499,7 +1509,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 34,
-   "rank": 2.54
+   "rank": 2.47
   },
   {
    "id": "ac50331d3027",
@@ -1528,7 +1538,7 @@
    "social": false,
    "first_seen": "2026-12-21T19:48:03.718148+00:00",
    "importance": 55,
-   "rank": 2.5
+   "rank": 2.43
   },
   {
    "id": "6e398b107f88",
@@ -1555,7 +1565,7 @@
    "social": false,
    "first_seen": "2026-12-23T12:18:09.093215+00:00",
    "importance": 34,
-   "rank": 2.47
+   "rank": 2.4
   },
   {
    "id": "fad257c708ee",
@@ -1583,7 +1593,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 39,
-   "rank": 2.31
+   "rank": 2.24
   },
   {
    "id": "1dbf382f5546",
@@ -1611,7 +1621,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 44,
-   "rank": 2.26
+   "rank": 2.19
   },
   {
    "id": "f77633f1f8b5",
@@ -1638,7 +1648,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 45,
-   "rank": 2.22
+   "rank": 2.16
   },
   {
    "id": "84c137b72ffb",
@@ -1667,7 +1677,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 46,
-   "rank": 2.16
+   "rank": 2.1
   },
   {
    "id": "f544a4224a73",
@@ -1695,35 +1705,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 42,
-   "rank": 1.92
-  },
-  {
-   "id": "b2066f9aa7a7",
-   "title": "“الوكيل” يقترح إنشاء فرع لمركز الغرفة الإسلامية لريادة الأعمال باتحاد الغرف التجارية",
-   "link": "https://alborsanews.com/2026/12/21/2015259",
-   "summary": "اقترح أحمد الوكيل، رئيس الاتحاد العام للغرف التجارية المصرية ورئيس اتحاد الغرف الأفريقية ونائب رئيس الغرفة الإسلامية للتجارة والتنمية، إنشاء فرع لمركز الغرفة الإسلامية لريادة الأعمال بمقر الاتحاد العام للغرف التجارية، بهدف نقل الخبرات المصرية إلى الدول الإسلامية، وتعزيز التعاون في احتضان الشركات الناشئة وربطها بمصادر التمويل والأسواق الدولية. وقال الوكيل، خلال مشاركته في المائدة […] المقال “الوكيل",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "IMF & financing"
-   ],
-   "published": "2026-12-21T15:00:19+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Insider leak",
-   "base": 14.35,
-   "plausibility": 70,
-   "why": [
-    "Insider leak: base 55",
-    "Most trusted outlet reporting it (البورصة): +15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-21T15:52:19.115147+00:00",
-   "importance": 48,
-   "rank": 1.8
+   "rank": 1.87
   },
   {
    "id": "1494c023c523",
@@ -1751,7 +1733,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 34,
-   "rank": 1.57
+   "rank": 1.53
   },
   {
    "id": "41b8c4f2a280",
@@ -1779,7 +1761,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 26,
-   "rank": 1.07
+   "rank": 1.04
   },
   {
    "id": "2757da0119ce",
@@ -1807,7 +1789,7 @@
    "social": false,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 23,
-   "rank": 0.84
+   "rank": 0.82
   }
  ]
 }

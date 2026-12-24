@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T14:53:32.659242+00:00",
+ "updated": "2026-12-24T15:51:21.105349+00:00",
  "title": "World economy",
- "count": 53,
+ "count": 55,
  "stories": [
   {
    "id": "36b0ea1fa4b9",
@@ -24,7 +24,7 @@
    "base": 27.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 24.26
+   "rank": 23.59
   },
   {
    "id": "f6ca848cd87e",
@@ -48,17 +48,16 @@
    "base": 28.82,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 73,
-   "rank": 21.88
+   "rank": 21.28
   },
   {
    "id": "117a5832a259",
-   "title": "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-opening-trade-12-24-2026-video",
-   "summary": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate thorny disagreements over tariffs even as the ongoing Nvidia scandal and a Congressional move to impose new export controls threaten to inflame tensions anew. US retail diesel dropped below $5 a gallon for the first time since July, offering significant inflation relief after s",
+   "title": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video",
+   "summary": "US equity futures rise as the S&P 500 is on track for its first back-to-back weekly gains since early September. The US and China have agreed to extend their trade truce by six more months, giving both sides more time to resolve tariff disputes. US retail diesel drops below $5 a gallon for the first time since July as rising US production and warmer weather help to drive prices lower. Kelly Peders",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
-    "Inflation",
     "Trade & shipping"
    ],
    "published": "2026-12-24T11:55:23+00:00",
@@ -66,17 +65,12 @@
     "Bloomberg"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 23.38,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 65,
-   "rank": 21.46
+   "rank": 20.87
   },
   {
    "id": "aeebd7a7a6ec",
@@ -99,7 +93,7 @@
    "base": 29.84,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 74,
-   "rank": 19.47
+   "rank": 18.94
   },
   {
    "id": "47885020cd00",
@@ -122,32 +116,7 @@
    "base": 27.4,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 71,
-   "rank": 19.3
-  },
-  {
-   "id": "e39592a70397",
-   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-   "link": "https://www.msn.com/en-us/news/other/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgd0v",
-   "summary": "By Anushree Mukherjee Dec 24 (Reuters) - Gold prices climbed as the dollar weakened on Thursday, although lingering US inflation concerns kept investors wary of further Federal Reserve interest rate ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Inflation",
-    "Energy & commodities",
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T00:58:08+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 28.58,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 73,
-   "rank": 19.12
+   "rank": 18.77
   },
   {
    "id": "ff08673760ea",
@@ -170,7 +139,7 @@
    "base": 19.15,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 58,
-   "rank": 18.72
+   "rank": 18.2
   },
   {
    "id": "2e8c16d423f4",
@@ -192,14 +161,18 @@
    "also": [
     {
      "source": "Reuters",
-     "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keFF0"
+     "link": "https://www.msn.com/en-us/money/top-stocks/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm/ar-AA2khnCL"
+    },
+    {
+     "source": "Reuters",
+     "link": "https://www.msn.com/en-us/news/other/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm/ar-AA2khnCL"
     }
    ],
    "rumor": null,
    "base": 34.21,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 79,
-   "rank": 18.7
+   "rank": 18.18
   },
   {
    "id": "7a9a9fd7c1f4",
@@ -223,7 +196,33 @@
    "base": 18.95,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 58,
-   "rank": 18.01
+   "rank": 17.52
+  },
+  {
+   "id": "e39592a70397",
+   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+   "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
+   "summary": "Gold was subdued Thursday as persistent U.S. inflation reinforced Fed rate hike expectations next year, weighing on bullion's outlook.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation",
+    "Energy & commodities",
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-23T20:30:00+00:00",
+   "sources": [
+    "CNBC",
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 28.58,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 73,
+   "rank": 16.34
   },
   {
    "id": "ec810dddc48b",
@@ -246,7 +245,7 @@
    "base": 24.21,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 67,
-   "rank": 16.43
+   "rank": 15.98
   },
   {
    "id": "788da690907e",
@@ -268,7 +267,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 16.23
+   "rank": 15.79
   },
   {
    "id": "d365c3f06384",
@@ -296,7 +295,7 @@
    "base": 17.84,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 16.12
+   "rank": 15.67
   },
   {
    "id": "c2020f1171fd",
@@ -320,7 +319,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 15.83
+   "rank": 15.4
   },
   {
    "id": "ac5f2e3d1c34",
@@ -343,7 +342,7 @@
    "base": 20.88,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 15.69
+   "rank": 15.26
   },
   {
    "id": "2777ef5ae6a6",
@@ -365,7 +364,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 62,
-   "rank": 15.58
+   "rank": 15.15
   },
   {
    "id": "173bb8ffab40",
@@ -387,7 +386,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 15.29
+   "rank": 14.87
   },
   {
    "id": "cb9cb7fdace6",
@@ -410,7 +409,7 @@
    "base": 23.95,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 66,
-   "rank": 14.7
+   "rank": 14.29
   },
   {
    "id": "bcc545c7a8ed",
@@ -433,7 +432,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 50,
-   "rank": 14.6
+   "rank": 14.2
   },
   {
    "id": "cbc3b4f38746",
@@ -456,7 +455,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 14.02
+   "rank": 13.63
   },
   {
    "id": "5e3fdbbb96eb",
@@ -478,7 +477,7 @@
    "base": 18.5,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 57,
-   "rank": 13.02
+   "rank": 12.66
   },
   {
    "id": "54c70bc8f918",
@@ -500,7 +499,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 12.57
+   "rank": 12.23
   },
   {
    "id": "c84884f101ca",
@@ -524,7 +523,7 @@
    "base": 25.47,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 12.4
+   "rank": 12.06
   },
   {
    "id": "65a50ef7847a",
@@ -547,7 +546,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 12.25
+   "rank": 11.92
   },
   {
    "id": "2d61f64004e0",
@@ -569,7 +568,7 @@
    "base": 12.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 45,
-   "rank": 11.42
+   "rank": 11.11
   },
   {
    "id": "8d798a289cab",
@@ -592,7 +591,7 @@
    "base": 21.45,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 10.84
+   "rank": 10.54
   },
   {
    "id": "7569d890cce3",
@@ -614,7 +613,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 10.84
+   "rank": 10.54
   },
   {
    "id": "5a3f8c9e5df5",
@@ -636,7 +635,7 @@
    "base": 20.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 10.82
+   "rank": 10.52
   },
   {
    "id": "519a62c714b5",
@@ -658,7 +657,7 @@
    "base": 16.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 10.61
+   "rank": 10.32
   },
   {
    "id": "78a1b7a4f362",
@@ -681,7 +680,7 @@
    "base": 26.05,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 10.43
+   "rank": 10.14
   },
   {
    "id": "e93c5d872e00",
@@ -703,7 +702,29 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 10.11
+   "rank": 9.83
+  },
+  {
+   "id": "3c0cdf6b32dd",
+   "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+   "summary": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-24T03:02:48+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.0,
+   "first_seen": "2026-12-24T15:51:21.105349+00:00",
+   "importance": 47,
+   "rank": 9.67
   },
   {
    "id": "0fcd41e48daf",
@@ -725,7 +746,7 @@
    "base": 13.9,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 9.72
+   "rank": 9.45
   },
   {
    "id": "43e2a8bae8f2",
@@ -749,7 +770,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 55,
-   "rank": 8.97
+   "rank": 8.72
   },
   {
    "id": "4a140f4f7f86",
@@ -771,7 +792,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 8.78
+   "rank": 8.53
   },
   {
    "id": "48035009a576",
@@ -793,7 +814,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 8.61
+   "rank": 8.37
   },
   {
    "id": "31cd0646e7e5",
@@ -816,7 +837,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 8.55
+   "rank": 8.32
   },
   {
    "id": "979cbca57414",
@@ -838,7 +859,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 40,
-   "rank": 8.47
+   "rank": 8.24
   },
   {
    "id": "3edf93eaf260",
@@ -861,7 +882,7 @@
    "base": 17.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 54,
-   "rank": 7.81
+   "rank": 7.6
   },
   {
    "id": "0f54d946a880",
@@ -884,7 +905,7 @@
    "base": 19.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 7.78
+   "rank": 7.56
   },
   {
    "id": "049e7a39cf89",
@@ -907,7 +928,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 7.67
+   "rank": 7.46
   },
   {
    "id": "1880589a412f",
@@ -930,7 +951,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 7.65
+   "rank": 7.44
   },
   {
    "id": "df26db829ff3",
@@ -952,7 +973,7 @@
    "base": 14.8,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 49,
-   "rank": 7.64
+   "rank": 7.43
   },
   {
    "id": "ece2942cb520",
@@ -974,7 +995,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 7.48
+   "rank": 7.27
   },
   {
    "id": "1ea1fd68dae4",
@@ -996,7 +1017,7 @@
    "base": 10.3,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 37,
-   "rank": 7.39
+   "rank": 7.19
   },
   {
    "id": "279cae3c7b7b",
@@ -1018,7 +1039,29 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 7.34
+   "rank": 7.14
+  },
+  {
+   "id": "6d444755c48b",
+   "title": "Wall Street rises on trade optimism, megacap gains ahead of Christmas",
+   "link": "https://www.msn.com/en-us/money/top-stocks/wall-street-rises-on-trade-optimism-megacap-gains-ahead-of-christmas/ar-AA2kgGEx",
+   "summary": "By Avinash P and Anjana Jayakrishnan Nair Dec 24 (Reuters) - Wall Street advanced in a shortened pre-Christmas session on Thursday, lifted by megacap stocks as an extension of the US-China trade truce ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-24T07:23:50+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-24T15:51:21.105349+00:00",
+   "importance": 34,
+   "rank": 7.05
   },
   {
    "id": "0ca2f24ea7b3",
@@ -1041,7 +1084,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 6.91
+   "rank": 6.72
   },
   {
    "id": "58fb87bc5b6c",
@@ -1063,7 +1106,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 6.11
+   "rank": 5.95
   },
   {
    "id": "1305aad7ba3e",
@@ -1085,7 +1128,7 @@
    "base": 14.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 5.41
+   "rank": 5.26
   },
   {
    "id": "622595538f9c",
@@ -1108,7 +1151,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 5.13
+   "rank": 4.99
   },
   {
    "id": "906058103250",
@@ -1130,7 +1173,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 21,
-   "rank": 4.75
+   "rank": 4.62
   },
   {
    "id": "62acd79fac85",
@@ -1152,7 +1195,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 4.47
+   "rank": 4.34
   },
   {
    "id": "e9bc3c757eef",
@@ -1174,7 +1217,7 @@
    "base": 11.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 39,
-   "rank": 4.34
+   "rank": 4.22
   },
   {
    "id": "0a00b9ac76f7",
@@ -1196,7 +1239,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
-   "rank": 3.99
+   "rank": 3.88
   },
   {
    "id": "ec257714891e",
@@ -1218,7 +1261,7 @@
    "base": 8.2,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
-   "rank": 3.27
+   "rank": 3.18
   }
  ]
 }

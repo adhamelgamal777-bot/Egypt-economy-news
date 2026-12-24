@@ -10,6 +10,8 @@ A free, self-updating dashboard of the most important news about the Egyptian ec
 4. **Rumors & expectations**: unconfirmed reports from the last 3 days (social media posts from Reddit, social-media fact-checkers, insider leaks, analyst forecasts, plans under study, rumors and official denials) go to a separate page with a plausibility score (0–100) and the reasons behind it.
 5. **Publish**: results are written to `docs/data/` and served by GitHub Pages at the dashboard (`docs/index.html`). A daily archive keeps the top 60 stories of each Cairo day.
 
+6. **Presentations**: the Presentations tab builds two PowerPoint decks from the latest data at the press of a button: the ALCO pack and the Global economy presentation (see `alco/README.md`). World data comes from `collector/global_data.py`.
+
 ## Freshness guarantee
 
 Every story is checked by `collector/verify.py` before it can appear: the date in its link and the publish date on the article page itself must be within the last 48 hours. Stories whose real date can't be confirmed are dropped. (Google News was dropped because it hides the real article link and sometimes labels old articles as new.)

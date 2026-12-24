@@ -34,6 +34,9 @@ jobs:
         run: |
           pip install --quiet websocket-client
           python collector/tv_history.py
+      - name: World economy data for the Global presentation (TradingView, World Bank)
+        continue-on-error: true
+        run: python collector/global_data.py
       - name: Update indicator history (IMF, World Bank) and forecasts
         continue-on-error: true
         run: |

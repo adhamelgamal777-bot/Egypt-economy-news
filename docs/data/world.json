@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T13:38:56.797576+00:00",
+ "updated": "2026-12-24T14:53:32.659242+00:00",
  "title": "World economy",
- "count": 50,
+ "count": 53,
  "stories": [
   {
    "id": "36b0ea1fa4b9",
@@ -21,10 +21,10 @@
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 25.0,
+   "base": 27.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 68,
-   "rank": 22.86
+   "importance": 71,
+   "rank": 24.26
   },
   {
    "id": "f6ca848cd87e",
@@ -48,7 +48,7 @@
    "base": 28.82,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 73,
-   "rank": 22.68
+   "rank": 21.88
   },
   {
    "id": "117a5832a259",
@@ -73,10 +73,10 @@
     }
    ],
    "rumor": null,
-   "base": 22.34,
+   "base": 23.38,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
-   "importance": 64,
-   "rank": 21.25
+   "importance": 65,
+   "rank": 21.46
   },
   {
    "id": "aeebd7a7a6ec",
@@ -99,7 +99,30 @@
    "base": 29.84,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 74,
-   "rank": 20.19
+   "rank": 19.47
+  },
+  {
+   "id": "47885020cd00",
+   "title": "هذه مستهدفات مصر الاقتصادية حتى 2030 بعد انتهاء برنامج صندوق النقد",
+   "link": "https://asharqbusiness.com/economics/161693/%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF/",
+   "summary": "أطلقت مصر برنامجاً وطنياً للتحول الاقتصادي يستهدف رفع معدل النمو إلى 6.8% وخفض متوسط التضخم إلى 7% بحلول العام المالي 2029-2030، إلى جانب تقليص أعباء الديون وزيادة الأجور وتحسين دخول المواطنين، بعد ...",
+   "source": "الشرق بلومبرغ",
+   "lang": "ar",
+   "topics": [
+    "Inflation",
+    "Growth"
+   ],
+   "published": "2026-12-24T02:45:00+00:00",
+   "sources": [
+    "الشرق بلومبرغ"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 27.4,
+   "first_seen": "2026-12-24T14:53:32.659242+00:00",
+   "importance": 71,
+   "rank": 19.3
   },
   {
    "id": "e39592a70397",
@@ -124,19 +147,41 @@
    "base": 28.58,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 73,
-   "rank": 19.82
+   "rank": 19.12
+  },
+  {
+   "id": "ff08673760ea",
+   "title": "بنك اليابان: الذكاء الاصطناعي من العوامل المؤثرة على مسار الفائدة",
+   "link": "https://alborsanews.com/2026/12/24/2015994",
+   "summary": "حذر محافظ بنك اليابان “كازو أويدا” من تأثير الطلب العالمي القوي على تقنيات الذكاء الاصطناعي في زيادة الضغوط التضخمية محلياً، مؤكداً أن تطورات القطاع ستكون عاملاً رئيسياً في تحديد توقيت رفع الفائدة ووتيرته. وأوضح “أويدا”، اليوم الخميس، أن توسع الطلب على تقنيات الذكاء الاصطناعي عزز صادرات اليابان وأرباح شركاتها، كما رفع أسعار رقائق الذاكرة والسلع […] المقال بنك اليابان: الذكاء الاصطناعي من العوامل ا",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-24T14:06:07+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.15,
+   "first_seen": "2026-12-24T14:53:32.659242+00:00",
+   "importance": 58,
+   "rank": 18.72
   },
   {
    "id": "2e8c16d423f4",
-   "title": "Stocks get Christmas lift from US-China trade truce, dollar firm",
-   "link": "https://www.msn.com/en-us/news/other/stocks-get-christmas-lift-from-us-china-trade-truce-dollar-firm/ar-AA2kheMh",
-   "summary": "By Tom Westbrook SINGAPORE/LONDON, Dec 24 (Reuters) - An extension of the US-China trade truce helped boost global stocks on Christmas Eve, while sticky US inflation and bets on interest rate hikes ...",
+   "title": "US, China trade truce lends Christmas lift to stocks",
+   "link": "https://www.msn.com/en-ca/news/other/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keapx",
+   "summary": "By Tom Westbrook SINGAPORE, Dec 24 (Reuters) - Stocks inched up on Christmas Eve, helped by the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in ...",
    "source": "Reuters",
    "lang": "en",
    "topics": [
     "Central banks",
     "Inflation",
-    "Bonds & currencies",
     "Stock markets"
    ],
    "published": "2026-12-23T17:58:21+00:00",
@@ -147,10 +192,6 @@
    "also": [
     {
      "source": "Reuters",
-     "link": "https://www.msn.com/en-ca/news/other/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keapx"
-    },
-    {
-     "source": "Reuters",
      "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keFF0"
     }
    ],
@@ -158,7 +199,7 @@
    "base": 34.21,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 79,
-   "rank": 19.38
+   "rank": 18.7
   },
   {
    "id": "7a9a9fd7c1f4",
@@ -182,7 +223,7 @@
    "base": 18.95,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 58,
-   "rank": 18.67
+   "rank": 18.01
   },
   {
    "id": "ec810dddc48b",
@@ -205,7 +246,7 @@
    "base": 24.21,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 67,
-   "rank": 17.03
+   "rank": 16.43
   },
   {
    "id": "788da690907e",
@@ -227,7 +268,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 16.83
+   "rank": 16.23
   },
   {
    "id": "d365c3f06384",
@@ -255,7 +296,7 @@
    "base": 17.84,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 16.71
+   "rank": 16.12
   },
   {
    "id": "c2020f1171fd",
@@ -279,7 +320,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 16.41
+   "rank": 15.83
   },
   {
    "id": "ac5f2e3d1c34",
@@ -302,7 +343,7 @@
    "base": 20.88,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 16.27
+   "rank": 15.69
   },
   {
    "id": "2777ef5ae6a6",
@@ -324,7 +365,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 62,
-   "rank": 16.15
+   "rank": 15.58
   },
   {
    "id": "173bb8ffab40",
@@ -346,7 +387,30 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 15.85
+   "rank": 15.29
+  },
+  {
+   "id": "cb9cb7fdace6",
+   "title": "US stock futures rise as US-China trade truce lifts sentiment",
+   "link": "https://www.zawya.com/en/capital-markets/us-stock-futures-rise-as-us-china-trade-truce-lifts-sentiment-3205548",
+   "summary": "Data released on Wednesday pointed to sticky inflation and a robust economy, reinforcing expectations of higher-for-longer rates, with markets largely pricing in a quarter-point rate hike when the ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-23T21:59:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 23.95,
+   "first_seen": "2026-12-24T14:53:32.659242+00:00",
+   "importance": 66,
+   "rank": 14.7
   },
   {
    "id": "bcc545c7a8ed",
@@ -369,7 +433,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 50,
-   "rank": 15.14
+   "rank": 14.6
   },
   {
    "id": "cbc3b4f38746",
@@ -392,7 +456,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 14.53
+   "rank": 14.02
   },
   {
    "id": "5e3fdbbb96eb",
@@ -414,7 +478,29 @@
    "base": 18.5,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 57,
-   "rank": 13.5
+   "rank": 13.02
+  },
+  {
+   "id": "54c70bc8f918",
+   "title": "US and China extend trade truce as chip tensions linger",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-china-extend-trade-truce-083600971.html",
+   "summary": "The US and China have agreed to extend their trade truce by six months, easing the immediate threat of fresh tariffs between the world’s two largest economies. The agreement, which was due to expire ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-24T00:36:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.0,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 58,
+   "rank": 12.57
   },
   {
    "id": "c84884f101ca",
@@ -438,7 +524,7 @@
    "base": 25.47,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 12.86
+   "rank": 12.4
   },
   {
    "id": "65a50ef7847a",
@@ -461,29 +547,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 12.7
-  },
-  {
-   "id": "54c70bc8f918",
-   "title": "US and China extend trade truce as chip tensions linger",
-   "link": "https://finance.yahoo.com/economy/policy/articles/us-china-extend-trade-truce-083600971.html",
-   "summary": "The US and China have agreed to extend their trade truce by six months, easing the immediate threat of fresh tariffs between the world’s two largest economies. The agreement, which was due to expire ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-24T00:36:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.96,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 56,
-   "rank": 12.32
+   "rank": 12.25
   },
   {
    "id": "2d61f64004e0",
@@ -505,7 +569,7 @@
    "base": 12.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 45,
-   "rank": 11.84
+   "rank": 11.42
   },
   {
    "id": "8d798a289cab",
@@ -528,7 +592,7 @@
    "base": 21.45,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 11.24
+   "rank": 10.84
   },
   {
    "id": "7569d890cce3",
@@ -550,7 +614,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 11.24
+   "rank": 10.84
   },
   {
    "id": "5a3f8c9e5df5",
@@ -572,7 +636,7 @@
    "base": 20.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 11.22
+   "rank": 10.82
   },
   {
    "id": "519a62c714b5",
@@ -594,7 +658,7 @@
    "base": 16.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 11.0
+   "rank": 10.61
   },
   {
    "id": "78a1b7a4f362",
@@ -617,7 +681,7 @@
    "base": 26.05,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 10.81
+   "rank": 10.43
   },
   {
    "id": "e93c5d872e00",
@@ -639,7 +703,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 10.48
+   "rank": 10.11
   },
   {
    "id": "0fcd41e48daf",
@@ -661,7 +725,7 @@
    "base": 13.9,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 10.07
+   "rank": 9.72
   },
   {
    "id": "43e2a8bae8f2",
@@ -685,7 +749,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 55,
-   "rank": 9.3
+   "rank": 8.97
   },
   {
    "id": "4a140f4f7f86",
@@ -707,7 +771,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 9.1
+   "rank": 8.78
   },
   {
    "id": "48035009a576",
@@ -729,7 +793,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 8.92
+   "rank": 8.61
   },
   {
    "id": "31cd0646e7e5",
@@ -752,7 +816,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 8.86
+   "rank": 8.55
   },
   {
    "id": "979cbca57414",
@@ -774,7 +838,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 40,
-   "rank": 8.78
+   "rank": 8.47
   },
   {
    "id": "3edf93eaf260",
@@ -797,7 +861,7 @@
    "base": 17.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 54,
-   "rank": 8.1
+   "rank": 7.81
   },
   {
    "id": "0f54d946a880",
@@ -820,7 +884,7 @@
    "base": 19.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 8.06
+   "rank": 7.78
   },
   {
    "id": "049e7a39cf89",
@@ -843,7 +907,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 7.95
+   "rank": 7.67
   },
   {
    "id": "1880589a412f",
@@ -866,7 +930,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 7.93
+   "rank": 7.65
   },
   {
    "id": "df26db829ff3",
@@ -888,7 +952,7 @@
    "base": 14.8,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 49,
-   "rank": 7.92
+   "rank": 7.64
   },
   {
    "id": "ece2942cb520",
@@ -910,7 +974,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 7.75
+   "rank": 7.48
   },
   {
    "id": "1ea1fd68dae4",
@@ -932,7 +996,7 @@
    "base": 10.3,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 37,
-   "rank": 7.66
+   "rank": 7.39
   },
   {
    "id": "279cae3c7b7b",
@@ -954,7 +1018,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 7.61
+   "rank": 7.34
   },
   {
    "id": "0ca2f24ea7b3",
@@ -977,7 +1041,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 7.17
+   "rank": 6.91
   },
   {
    "id": "58fb87bc5b6c",
@@ -999,7 +1063,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 6.34
+   "rank": 6.11
   },
   {
    "id": "1305aad7ba3e",
@@ -1021,7 +1085,7 @@
    "base": 14.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 5.61
+   "rank": 5.41
   },
   {
    "id": "622595538f9c",
@@ -1044,7 +1108,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 5.32
+   "rank": 5.13
   },
   {
    "id": "906058103250",
@@ -1066,7 +1130,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 21,
-   "rank": 4.92
+   "rank": 4.75
   },
   {
    "id": "62acd79fac85",
@@ -1088,7 +1152,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 4.63
+   "rank": 4.47
   },
   {
    "id": "e9bc3c757eef",
@@ -1110,7 +1174,7 @@
    "base": 11.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 39,
-   "rank": 4.5
+   "rank": 4.34
   },
   {
    "id": "0a00b9ac76f7",
@@ -1132,7 +1196,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
-   "rank": 4.14
+   "rank": 3.99
   },
   {
    "id": "ec257714891e",
@@ -1154,7 +1218,7 @@
    "base": 8.2,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
-   "rank": 3.39
+   "rank": 3.27
   }
  ]
 }

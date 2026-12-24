@@ -68,28 +68,29 @@ USD_VS = [("EUR", "Euro"), ("GBP", "British pound"), ("JPY", "Japanese yen"), ("
           ("KWD", "Kuwaiti dinar"), ("QAR", "Qatari riyal"), ("TRY", "Turkish lira")]
 
 
+# TradingView prices "EGPUSD" separately from "USDEGP", at the edge of the spread: it came out about 2% away from
+# the main rate (lira and dinar too). Only these two are normally quoted against the dollar; the rest are turned round.
+USD_DIRECT = {"EUR", "GBP"}
+
+
 def build_usd():
-    tickers = [f"FX_IDC:{c}USD" for c, _ in USD_VS] + [f"FX_IDC:USD{c}" for c, _ in USD_VS]
+    pair = {c: f"FX_IDC:{c}USD" if c in USD_DIRECT else f"FX_IDC:USD{c}" for c, _ in USD_VS}
     try:
-        got = scan(tickers)
+        got = scan(list(pair.values()))
     except Exception as e:
         print(f"  ! usd: {e}")
         return []
     rows = []
     for code, name in USD_VS:
-        d = got.get(f"FX_IDC:{code}USD")
-        if d and d.get("close"):
-            rows.append({"code": code, "name": name, "price": d["close"],
-                         "changes": dict(zip(LABELS, [d.get(c) for c in COLS[1:]])), "symbol": f"FX_IDC:{code}USD"})
-            continue
-        d = got.get(f"FX_IDC:USD{code}")  # only the opposite pair exists: flip it
-        if d and d.get("close"):
-            ch = {lab: (None if d.get(col) is None else round((1 / (1 + d[col] / 100) - 1) * 100, 2))
-                  for lab, col in zip(LABELS, COLS[1:])}
-            rows.append({"code": code, "name": name, "price": 1 / d["close"], "changes": ch,
-                         "symbol": f"1/FX_IDC:USD{code}"})
-        else:
+        d = got.get(pair[code])
+        if not d or not d.get("close"):
             print(f"  ! usd: no data for {code}")
+            continue
+        price, ch, symbol = d["close"], {lab: d.get(col) for lab, col in zip(LABELS, COLS[1:])}, pair[code]
+        if code not in USD_DIRECT:
+            price, symbol = 1 / price, "1/" + symbol
+            ch = {lab: None if v is None else round((1 / (1 + v / 100) - 1) * 100, 2) for lab, v in ch.items()}
+        rows.append({"code": code, "name": name, "price": price, "changes": ch, "symbol": symbol})
     return rows
 
 

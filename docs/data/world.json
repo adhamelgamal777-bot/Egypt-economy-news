@@ -1,33 +1,8 @@
 {
- "updated": "2026-12-24T17:44:37.587760+00:00",
+ "updated": "2026-12-24T18:50:42.184607+00:00",
  "title": "World economy",
- "count": 63,
+ "count": 64,
  "stories": [
-  {
-   "id": "4734f1b1f066",
-   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-   "link": "https://www.msn.com/en-us/money/investment/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns/ar-AA2kh43r",
-   "summary": "By Anushree Mukherjee Dec 24 (Reuters) - Gold prices rose on a weaker dollar on Thursday but were on track to decline for a third straight week as persistent US inflation concerns fuelled worries ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Inflation",
-    "Energy & commodities",
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T08:31:53+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 29.62,
-   "first_seen": "2026-12-24T16:51:29.721342+00:00",
-   "importance": 74,
-   "rank": 22.7
-  },
   {
    "id": "36b0ea1fa4b9",
    "title": "بنك اليابان: طفرة الذكاء الاصطناعي تدفع التضخم للارتفاع",
@@ -49,7 +24,7 @@
    "base": 27.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 22.34
+   "rank": 21.64
   },
   {
    "id": "93bf0ce38e09",
@@ -73,7 +48,7 @@
    "base": 34.84,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 79,
-   "rank": 20.94
+   "rank": 20.28
   },
   {
    "id": "f6ca848cd87e",
@@ -97,7 +72,7 @@
    "base": 28.82,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 73,
-   "rank": 20.15
+   "rank": 19.52
   },
   {
    "id": "117a5832a259",
@@ -119,7 +94,7 @@
    "base": 23.38,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 65,
-   "rank": 19.76
+   "rank": 19.14
   },
   {
    "id": "6db3813094cd",
@@ -142,7 +117,7 @@
    "base": 25.46,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 69,
-   "rank": 18.76
+   "rank": 18.17
   },
   {
    "id": "aeebd7a7a6ec",
@@ -165,7 +140,7 @@
    "base": 29.84,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 74,
-   "rank": 17.93
+   "rank": 17.37
   },
   {
    "id": "47885020cd00",
@@ -188,7 +163,7 @@
    "base": 27.4,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 71,
-   "rank": 17.77
+   "rank": 17.21
   },
   {
    "id": "ff08673760ea",
@@ -211,7 +186,7 @@
    "base": 19.15,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 58,
-   "rank": 17.24
+   "rank": 16.7
   },
   {
    "id": "2e8c16d423f4",
@@ -234,7 +209,7 @@
    "base": 34.21,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 79,
-   "rank": 17.22
+   "rank": 16.68
   },
   {
    "id": "7a9a9fd7c1f4",
@@ -258,7 +233,32 @@
    "base": 18.95,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 58,
-   "rank": 16.59
+   "rank": 16.07
+  },
+  {
+   "id": "4734f1b1f066",
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+   "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
+   "summary": "Gold was subdued Thursday as persistent U.S. inflation reinforced Fed rate hike expectations next year, weighing on bullion's outlook.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-23T20:30:00+00:00",
+   "sources": [
+    "CNBC",
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 29.62,
+   "first_seen": "2026-12-24T16:51:29.721342+00:00",
+   "importance": 74,
+   "rank": 15.54
   },
   {
    "id": "e39592a70397",
@@ -284,7 +284,7 @@
    "base": 28.58,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 73,
-   "rank": 15.47
+   "rank": 14.99
   },
   {
    "id": "ec810dddc48b",
@@ -307,7 +307,7 @@
    "base": 24.21,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 67,
-   "rank": 15.13
+   "rank": 14.65
   },
   {
    "id": "788da690907e",
@@ -329,14 +329,14 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 14.95
+   "rank": 14.48
   },
   {
    "id": "d365c3f06384",
-   "title": "اليابان تخطط لإنفاق 235 مليار دولار لتحفيز النمو خلال 5 سنوات",
-   "link": "https://alborsanews.com/2026/12/24/2015992",
-   "summary": "تخطط الحكومة اليابانية لإنفاق نحو 235 مليار دولار على مدار خمس سنوات، بدءًا من أبريل 2027، ضمن خطة استثمارية مشتركة بين القطاعين العام والخاص، تستهدف تعزيز النمو الاقتصادي وتطوير الصناعات الاستراتيجية. وتستهدف الحكومة اليابانية وصول إجمالي الاستثمارات العامة والخاصة إلى 160 تريليون ين (نحو 990 مليار دولار) خلال السنوات المالية الخمس المنتهية في مارس 2032، […] المقال اليابان تخطط لإنفاق 235 مليار د",
-   "source": "البورصة",
+   "title": "اليابان تخطط لاستثمارات بنحو تريليون دولار خلال 5 سنوات",
+   "link": "https://www.skynewsarabia.com/business/1913400-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%86%D8%AD%D9%88-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-5-%D8%B3%D9%86%D9%88%D8%A7%D8%AA",
+   "summary": "تعتزم الحكومة اليابانية إنفاق نحو 235 مليار دولار على مدى خمس سنوات اعتبارا من أبريل 2027، ضمن خطة استثمارية مشتركة بين القطاعين العام والخاص تقترب قيمتها من تريليون دولار، في إطار استراتيجية النمو الاقتصادي التي تقودها رئيسة الوزراء ساناي تاكايتشي.",
+   "source": "سكاي نيوز عربية",
    "lang": "ar",
    "topics": [
     "Growth"
@@ -347,17 +347,12 @@
     "سكاي نيوز عربية"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "سكاي نيوز عربية",
-     "link": "https://www.skynewsarabia.com/business/1913400-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%86%D8%AD%D9%88-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-5-%D8%B3%D9%86%D9%88%D8%A7%D8%AA"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 17.84,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 14.84
+   "rank": 14.38
   },
   {
    "id": "c2020f1171fd",
@@ -381,7 +376,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 14.58
+   "rank": 14.12
   },
   {
    "id": "ac5f2e3d1c34",
@@ -404,7 +399,7 @@
    "base": 20.88,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 14.45
+   "rank": 14.0
   },
   {
    "id": "2777ef5ae6a6",
@@ -426,18 +421,17 @@
    "base": 21.0,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 62,
-   "rank": 14.35
+   "rank": 13.9
   },
   {
    "id": "cbc3b4f38746",
    "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
    "link": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
-   "summary": "Bank of Japan Governor Kazuo Ueda identified the global artificial intelligence boom as a key factor in deciding the timing and pace of further rate hikes, after highlighting its impact on Japan’s economy and inflation.",
+   "summary": "Bank of Japan Governor Kazuo Ueda identified the global artificial intelligence boom as a key factor in deciding the timing and pace of further rate hikes, after highlighting its impact on Japan’s ...",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
-    "Central banks",
-    "Inflation"
+    "Central banks"
    ],
    "published": "2026-12-23T20:16:42+00:00",
    "sources": [
@@ -450,7 +444,7 @@
    "base": 26.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 70,
-   "rank": 14.26
+   "rank": 13.81
   },
   {
    "id": "173bb8ffab40",
@@ -472,7 +466,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 14.08
+   "rank": 13.64
   },
   {
    "id": "cb9cb7fdace6",
@@ -495,7 +489,7 @@
    "base": 23.95,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 66,
-   "rank": 13.53
+   "rank": 13.11
   },
   {
    "id": "bcc545c7a8ed",
@@ -518,7 +512,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 50,
-   "rank": 13.45
+   "rank": 13.03
   },
   {
    "id": "c10ec949b1ae",
@@ -540,7 +534,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 13.1
+   "rank": 12.69
   },
   {
    "id": "02592864ec69",
@@ -563,7 +557,7 @@
    "base": 27.0,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 71,
-   "rank": 12.76
+   "rank": 12.36
   },
   {
    "id": "0a7825aa24cf",
@@ -588,7 +582,7 @@
    "base": 22.4,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 64,
-   "rank": 12.13
+   "rank": 11.75
   },
   {
    "id": "c84884f101ca",
@@ -612,7 +606,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 12.08
+   "rank": 11.7
   },
   {
    "id": "5e3fdbbb96eb",
@@ -634,7 +628,7 @@
    "base": 18.5,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 57,
-   "rank": 11.99
+   "rank": 11.62
   },
   {
    "id": "485e842b09c6",
@@ -656,7 +650,29 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 11.98
+   "rank": 11.61
+  },
+  {
+   "id": "1e4b63240ca8",
+   "title": "Highlights - Reuters interview with ECB policymaker Stournaras",
+   "link": "https://www.msn.com/en-us/money/economy/highlights-reuters-interview-with-ecb-policymaker-stournaras/ar-AA2khKlS",
+   "summary": "ATHENS, Dec 24 (Reuters) - The following are highlights from a Reuters interview with European Central Bank policymaker Yannis Stournaras. For an interview story, click here. ON POSSIBLE FORCEFUL ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-24T09:07:49+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-24T18:50:42.184607+00:00",
+   "importance": 50,
+   "rank": 11.52
   },
   {
    "id": "54c70bc8f918",
@@ -678,7 +694,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 11.58
+   "rank": 11.22
   },
   {
    "id": "65a50ef7847a",
@@ -701,7 +717,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 11.28
+   "rank": 10.93
   },
   {
    "id": "0fcd41e48daf",
@@ -723,13 +739,13 @@
    "base": 16.4,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 10.56
+   "rank": 10.23
   },
   {
    "id": "2d61f64004e0",
    "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
    "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-   "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global trade and lifting investor appetite for riskier assets.",
+   "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
@@ -745,7 +761,7 @@
    "base": 12.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 45,
-   "rank": 10.52
+   "rank": 10.19
   },
   {
    "id": "f804a2f451f4",
@@ -767,7 +783,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T17:44:37.587760+00:00",
    "importance": 48,
-   "rank": 10.1
+   "rank": 9.78
   },
   {
    "id": "8d798a289cab",
@@ -790,7 +806,7 @@
    "base": 21.45,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 9.98
+   "rank": 9.67
   },
   {
    "id": "7569d890cce3",
@@ -812,7 +828,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 9.98
+   "rank": 9.67
   },
   {
    "id": "5a3f8c9e5df5",
@@ -834,7 +850,7 @@
    "base": 20.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 9.97
+   "rank": 9.65
   },
   {
    "id": "519a62c714b5",
@@ -856,7 +872,7 @@
    "base": 16.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 9.77
+   "rank": 9.47
   },
   {
    "id": "78a1b7a4f362",
@@ -879,7 +895,7 @@
    "base": 26.05,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 9.61
+   "rank": 9.3
   },
   {
    "id": "e93c5d872e00",
@@ -901,7 +917,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 9.31
+   "rank": 9.02
   },
   {
    "id": "3c0cdf6b32dd",
@@ -928,7 +944,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 47,
-   "rank": 9.16
+   "rank": 8.87
   },
   {
    "id": "43e2a8bae8f2",
@@ -952,7 +968,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 55,
-   "rank": 8.26
+   "rank": 8.0
   },
   {
    "id": "4a140f4f7f86",
@@ -974,7 +990,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 8.08
+   "rank": 7.83
   },
   {
    "id": "48035009a576",
@@ -996,7 +1012,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 7.92
+   "rank": 7.68
   },
   {
    "id": "31cd0646e7e5",
@@ -1019,7 +1035,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 7.88
+   "rank": 7.63
   },
   {
    "id": "979cbca57414",
@@ -1041,7 +1057,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 40,
-   "rank": 7.8
+   "rank": 7.55
   },
   {
    "id": "3edf93eaf260",
@@ -1064,7 +1080,7 @@
    "base": 17.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 54,
-   "rank": 7.19
+   "rank": 6.97
   },
   {
    "id": "0f54d946a880",
@@ -1087,7 +1103,7 @@
    "base": 19.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 7.16
+   "rank": 6.94
   },
   {
    "id": "049e7a39cf89",
@@ -1110,7 +1126,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 7.06
+   "rank": 6.84
   },
   {
    "id": "1880589a412f",
@@ -1133,7 +1149,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 7.05
+   "rank": 6.83
   },
   {
    "id": "df26db829ff3",
@@ -1155,7 +1171,7 @@
    "base": 14.8,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 49,
-   "rank": 7.04
+   "rank": 6.82
   },
   {
    "id": "ece2942cb520",
@@ -1177,7 +1193,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 6.88
+   "rank": 6.67
   },
   {
    "id": "1ea1fd68dae4",
@@ -1199,7 +1215,7 @@
    "base": 10.3,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 37,
-   "rank": 6.81
+   "rank": 6.6
   },
   {
    "id": "279cae3c7b7b",
@@ -1221,7 +1237,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 6.76
+   "rank": 6.55
   },
   {
    "id": "6d444755c48b",
@@ -1243,7 +1259,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 34,
-   "rank": 6.68
+   "rank": 6.47
   },
   {
    "id": "0ca2f24ea7b3",
@@ -1266,7 +1282,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 6.37
+   "rank": 6.17
   },
   {
    "id": "58fb87bc5b6c",
@@ -1288,7 +1304,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 5.63
+   "rank": 5.45
   },
   {
    "id": "1305aad7ba3e",
@@ -1310,7 +1326,7 @@
    "base": 14.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 4.98
+   "rank": 4.83
   },
   {
    "id": "622595538f9c",
@@ -1333,7 +1349,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 4.72
+   "rank": 4.58
   },
   {
    "id": "906058103250",
@@ -1355,7 +1371,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 21,
-   "rank": 4.37
+   "rank": 4.24
   },
   {
    "id": "62acd79fac85",
@@ -1377,7 +1393,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 4.11
+   "rank": 3.99
   },
   {
    "id": "e9bc3c757eef",
@@ -1399,7 +1415,7 @@
    "base": 11.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 39,
-   "rank": 4.0
+   "rank": 3.87
   },
   {
    "id": "0a00b9ac76f7",
@@ -1421,7 +1437,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
-   "rank": 3.68
+   "rank": 3.56
   },
   {
    "id": "ec257714891e",
@@ -1443,7 +1459,7 @@
    "base": 8.2,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
-   "rank": 3.01
+   "rank": 2.91
   }
  ]
 }

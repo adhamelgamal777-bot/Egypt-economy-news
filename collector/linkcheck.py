@@ -1,6 +1,6 @@
 """Make sure every story link on the dashboard opens.
 
-Runs after collect.py on news.json, rumors.json, us.json and gulf.json:
+Runs after collect.py on news.json, rumors.json, us.json, gulf.json and world.json:
   1. Fixes known wrong host names that some publisher feeds put in their links.
   2. Drops stories whose site name does not exist (DNS lookup fails).
   3. Opens each link once and drops stories whose page is gone (404 / 410).
@@ -17,7 +17,7 @@ from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
-FILES = ["news.json", "rumors.json", "us.json", "gulf.json"]
+FILES = ["news.json", "rumors.json", "us.json", "gulf.json", "world.json"]
 # Wrong host names seen in publishers' own feeds -> the real site.
 HOST_FIX = {"alborsaanews.com": "alborsanews.com", "www.alborsaanews.com": "alborsanews.com"}
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",

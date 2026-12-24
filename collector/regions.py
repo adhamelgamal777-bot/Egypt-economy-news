@@ -104,6 +104,41 @@ REGIONS = {
     },
 }
 
+# Rest of the world: feeds the news slide of the Global economy presentation (no tab of its own).
+REGIONS["world"] = {
+    "title": "World economy",
+    "queries_en": [
+        "world economy outlook", "IMF global growth", "European Central Bank rates", "Bank of England rates",
+        "Bank of Japan rates", "China economy", "euro zone inflation", "global markets stocks bonds",
+        "emerging markets currencies", "global trade shipping Red Sea",
+    ],
+    "queries_ar": ["الاقتصاد العالمي", "البنك المركزي الأوروبي الفائدة", "الاقتصاد الصيني", "الأسواق العالمية"],
+    "relevance": ["global economy", "world economy", "global growth", "global trade", "global markets", "imf",
+                  "world bank", "oecd", "wto", "ecb", "lagarde", "euro zone", "eurozone", "euro area", "europe", "european",
+                  "bank of england", "uk economy", "britain", "germany", "bank of japan", "boj", "japan", "yen",
+                  "china", "chinese", "pboc", "yuan", "india", "emerging markets", "federal reserve", "fed", "opec",
+                  "الاقتصاد العالمي", "الأسواق العالمية", "صندوق النقد", "المركزي الأوروبي", "منطقة اليورو", "أوروبا",
+                  "بنك إنجلترا", "بريطانيا", "ألمانيا", "بنك اليابان", "اليابان", "الصين", "الصيني", "الهند",
+                  "الأسواق الناشئة", "الفيدرالي", "أوبك"],
+    "topics": {
+        "World growth": (10, ["global economy", "world economy", "global growth", "global recession", "world economic outlook",
+                              "الاقتصاد العالمي", "النمو العالمي", "الركود العالمي"]),
+        "Central banks": (9, ["ecb", "bank of england", "bank of japan", "boj", "pboc", "federal reserve", "fed",
+                              "central bank", "rate hike", "rate cut", "interest rate", "المركزي الأوروبي",
+                              "بنك إنجلترا", "بنك اليابان", "الفيدرالي", "الفائدة"]),
+        "Inflation": (8, ["inflation", "cpi", "consumer prices", "التضخم"]),
+        "Growth": (7, ["gdp", "recession", "industrial output", "pmi", "retail sales", "economic growth",
+                       "الناتج المحلي", "الركود", "النمو"]),
+        "Trade & shipping": (7, ["tariff", "trade war", "trade deal", "exports", "shipping", "red sea", "suez",
+                                 "strait of hormuz", "الرسوم الجمركية", "الصادرات", "الشحن", "البحر الأحمر", "مضيق هرمز"]),
+        "Energy & commodities": (7, ["oil", "brent", "opec", "gas prices", "lng", "gold", "wheat",
+                                     "النفط", "برنت", "أوبك", "الذهب", "القمح"]),
+        "Bonds & currencies": (6, ["bond yield", "gilts", "bunds", "treasuries", "dollar", "euro", "yen", "yuan",
+                                   "السندات", "الدولار", "اليورو", "الين", "اليوان"]),
+        "Stock markets": (4, ["stocks", "shares", "equities", "nikkei", "stoxx", "ftse", "الأسهم"]),
+    },
+}
+
 # ---------------------------------------------------------------------------
 # "Impact on Egypt" analysis sheet.
 # Each channel watches some topics in a region and looks for direction words.

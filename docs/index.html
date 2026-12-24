@@ -210,7 +210,7 @@
       <div class="kpi"><div class="l">Sources reporting</div><div class="v" id="k3">–</div></div>
       <div class="kpi"><div class="l">Top topic</div><div class="v small" id="k4">–</div></div>
     </div>
-    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#fxusd" data-m="fxusd">Currencies vs USD</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#yoy" data-m="yoy">Year over year</a><a href="#impact" data-m="impact">Impact on Egypt</a><a href="#alco" data-m="alco">ALCO pack</a></nav>
+    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#fxusd" data-m="fxusd">Currencies vs USD</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#yoy" data-m="yoy">Year over year</a><a href="#impact" data-m="impact">Impact on Egypt</a><a href="#alco" data-m="alco">Presentations</a></nav>
   </div>
 </header>
 
@@ -262,6 +262,29 @@
     <div class="scroll" id="yoyTable"><p class="note">Loading…</p></div>
   </div>
   <section id="alcoView" hidden>
+    <div class="panel fx alco-page">
+      <div class="head"><h2>Global economy: PowerPoint presentation</h2><span class="note">Built from the latest data each time you press the button</span></div>
+      <p class="alco-lead">Press the button to download a presentation about the world economy: growth, interest rates, inflation, markets, oil and what they mean for Egypt.</p>
+      <button type="button" class="alco-big" id="globalPageBtn">Download the latest Global presentation</button>
+      <p class="note" id="globalAsOf"></p>
+      <div class="alco-list">
+        <h3>What is inside (cover plus 12 slides)</h3>
+        <ol>
+          <li>Executive summary: world growth, Fed rate, Brent, dollar and key messages</li>
+          <li>World growth, with the IMF projections</li>
+          <li>Economy scoreboard: 14 economies side by side, including Egypt</li>
+          <li>Central bank policy rates</li>
+          <li>Inflation around the world</li>
+          <li>Government bonds</li>
+          <li>Stock markets</li>
+          <li>Oil, gold and other commodities</li>
+          <li>Currencies against the US dollar</li>
+          <li>What the world economy means for Egypt</li>
+          <li>Top world economy news</li>
+          <li>Data sources and method</li>
+        </ol>
+      </div>
+    </div>
     <div class="panel fx alco-page">
       <div class="head"><h2>ALCO pack: PowerPoint presentation</h2><span class="note">Built from the latest data each time you press the button</span></div>
       <p class="alco-lead">Press the button to download the ALCO presentation with the newest figures on this dashboard. The file is built on the spot, so it always matches the latest hourly update.</p>
@@ -453,7 +476,7 @@ function render(){
   $("impactView").hidden = !I; $("viz").hidden = I; $("mainView").hidden = I; $("filters").hidden = I;
   $("econView").hidden = !E;
   $("alcoView").hidden = !A;
-  if (A){ $("impactView").hidden = true; $("alcoAsOf").textContent = S.updated ? "Latest data: " + cairo(S.updated) + " (Cairo)" : ""; return; }
+  if (A){ $("impactView").hidden = true; $("alcoAsOf").textContent = $("globalAsOf").textContent = S.updated ? "Latest data: " + cairo(S.updated) + " (Cairo)" : ""; return; }
   if (E){ $("impactView").hidden = true; renderEcon(); return; }
   if (U){ $("impactView").hidden = true; renderUsd(); return; }
   if (Y){ $("impactView").hidden = true; renderYoy(); return; }
@@ -862,8 +885,9 @@ load();
 setInterval(load, 10 * 60 * 1000); // pick up new data without reloading the page
 </script>
 <script src="alco/alco_pack.js"></script>
+<script src="alco/global_pack.js"></script>
 <script>
-// ALCO pack: built in the browser from the same data files the dashboard shows.
+// Presentations (ALCO pack, Global economy): built in the browser from the same data files the dashboard shows.
 (function () {
   const loadLib = () => window.PptxGenJS ? Promise.resolve() : new Promise((ok, fail) => {
     const s = document.createElement("script");
@@ -871,13 +895,13 @@ setInterval(load, 10 * 60 * 1000); // pick up new data without reloading the pag
     s.onload = ok; s.onerror = () => fail(new Error("Could not load the PowerPoint library"));
     document.head.appendChild(s);
   });
-  async function download(btn) {
+  async function download(btn, files, build) {
     const label = btn.textContent;
-    btn.disabled = true; btn.textContent = "Building ALCO pack…";
+    btn.disabled = true; btn.textContent = "Building the presentation…";
     try {
       await loadLib();
       const D = {};
-      await Promise.all(AlcoPack.FILES.map(async (f) => {
+      await Promise.all(files.map(async (f) => {
         try { const r = await fetch("data/" + f + ".json?t=" + Date.now()); D[f] = r.ok ? await r.json() : null; } catch (e) { D[f] = null; }
       }));
       // Charts are drawn as SVG and turned into PNG pictures so they show on iPhone/iPad too.
@@ -892,7 +916,7 @@ setInterval(load, 10 * 60 * 1000); // pick up new data without reloading the pag
         img.onerror = () => fail(new Error("Could not draw a chart"));
         img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
       });
-      const { pres, THEME, fileName } = await AlcoPack.buildAlcoPack(D, window.PptxGenJS, rasterize);
+      const { pres, THEME, fileName } = await build(D, window.PptxGenJS, rasterize);
       const blob = await AlcoPack.finishDeck(await pres.write({ outputType: "arraybuffer" }), THEME, window.JSZip, "blob");
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob); a.download = fileName;
@@ -900,13 +924,15 @@ setInterval(load, 10 * 60 * 1000); // pick up new data without reloading the pag
       setTimeout(() => URL.revokeObjectURL(a.href), 10000);
       btn.textContent = label;
     } catch (e) {
-      console.error(e); btn.textContent = "Could not build the pack, try again";
+      console.error(e); btn.textContent = "Could not build the presentation, try again";
     } finally { btn.disabled = false; setTimeout(() => { btn.textContent = label; }, 4000); }
   }
   ["alcoBtn", "alcoPageBtn"].forEach((id) => {
     const btn = document.getElementById(id);
-    if (btn) btn.addEventListener("click", () => download(btn));
+    if (btn) btn.addEventListener("click", () => download(btn, AlcoPack.FILES, AlcoPack.buildAlcoPack));
   });
+  const globalBtn = document.getElementById("globalPageBtn");
+  globalBtn.addEventListener("click", () => download(globalBtn, GlobalPack.FILES, GlobalPack.buildGlobalPack));
 })();
 </script>
 </body>

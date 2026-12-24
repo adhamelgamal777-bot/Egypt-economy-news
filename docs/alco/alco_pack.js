@@ -21,7 +21,7 @@ function svgChart(c, wIn, hIn) {
   const fmt = c.fmt || ((v) => String(v));
   const tfmt = c.tickFmt || ((v) => String(+v.toFixed(2)));
   const legendH = c.legend ? 26 : 0;
-  const top = 36, bottom = 50 + legendH, left = c.kind === "bar" ? 62 : 58, right = c.kind === "bar" ? 46 : 18;
+  const top = 36, bottom = 50 + legendH, left = c.left || (c.kind === "bar" ? 62 : 58), right = c.right || (c.kind === "bar" ? 46 : 18);
   const pw = W - left - right, ph = H - top - bottom;
   const all = [];
   c.series.forEach((s) => s.values.forEach((v) => { if (v !== null && v !== undefined && !isNaN(v)) all.push(v); }));
@@ -92,7 +92,7 @@ function svgChart(c, wIn, hIn) {
         // label the last point of each series, nudged apart so they do not overlap
         const pts = c.series.map((s) => { const i = s.values.map((v) => v !== null && v !== undefined).lastIndexOf(true); return { s, i, y: Y(s.values[i]) }; }).filter((p) => p.i >= 0).sort((a, b) => a.y - b.y);
         for (let k = 1; k < pts.length; k++) if (pts[k].y - pts[k - 1].y < 15) pts[k].y = pts[k - 1].y + 15;
-        pts.forEach((p) => o.push(`<text x="${cx(p.i) - 8}" y="${p.y - 8}" font-size="12" font-weight="bold" fill="#${p.s.color}" text-anchor="end">${esc(fmt(p.s.values[p.i]))}</text>`));
+        pts.forEach((p) => o.push(`<text x="${c.right ? cx(p.i) + 8 : cx(p.i) - 8}" y="${c.right ? p.y + 4 : p.y - 8}" font-size="12" font-weight="bold" fill="#${p.s.color}" text-anchor="${c.right ? "start" : "end"}">${esc(fmt(p.s.values[p.i]))}</text>`));
       }
     }
     o.push(`<line x1="${left}" y1="${top + ph}" x2="${left + pw}" y2="${top + ph}" stroke="#7C8A84" stroke-width="1"/>`);

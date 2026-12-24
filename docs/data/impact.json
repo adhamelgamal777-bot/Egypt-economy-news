@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T03:53:37.130504+00:00",
- "net": 13,
+ "updated": "2026-12-24T04:56:46.868595+00:00",
+ "net": 14,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -17,7 +17,7 @@
      "link": "https://www.msn.com/en-us/news/other/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets/ar-AA2kf3sM",
      "source": "Reuters",
      "lang": "en",
-     "published": "2026-12-23T18:40:44+00:00",
+     "published": "2026-12-23T16:00:00+00:00",
      "signal": "bad"
     },
     {
@@ -37,11 +37,11 @@
      "signal": "bad"
     },
     {
-     "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-     "source": "Bloomberg",
+     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+     "link": "https://www.zawya.com/en/capital-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-3188298",
+     "source": "Zawya (LSEG)",
      "lang": "en",
-     "published": "2026-12-22T23:55:51+00:00",
+     "published": "2026-12-23T20:36:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 75,
+   "stories": 74,
    "evidence": [
     {
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
@@ -81,7 +81,7 @@
     },
     {
      "title": "Treasury yields are little changed ahead of PCE inflation data",
-     "link": "https://www.msn.com/en-us/money/general/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
+     "link": "https://www.msn.com/en-us/money/markets/treasury-yields-are-little-changed-ahead-of-pce-inflation-data/ar-AA2kbG7K",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-23T02:06:04+00:00",
@@ -96,14 +96,14 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 75,
+   "stories": 74,
    "evidence": [
     {
      "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
      "link": "https://www.msn.com/en-us/news/other/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets/ar-AA2kf3sM",
      "source": "Reuters",
      "lang": "en",
-     "published": "2026-12-23T18:40:44+00:00",
+     "published": "2026-12-23T16:00:00+00:00",
      "signal": "bad"
     },
     {
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+     "link": "https://www.zawya.com/en/capital-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-3188298",
+     "source": "Zawya (LSEG)",
+     "lang": "en",
+     "published": "2026-12-23T20:36:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-22T23:55:51+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T06:53:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -138,9 +138,17 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 91,
+   "strength": 100,
    "stories": 14,
    "evidence": [
+    {
+     "title": "تمديد هدنة «اتفاق بوسان» بين واشنطن وبكين إلى 10 يوليو",
+     "link": "https://www.alkhaleej.ae/2026-12-24/اقتصاد/أسواق-عربية-وعالمية/تمديد-هدنة-اتفاق-بوسان-بين-واشنطن-وبكين-إلى-10-يوليو",
+     "source": "الخليج",
+     "lang": "ar",
+     "published": "2026-12-23T09:57:00+00:00",
+     "signal": "good"
+    },
     {
      "title": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
      "link": "https://finance.yahoo.com/economy/policy/articles/us-china-buy-six-more-235822387.html",
@@ -163,14 +171,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-22T08:23:01+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Trump's 50% Auto Tariff Threat Puts 2027 Car Prices at Risk",
-     "link": "https://finance.yahoo.com/economy/policy/articles/trumps-50-auto-tariff-threat-144500834.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-23T06:46:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -201,19 +201,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Transport Fuels to Boost Indian Influence Over Global Oil Demand",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-24/transport-fuels-to-boost-indian-influence-over-global-oil-demand",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-24T04:14:22+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "شركة إماراتية تستثمر 1.25 مليار دولار فى أعمال الطاقة لـ”إيسار”",
      "link": "https://alborsanews.com/2026/12/23/2015809",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-23T21:36:44+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "العالم في دقائق .. وول ستريت تتخطى عقبة التضخم",
-     "link": "https://www.argaam.com/ar/article/articledetail/id/1963317",
-     "source": "أرقام",
-     "lang": "ar",
-     "published": "2026-12-23T16:00:00+00:00",
      "signal": "neutral"
     }
    ]

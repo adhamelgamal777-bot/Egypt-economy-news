@@ -27,6 +27,14 @@
   .brand h1{margin:0;font-size:20px;font-weight:700;letter-spacing:.2px}
   .brand .ar{font-family:Cairo,sans-serif;font-size:14px;color:#d9e9e1}
   .updated{font-size:12.5px;color:#d9e9e1;text-align:right}
+  .alco-page .alco-lead{font-size:15px;color:var(--ink-2);max-width:760px;margin:6px 0 18px}
+  .alco-big{background:var(--green-700);color:#fff;border:0;border-radius:8px;padding:14px 26px;font-size:17px;font-weight:700;cursor:pointer}
+  .alco-big:hover{background:var(--green-800)}.alco-big:disabled{opacity:.7;cursor:wait}
+  .alco-list{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+  .alco-list h3{font-size:15px;margin:0 0 8px;color:var(--green-900)}
+  .alco-list ol{margin:0 0 10px 20px;padding:0;color:var(--ink);font-size:14px;line-height:1.7}
+  .alco-btn{margin-top:8px;background:var(--gold);color:var(--green-900);border:0;border-radius:6px;padding:7px 12px;font-weight:700;font-size:12.5px;cursor:pointer}
+  .alco-btn:hover{background:#d8b45f}.alco-btn:disabled{opacity:.7;cursor:wait}
   .updated b{color:#fff}
   .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-1px 0 0;padding:18px 0 22px}
   .kpi{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:12px 16px}
@@ -194,7 +202,7 @@
           <div class="ar" dir="rtl">رصد أخبار الاقتصاد المصري والقطاع المصرفي</div>
         </div>
       </div>
-      <div class="updated">Last update (Cairo): <b id="updated">…</b><br><span id="nextup">Updates automatically every hour</span></div>
+      <div class="updated">Last update (Cairo): <b id="updated">…</b><br><span id="nextup">Updates automatically every hour</span><br><button type="button" class="alco-btn" id="alcoBtn" title="Builds a PowerPoint ALCO pack from the latest data">Download ALCO pack (PowerPoint)</button></div>
     </div>
     <div class="kpis">
       <div class="kpi"><div class="l" id="k1l">Stories in view</div><div class="v" id="k1">–</div></div>
@@ -202,7 +210,7 @@
       <div class="kpi"><div class="l">Sources reporting</div><div class="v" id="k3">–</div></div>
       <div class="kpi"><div class="l">Top topic</div><div class="v small" id="k4">–</div></div>
     </div>
-    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#fxusd" data-m="fxusd">Currencies vs USD</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#yoy" data-m="yoy">Year over year</a><a href="#impact" data-m="impact">Impact on Egypt</a></nav>
+    <nav class="tabs" id="tabs"><a href="#news" data-m="news" class="on">Egypt news</a><a href="#us" data-m="us">US economy</a><a href="#gulf" data-m="gulf">Gulf economy</a><a href="#rumors" data-m="rumors">Rumors &amp; expectations</a><a href="#fxusd" data-m="fxusd">Currencies vs USD</a><a href="#econ" data-m="econ">Economic indicators</a><a href="#yoy" data-m="yoy">Year over year</a><a href="#impact" data-m="impact">Impact on Egypt</a><a href="#alco" data-m="alco">ALCO pack</a></nav>
   </div>
 </header>
 
@@ -253,6 +261,32 @@
     <div class="head"><h2>Year over year: latest reading vs the same time last year</h2><span class="note" id="yoyNote"></span></div>
     <div class="scroll" id="yoyTable"><p class="note">Loading…</p></div>
   </div>
+  <section id="alcoView" hidden>
+    <div class="panel fx alco-page">
+      <div class="head"><h2>ALCO pack: PowerPoint presentation</h2><span class="note">Built from the latest data each time you press the button</span></div>
+      <p class="alco-lead">Press the button to download the ALCO presentation with the newest figures on this dashboard. The file is built on the spot, so it always matches the latest hourly update.</p>
+      <button type="button" class="alco-big" id="alcoPageBtn">Download the latest ALCO pack</button>
+      <p class="note" id="alcoAsOf"></p>
+      <div class="alco-list">
+        <h3>What is inside (cover plus 12 slides)</h3>
+        <ol>
+          <li>Executive summary: policy rate, inflation, USD/EGP, reserves and key messages</li>
+          <li>Policy rate vs inflation, with the real rate</li>
+          <li>Inflation outlook</li>
+          <li>Egyptian pound vs major currencies</li>
+          <li>External liquidity and reserves</li>
+          <li>Portfolio flows (hot money)</li>
+          <li>Global and Gulf drivers</li>
+          <li>Rule-based outlook</li>
+          <li>Balance sheet implications for discussion</li>
+          <li>Top market news</li>
+          <li>Rumors and expectations watchlist</li>
+          <li>Data sources and method</li>
+        </ol>
+        <p class="note">Charts are pictures, so the deck opens correctly on iPhone and iPad as well as in PowerPoint.</p>
+      </div>
+    </div>
+  </section>
   <section id="econView" hidden>
     <div class="panel fx">
       <div class="head"><h2>Key economic indicators: Egypt</h2><span class="note" id="kNote"></span></div>
@@ -410,7 +444,7 @@ function label(p, kind){
 
 let lastMode = null;
 function render(){
-  const R = S.mode === "rumors", U = S.mode === "fxusd", Y = S.mode === "yoy", E = S.mode === "econ", I = S.mode === "impact" || E || U || Y;
+  const R = S.mode === "rumors", U = S.mode === "fxusd", Y = S.mode === "yoy", E = S.mode === "econ", A = S.mode === "alco", I = S.mode === "impact" || E || U || Y || A;
   document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.m === S.mode));
   document.querySelector(".kpis").hidden = I;
   $("fxView").hidden = S.mode !== "news";
@@ -418,6 +452,8 @@ function render(){
   $("yoyView").hidden = !Y;
   $("impactView").hidden = !I; $("viz").hidden = I; $("mainView").hidden = I; $("filters").hidden = I;
   $("econView").hidden = !E;
+  $("alcoView").hidden = !A;
+  if (A){ $("impactView").hidden = true; $("alcoAsOf").textContent = S.updated ? "Latest data: " + cairo(S.updated) + " (Cairo)" : ""; return; }
   if (E){ $("impactView").hidden = true; renderEcon(); return; }
   if (U){ $("impactView").hidden = true; renderUsd(); return; }
   if (Y){ $("impactView").hidden = true; renderYoy(); return; }
@@ -801,7 +837,7 @@ function rumorScore(s){
   return `<div class="score" title="Plausibility (0-100)"><div class="n" style="color:${col}">${s.plausibility}</div><div class="lbl">Plausibility</div><div class="meter"><i style="width:${s.plausibility}%;background:${col}"></i></div></div>`;
 }
 
-const MODES = ["news", "us", "gulf", "rumors", "fxusd", "econ", "yoy", "impact"];
+const MODES = ["news", "us", "gulf", "rumors", "fxusd", "econ", "yoy", "impact", "alco"];
 const modeFromHash = () => { const h = location.hash.slice(1); return MODES.includes(h) ? h : "news"; };
 function route(){ S.mode = modeFromHash(); S.shown = 30; render(); }
 addEventListener("hashchange", route);
@@ -824,6 +860,54 @@ $("more").onclick = () => { S.shown += 30; render(); };
 S.mode = modeFromHash();
 load();
 setInterval(load, 10 * 60 * 1000); // pick up new data without reloading the page
+</script>
+<script src="alco/alco_pack.js"></script>
+<script>
+// ALCO pack: built in the browser from the same data files the dashboard shows.
+(function () {
+  const loadLib = () => window.PptxGenJS ? Promise.resolve() : new Promise((ok, fail) => {
+    const s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js";
+    s.onload = ok; s.onerror = () => fail(new Error("Could not load the PowerPoint library"));
+    document.head.appendChild(s);
+  });
+  async function download(btn) {
+    const label = btn.textContent;
+    btn.disabled = true; btn.textContent = "Building ALCO pack…";
+    try {
+      await loadLib();
+      const D = {};
+      await Promise.all(AlcoPack.FILES.map(async (f) => {
+        try { const r = await fetch("data/" + f + ".json?t=" + Date.now()); D[f] = r.ok ? await r.json() : null; } catch (e) { D[f] = null; }
+      }));
+      // Charts are drawn as SVG and turned into PNG pictures so they show on iPhone/iPad too.
+      const rasterize = (svg, w, h) => new Promise((ok, fail) => {
+        const img = new Image();
+        img.onload = () => {
+          const cv = document.createElement("canvas"); cv.width = w; cv.height = h;
+          const ctx = cv.getContext("2d"); ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(img, 0, 0, w, h);
+          ok(cv.toDataURL("image/png").replace(/^data:/, ""));
+        };
+        img.onerror = () => fail(new Error("Could not draw a chart"));
+        img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      });
+      const { pres, THEME, fileName } = await AlcoPack.buildAlcoPack(D, window.PptxGenJS, rasterize);
+      const blob = await AlcoPack.finishDeck(await pres.write({ outputType: "arraybuffer" }), THEME, window.JSZip, "blob");
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = fileName;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+      btn.textContent = label;
+    } catch (e) {
+      console.error(e); btn.textContent = "Could not build the pack, try again";
+    } finally { btn.disabled = false; setTimeout(() => { btn.textContent = label; }, 4000); }
+  }
+  ["alcoBtn", "alcoPageBtn"].forEach((id) => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener("click", () => download(btn));
+  });
+})();
 </script>
 </body>
 </html>

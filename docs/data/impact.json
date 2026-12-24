@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T08:14:40.519651+00:00",
- "net": 14,
- "overall": "Overall, outside news is balanced for Egypt's economy.",
+ "updated": "2026-12-24T09:26:27.568940+00:00",
+ "net": 29,
+ "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 78,
+   "stories": 76,
    "evidence": [
     {
      "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 77,
+   "stories": 78,
    "evidence": [
     {
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 76,
+   "stories": 73,
    "evidence": [
     {
      "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
@@ -179,11 +179,19 @@
    "channel": "Oil prices → Egypt's import bill and fuel subsidies",
    "region": "both",
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "direction": "positive",
+   "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
    "stories": 133,
    "evidence": [
+    {
+     "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-23T22:23:07+00:00",
+     "signal": "good"
+    },
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
      "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-24T04:14:22+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "شركة إماراتية تستثمر 1.25 مليار دولار فى أعمال الطاقة لـ”إيسار”",
-     "link": "https://alborsanews.com/2026/12/23/2015809",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-23T21:36:44+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 41,
+   "stories": 40,
    "evidence": [
     {
      "title": "باقات الـ«VIP» تقود أرباح الترفيه فى حفلات رأس السنة",

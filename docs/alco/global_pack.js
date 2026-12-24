@@ -68,7 +68,7 @@ pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFac
 pres.defineSlideMaster({
   title: "Global Title", background: { color: HEX.green9 },
   objects: [
-    { placeholder: { options: { name: "title", type: "title", x: M, y: 2.3, w: 10, h: 1.6, fontSize: 44, bold: true, color: HEX.white, valign: "bottom", margin: 0 }, text: "" } },
+    { placeholder: { options: { name: "title", type: "title", x: M, y: 2.3, w: 10, h: 1.6, fontSize: 44, bold: true, color: HEX.white, align: "left", valign: "bottom", margin: 0 }, text: "" } },
     { placeholder: { options: { name: "body", type: "body", x: M, y: 4.1, w: 10, h: 1.2, fontSize: 18, color: HEX.gold, valign: "top", margin: 0 }, text: "" } },
   ],
 });

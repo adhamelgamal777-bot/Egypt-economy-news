@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:54:06.339473+00:00",
+ "updated": "2026-12-24T07:04:53.309535+00:00",
  "net": 14,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -12,6 +12,14 @@
    "strength": 100,
    "stories": 77,
    "evidence": [
+    {
+     "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
+     "link": "https://www.msn.com/en-us/money/investment/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh/ar-AA2keZ1H",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-23T21:10:00+00:00",
+     "signal": "bad"
+    },
     {
      "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
      "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-23T05:48:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-     "link": "https://www.zawya.com/en/capital-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-3188298",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-23T20:36:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 75,
+   "stories": 77,
    "evidence": [
     {
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
@@ -99,6 +99,14 @@
    "stories": 75,
    "evidence": [
     {
+     "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
+     "link": "https://www.msn.com/en-us/money/investment/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh/ar-AA2keZ1H",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-23T21:10:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
      "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
      "source": "CNBC",
@@ -120,14 +128,6 @@
      "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-23T20:36:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-22T23:55:51+00:00",
      "signal": "neutral"
     }
    ]
@@ -268,8 +268,16 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 19,
+   "stories": 20,
    "evidence": [
+    {
+     "title": "UAE economy set for strong 2027 rebound as non-oil sectors gain momentum",
+     "link": "https://www.khaleejtimes.com/business/uae-economy-set-for-strong-2027-rebound-as-non-oil-sectors-gain-momentum",
+     "source": "Khaleej Times",
+     "lang": "en",
+     "published": "2026-12-23T12:30:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "أسعار الذهب فى الإمارات تتراجع مع ضغوط الدولار وارتفاع عوائد السندات الأمريكية",
      "link": "https://www.youm7.com/story/2026/12/23/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%B6%D8%BA%D9%88%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B9%D9%88%D8%A7%D8%A6%D8%AF/7665254",
@@ -292,14 +300,6 @@
      "source": "Reuters",
      "lang": "ar",
      "published": "2026-12-23T06:44:37+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "أسعار الذهب فى قطر تتراجع وسط ضغوط الأسواق العالمية وترقب قرارات الفيدرالى",
-     "link": "https://www.youm7.com/story/2026/12/23/أسعار-الذهب-فى-قطر-تتراجع-وسط-ضغوط-الأسواق-العالمية-وترقب/7665248",
-     "source": "اليوم السابع",
-     "lang": "ar",
-     "published": "2026-12-22T16:01:00+00:00",
      "signal": "neutral"
     }
    ]

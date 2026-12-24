@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T19:47:20.128680+00:00",
+ "updated": "2026-12-24T20:43:51.513927+00:00",
  "title": "World economy",
- "count": 66,
+ "count": 69,
  "stories": [
   {
    "id": "0ea16c55899d",
@@ -25,7 +25,7 @@
    "base": 21.82,
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 63,
-   "rank": 21.26
+   "rank": 20.69
   },
   {
    "id": "36b0ea1fa4b9",
@@ -48,7 +48,7 @@
    "base": 27.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 21.06
+   "rank": 20.5
   },
   {
    "id": "93bf0ce38e09",
@@ -72,7 +72,7 @@
    "base": 34.84,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 79,
-   "rank": 19.74
+   "rank": 19.21
   },
   {
    "id": "f6ca848cd87e",
@@ -96,7 +96,7 @@
    "base": 28.82,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 73,
-   "rank": 18.99
+   "rank": 18.48
   },
   {
    "id": "117a5832a259",
@@ -118,7 +118,7 @@
    "base": 23.38,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 65,
-   "rank": 18.63
+   "rank": 18.13
   },
   {
    "id": "6db3813094cd",
@@ -141,7 +141,7 @@
    "base": 25.46,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 69,
-   "rank": 17.68
+   "rank": 17.21
   },
   {
    "id": "aeebd7a7a6ec",
@@ -164,7 +164,7 @@
    "base": 29.84,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 74,
-   "rank": 16.91
+   "rank": 16.45
   },
   {
    "id": "47885020cd00",
@@ -187,7 +187,7 @@
    "base": 27.4,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 71,
-   "rank": 16.75
+   "rank": 16.3
   },
   {
    "id": "ff08673760ea",
@@ -210,16 +210,17 @@
    "base": 19.15,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 58,
-   "rank": 16.25
+   "rank": 15.81
   },
   {
    "id": "2e8c16d423f4",
    "title": "US, China trade truce lends Christmas lift to stocks",
-   "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keFF0",
-   "summary": "By Tom Westbrook SINGAPORE, Dec 24 (Reuters) - Stocks inched up on Christmas Eve, and China's currency jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest ...",
+   "link": "https://www.msn.com/en-gb/news/other/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keLV0",
+   "summary": "By Tom Westbrook SINGAPORE, Dec 24 (Reuters) - Stocks inched up on Christmas Eve, helped by the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in ...",
    "source": "Reuters",
    "lang": "en",
    "topics": [
+    "Central banks",
     "Inflation",
     "Stock markets"
    ],
@@ -228,12 +229,17 @@
     "Reuters"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "Reuters",
+     "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keFF0"
+    }
+   ],
    "rumor": null,
    "base": 34.21,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 79,
-   "rank": 16.23
+   "rank": 15.8
   },
   {
    "id": "7a9a9fd7c1f4",
@@ -257,7 +263,7 @@
    "base": 18.95,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 58,
-   "rank": 15.63
+   "rank": 15.22
   },
   {
    "id": "4734f1b1f066",
@@ -282,7 +288,7 @@
    "base": 29.62,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 74,
-   "rank": 15.12
+   "rank": 14.71
   },
   {
    "id": "e39592a70397",
@@ -308,35 +314,12 @@
    "base": 28.58,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 73,
-   "rank": 14.59
-  },
-  {
-   "id": "ec810dddc48b",
-   "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
-   "link": "https://www.msn.com/en-us/news/other/bank-of-japan-highlights-ai-as-key-factor-affecting-rate-hike-schedule/ar-AA2kfQe4",
-   "summary": "By Leika Kihara TOKYO, Dec 24 (Reuters) - Bank of Japan Governor Kazuo Ueda said on Thursday strong artificial intelligence demand worldwide is driving up domestic inflation, stressing that the ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Inflation"
-   ],
-   "published": "2026-12-24T01:27:47+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 24.21,
-   "first_seen": "2026-12-24T12:19:40.529922+00:00",
-   "importance": 67,
-   "rank": 14.26
+   "rank": 14.19
   },
   {
    "id": "788da690907e",
    "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
-   "link": "https://www.msn.com/en-us/money/economy/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kghE3",
+   "link": "https://www.msn.com/en-us/news/other/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kghE3",
    "summary": "By Lefteris Papadimas ATHENS, Dec 24 (Reuters) - The European Central Bank is very likely to take a break from raising interest rates at its next meeting and sees no need for a more forceful response ...",
    "source": "Reuters",
    "lang": "en",
@@ -353,7 +336,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 14.09
+   "rank": 13.71
   },
   {
    "id": "d365c3f06384",
@@ -376,7 +359,7 @@
    "base": 17.84,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 13.99
+   "rank": 13.62
   },
   {
    "id": "c2020f1171fd",
@@ -400,7 +383,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 13.74
+   "rank": 13.38
   },
   {
    "id": "ac5f2e3d1c34",
@@ -423,7 +406,7 @@
    "base": 20.88,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 13.62
+   "rank": 13.26
   },
   {
    "id": "2777ef5ae6a6",
@@ -445,7 +428,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 62,
-   "rank": 13.52
+   "rank": 13.16
   },
   {
    "id": "cbc3b4f38746",
@@ -468,7 +451,7 @@
    "base": 26.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 70,
-   "rank": 13.44
+   "rank": 13.08
   },
   {
    "id": "173bb8ffab40",
@@ -490,7 +473,52 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 13.27
+   "rank": 12.92
+  },
+  {
+   "id": "ec810dddc48b",
+   "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "link": "https://www.msn.com/en-us/news/other/bank-of-japan-highlights-ai-as-key-factor-affecting-rate-hike-schedule/ar-AA2kfBwD",
+   "summary": "By Leika Kihara TOKYO, Dec 24 (Reuters) - Bank of Japan Governor Kazuo Ueda said on Thursday strong artificial intelligence demand worldwide is driving up domestic inflation, stressing that the ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-23T21:57:28+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 24.21,
+   "first_seen": "2026-12-24T12:19:40.529922+00:00",
+   "importance": 67,
+   "rank": 12.54
+  },
+  {
+   "id": "71a4c9e9b021",
+   "title": "Bloomberg News Now",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+   "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Reports Calm Start to Christmas Ceasefire with Violations (Source: Bloomberg)",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-24T20:00:49+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-24T20:43:51.513927+00:00",
+   "importance": 44,
+   "rank": 12.49
   },
   {
    "id": "cb9cb7fdace6",
@@ -513,7 +541,7 @@
    "base": 23.95,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 66,
-   "rank": 12.76
+   "rank": 12.42
   },
   {
    "id": "bcc545c7a8ed",
@@ -536,7 +564,30 @@
    "base": 15.25,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 50,
-   "rank": 12.68
+   "rank": 12.34
+  },
+  {
+   "id": "197da6470828",
+   "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says",
+   "link": "https://finance.yahoo.com/economy/articles/ai-boom-consumer-spending-drive-172839223.html",
+   "summary": "The Congressional Budget Office projects PCE inflation easing from 3.7% at the end of 2026 to 2.1% in late 2029, nearing the Federal Reserve's 2% target.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-24T09:28:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-24T20:43:51.513927+00:00",
+   "importance": 54,
+   "rank": 12.28
   },
   {
    "id": "c10ec949b1ae",
@@ -558,7 +609,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 12.35
+   "rank": 12.02
   },
   {
    "id": "02592864ec69",
@@ -581,7 +632,7 @@
    "base": 27.0,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 71,
-   "rank": 12.03
+   "rank": 11.71
   },
   {
    "id": "0a7825aa24cf",
@@ -606,7 +657,7 @@
    "base": 22.4,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 64,
-   "rank": 11.43
+   "rank": 11.13
   },
   {
    "id": "c84884f101ca",
@@ -630,7 +681,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 11.39
+   "rank": 11.08
   },
   {
    "id": "5e3fdbbb96eb",
@@ -652,7 +703,7 @@
    "base": 18.5,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 57,
-   "rank": 11.3
+   "rank": 11.0
   },
   {
    "id": "485e842b09c6",
@@ -674,7 +725,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 11.3
+   "rank": 10.99
   },
   {
    "id": "1e4b63240ca8",
@@ -696,7 +747,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 50,
-   "rank": 11.21
+   "rank": 10.91
   },
   {
    "id": "54c70bc8f918",
@@ -718,7 +769,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 10.92
+   "rank": 10.62
   },
   {
    "id": "65a50ef7847a",
@@ -741,7 +792,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 10.64
+   "rank": 10.35
   },
   {
    "id": "1448dffef574",
@@ -763,7 +814,7 @@
    "base": 14.96,
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 49,
-   "rank": 10.41
+   "rank": 10.14
   },
   {
    "id": "0fcd41e48daf",
@@ -785,7 +836,7 @@
    "base": 16.4,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 9.95
+   "rank": 9.69
   },
   {
    "id": "2d61f64004e0",
@@ -807,7 +858,7 @@
    "base": 12.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 45,
-   "rank": 9.92
+   "rank": 9.65
   },
   {
    "id": "f804a2f451f4",
@@ -829,7 +880,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T17:44:37.587760+00:00",
    "importance": 48,
-   "rank": 9.52
+   "rank": 9.26
   },
   {
    "id": "8d798a289cab",
@@ -852,7 +903,7 @@
    "base": 21.45,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 9.41
+   "rank": 9.16
   },
   {
    "id": "7569d890cce3",
@@ -874,7 +925,30 @@
    "base": 21.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 9.41
+   "rank": 9.16
+  },
+  {
+   "id": "7cb4fada13a9",
+   "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+   "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T03:02:48+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-24T20:43:51.513927+00:00",
+   "importance": 50,
+   "rank": 9.15
   },
   {
    "id": "5a3f8c9e5df5",
@@ -896,7 +970,7 @@
    "base": 20.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 9.39
+   "rank": 9.14
   },
   {
    "id": "519a62c714b5",
@@ -918,7 +992,7 @@
    "base": 16.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 9.21
+   "rank": 8.96
   },
   {
    "id": "78a1b7a4f362",
@@ -941,7 +1015,7 @@
    "base": 26.05,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 9.05
+   "rank": 8.81
   },
   {
    "id": "e93c5d872e00",
@@ -963,13 +1037,13 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 8.78
+   "rank": 8.54
   },
   {
    "id": "3c0cdf6b32dd",
-   "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-   "summary": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+   "title": "Stocks edge higher following US-China trade truce extension",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+   "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
@@ -980,17 +1054,12 @@
     "Bloomberg"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 14.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 47,
-   "rank": 8.63
+   "rank": 8.4
   },
   {
    "id": "43e2a8bae8f2",
@@ -1014,7 +1083,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 55,
-   "rank": 7.79
+   "rank": 7.58
   },
   {
    "id": "4a140f4f7f86",
@@ -1036,7 +1105,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 7.62
+   "rank": 7.41
   },
   {
    "id": "48035009a576",
@@ -1058,7 +1127,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 7.47
+   "rank": 7.27
   },
   {
    "id": "31cd0646e7e5",
@@ -1081,7 +1150,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 7.42
+   "rank": 7.22
   },
   {
    "id": "979cbca57414",
@@ -1103,7 +1172,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 40,
-   "rank": 7.35
+   "rank": 7.15
   },
   {
    "id": "3edf93eaf260",
@@ -1126,7 +1195,7 @@
    "base": 17.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 54,
-   "rank": 6.78
+   "rank": 6.6
   },
   {
    "id": "0f54d946a880",
@@ -1149,7 +1218,7 @@
    "base": 19.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 6.75
+   "rank": 6.57
   },
   {
    "id": "049e7a39cf89",
@@ -1172,7 +1241,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 6.65
+   "rank": 6.48
   },
   {
    "id": "1880589a412f",
@@ -1195,7 +1264,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 6.64
+   "rank": 6.46
   },
   {
    "id": "df26db829ff3",
@@ -1217,7 +1286,7 @@
    "base": 14.8,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 49,
-   "rank": 6.63
+   "rank": 6.45
   },
   {
    "id": "ece2942cb520",
@@ -1239,7 +1308,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 6.49
+   "rank": 6.32
   },
   {
    "id": "1ea1fd68dae4",
@@ -1261,7 +1330,7 @@
    "base": 10.3,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 37,
-   "rank": 6.42
+   "rank": 6.25
   },
   {
    "id": "279cae3c7b7b",
@@ -1283,7 +1352,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 6.37
+   "rank": 6.2
   },
   {
    "id": "6d444755c48b",
@@ -1305,7 +1374,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 34,
-   "rank": 6.29
+   "rank": 6.12
   },
   {
    "id": "0ca2f24ea7b3",
@@ -1328,7 +1397,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 6.0
+   "rank": 5.84
   },
   {
    "id": "58fb87bc5b6c",
@@ -1350,7 +1419,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 5.31
+   "rank": 5.16
   },
   {
    "id": "1305aad7ba3e",
@@ -1372,7 +1441,7 @@
    "base": 14.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 4.7
+   "rank": 4.57
   },
   {
    "id": "622595538f9c",
@@ -1395,7 +1464,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 4.45
+   "rank": 4.33
   },
   {
    "id": "906058103250",
@@ -1417,7 +1486,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 21,
-   "rank": 4.12
+   "rank": 4.01
   },
   {
    "id": "62acd79fac85",
@@ -1439,7 +1508,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 3.88
+   "rank": 3.77
   },
   {
    "id": "e9bc3c757eef",
@@ -1461,7 +1530,7 @@
    "base": 11.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 39,
-   "rank": 3.77
+   "rank": 3.67
   },
   {
    "id": "0a00b9ac76f7",
@@ -1483,7 +1552,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
-   "rank": 3.47
+   "rank": 3.37
   },
   {
    "id": "ec257714891e",
@@ -1505,7 +1574,7 @@
    "base": 8.2,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
-   "rank": 2.84
+   "rank": 2.76
   }
  ]
 }

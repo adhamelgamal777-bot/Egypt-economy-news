@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:50:42.184607+00:00",
+ "updated": "2026-12-24T19:47:20.128680+00:00",
  "net": 29,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -13,7 +13,7 @@
    "stories": 80,
    "evidence": [
     {
-     "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+     "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
      "source": "Bloomberg",
      "lang": "en",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 83,
+   "stories": 81,
    "evidence": [
     {
      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
@@ -107,7 +107,7 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+     "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
      "source": "Bloomberg",
      "lang": "en",
@@ -139,8 +139,16 @@
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
    "strength": 100,
-   "stories": 14,
+   "stories": 16,
    "evidence": [
+    {
+     "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
+     "link": "https://alborsanews.com/2026/12/24/2016044",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-24T18:52:56+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "تركيا تبدأ إجراءات التخلي عن ملكية منظومة \"إس-400\" الروسية",
      "link": "https://www.skynewsarabia.com/world/1913372-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AE%D9%84%D9%8A-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
@@ -164,14 +172,6 @@
      "lang": "en",
      "published": "2026-12-23T22:23:07+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "واشنطن وبكين تمدّدان الهدنة التجارية وسط خلاف الرقائق",
-     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356361-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%A8%D9%83%D9%8A%D9%86-%D8%AA%D9%85%D8%AF%D9%91%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
-     "source": "الشرق الأوسط",
-     "lang": "ar",
-     "published": "2026-12-24T00:26:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,15 +182,23 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 132,
+   "stories": 133,
    "evidence": [
     {
-     "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+     "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
+     "link": "https://alborsanews.com/2026/12/24/2016044",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-24T18:52:56+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-24T00:06:52+00:00",
-     "signal": "good"
+     "signal": "neutral"
     },
     {
      "title": "5 عوامل تحرك الأسواق العالمية عشية عيد الميلاد",
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-23T22:23:07+00:00",
      "signal": "good"
-    },
-    {
-     "title": "صادرات النفط السعودية تتجاوز 100 مليار ريال لأول مرة منذ 4 أعوام",
-     "link": "https://www.aljazeera.net/ebusiness/2026/12/24/%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-100-%d9%85%d9%84%d9%8a%d8%a7%d8%b1",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-24T04:15:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 41,
+   "stories": 40,
    "evidence": [
     {
      "title": "Saudi Arabia's Umm Al Qura Signs Land Agreement With Foreign Investor for Masar Destination Tower",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 15,
+   "stories": 16,
    "evidence": [
     {
      "title": "UAE economy set for strong 2027 rebound as non-oil sectors gain momentum",
@@ -287,20 +287,20 @@
      "signal": "neutral"
     },
     {
+     "title": "مليون سعودية في القطاع الخاص.. التدريب والتوطين يعززان حضور المرأة في الاقتصاد",
+     "link": "https://www.msn.com/ar-sa/money/economy/%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D9%8A%D8%B9%D8%B2%D8%B2%D8%A7%D9%86-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/ar-AA2kgguE",
+     "source": "الاقتصادية",
+     "lang": "ar",
+     "published": "2026-12-24T03:50:21+00:00",
+     "signal": "bad"
+    },
+    {
      "title": "UAE property market set for more disciplined growth in 2027",
      "link": "https://www.zawya.com/en/business/uae-property-market-set-for-more-disciplined-growth-in-2027-3201359",
      "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-23T19:28:00+00:00",
      "signal": "good"
-    },
-    {
-     "title": "أسعار الذهب فى الإمارات تتراجع مع ضغوط الدولار وارتفاع عوائد السندات الأمريكية",
-     "link": "https://www.youm7.com/story/2026/12/23/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%B6%D8%BA%D9%88%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B9%D9%88%D8%A7%D8%A6%D8%AF/7665254",
-     "source": "اليوم السابع",
-     "lang": "ar",
-     "published": "2026-12-23T02:00:00+00:00",
-     "signal": "neutral"
     }
    ]
   }

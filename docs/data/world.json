@@ -1,8 +1,31 @@
 {
- "updated": "2026-12-24T22:46:28.328130+00:00",
+ "updated": "2026-12-24T23:41:11.277927+00:00",
  "title": "World economy",
- "count": 71,
+ "count": 73,
  "stories": [
+  {
+   "id": "89dc833633c4",
+   "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes",
+   "summary": "Tokyo’s inflation accelerated to the fastest pace this year, keeping the Bank of Japan on track for further interest-rate increases just as the central bank’s busiest year of hikes in nearly four decades comes to a close.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-24T23:33:42+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 26.5,
+   "first_seen": "2026-12-24T23:41:11.277927+00:00",
+   "importance": 70,
+   "rank": 26.4
+  },
   {
    "id": "0ea16c55899d",
    "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -25,7 +48,7 @@
    "base": 21.82,
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 63,
-   "rank": 19.5
+   "rank": 18.99
   },
   {
    "id": "36b0ea1fa4b9",
@@ -48,7 +71,7 @@
    "base": 27.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 19.32
+   "rank": 18.82
   },
   {
    "id": "93bf0ce38e09",
@@ -72,7 +95,7 @@
    "base": 34.84,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 79,
-   "rank": 18.11
+   "rank": 17.64
   },
   {
    "id": "f6ca848cd87e",
@@ -96,7 +119,7 @@
    "base": 28.82,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 73,
-   "rank": 17.42
+   "rank": 16.97
   },
   {
    "id": "117a5832a259",
@@ -118,7 +141,7 @@
    "base": 23.38,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 65,
-   "rank": 17.09
+   "rank": 16.65
   },
   {
    "id": "6db3813094cd",
@@ -141,7 +164,7 @@
    "base": 25.46,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 69,
-   "rank": 16.22
+   "rank": 15.8
   },
   {
    "id": "aeebd7a7a6ec",
@@ -164,7 +187,7 @@
    "base": 29.84,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 74,
-   "rank": 15.51
+   "rank": 15.11
   },
   {
    "id": "47885020cd00",
@@ -187,7 +210,7 @@
    "base": 27.4,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 71,
-   "rank": 15.37
+   "rank": 14.97
   },
   {
    "id": "ff08673760ea",
@@ -210,12 +233,12 @@
    "base": 19.15,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 58,
-   "rank": 14.91
+   "rank": 14.52
   },
   {
    "id": "2e8c16d423f4",
    "title": "US, China trade truce lends Christmas lift to stocks",
-   "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keEvu",
+   "link": "https://www.msn.com/en-us/news/other/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keie4",
    "summary": "By Tom Westbrook SINGAPORE, Dec 24 (Reuters) - Stocks inched up on Christmas Eve, helped by the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in ...",
    "source": "Reuters",
    "lang": "en",
@@ -232,6 +255,10 @@
    "also": [
     {
      "source": "Reuters",
+     "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keEvu"
+    },
+    {
+     "source": "Reuters",
      "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keFF0"
     }
    ],
@@ -239,20 +266,19 @@
    "base": 34.21,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 79,
-   "rank": 14.89
+   "rank": 14.5
   },
   {
    "id": "4734f1b1f066",
    "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-   "link": "https://www.msn.com/en-us/money/economy/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns/ar-AA2ki0zo",
-   "summary": "By Anushree Mukherjee Dec 24 (Reuters) - Gold prices rose on a weaker dollar on Thursday but were on track to decline for a third straight week as persistent US inflation fuelled expectations of ...",
-   "source": "Reuters",
+   "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
+   "summary": "Gold was subdued Thursday as persistent U.S. inflation reinforced Fed rate hike expectations next year, weighing on bullion's outlook.",
+   "source": "CNBC",
    "lang": "en",
    "topics": [
     "Central banks",
     "Inflation",
-    "Energy & commodities",
-    "Bonds & currencies"
+    "Energy & commodities"
    ],
    "published": "2026-12-23T20:30:00+00:00",
    "sources": [
@@ -260,17 +286,12 @@
     "Reuters"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 30.92,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 75,
-   "rank": 14.48
+   "rank": 14.1
   },
   {
    "id": "7a9a9fd7c1f4",
@@ -294,7 +315,7 @@
    "base": 18.95,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 58,
-   "rank": 14.34
+   "rank": 13.97
   },
   {
    "id": "e39592a70397",
@@ -320,7 +341,7 @@
    "base": 28.58,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 73,
-   "rank": 13.38
+   "rank": 13.03
   },
   {
    "id": "788da690907e",
@@ -342,7 +363,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 12.93
+   "rank": 12.59
   },
   {
    "id": "d365c3f06384",
@@ -365,7 +386,7 @@
    "base": 17.84,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 12.84
+   "rank": 12.5
   },
   {
    "id": "c2020f1171fd",
@@ -389,7 +410,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 12.61
+   "rank": 12.28
   },
   {
    "id": "ac5f2e3d1c34",
@@ -412,7 +433,7 @@
    "base": 20.88,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 12.5
+   "rank": 12.17
   },
   {
    "id": "2777ef5ae6a6",
@@ -434,7 +455,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 62,
-   "rank": 12.41
+   "rank": 12.08
   },
   {
    "id": "cbc3b4f38746",
@@ -457,7 +478,7 @@
    "base": 26.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 70,
-   "rank": 12.33
+   "rank": 12.01
   },
   {
    "id": "173bb8ffab40",
@@ -479,7 +500,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 12.18
+   "rank": 11.86
   },
   {
    "id": "ec810dddc48b",
@@ -502,7 +523,7 @@
    "base": 24.21,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 67,
-   "rank": 11.82
+   "rank": 11.52
   },
   {
    "id": "71a4c9e9b021",
@@ -524,7 +545,7 @@
    "base": 12.75,
    "first_seen": "2026-12-24T20:43:51.513927+00:00",
    "importance": 44,
-   "rank": 11.77
+   "rank": 11.47
   },
   {
    "id": "cb9cb7fdace6",
@@ -547,7 +568,7 @@
    "base": 23.95,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 66,
-   "rank": 11.7
+   "rank": 11.4
   },
   {
    "id": "bcc545c7a8ed",
@@ -570,7 +591,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 50,
-   "rank": 11.63
+   "rank": 11.33
   },
   {
    "id": "197da6470828",
@@ -593,7 +614,7 @@
    "base": 17.0,
    "first_seen": "2026-12-24T20:43:51.513927+00:00",
    "importance": 54,
-   "rank": 11.58
+   "rank": 11.27
   },
   {
    "id": "c10ec949b1ae",
@@ -615,7 +636,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 11.33
+   "rank": 11.03
   },
   {
    "id": "02592864ec69",
@@ -638,7 +659,7 @@
    "base": 27.0,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 71,
-   "rank": 11.04
+   "rank": 10.75
   },
   {
    "id": "0a7825aa24cf",
@@ -663,7 +684,7 @@
    "base": 22.4,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 64,
-   "rank": 10.49
+   "rank": 10.22
   },
   {
    "id": "c84884f101ca",
@@ -687,7 +708,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 10.45
+   "rank": 10.17
   },
   {
    "id": "6d9abdffb5e0",
@@ -710,7 +731,7 @@
    "base": 10.9,
    "first_seen": "2026-12-24T21:41:06.236844+00:00",
    "importance": 39,
-   "rank": 10.43
+   "rank": 10.16
   },
   {
    "id": "5e3fdbbb96eb",
@@ -732,7 +753,7 @@
    "base": 18.5,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 57,
-   "rank": 10.37
+   "rank": 10.1
   },
   {
    "id": "485e842b09c6",
@@ -754,7 +775,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 10.36
+   "rank": 10.09
   },
   {
    "id": "1e4b63240ca8",
@@ -776,7 +797,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 50,
-   "rank": 10.28
+   "rank": 10.02
   },
   {
    "id": "54c70bc8f918",
@@ -798,7 +819,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 10.01
+   "rank": 9.75
   },
   {
    "id": "65a50ef7847a",
@@ -821,7 +842,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 9.76
+   "rank": 9.5
   },
   {
    "id": "1448dffef574",
@@ -843,7 +864,29 @@
    "base": 14.96,
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 49,
-   "rank": 9.55
+   "rank": 9.31
+  },
+  {
+   "id": "78e2404cda80",
+   "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+   "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-24T23:31:33+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-24T23:41:11.277927+00:00",
+   "importance": 34,
+   "rank": 8.96
   },
   {
    "id": "0fcd41e48daf",
@@ -865,7 +908,7 @@
    "base": 16.4,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 9.13
+   "rank": 8.89
   },
   {
    "id": "2d61f64004e0",
@@ -887,7 +930,7 @@
    "base": 12.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 45,
-   "rank": 9.1
+   "rank": 8.86
   },
   {
    "id": "f804a2f451f4",
@@ -909,7 +952,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T17:44:37.587760+00:00",
    "importance": 48,
-   "rank": 8.73
+   "rank": 8.51
   },
   {
    "id": "8d798a289cab",
@@ -932,7 +975,7 @@
    "base": 21.45,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 8.63
+   "rank": 8.41
   },
   {
    "id": "7569d890cce3",
@@ -954,7 +997,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 8.63
+   "rank": 8.41
   },
   {
    "id": "7cb4fada13a9",
@@ -977,7 +1020,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T20:43:51.513927+00:00",
    "importance": 50,
-   "rank": 8.63
+   "rank": 8.4
   },
   {
    "id": "5a3f8c9e5df5",
@@ -999,7 +1042,7 @@
    "base": 20.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 8.62
+   "rank": 8.39
   },
   {
    "id": "519a62c714b5",
@@ -1021,7 +1064,7 @@
    "base": 16.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 8.45
+   "rank": 8.23
   },
   {
    "id": "78a1b7a4f362",
@@ -1044,7 +1087,7 @@
    "base": 26.05,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 8.31
+   "rank": 8.09
   },
   {
    "id": "e93c5d872e00",
@@ -1066,7 +1109,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 8.05
+   "rank": 7.84
   },
   {
    "id": "3c0cdf6b32dd",
@@ -1088,7 +1131,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 47,
-   "rank": 7.92
+   "rank": 7.71
   },
   {
    "id": "43e2a8bae8f2",
@@ -1112,7 +1155,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 55,
-   "rank": 7.14
+   "rank": 6.96
   },
   {
    "id": "4a140f4f7f86",
@@ -1134,7 +1177,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 6.99
+   "rank": 6.81
   },
   {
    "id": "48035009a576",
@@ -1156,7 +1199,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 6.85
+   "rank": 6.68
   },
   {
    "id": "31cd0646e7e5",
@@ -1179,7 +1222,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 6.81
+   "rank": 6.63
   },
   {
    "id": "979cbca57414",
@@ -1201,7 +1244,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 40,
-   "rank": 6.74
+   "rank": 6.57
   },
   {
    "id": "3edf93eaf260",
@@ -1224,7 +1267,7 @@
    "base": 17.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 54,
-   "rank": 6.22
+   "rank": 6.06
   },
   {
    "id": "0f54d946a880",
@@ -1247,7 +1290,7 @@
    "base": 19.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 6.19
+   "rank": 6.03
   },
   {
    "id": "049e7a39cf89",
@@ -1270,7 +1313,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 6.11
+   "rank": 5.95
   },
   {
    "id": "1880589a412f",
@@ -1293,7 +1336,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 6.09
+   "rank": 5.94
   },
   {
    "id": "df26db829ff3",
@@ -1315,7 +1358,7 @@
    "base": 14.8,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 49,
-   "rank": 6.08
+   "rank": 5.93
   },
   {
    "id": "ece2942cb520",
@@ -1337,7 +1380,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 5.95
+   "rank": 5.8
   },
   {
    "id": "1ea1fd68dae4",
@@ -1359,7 +1402,7 @@
    "base": 10.3,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 37,
-   "rank": 5.89
+   "rank": 5.74
   },
   {
    "id": "279cae3c7b7b",
@@ -1381,7 +1424,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 5.85
+   "rank": 5.69
   },
   {
    "id": "6d444755c48b",
@@ -1403,7 +1446,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 34,
-   "rank": 5.77
+   "rank": 5.62
   },
   {
    "id": "0ca2f24ea7b3",
@@ -1426,7 +1469,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 5.51
+   "rank": 5.36
   },
   {
    "id": "58fb87bc5b6c",
@@ -1448,7 +1491,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 4.87
+   "rank": 4.74
   },
   {
    "id": "1305aad7ba3e",
@@ -1470,7 +1513,7 @@
    "base": 14.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 4.31
+   "rank": 4.2
   },
   {
    "id": "622595538f9c",
@@ -1493,7 +1536,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 4.09
+   "rank": 3.98
   },
   {
    "id": "906058103250",
@@ -1515,7 +1558,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 21,
-   "rank": 3.78
+   "rank": 3.68
   },
   {
    "id": "76d78b73fb3e",
@@ -1537,7 +1580,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T21:41:06.236844+00:00",
    "importance": 32,
-   "rank": 3.75
+   "rank": 3.66
   },
   {
    "id": "62acd79fac85",
@@ -1559,7 +1602,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 3.56
+   "rank": 3.47
   },
   {
    "id": "e9bc3c757eef",
@@ -1581,7 +1624,7 @@
    "base": 11.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 39,
-   "rank": 3.46
+   "rank": 3.37
   },
   {
    "id": "0a00b9ac76f7",
@@ -1603,7 +1646,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
-   "rank": 3.18
+   "rank": 3.1
   },
   {
    "id": "ec257714891e",
@@ -1625,7 +1668,7 @@
    "base": 8.2,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
-   "rank": 2.6
+   "rank": 2.53
   }
  ]
 }

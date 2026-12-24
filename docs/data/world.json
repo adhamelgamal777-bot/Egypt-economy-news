@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T20:43:51.513927+00:00",
+ "updated": "2026-12-24T21:41:06.236844+00:00",
  "title": "World economy",
- "count": 69,
+ "count": 71,
  "stories": [
   {
    "id": "0ea16c55899d",
@@ -25,7 +25,7 @@
    "base": 21.82,
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 63,
-   "rank": 20.69
+   "rank": 20.12
   },
   {
    "id": "36b0ea1fa4b9",
@@ -48,7 +48,7 @@
    "base": 27.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 20.5
+   "rank": 19.94
   },
   {
    "id": "93bf0ce38e09",
@@ -72,7 +72,7 @@
    "base": 34.84,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 79,
-   "rank": 19.21
+   "rank": 18.69
   },
   {
    "id": "f6ca848cd87e",
@@ -96,7 +96,7 @@
    "base": 28.82,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 73,
-   "rank": 18.48
+   "rank": 17.98
   },
   {
    "id": "117a5832a259",
@@ -118,7 +118,7 @@
    "base": 23.38,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 65,
-   "rank": 18.13
+   "rank": 17.64
   },
   {
    "id": "6db3813094cd",
@@ -141,7 +141,7 @@
    "base": 25.46,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 69,
-   "rank": 17.21
+   "rank": 16.74
   },
   {
    "id": "aeebd7a7a6ec",
@@ -164,7 +164,7 @@
    "base": 29.84,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 74,
-   "rank": 16.45
+   "rank": 16.0
   },
   {
    "id": "47885020cd00",
@@ -187,7 +187,7 @@
    "base": 27.4,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 71,
-   "rank": 16.3
+   "rank": 15.86
   },
   {
    "id": "ff08673760ea",
@@ -210,17 +210,16 @@
    "base": 19.15,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 58,
-   "rank": 15.81
+   "rank": 15.38
   },
   {
    "id": "2e8c16d423f4",
    "title": "US, China trade truce lends Christmas lift to stocks",
-   "link": "https://www.msn.com/en-gb/news/other/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keLV0",
-   "summary": "By Tom Westbrook SINGAPORE, Dec 24 (Reuters) - Stocks inched up on Christmas Eve, helped by the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in ...",
+   "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keFF0",
+   "summary": "By Tom Westbrook SINGAPORE, Dec 24 (Reuters) - Stocks inched up on Christmas Eve, and China's currency jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest ...",
    "source": "Reuters",
    "lang": "en",
    "topics": [
-    "Central banks",
     "Inflation",
     "Stock markets"
    ],
@@ -229,17 +228,12 @@
     "Reuters"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keFF0"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 34.21,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 79,
-   "rank": 15.8
+   "rank": 15.37
   },
   {
    "id": "7a9a9fd7c1f4",
@@ -263,19 +257,20 @@
    "base": 18.95,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 58,
-   "rank": 15.22
+   "rank": 14.8
   },
   {
    "id": "4734f1b1f066",
    "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-   "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
-   "summary": "Gold was subdued Thursday as persistent U.S. inflation reinforced Fed rate hike expectations next year, weighing on bullion's outlook.",
-   "source": "CNBC",
+   "link": "https://www.msn.com/en-us/money/economy/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns/ar-AA2ki0zo",
+   "summary": "By Anushree Mukherjee Dec 24 (Reuters) - Gold prices rose on a weaker dollar on Thursday but were on track to decline for a third straight week as persistent US inflation fuelled expectations of ...",
+   "source": "Reuters",
    "lang": "en",
    "topics": [
     "Central banks",
     "Inflation",
-    "Energy & commodities"
+    "Energy & commodities",
+    "Bonds & currencies"
    ],
    "published": "2026-12-23T20:30:00+00:00",
    "sources": [
@@ -283,12 +278,17 @@
     "Reuters"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html"
+    }
+   ],
    "rumor": null,
    "base": 29.62,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 74,
-   "rank": 14.71
+   "rank": 14.31
   },
   {
    "id": "e39592a70397",
@@ -314,12 +314,12 @@
    "base": 28.58,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 73,
-   "rank": 14.19
+   "rank": 13.81
   },
   {
    "id": "788da690907e",
    "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
-   "link": "https://www.msn.com/en-us/news/other/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kghE3",
+   "link": "https://www.msn.com/en-gb/money/economy/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kgmjR",
    "summary": "By Lefteris Papadimas ATHENS, Dec 24 (Reuters) - The European Central Bank is very likely to take a break from raising interest rates at its next meeting and sees no need for a more forceful response ...",
    "source": "Reuters",
    "lang": "en",
@@ -336,7 +336,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 13.71
+   "rank": 13.34
   },
   {
    "id": "d365c3f06384",
@@ -359,7 +359,7 @@
    "base": 17.84,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 13.62
+   "rank": 13.25
   },
   {
    "id": "c2020f1171fd",
@@ -383,7 +383,7 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 13.38
+   "rank": 13.01
   },
   {
    "id": "ac5f2e3d1c34",
@@ -406,7 +406,7 @@
    "base": 20.88,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 13.26
+   "rank": 12.9
   },
   {
    "id": "2777ef5ae6a6",
@@ -428,7 +428,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 62,
-   "rank": 13.16
+   "rank": 12.8
   },
   {
    "id": "cbc3b4f38746",
@@ -451,7 +451,7 @@
    "base": 26.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 70,
-   "rank": 13.08
+   "rank": 12.72
   },
   {
    "id": "173bb8ffab40",
@@ -473,7 +473,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 12.92
+   "rank": 12.57
   },
   {
    "id": "ec810dddc48b",
@@ -496,7 +496,7 @@
    "base": 24.21,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 67,
-   "rank": 12.54
+   "rank": 12.2
   },
   {
    "id": "71a4c9e9b021",
@@ -518,7 +518,7 @@
    "base": 12.75,
    "first_seen": "2026-12-24T20:43:51.513927+00:00",
    "importance": 44,
-   "rank": 12.49
+   "rank": 12.15
   },
   {
    "id": "cb9cb7fdace6",
@@ -541,7 +541,7 @@
    "base": 23.95,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 66,
-   "rank": 12.42
+   "rank": 12.08
   },
   {
    "id": "bcc545c7a8ed",
@@ -564,7 +564,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 50,
-   "rank": 12.34
+   "rank": 12.0
   },
   {
    "id": "197da6470828",
@@ -587,7 +587,7 @@
    "base": 17.0,
    "first_seen": "2026-12-24T20:43:51.513927+00:00",
    "importance": 54,
-   "rank": 12.28
+   "rank": 11.95
   },
   {
    "id": "c10ec949b1ae",
@@ -609,7 +609,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 12.02
+   "rank": 11.69
   },
   {
    "id": "02592864ec69",
@@ -632,7 +632,7 @@
    "base": 27.0,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 71,
-   "rank": 11.71
+   "rank": 11.39
   },
   {
    "id": "0a7825aa24cf",
@@ -657,7 +657,7 @@
    "base": 22.4,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 64,
-   "rank": 11.13
+   "rank": 10.82
   },
   {
    "id": "c84884f101ca",
@@ -681,7 +681,30 @@
    "base": 26.93,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 11.08
+   "rank": 10.78
+  },
+  {
+   "id": "6d9abdffb5e0",
+   "title": "الأسهم الأوروبية ترتفع عند التسوية وسط تمديد الهدنة التجارية بين أمريكا والصين",
+   "link": "https://amwalalghad.com/2026/12/24/%d8%a7%d9%84%d8%a3%d8%b3%d9%87%d9%85-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b1%d8%aa%d9%81%d8%b9-%d8%b9%d9%86%d8%af-%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d9%88%d8%b3-36/",
+   "summary": "ارتفعت مؤشرات الأسهم الأوروبية عند تسوية جلسة تعاملات اليوم الخميس، وهي جلسة قصيرة بسبب موسم العطلات، وسط تمديد الهدنة التجارية بين الولايات المتحدة والصين وانخفاض أسعار النفط. وصعد مؤشر ستوكس600… ظهرت المقالة الأسهم الأوروبية ترتفع عند التسوية وسط تمديد الهدنة التجارية بين أمريكا والصين أولاً على أموال الغد .",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T21:15:44+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.9,
+   "first_seen": "2026-12-24T21:41:06.236844+00:00",
+   "importance": 39,
+   "rank": 10.77
   },
   {
    "id": "5e3fdbbb96eb",
@@ -703,7 +726,7 @@
    "base": 18.5,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 57,
-   "rank": 11.0
+   "rank": 10.7
   },
   {
    "id": "485e842b09c6",
@@ -725,7 +748,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 10.99
+   "rank": 10.69
   },
   {
    "id": "1e4b63240ca8",
@@ -747,7 +770,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 50,
-   "rank": 10.91
+   "rank": 10.61
   },
   {
    "id": "54c70bc8f918",
@@ -769,7 +792,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 10.62
+   "rank": 10.33
   },
   {
    "id": "65a50ef7847a",
@@ -792,7 +815,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 10.35
+   "rank": 10.07
   },
   {
    "id": "1448dffef574",
@@ -814,7 +837,7 @@
    "base": 14.96,
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 49,
-   "rank": 10.14
+   "rank": 9.86
   },
   {
    "id": "0fcd41e48daf",
@@ -836,7 +859,7 @@
    "base": 16.4,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 9.69
+   "rank": 9.42
   },
   {
    "id": "2d61f64004e0",
@@ -858,7 +881,7 @@
    "base": 12.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 45,
-   "rank": 9.65
+   "rank": 9.39
   },
   {
    "id": "f804a2f451f4",
@@ -880,7 +903,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T17:44:37.587760+00:00",
    "importance": 48,
-   "rank": 9.26
+   "rank": 9.01
   },
   {
    "id": "8d798a289cab",
@@ -903,7 +926,7 @@
    "base": 21.45,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 9.16
+   "rank": 8.91
   },
   {
    "id": "7569d890cce3",
@@ -925,7 +948,7 @@
    "base": 21.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 9.16
+   "rank": 8.91
   },
   {
    "id": "7cb4fada13a9",
@@ -948,7 +971,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T20:43:51.513927+00:00",
    "importance": 50,
-   "rank": 9.15
+   "rank": 8.9
   },
   {
    "id": "5a3f8c9e5df5",
@@ -970,7 +993,7 @@
    "base": 20.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 9.14
+   "rank": 8.89
   },
   {
    "id": "519a62c714b5",
@@ -992,7 +1015,7 @@
    "base": 16.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 8.96
+   "rank": 8.72
   },
   {
    "id": "78a1b7a4f362",
@@ -1015,7 +1038,7 @@
    "base": 26.05,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 8.81
+   "rank": 8.57
   },
   {
    "id": "e93c5d872e00",
@@ -1037,7 +1060,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 8.54
+   "rank": 8.31
   },
   {
    "id": "3c0cdf6b32dd",
@@ -1059,7 +1082,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 47,
-   "rank": 8.4
+   "rank": 8.17
   },
   {
    "id": "43e2a8bae8f2",
@@ -1083,7 +1106,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 55,
-   "rank": 7.58
+   "rank": 7.37
   },
   {
    "id": "4a140f4f7f86",
@@ -1105,7 +1128,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 7.41
+   "rank": 7.21
   },
   {
    "id": "48035009a576",
@@ -1127,7 +1150,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 7.27
+   "rank": 7.07
   },
   {
    "id": "31cd0646e7e5",
@@ -1150,7 +1173,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 7.22
+   "rank": 7.03
   },
   {
    "id": "979cbca57414",
@@ -1172,7 +1195,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 40,
-   "rank": 7.15
+   "rank": 6.96
   },
   {
    "id": "3edf93eaf260",
@@ -1195,7 +1218,7 @@
    "base": 17.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 54,
-   "rank": 6.6
+   "rank": 6.42
   },
   {
    "id": "0f54d946a880",
@@ -1218,7 +1241,7 @@
    "base": 19.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 6.57
+   "rank": 6.39
   },
   {
    "id": "049e7a39cf89",
@@ -1241,7 +1264,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 6.48
+   "rank": 6.3
   },
   {
    "id": "1880589a412f",
@@ -1264,7 +1287,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 6.46
+   "rank": 6.29
   },
   {
    "id": "df26db829ff3",
@@ -1286,7 +1309,7 @@
    "base": 14.8,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 49,
-   "rank": 6.45
+   "rank": 6.28
   },
   {
    "id": "ece2942cb520",
@@ -1308,7 +1331,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 6.32
+   "rank": 6.14
   },
   {
    "id": "1ea1fd68dae4",
@@ -1330,7 +1353,7 @@
    "base": 10.3,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 37,
-   "rank": 6.25
+   "rank": 6.08
   },
   {
    "id": "279cae3c7b7b",
@@ -1352,7 +1375,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 6.2
+   "rank": 6.03
   },
   {
    "id": "6d444755c48b",
@@ -1374,7 +1397,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 34,
-   "rank": 6.12
+   "rank": 5.96
   },
   {
    "id": "0ca2f24ea7b3",
@@ -1397,7 +1420,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 5.84
+   "rank": 5.68
   },
   {
    "id": "58fb87bc5b6c",
@@ -1419,7 +1442,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 5.16
+   "rank": 5.02
   },
   {
    "id": "1305aad7ba3e",
@@ -1441,7 +1464,7 @@
    "base": 14.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 4.57
+   "rank": 4.45
   },
   {
    "id": "622595538f9c",
@@ -1464,7 +1487,7 @@
    "base": 14.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 4.33
+   "rank": 4.22
   },
   {
    "id": "906058103250",
@@ -1486,7 +1509,29 @@
    "base": 5.15,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 21,
-   "rank": 4.01
+   "rank": 3.9
+  },
+  {
+   "id": "76d78b73fb3e",
+   "title": "FTSE 100 set to end two-week losing streak as miners, banks gain",
+   "link": "https://www.zawya.com/en/capital-markets/ftse-100-set-to-end-two-week-losing-streak-as-miners-banks-gain-3196581",
+   "summary": "London's FTSE 100 was set to snap a two-week losing streak on Thursday, lifted by gains in banking and mining stocks, while a broader global equity rally following an extension of the US-China trade ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-23T18:04:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 8.6,
+   "first_seen": "2026-12-24T21:41:06.236844+00:00",
+   "importance": 32,
+   "rank": 3.87
   },
   {
    "id": "62acd79fac85",
@@ -1508,7 +1553,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 3.77
+   "rank": 3.67
   },
   {
    "id": "e9bc3c757eef",
@@ -1530,7 +1575,7 @@
    "base": 11.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 39,
-   "rank": 3.67
+   "rank": 3.57
   },
   {
    "id": "0a00b9ac76f7",
@@ -1552,7 +1597,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
-   "rank": 3.37
+   "rank": 3.28
   },
   {
    "id": "ec257714891e",
@@ -1574,7 +1619,7 @@
    "base": 8.2,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
-   "rank": 2.76
+   "rank": 2.68
   }
  ]
 }

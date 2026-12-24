@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:24:17.728377+00:00",
+ "updated": "2026-12-24T11:23:50.789190+00:00",
  "net": 29,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 76,
+   "stories": 78,
    "evidence": [
     {
      "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
@@ -18,6 +18,14 @@
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-23T21:10:00+00:00",
+     "signal": "bad"
+    },
+    {
+     "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+     "link": "https://www.msn.com/en-us/money/economy/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgjKs",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-24T00:58:08+00:00",
      "signal": "bad"
     },
     {
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-23T20:19:34+00:00",
      "signal": "good"
-    },
-    {
-     "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T05:48:00+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -56,19 +56,19 @@
    "stories": 80,
    "evidence": [
     {
+     "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+     "link": "https://www.msn.com/en-us/money/economy/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgjKs",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-24T00:58:08+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
      "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-23T20:19:34+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T05:48:00+00:00",
      "signal": "neutral"
     },
     {
@@ -80,11 +80,11 @@
      "signal": "bad"
     },
     {
-     "title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars",
-     "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-cuts-stablecoin-forecast-60-093408074.html",
-     "source": "Yahoo Finance",
+     "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+     "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-24T01:33:00+00:00",
+     "published": "2026-12-23T05:48:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 73,
+   "stories": 74,
    "evidence": [
     {
      "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
@@ -104,6 +104,14 @@
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-23T21:10:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+     "link": "https://www.msn.com/en-us/money/economy/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgjKs",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-24T00:58:08+00:00",
      "signal": "neutral"
     },
     {
@@ -115,19 +123,11 @@
      "signal": "bad"
     },
     {
-     "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-23T05:48:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-     "link": "https://www.zawya.com/en/capital-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-3188298",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-23T20:36:00+00:00",
+     "title": "صعود الدولار مع دعم بيانات التضخم والنمو توقعات رفع الفائدة",
+     "link": "https://www.msn.com/ar-ae/money/news/%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%B9-%D8%AF%D8%B9%D9%85-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/ar-AA2kd49A",
+     "source": "Reuters",
+     "lang": "ar",
+     "published": "2026-12-23T08:47:43+00:00",
      "signal": "neutral"
     }
    ]
@@ -139,8 +139,24 @@
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
    "strength": 100,
-   "stories": 14,
+   "stories": 16,
    "evidence": [
+    {
+     "title": "تركيا تبدأ إجراءات التخلي عن ملكية منظومة \"إس-400\" الروسية",
+     "link": "https://www.skynewsarabia.com/world/1913372-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AE%D9%84%D9%8A-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-24T10:43:23+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "واشنطن وبكين تمدّدان الهدنة التجارية وسط خلاف الرقائق",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356361-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%A8%D9%83%D9%8A%D9%86-%D8%AA%D9%85%D8%AF%D9%91%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
+     "source": "الشرق الأوسط",
+     "lang": "ar",
+     "published": "2026-12-24T00:26:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "تمديد هدنة «اتفاق بوسان» بين واشنطن وبكين إلى 10 يوليو",
      "link": "https://www.alkhaleej.ae/2026-12-24/اقتصاد/أسواق-عربية-وعالمية/تمديد-هدنة-اتفاق-بوسان-بين-واشنطن-وبكين-إلى-10-يوليو",
@@ -156,22 +172,6 @@
      "lang": "en",
      "published": "2026-12-23T15:59:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "An Economists' Festivus Against Tariffs",
-     "link": "https://finance.yahoo.com/economy/policy/articles/economists-festivus-against-tariffs-123007852.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-23T04:30:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الاتحاد الأوروبي يخفض الرسوم الجمركية على صادرات فنزويلا غير النفطية",
-     "link": "https://alborsanews.com/2026/12/22/2015340",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-22T08:23:01+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 132,
+   "stories": 134,
    "evidence": [
     {
      "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
@@ -272,7 +272,7 @@
    "evidence": [
     {
      "title": "UAE economy set for strong 2027 rebound as non-oil sectors gain momentum",
-     "link": "https://www.khaleejtimes.com/business/uae-economy-set-for-strong-2027-rebound-as-non-oil-sectors-gain-momentum",
+     "link": "https://www.msn.com/en-ae/money/news/uae-economy-set-for-strong-2027-rebound-as-non-oil-sectors-gain-momentum/ar-AA2kfrEb",
      "source": "Khaleej Times",
      "lang": "en",
      "published": "2026-12-23T12:30:00+00:00",

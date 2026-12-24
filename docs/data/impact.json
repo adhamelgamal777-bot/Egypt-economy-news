@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:23:50.789190+00:00",
+ "updated": "2026-12-24T12:19:40.529922+00:00",
  "net": 29,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,22 +10,22 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 78,
+   "stories": 77,
    "evidence": [
+    {
+     "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+     "link": "https://www.msn.com/en-us/news/other/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgd0v",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-24T00:58:08+00:00",
+     "signal": "bad"
+    },
     {
      "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
      "link": "https://www.msn.com/en-us/news/other/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh/ar-AA2keZ1H",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-23T21:10:00+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-     "link": "https://www.msn.com/en-us/money/economy/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgjKs",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-24T00:58:08+00:00",
      "signal": "bad"
     },
     {
@@ -57,7 +57,7 @@
    "evidence": [
     {
      "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-     "link": "https://www.msn.com/en-us/money/economy/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgjKs",
+     "link": "https://www.msn.com/en-us/news/other/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgd0v",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-24T00:58:08+00:00",
@@ -96,22 +96,22 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 74,
+   "stories": 71,
    "evidence": [
+    {
+     "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+     "link": "https://www.msn.com/en-us/news/other/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgd0v",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-24T00:58:08+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
      "link": "https://www.msn.com/en-us/news/other/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh/ar-AA2keZ1H",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-23T21:10:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-     "link": "https://www.msn.com/en-us/money/economy/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgjKs",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-24T00:58:08+00:00",
      "signal": "neutral"
     },
     {
@@ -139,7 +139,7 @@
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
    "strength": 100,
-   "stories": 16,
+   "stories": 17,
    "evidence": [
     {
      "title": "تركيا تبدأ إجراءات التخلي عن ملكية منظومة \"إس-400\" الروسية",
@@ -147,6 +147,14 @@
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-24T10:43:23+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Bloomberg News Now",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1i04e6",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-24T11:48:33+00:00",
      "signal": "neutral"
     },
     {
@@ -164,14 +172,6 @@
      "lang": "ar",
      "published": "2026-12-23T09:57:00+00:00",
      "signal": "good"
-    },
-    {
-     "title": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
-     "link": "https://finance.yahoo.com/economy/policy/articles/us-china-buy-six-more-235822387.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-23T15:59:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 134,
+   "stories": 140,
    "evidence": [
     {
      "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
@@ -191,6 +191,14 @@
      "lang": "en",
      "published": "2026-12-23T22:23:07+00:00",
      "signal": "good"
+    },
+    {
+     "title": "صادرات النفط السعودية تتجاوز 100 مليار ريال لأول مرة منذ 4 أعوام",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/24/%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-100-%d9%85%d9%84%d9%8a%d8%a7%d8%b1",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-24T04:15:00+00:00",
+     "signal": "neutral"
     },
     {
      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-23T06:53:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Transport Fuels to Boost Indian Influence Over Global Oil Demand",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-24/transport-fuels-to-boost-indian-influence-over-global-oil-demand",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-24T04:14:22+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 39,
+   "stories": 40,
    "evidence": [
     {
      "title": "باقات الـ«VIP» تقود أرباح الترفيه فى حفلات رأس السنة",
@@ -252,11 +252,11 @@
      "signal": "good"
     },
     {
-     "title": "«القابضة للسياحة»: إضافة وتطوير 3 آلاف غرفة فندقية حتى 2030",
-     "link": "https://www.almasryalyoum.com/news/details/4446769",
-     "source": "المصري اليوم",
+     "title": "\"الخريف للبترول\" تستعين بثلاثة بنوك تمهيداً لطرح أسهمها في السوق السعودية",
+     "link": "https://asharqbusiness.com/companies/161620/%D8%A7%D9%84%D8%AE%D8%B1%D9%8A%D9%81-%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D8%AA%D8%B9%D9%85%D9%84-%D9%85%D8%B9-%D8%A8%D9%86%D9%88%D9%83-%D9%84%D9%84%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D9%84%D8%B7%D8%B1%D8%AD-%D8%A3%D8%B3%D9%87%D9%85%D9%87%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/",
+     "source": "الشرق بلومبرغ",
      "lang": "ar",
-     "published": "2026-12-23T01:31:00+00:00",
+     "published": "2026-12-23T22:52:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 20,
+   "stories": 21,
    "evidence": [
     {
      "title": "UAE economy set for strong 2027 rebound as non-oil sectors gain momentum",
@@ -277,6 +277,14 @@
      "lang": "en",
      "published": "2026-12-23T12:30:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "UAE property market set for more disciplined growth in 2027",
+     "link": "https://www.zawya.com/en/business/uae-property-market-set-for-more-disciplined-growth-in-2027-3201359",
+     "source": "Zawya (LSEG)",
+     "lang": "en",
+     "published": "2026-12-23T19:28:00+00:00",
+     "signal": "good"
     },
     {
      "title": "أسعار الذهب فى الإمارات تتراجع مع ضغوط الدولار وارتفاع عوائد السندات الأمريكية",
@@ -292,14 +300,6 @@
      "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-22T23:33:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "تحقيق-بين مخاوف الوافدين وآمال العاطلين.. الأردن يسعى لإعادة تنظيم سوق العمل",
-     "link": "https://www.msn.com/ar-ae/money/news/%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A8%D9%8A%D9%86-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D9%88%D8%A7%D9%81%D8%AF%D9%8A%D9%86-%D9%88%D8%A2%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84/ar-AA2kcmLT",
-     "source": "Reuters",
-     "lang": "ar",
-     "published": "2026-12-23T06:44:37+00:00",
      "signal": "neutral"
     }
    ]

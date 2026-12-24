@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:23:50.789190+00:00",
+ "updated": "2026-12-24T12:19:40.529922+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -106,7 +106,7 @@
    "verified": true,
    "also": [],
    "rumor": "Analyst forecast",
-   "base": 30.45,
+   "base": 32.95,
    "plausibility": 65,
    "why": [
     "Analyst forecast: base 50",
@@ -114,8 +114,8 @@
    ],
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
-   "importance": 75,
-   "rank": 29.35
+   "importance": 78,
+   "rank": 30.92
   },
   {
    "id": "0533a578eece",
@@ -145,7 +145,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 61,
-   "rank": 19.56
+   "rank": 19.04
   },
   {
    "id": "759924d3963a",
@@ -174,7 +174,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 54,
-   "rank": 15.81
+   "rank": 15.39
   },
   {
    "id": "a167c06f2ffb",
@@ -202,7 +202,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 48,
-   "rank": 13.12
+   "rank": 12.77
   },
   {
    "id": "61836a52181a",
@@ -232,7 +232,7 @@
    "social": false,
    "first_seen": "2026-12-23T16:52:51.114253+00:00",
    "importance": 63,
-   "rank": 12.66
+   "rank": 12.33
   },
   {
    "id": "b2dedba80ac8",
@@ -261,7 +261,7 @@
    "social": false,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 54,
-   "rank": 11.39
+   "rank": 11.09
   },
   {
    "id": "7d9619316bc7",
@@ -293,7 +293,7 @@
    "social": false,
    "first_seen": "2026-12-22T20:48:04.363596+00:00",
    "importance": 79,
-   "rank": 11.09
+   "rank": 10.79
   },
   {
    "id": "9b8585fd21a5",
@@ -323,7 +323,7 @@
    "social": false,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 61,
-   "rank": 10.37
+   "rank": 10.09
   },
   {
    "id": "48035009a576",
@@ -351,7 +351,7 @@
    "social": false,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 10.09
+   "rank": 9.82
   },
   {
    "id": "1327cd11612e",
@@ -383,7 +383,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 81,
-   "rank": 9.98
+   "rank": 9.71
   },
   {
    "id": "c32aa66f4acc",
@@ -411,7 +411,35 @@
    "social": false,
    "first_seen": "2026-12-23T15:51:48.528028+00:00",
    "importance": 60,
-   "rank": 8.84
+   "rank": 8.61
+  },
+  {
+   "id": "a482960eb9cf",
+   "title": "«المركزي الروسي» يتوقع عودة التضخم إلى مستهدف 4 % خلال النصف الأول من 2027",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356009-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A5%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81-4-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%86-2027",
+   "summary": "يتوقع البنك المركزي الروسي عودة وتيرة ارتفاع الأسعار إلى مستواها المستهدف البالغ 4 في المائة خلال النصف الأول من عام 2027.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Inflation"
+   ],
+   "published": "2026-12-23T05:13:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 20.55,
+   "plausibility": 55,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الشرق الأوسط): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-24T12:19:40.529922+00:00",
+   "importance": 61,
+   "rank": 8.37
   },
   {
    "id": "c19e35df4776",
@@ -439,7 +467,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 47,
-   "rank": 8.42
+   "rank": 8.19
   },
   {
    "id": "bda13959410a",
@@ -468,7 +496,7 @@
    "social": false,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 67,
-   "rank": 8.25
+   "rank": 8.03
   },
   {
    "id": "dacf609cfc10",
@@ -505,7 +533,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 70,
-   "rank": 7.4
+   "rank": 7.2
   },
   {
    "id": "88b3db912982",
@@ -534,7 +562,7 @@
    "social": false,
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 65,
-   "rank": 7.27
+   "rank": 7.07
   },
   {
    "id": "2abb7bc6cfaa",
@@ -562,7 +590,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 45,
-   "rank": 7.17
+   "rank": 6.98
   },
   {
    "id": "64b375bd8854",
@@ -591,7 +619,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 48,
-   "rank": 6.81
+   "rank": 6.63
   },
   {
    "id": "362e56cbf556",
@@ -621,7 +649,7 @@
    "social": false,
    "first_seen": "2026-12-23T22:43:31.875787+00:00",
    "importance": 54,
-   "rank": 6.53
+   "rank": 6.35
   },
   {
    "id": "757030c3cdc1",
@@ -651,7 +679,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 72,
-   "rank": 6.4
+   "rank": 6.23
   },
   {
    "id": "dd3de3fd2380",
@@ -679,7 +707,7 @@
    "social": false,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 36,
-   "rank": 6.29
+   "rank": 6.12
   },
   {
    "id": "8739160463fa",
@@ -711,7 +739,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 57,
-   "rank": 6.28
+   "rank": 6.11
   },
   {
    "id": "edbc085cfb7f",
@@ -742,7 +770,7 @@
    "social": false,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 61,
-   "rank": 5.99
+   "rank": 5.83
   },
   {
    "id": "fcf28ac78ca8",
@@ -773,7 +801,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 68,
-   "rank": 5.66
+   "rank": 5.51
   },
   {
    "id": "356a870eec7f",
@@ -802,7 +830,7 @@
    "social": false,
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 59,
-   "rank": 5.63
+   "rank": 5.48
   },
   {
    "id": "1444cc1a61dc",
@@ -831,7 +859,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 54,
-   "rank": 5.46
+   "rank": 5.31
   },
   {
    "id": "3547d7b55956",
@@ -860,7 +888,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 63,
-   "rank": 5.14
+   "rank": 5.01
   },
   {
    "id": "7b25c025a548",
@@ -888,7 +916,7 @@
    "social": false,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 58,
-   "rank": 4.62
+   "rank": 4.49
   },
   {
    "id": "980f73e4fce9",
@@ -917,7 +945,7 @@
    "social": false,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 62,
-   "rank": 4.48
+   "rank": 4.36
   },
   {
    "id": "98c0fae2c9fc",
@@ -945,7 +973,7 @@
    "social": false,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 53,
-   "rank": 4.3
+   "rank": 4.19
   },
   {
    "id": "0b709e2af025",
@@ -975,7 +1003,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 70,
-   "rank": 4.22
+   "rank": 4.1
   },
   {
    "id": "cfc33b9a764e",
@@ -1006,7 +1034,7 @@
    "social": false,
    "first_seen": "2026-12-22T13:39:37.206611+00:00",
    "importance": 64,
-   "rank": 4.14
+   "rank": 4.03
   },
   {
    "id": "c10589359d90",
@@ -1034,7 +1062,7 @@
    "social": false,
    "first_seen": "2026-12-23T13:39:29.825628+00:00",
    "importance": 45,
-   "rank": 4.13
+   "rank": 4.02
   },
   {
    "id": "45a5490e7f90",
@@ -1062,7 +1090,7 @@
    "social": false,
    "first_seen": "2026-12-23T20:44:47.352854+00:00",
    "importance": 40,
-   "rank": 4.09
+   "rank": 3.98
   },
   {
    "id": "00c84a0ee50b",
@@ -1092,7 +1120,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 54,
-   "rank": 3.61
+   "rank": 3.52
   },
   {
    "id": "f2567935634b",
@@ -1120,7 +1148,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 40,
-   "rank": 3.35
+   "rank": 3.26
   },
   {
    "id": "cc619dccb392",
@@ -1158,7 +1186,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 41,
-   "rank": 3.26
+   "rank": 3.18
   },
   {
    "id": "a87871ac7a64",
@@ -1186,7 +1214,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 49,
-   "rank": 3.18
+   "rank": 3.09
   },
   {
    "id": "ed76eaf87e29",
@@ -1217,7 +1245,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 62,
-   "rank": 2.99
+   "rank": 2.91
   },
   {
    "id": "753b8d541fe3",
@@ -1245,7 +1273,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 36,
-   "rank": 2.97
+   "rank": 2.89
   },
   {
    "id": "30616cc17221",
@@ -1275,7 +1303,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:31:33.657457+00:00",
    "importance": 63,
-   "rank": 2.89
+   "rank": 2.81
   },
   {
    "id": "a4a9d6bd359e",
@@ -1303,7 +1331,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 31,
-   "rank": 2.84
+   "rank": 2.77
   },
   {
    "id": "a34aadf381e6",
@@ -1332,7 +1360,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 34,
-   "rank": 2.81
+   "rank": 2.74
   },
   {
    "id": "ac50331d3027",
@@ -1361,7 +1389,7 @@
    "social": false,
    "first_seen": "2026-12-21T19:48:03.718148+00:00",
    "importance": 55,
-   "rank": 2.77
+   "rank": 2.69
   },
   {
    "id": "6e398b107f88",
@@ -1388,7 +1416,7 @@
    "social": false,
    "first_seen": "2026-12-23T12:18:09.093215+00:00",
    "importance": 34,
-   "rank": 2.73
+   "rank": 2.66
   },
   {
    "id": "fad257c708ee",
@@ -1416,7 +1444,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 39,
-   "rank": 2.55
+   "rank": 2.48
   },
   {
    "id": "1dbf382f5546",
@@ -1444,7 +1472,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 44,
-   "rank": 2.5
+   "rank": 2.43
   },
   {
    "id": "f77633f1f8b5",
@@ -1471,7 +1499,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 45,
-   "rank": 2.45
+   "rank": 2.39
   },
   {
    "id": "84c137b72ffb",
@@ -1500,7 +1528,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 46,
-   "rank": 2.39
+   "rank": 2.32
   },
   {
    "id": "f544a4224a73",
@@ -1528,7 +1556,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 42,
-   "rank": 2.12
+   "rank": 2.07
   },
   {
    "id": "64f8920e00d1",
@@ -1557,7 +1585,7 @@
    "social": false,
    "first_seen": "2026-12-21T14:57:34.835767+00:00",
    "importance": 48,
-   "rank": 2.0
+   "rank": 1.95
   },
   {
    "id": "b2066f9aa7a7",
@@ -1585,7 +1613,7 @@
    "social": false,
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 48,
-   "rank": 1.99
+   "rank": 1.94
   },
   {
    "id": "1494c023c523",
@@ -1613,36 +1641,7 @@
    "social": false,
    "first_seen": "2026-12-22T10:24:47.334334+00:00",
    "importance": 34,
-   "rank": 1.74
-  },
-  {
-   "id": "4bbdc8be9c34",
-   "title": "برلماني: قانون تبادل المعلومات الضريبية يعزز العدالة ويواجه التهرب",
-   "link": "https://www.elbalad.news/7227020",
-   "summary": "أكد النائب أسامة مدكور أن مشروع قانون تنظيم التبادل الدولي للمعلومات للأغراض الضريبية يأتي في إطار تطوير المنظومة التشريعية والضريبية المصرية صدى البلد : المصدر برلماني: قانون تبادل المعلومات الضريبية يعزز العدالة ويواجه التهرب",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Regulation"
-   ],
-   "published": "2026-12-21T12:04:11+00:00",
-   "sources": [
-    "البورصة",
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 11.6,
-   "plausibility": 30,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-21T13:00:42.259360+00:00",
-   "importance": 41,
-   "rank": 1.48
+   "rank": 1.69
   },
   {
    "id": "b7c39baa3375",
@@ -1670,7 +1669,7 @@
    "social": false,
    "first_seen": "2026-12-21T13:00:42.259360+00:00",
    "importance": 34,
-   "rank": 1.19
+   "rank": 1.16
   },
   {
    "id": "41b8c4f2a280",
@@ -1698,7 +1697,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 26,
-   "rank": 1.19
+   "rank": 1.15
   },
   {
    "id": "2757da0119ce",
@@ -1726,7 +1725,7 @@
    "social": false,
    "first_seen": "2026-12-21T20:45:03.531953+00:00",
    "importance": 23,
-   "rank": 0.93
+   "rank": 0.91
   }
  ]
 }

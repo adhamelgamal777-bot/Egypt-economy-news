@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T11:23:50.789190+00:00",
+ "updated": "2026-12-24T12:19:40.529922+00:00",
  "title": "World economy",
- "count": 38,
+ "count": 44,
  "stories": [
   {
    "id": "36b0ea1fa4b9",
@@ -24,12 +24,35 @@
    "base": 25.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 68,
-   "rank": 24.4
+   "rank": 23.75
+  },
+  {
+   "id": "aeebd7a7a6ec",
+   "title": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+   "summary": "Gold climbed as traders weighed a slump in oil prices against the prospect of further Federal Reserve interest rate hikes.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-24T00:06:52+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 29.84,
+   "first_seen": "2026-12-24T12:19:40.529922+00:00",
+   "importance": 74,
+   "rank": 20.97
   },
   {
    "id": "e39592a70397",
    "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-   "link": "https://www.msn.com/en-us/money/economy/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgjKs",
+   "link": "https://www.msn.com/en-us/news/other/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/ar-AA2kgd0v",
    "summary": "By Anushree Mukherjee Dec 24 (Reuters) - Gold prices climbed as the dollar weakened on Thursday, although lingering US inflation concerns kept investors wary of further Federal Reserve interest rate ...",
    "source": "Reuters",
    "lang": "en",
@@ -46,10 +69,10 @@
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 27.12,
+   "base": 28.58,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 71,
-   "rank": 20.07
+   "importance": 73,
+   "rank": 20.59
   },
   {
    "id": "2e8c16d423f4",
@@ -71,15 +94,7 @@
    "also": [
     {
      "source": "Reuters",
-     "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2keEvu"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-us/money/general/us-china-trade-truce-lends-christmas-lift-to-stocks/ar-AA2kfOfJ"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-us/news/other/us-china-trade-truce-gives-stocks-christmas-lift/ar-AA2kfS3J"
+     "link": "https://www.msn.com/en-us/money/companies/us-china-trade-truce-gives-stocks-christmas-lift/ar-AA2kgpzH"
     },
     {
      "source": "Reuters",
@@ -90,12 +105,35 @@
    "base": 32.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 78,
-   "rank": 19.93
+   "rank": 19.4
+  },
+  {
+   "id": "ec810dddc48b",
+   "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "link": "https://www.msn.com/en-us/news/other/bank-of-japan-highlights-ai-as-key-factor-affecting-rate-hike-schedule/ar-AA2kfQe4",
+   "summary": "By Leika Kihara TOKYO, Dec 24 (Reuters) - Bank of Japan Governor Kazuo Ueda said on Thursday strong artificial intelligence demand worldwide is driving up domestic inflation, stressing that the ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-24T01:27:47+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 24.21,
+   "first_seen": "2026-12-24T12:19:40.529922+00:00",
+   "importance": 67,
+   "rank": 17.69
   },
   {
    "id": "788da690907e",
    "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
-   "link": "https://www.msn.com/en-gb/money/economy/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kgmjR",
+   "link": "https://www.msn.com/en-us/news/other/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kghE3",
    "summary": "By Lefteris Papadimas ATHENS, Dec 24 (Reuters) - The European Central Bank is very likely to take a break from raising interest rates at its next meeting and sees no need for a more forceful response ...",
    "source": "Reuters",
    "lang": "en",
@@ -112,7 +150,31 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 17.96
+   "rank": 17.48
+  },
+  {
+   "id": "c2020f1171fd",
+   "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
+   "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
+   "summary": "Gold was subdued Thursday as persistent U.S. inflation reinforced Fed rate hike expectations next year, weighing on bullion's outlook.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-23T20:30:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 26.93,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 71,
+   "rank": 17.05
   },
   {
    "id": "ac5f2e3d1c34",
@@ -135,7 +197,7 @@
    "base": 20.88,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 61,
-   "rank": 17.36
+   "rank": 16.9
   },
   {
    "id": "173bb8ffab40",
@@ -157,31 +219,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 16.91
-  },
-  {
-   "id": "c2020f1171fd",
-   "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
-   "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
-   "summary": "Gold was subdued Thursday as persistent U.S. inflation reinforced Fed rate hike expectations next year, weighing on bullion's outlook.",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Inflation",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-23T20:30:00+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 25.47,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 69,
-   "rank": 16.56
+   "rank": 16.46
   },
   {
    "id": "cbc3b4f38746",
@@ -199,21 +237,12 @@
     "Reuters"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-us/money/general/boj-chief-highlights-ai-as-key-factor-affecting-rate-hike-pace-timing/ar-AA2kexPz"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/en-us/news/other/bank-of-japan-highlights-ai-as-key-factor-affecting-rate-hike-schedule/ar-AA2kfQe4"
-    }
-   ],
+   "also": [],
    "rumor": null,
-   "base": 23.84,
+   "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 15.41
+   "rank": 15.1
   },
   {
    "id": "d365c3f06384",
@@ -235,30 +264,29 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 14.49
+   "rank": 14.11
   },
   {
-   "id": "65a50ef7847a",
-   "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-   "link": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
-   "summary": "Investors will close out a turbulent year for US stocks next week by scrutinizing minutes from the latest Federal ​Reserve meeting for signals about interest rates, ahead of a busy start to 2027 for ...",
-   "source": "Reuters",
-   "lang": "en",
+   "id": "5e3fdbbb96eb",
+   "title": "ليست الصين.. ترامب يكشف أكبر مشكلة تواجه أمريكا.. ماذا قال؟",
+   "link": "https://www.youm7.com/story/2026/12/24/ليست-الصين-ترامب-يكشف-أكبر-مشكلة-تواجه-أمريكا-ماذا-قال/7666913",
+   "summary": "ألقى الرئيس الأمريكي دونالد ترامب باللوم على بنك الاحتياطي الفيدرالي وأسعار الفائدة التي يفرضها واصفا إياها بالسخيفة، محملا المركزي الأمريكي مسئولية ديون البلاد وارتفاع التكاليف.",
+   "source": "اليوم السابع",
+   "lang": "ar",
    "topics": [
-    "Central banks",
-    "Stock markets"
+    "Central banks"
    ],
-   "published": "2026-12-24T02:42:00+00:00",
+   "published": "2026-12-24T02:44:00+00:00",
    "sources": [
-    "Reuters"
+    "اليوم السابع"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 17.75,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 55,
-   "rank": 13.81
+   "base": 18.5,
+   "first_seen": "2026-12-24T12:19:40.529922+00:00",
+   "importance": 57,
+   "rank": 14.02
   },
   {
    "id": "c84884f101ca",
@@ -282,7 +310,30 @@
    "base": 25.47,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 13.72
+   "rank": 13.36
+  },
+  {
+   "id": "65a50ef7847a",
+   "title": "Investors eye Fed minutes to close out volatile US stocks year",
+   "link": "https://www.msn.com/en-us/news/other/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/ar-AA2kgBB5",
+   "summary": "By Lewis Krauskopf NEW YORK, Dec 24 (Reuters) - Investors will close out a turbulent year for US stocks next week by scrutinizing minutes from the latest Federal Reserve meeting for signals about ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T02:03:30+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.75,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 55,
+   "rank": 13.19
   },
   {
    "id": "54c70bc8f918",
@@ -304,7 +355,7 @@
    "base": 17.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 13.15
+   "rank": 12.8
   },
   {
    "id": "2d61f64004e0",
@@ -326,7 +377,7 @@
    "base": 12.96,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 45,
-   "rank": 12.64
+   "rank": 12.3
   },
   {
    "id": "8d798a289cab",
@@ -349,7 +400,7 @@
    "base": 21.45,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 11.99
+   "rank": 11.68
   },
   {
    "id": "7569d890cce3",
@@ -371,7 +422,29 @@
    "base": 21.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 62,
-   "rank": 11.99
+   "rank": 11.67
+  },
+  {
+   "id": "5a3f8c9e5df5",
+   "title": "ترامب: مشكلة أمريكا الاحتياطي الفيدرالي ورفع أسعار الفائدة السخيفة",
+   "link": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/24/3098552/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%B7%D9%8A-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%88%D8%B1%D9%81%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D8%AE%D9%8A%D9%81%D8%A9",
+   "summary": "كتب ترامب على منصته تروث سوشيال مشكلتنا الكبرى ليست الصين بل الاحتياطي الفيدرالي وعمليات رفع أسعار الفائدة السخيفة التي يقوم بها | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-23T16:00:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 20.96,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 61,
+   "rank": 11.65
   },
   {
    "id": "519a62c714b5",
@@ -393,7 +466,7 @@
    "base": 16.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 53,
-   "rank": 11.74
+   "rank": 11.43
   },
   {
    "id": "78a1b7a4f362",
@@ -416,7 +489,7 @@
    "base": 26.05,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 69,
-   "rank": 11.54
+   "rank": 11.23
   },
   {
    "id": "e93c5d872e00",
@@ -438,29 +511,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 11.18
-  },
-  {
-   "id": "5a3f8c9e5df5",
-   "title": "ترامب: مشكلة أمريكا الاحتياطي الفيدرالي ورفع أسعار الفائدة السخيفة",
-   "link": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/24/3098552/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%B7%D9%8A-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%88%D8%B1%D9%81%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D8%AE%D9%8A%D9%81%D8%A9",
-   "summary": "كتب ترامب على منصته تروث سوشيال مشكلتنا الكبرى ليست الصين بل الاحتياطي الفيدرالي وعمليات رفع أسعار الفائدة السخيفة التي يقوم بها | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-23T16:00:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 19.5,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 59,
-   "rank": 11.14
+   "rank": 10.89
   },
   {
    "id": "0fcd41e48daf",
@@ -482,7 +533,53 @@
    "base": 13.9,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 10.75
+   "rank": 10.47
+  },
+  {
+   "id": "43e2a8bae8f2",
+   "title": "ارتفاع سعر الدولار عالميًا بعد بيانات تضخم أمريكية تفوق التوقعات",
+   "link": "https://www.almasryalyoum.com/news/details/4447223",
+   "summary": "ارتفع سعر الدولار الأمريكي عالميًا خلال تعاملات اليوم الخميس، بعدما أظهرت بيانات التضخم الجديدة مستويات أعلى بكثير من مستهدف مجلس بنك الاحتياطي الفيدرالي، ما قد يعزز ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Inflation",
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-23T15:27:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.65,
+   "first_seen": "2026-12-24T12:19:40.529922+00:00",
+   "importance": 55,
+   "rank": 9.66
+  },
+  {
+   "id": "4a140f4f7f86",
+   "title": "Bank of Japan to stick with quarterly rate rises for now",
+   "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+   "summary": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team",
+   "source": "Financial Times",
+   "lang": "en",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-23T14:30:06+00:00",
+   "sources": [
+    "Financial Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.75,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 55,
+   "rank": 9.45
   },
   {
    "id": "48035009a576",
@@ -504,7 +601,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 9.52
+   "rank": 9.27
   },
   {
    "id": "31cd0646e7e5",
@@ -527,7 +624,7 @@
    "base": 18.3,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 9.46
+   "rank": 9.21
   },
   {
    "id": "0f54d946a880",
@@ -550,7 +647,7 @@
    "base": 19.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 8.6
+   "rank": 8.38
   },
   {
    "id": "049e7a39cf89",
@@ -573,7 +670,7 @@
    "base": 17.65,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 8.48
+   "rank": 8.26
   },
   {
    "id": "1880589a412f",
@@ -596,7 +693,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 8.46
+   "rank": 8.24
   },
   {
    "id": "df26db829ff3",
@@ -618,29 +715,7 @@
    "base": 14.8,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 49,
-   "rank": 8.45
-  },
-  {
-   "id": "4a140f4f7f86",
-   "title": "Bank of Japan to stick with quarterly rate rises for now",
-   "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
-   "summary": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team",
-   "source": "Financial Times",
-   "lang": "en",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-23T14:30:06+00:00",
-   "sources": [
-    "Financial Times"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 50,
-   "rank": 8.34
+   "rank": 8.23
   },
   {
    "id": "ece2942cb520",
@@ -662,7 +737,29 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 8.27
+   "rank": 8.05
+  },
+  {
+   "id": "1ea1fd68dae4",
+   "title": "اليابان تثبّت مبيعات السندات عند 168.5 تريليون ين",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356440-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%AB%D8%A8%D9%91%D8%AA-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%86%D8%AF%D8%A7%D8%AA-%D8%B9%D9%86%D8%AF-1685-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%86",
+   "summary": "تعتزم وزارة المالية اليابانية بيع سندات حكومية بقيمة 168.5 تريليون ين (1.04 تريليون دولار)، خلال السنة المالية التي تبدأ في أبريل (نيسان) ...",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T03:25:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-24T12:19:40.529922+00:00",
+   "importance": 37,
+   "rank": 7.96
   },
   {
    "id": "279cae3c7b7b",
@@ -684,7 +781,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 8.12
+   "rank": 7.91
   },
   {
    "id": "0ca2f24ea7b3",
@@ -707,7 +804,7 @@
    "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 58,
-   "rank": 7.65
+   "rank": 7.44
   },
   {
    "id": "3edf93eaf260",
@@ -730,7 +827,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 7.37
+   "rank": 7.17
   },
   {
    "id": "58fb87bc5b6c",
@@ -752,7 +849,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 6.76
+   "rank": 6.58
   },
   {
    "id": "1305aad7ba3e",
@@ -774,7 +871,7 @@
    "base": 14.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 5.99
+   "rank": 5.83
   },
   {
    "id": "622595538f9c",
@@ -797,7 +894,29 @@
    "base": 14.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 47,
-   "rank": 5.67
+   "rank": 5.52
+  },
+  {
+   "id": "906058103250",
+   "title": "دائنو فانكي الصينية يرفضون تأجيل سداد سندات لمدة 3 سنوات",
+   "link": "https://alborsanews.com/2026/12/24/2015975",
+   "summary": "رفض حاملو سندات شركة التطوير العقاري الصينية المتعثرة “تشاينا فانكي” مقترحًا لتمديد أجل سداد 95% من أصل ديون مقومة باليوان تستحق في الثامن والعشرين من ديسمبر، لمدة 3 سنوات. وقالت الشركة في إفصاح اليوم الخميس، إنه على الرغم من رفض التمديد لمدة 3 سنوات، وافق الدائنون على مقترح منفصل يمنح الشركة فترة سماح مدتها 30 […] المقال دائنو فانكي الصينية يرفضون تأجيل سداد سندات لمدة 3 سنوات تم كتابته في جريدة ",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T12:04:41+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.15,
+   "first_seen": "2026-12-24T12:19:40.529922+00:00",
+   "importance": 21,
+   "rank": 5.11
   },
   {
    "id": "62acd79fac85",
@@ -819,7 +938,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 4.94
+   "rank": 4.81
   },
   {
    "id": "e9bc3c757eef",
@@ -841,7 +960,7 @@
    "base": 11.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 39,
-   "rank": 4.8
+   "rank": 4.68
   },
   {
    "id": "0a00b9ac76f7",
@@ -863,7 +982,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
-   "rank": 4.42
+   "rank": 4.3
   },
   {
    "id": "ec257714891e",
@@ -890,7 +1009,7 @@
    "base": 8.2,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
-   "rank": 3.61
+   "rank": 3.52
   }
  ]
 }

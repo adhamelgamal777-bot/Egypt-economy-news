@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:41:11.277927+00:00",
+ "updated": "2026-12-25T01:02:01.731332+00:00",
  "net": 25,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 78,
+   "stories": 75,
    "evidence": [
     {
      "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 80,
+   "stories": 79,
    "evidence": [
     {
      "title": "الذهب يرتفع عند التسوية لكنه يسجل خسارة للأسبوع الثالث على التوالى",
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 74,
+   "stories": 71,
    "evidence": [
     {
      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 132,
+   "stories": 131,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -236,14 +236,6 @@
      "signal": "good"
     },
     {
-     "title": "Saudi Arabia's Umm Al Qura Signs Land Agreement With Foreign Investor for Masar Destination Tower",
-     "link": "https://www.reuters.com/press-releases/umm-al-qura-land-agreement-foreign-investor-masar-destination-tower-2026-12-24/",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-24T08:33:00+00:00",
-     "signal": "good"
-    },
-    {
      "title": "باقات الـ«VIP» تقود أرباح الترفيه فى حفلات رأس السنة",
      "link": "https://alborsanews.com/2026/12/23/2015745",
      "source": "البورصة",
@@ -258,6 +250,14 @@
      "lang": "ar",
      "published": "2026-12-24T03:06:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "Saudi Arabia's Umm Al Qura Signs Land Agreement With Foreign Investor for Masar Destination Tower",
+     "link": "https://www.reuters.com/press-releases/umm-al-qura-land-agreement-foreign-investor-masar-destination-tower-2026-12-24/",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-23T18:12:00+00:00",
+     "signal": "good"
     }
    ]
   },
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 16,
+   "stories": 15,
    "evidence": [
     {
      "title": "UAE economy set for strong 2027 rebound as non-oil sectors gain momentum",

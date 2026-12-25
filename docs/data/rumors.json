@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:02:01.731332+00:00",
+ "updated": "2026-12-25T02:03:41.577572+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 58,
+ "count": 57,
  "stories": [
   {
    "id": "cc6c3b7d24b2",
@@ -115,37 +115,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 78,
-   "rank": 21.42
-  },
-  {
-   "id": "83d6d0117eec",
-   "title": "مصر تخطط لطرح حصص من \"وطنية\" و\"شيل أوت\" في البورصة قريباً",
-   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/25/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B7%D8%B1%D8%AD-%D8%AD%D8%B5%D8%B5-%D9%85%D9%86-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%88%D8%B4%D9%8A%D9%84-%D8%A7%D9%88%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B1%D9%8A%D8%A8%D8%A7-",
-   "summary": "تعتزم الحكومة المصرية طرح حصص من شركتي محطات الوقود \"وطنية\" و\"شيل أوت\" في البورصة خلال الفترة المقبلة، ضمن مساع لتوسيع برنامج الطروحات الحكومية وزيادة ...",
-   "source": "العربية",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI",
-    "Energy & commodities",
-    "Markets"
-   ],
-   "published": "2026-12-24T16:00:00+00:00",
-   "sources": [
-    "العربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 18.05,
-   "plausibility": 50,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (العربية): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-25T01:02:01.731332+00:00",
-   "importance": 56,
-   "rank": 13.9
+   "rank": 20.8
   },
   {
    "id": "0533a578eece",
@@ -175,7 +145,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 61,
-   "rank": 13.19
+   "rank": 12.81
   },
   {
    "id": "2761d436d961",
@@ -205,7 +175,7 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 57,
-   "rank": 12.02
+   "rank": 11.67
   },
   {
    "id": "759924d3963a",
@@ -234,7 +204,37 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 54,
-   "rank": 10.66
+   "rank": 10.35
+  },
+  {
+   "id": "83d6d0117eec",
+   "title": "مصر تخطط لطرح حصص من \"وطنية\" و\"شيل أوت\" في البورصة قريباً",
+   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/25/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B7%D8%B1%D8%AD-%D8%AD%D8%B5%D8%B5-%D9%85%D9%86-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%88%D8%B4%D9%8A%D9%84-%D8%A7%D9%88%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B1%D9%8A%D8%A8%D8%A7-",
+   "summary": "تعتزم الحكومة المصرية طرح حصص من شركتي محطات الوقود \"وطنية\" و\"شيل أوت\" في البورصة خلال الفترة المقبلة، ضمن مساع لتوسيع برنامج الطروحات الحكومية وزيادة ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI",
+    "Energy & commodities",
+    "Markets"
+   ],
+   "published": "2026-12-24T06:00:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 18.05,
+   "plausibility": 50,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (العربية): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-25T01:02:01.731332+00:00",
+   "importance": 56,
+   "rank": 10.11
   },
   {
    "id": "0a9cb51dd107",
@@ -262,7 +262,7 @@
    "social": false,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 45,
-   "rank": 9.5
+   "rank": 9.22
   },
   {
    "id": "a167c06f2ffb",
@@ -290,7 +290,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 48,
-   "rank": 8.85
+   "rank": 8.59
   },
   {
    "id": "b438ecbbe2ee",
@@ -318,7 +318,7 @@
    "social": false,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 47,
-   "rank": 8.61
+   "rank": 8.36
   },
   {
    "id": "61836a52181a",
@@ -348,7 +348,7 @@
    "social": false,
    "first_seen": "2026-12-23T16:52:51.114253+00:00",
    "importance": 63,
-   "rank": 8.54
+   "rank": 8.29
   },
   {
    "id": "10a9be24dbc5",
@@ -376,7 +376,37 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 36,
-   "rank": 7.91
+   "rank": 7.68
+  },
+  {
+   "id": "7860ae73129f",
+   "title": "245 جنيهًا تراجعا في سعر جرام الذهب خلال الأسبوع الجاري",
+   "link": "https://www.vetogate.com/5798175",
+   "summary": "سجل سعر الجنيه الذهب حوالي 45600 جنيه. وانخفضت أسعار الذهب في بداية تعاملات الأسواق الآسيوية، اليوم الخميس، إذ عزز استمرار التضخم في الولايات المتحدة والتوقعات برفع أسعار الفائدة العام المقبل مما أضعف ...",
+   "source": "فيتو",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Inflation",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-23T20:21:00+00:00",
+   "sources": [
+    "فيتو"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 18.0,
+   "plausibility": 30,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (فيتو): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-25T02:03:41.577572+00:00",
+   "importance": 56,
+   "rank": 7.63
   },
   {
    "id": "b2dedba80ac8",
@@ -405,7 +435,7 @@
    "social": false,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 54,
-   "rank": 7.68
+   "rank": 7.46
   },
   {
    "id": "7d9619316bc7",
@@ -437,7 +467,7 @@
    "social": false,
    "first_seen": "2026-12-22T20:48:04.363596+00:00",
    "importance": 79,
-   "rank": 7.48
+   "rank": 7.26
   },
   {
    "id": "174f523ca447",
@@ -466,7 +496,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 55,
-   "rank": 7.26
+   "rank": 7.05
   },
   {
    "id": "98836eecf578",
@@ -494,7 +524,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 36,
-   "rank": 7.09
+   "rank": 6.88
   },
   {
    "id": "9b8585fd21a5",
@@ -524,7 +554,7 @@
    "social": false,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 61,
-   "rank": 6.99
+   "rank": 6.79
   },
   {
    "id": "e2857cd951ca",
@@ -569,7 +599,7 @@
    "social": false,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 51,
-   "rank": 6.82
+   "rank": 6.62
   },
   {
    "id": "48035009a576",
@@ -597,7 +627,7 @@
    "social": false,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 6.81
+   "rank": 6.61
   },
   {
    "id": "1327cd11612e",
@@ -629,7 +659,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 81,
-   "rank": 6.73
+   "rank": 6.53
   },
   {
    "id": "197f382ab75b",
@@ -657,7 +687,7 @@
    "social": false,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 38,
-   "rank": 6.59
+   "rank": 6.4
   },
   {
    "id": "486ee76dfa6a",
@@ -685,7 +715,7 @@
    "social": false,
    "first_seen": "2026-12-25T01:02:01.731332+00:00",
    "importance": 40,
-   "rank": 6.31
+   "rank": 6.13
   },
   {
    "id": "c32aa66f4acc",
@@ -713,7 +743,7 @@
    "social": false,
    "first_seen": "2026-12-23T15:51:48.528028+00:00",
    "importance": 60,
-   "rank": 5.96
+   "rank": 5.79
   },
   {
    "id": "a482960eb9cf",
@@ -741,7 +771,7 @@
    "social": false,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 61,
-   "rank": 5.8
+   "rank": 5.63
   },
   {
    "id": "c19e35df4776",
@@ -769,7 +799,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 47,
-   "rank": 5.68
+   "rank": 5.51
   },
   {
    "id": "bda13959410a",
@@ -798,7 +828,7 @@
    "social": false,
    "first_seen": "2026-12-22T21:40:33.656684+00:00",
    "importance": 67,
-   "rank": 5.56
+   "rank": 5.4
   },
   {
    "id": "7b0cf1927164",
@@ -826,7 +856,7 @@
    "social": false,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 45,
-   "rank": 5.51
+   "rank": 5.35
   },
   {
    "id": "2abb7bc6cfaa",
@@ -854,7 +884,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 49,
-   "rank": 5.37
+   "rank": 5.21
   },
   {
    "id": "a1870e2373c7",
@@ -881,7 +911,7 @@
    "social": false,
    "first_seen": "2026-12-24T17:44:37.587760+00:00",
    "importance": 34,
-   "rank": 5.34
+   "rank": 5.18
   },
   {
    "id": "dacf609cfc10",
@@ -918,7 +948,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 70,
-   "rank": 4.99
+   "rank": 4.84
   },
   {
    "id": "88b3db912982",
@@ -947,7 +977,7 @@
    "social": false,
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 65,
-   "rank": 4.9
+   "rank": 4.76
   },
   {
    "id": "343221154256",
@@ -977,7 +1007,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 34,
-   "rank": 4.81
+   "rank": 4.67
   },
   {
    "id": "64b375bd8854",
@@ -1006,7 +1036,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 48,
-   "rank": 4.59
+   "rank": 4.46
   },
   {
    "id": "362e56cbf556",
@@ -1036,7 +1066,7 @@
    "social": false,
    "first_seen": "2026-12-23T22:43:31.875787+00:00",
    "importance": 54,
-   "rank": 4.4
+   "rank": 4.27
   },
   {
    "id": "757030c3cdc1",
@@ -1066,7 +1096,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 72,
-   "rank": 4.32
+   "rank": 4.19
   },
   {
    "id": "dd3de3fd2380",
@@ -1094,7 +1124,7 @@
    "social": false,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 36,
-   "rank": 4.24
+   "rank": 4.12
   },
   {
    "id": "8739160463fa",
@@ -1126,7 +1156,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 57,
-   "rank": 4.23
+   "rank": 4.11
   },
   {
    "id": "edbc085cfb7f",
@@ -1157,7 +1187,7 @@
    "social": false,
    "first_seen": "2026-12-22T16:53:23.775719+00:00",
    "importance": 61,
-   "rank": 4.04
+   "rank": 3.92
   },
   {
    "id": "457d3d659a3b",
@@ -1184,7 +1214,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 34,
-   "rank": 3.91
+   "rank": 3.8
   },
   {
    "id": "fcf28ac78ca8",
@@ -1215,7 +1245,7 @@
    "social": false,
    "first_seen": "2026-12-22T08:13:15.369925+00:00",
    "importance": 68,
-   "rank": 3.82
+   "rank": 3.7
   },
   {
    "id": "356a870eec7f",
@@ -1244,7 +1274,7 @@
    "social": false,
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 59,
-   "rank": 3.8
+   "rank": 3.68
   },
   {
    "id": "1444cc1a61dc",
@@ -1273,7 +1303,7 @@
    "social": false,
    "first_seen": "2026-12-22T19:53:10.990323+00:00",
    "importance": 54,
-   "rank": 3.68
+   "rank": 3.57
   },
   {
    "id": "3547d7b55956",
@@ -1302,7 +1332,7 @@
    "social": false,
    "first_seen": "2026-12-22T17:47:34.527461+00:00",
    "importance": 63,
-   "rank": 3.47
+   "rank": 3.37
   },
   {
    "id": "7b25c025a548",
@@ -1330,7 +1360,7 @@
    "social": false,
    "first_seen": "2026-12-22T11:19:03.497812+00:00",
    "importance": 58,
-   "rank": 3.11
+   "rank": 3.02
   },
   {
    "id": "980f73e4fce9",
@@ -1359,7 +1389,7 @@
    "social": false,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 62,
-   "rank": 3.02
+   "rank": 2.93
   },
   {
    "id": "98c0fae2c9fc",
@@ -1387,7 +1417,7 @@
    "social": false,
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 53,
-   "rank": 2.9
+   "rank": 2.82
   },
   {
    "id": "c10589359d90",
@@ -1415,7 +1445,7 @@
    "social": false,
    "first_seen": "2026-12-23T13:39:29.825628+00:00",
    "importance": 45,
-   "rank": 2.78
+   "rank": 2.7
   },
   {
    "id": "45a5490e7f90",
@@ -1443,7 +1473,7 @@
    "social": false,
    "first_seen": "2026-12-23T20:44:47.352854+00:00",
    "importance": 40,
-   "rank": 2.76
+   "rank": 2.68
   },
   {
    "id": "00c84a0ee50b",
@@ -1473,7 +1503,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 54,
-   "rank": 2.44
+   "rank": 2.36
   },
   {
    "id": "f2567935634b",
@@ -1501,7 +1531,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 40,
-   "rank": 2.26
+   "rank": 2.19
   },
   {
    "id": "cc619dccb392",
@@ -1539,7 +1569,7 @@
    "social": false,
    "first_seen": "2026-12-23T10:26:28.867269+00:00",
    "importance": 41,
-   "rank": 2.2
+   "rank": 2.14
   },
   {
    "id": "a87871ac7a64",
@@ -1567,7 +1597,7 @@
    "social": false,
    "first_seen": "2026-12-22T14:54:12.554062+00:00",
    "importance": 49,
-   "rank": 2.14
+   "rank": 2.08
   },
   {
    "id": "753b8d541fe3",
@@ -1595,7 +1625,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 36,
-   "rank": 2.01
+   "rank": 1.95
   },
   {
    "id": "a4a9d6bd359e",
@@ -1623,7 +1653,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 31,
-   "rank": 1.92
+   "rank": 1.86
   },
   {
    "id": "a34aadf381e6",
@@ -1652,7 +1682,7 @@
    "social": false,
    "first_seen": "2026-12-22T18:53:49.169275+00:00",
    "importance": 34,
-   "rank": 1.9
+   "rank": 1.84
   },
   {
    "id": "6e398b107f88",
@@ -1679,7 +1709,7 @@
    "social": false,
    "first_seen": "2026-12-23T12:18:09.093215+00:00",
    "importance": 34,
-   "rank": 1.84
+   "rank": 1.79
   },
   {
    "id": "fad257c708ee",
@@ -1707,7 +1737,7 @@
    "social": false,
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 39,
-   "rank": 1.72
+   "rank": 1.67
   },
   {
    "id": "1dbf382f5546",
@@ -1735,62 +1765,7 @@
    "social": false,
    "first_seen": "2026-12-22T12:18:47.478292+00:00",
    "importance": 44,
-   "rank": 1.68
-  },
-  {
-   "id": "f77633f1f8b5",
-   "title": "مصر تدرس تخزين الكربون في الآبار البترولية والغازية المستنفدة",
-   "link": "https://www.masrawy.com/news/news_egypt/details/2026/12/22/3097614/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A8%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A2%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%BA%D8%A7%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%86%D9%81%D8%AF%D8%A9",
-   "summary": "وزيرا البترول والبيئة يبحثان تنفيذ مشروع استرشادي لالتقاط ونقل وتخزين الكربون والاستفادة من الآبار المستنفدة وخفض الانبعاثات الصناعية التفاصيل من هنا | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-22T01:41:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 13.0,
-   "plausibility": 45,
-   "why": [
-    "Under consideration: base 45"
-   ],
-   "social": false,
-   "first_seen": "2026-12-22T10:24:47.334334+00:00",
-   "importance": 45,
-   "rank": 1.66
-  },
-  {
-   "id": "1494c023c523",
-   "title": "Egypt to Start Reaping Benefits of El Dabaa Nuclear Plant in Early 2029",
-   "link": "https://english.aawsat.com/business/5355530-egypt-start-reaping-benefits-el-dabaa-nuclear-plant-early-2029",
-   "summary": "Egypt is stepping up preparations to receive nuclear fuel from Russia as it expects to start reaping the benefits of the El Dabaa nuclear power plant in early 2029, Electricity and Renewable Energy ...",
-   "source": "الشرق الأوسط",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-22T01:30:00+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 9.25,
-   "plausibility": 55,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (الشرق الأوسط): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-22T10:24:47.334334+00:00",
-   "importance": 34,
-   "rank": 1.17
+   "rank": 1.63
   }
  ]
 }

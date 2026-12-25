@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T20:14:09.526220+00:00",
- "net": 9,
- "overall": "Overall, outside news is balanced for Egypt's economy.",
+ "updated": "2026-12-25T21:13:44.079609+00:00",
+ "net": 24,
+ "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 63,
+   "stories": 59,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -50,10 +50,10 @@
    "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
    "region": "us",
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
-   "direction": "negative",
-   "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 78,
+   "stories": 76,
    "evidence": [
     {
      "title": "تراجع اليوان مع تصاعد توتر الرقائق بين واشنطن وبكين",
@@ -96,7 +96,7 @@
    "direction": "negative",
    "assessment": "Pressure: hot US inflation keeps Fed rates high for longer.",
    "strength": 100,
-   "stories": 58,
+   "stories": 55,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 107,
+   "stories": 105,
    "evidence": [
     {
      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",

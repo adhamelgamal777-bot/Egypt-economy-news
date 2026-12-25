@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:58:01.444576+00:00",
+ "updated": "2026-12-25T05:56:02.610169+00:00",
  "net": 24,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,11 +10,11 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 76,
+   "stories": 75,
    "evidence": [
     {
      "title": "أسعار الذهب فى السعودية تصعد وسط ترقب قرارات الفيدرالى الأمريكى",
-     "link": "https://www.youm7.com/story/2026/12/25/أسعار-الذهب-فى-السعودية-تصعد-وسط-ترقب-قرارات-الفيدرالى-الأمريكى/7667056",
+     "link": "https://www.youm7.com/story/2026/12/25/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B5%D8%B9%D8%AF-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%89/7667056",
      "source": "اليوم السابع",
      "lang": "ar",
      "published": "2026-12-24T16:00:00+00:00",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 81,
+   "stories": 82,
    "evidence": [
     {
      "title": "الذهب يرتفع عند التسوية لكنه يسجل خسارة للأسبوع الثالث على التوالى",
@@ -73,7 +73,7 @@
     },
     {
      "title": "أسعار الذهب فى السعودية تصعد وسط ترقب قرارات الفيدرالى الأمريكى",
-     "link": "https://www.youm7.com/story/2026/12/25/أسعار-الذهب-فى-السعودية-تصعد-وسط-ترقب-قرارات-الفيدرالى-الأمريكى/7667056",
+     "link": "https://www.youm7.com/story/2026/12/25/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B5%D8%B9%D8%AF-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%89/7667056",
      "source": "اليوم السابع",
      "lang": "ar",
      "published": "2026-12-24T16:00:00+00:00",
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 71,
+   "stories": 70,
    "evidence": [
     {
      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 69,
-   "stories": 11,
+   "strength": 71,
+   "stories": 12,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -147,6 +147,14 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-24T18:52:56+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+     "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "published": "2026-12-25T05:00:09+00:00",
      "signal": "neutral"
     },
     {
@@ -164,14 +172,6 @@
      "lang": "en",
      "published": "2026-12-23T22:23:07+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
-     "link": "https://finance.yahoo.com/economy/policy/articles/trump-xi-extend-u-china-151504766.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-24T07:15:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 127,
+   "stories": 126,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -225,11 +225,11 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 39,
+   "stories": 38,
    "evidence": [
     {
      "title": "UAE 'Spy Sheikh' gives up 49% stake in Trump family's proposed crypto bank, source says",
-     "link": "https://www.msn.com/en-us/money/markets/uae-spy-sheikh-gives-up-49-stake-in-trump-familys-proposed-crypto-bank-source-says/ar-AA2khSFj",
+     "link": "https://www.msn.com/en-us/money/general/uae-spy-sheikh-gives-up-49-stake-in-trump-family-s-proposed-crypto-bank-source-says/ar-AA2khSFj",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-24T13:23:37+00:00",

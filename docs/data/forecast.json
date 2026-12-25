@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T02:57:00.736334+00:00",
+ "updated": "2026-12-25T03:57:00.134959+00:00",
  "window_days": 30,
- "stories_read": 520,
+ "stories_read": 521,
  "items": [
   {
    "key": "interest",
@@ -9,27 +9,35 @@
    "target": "Next CBE rate decision",
    "unit": "%",
    "latest": 20,
-   "previous": 19.0,
-   "forecast": 21.0,
-   "low": 21.0,
-   "high": 22.0,
-   "call": "Hike",
-   "signal": 0.26,
+   "previous": 20.0,
+   "forecast": 20.0,
+   "low": 19.0,
+   "high": 20,
+   "call": "Hold",
+   "signal": 0.122,
    "confidence": "Low to medium",
-   "stories": 7,
+   "stories": 8,
    "reasoning": [
-    "Current rate 20%. Expected: hike of 100 basis points.",
+    "Current rate 20%. Expected: hold.",
     "Inflation's last move was up, which makes a cut less likely.",
-    "News in the last 30 days: 2 stories point up, 1 down, 4 steady (weighted by importance and age). Net signal +0.26 on a -1 to +1 scale."
+    "News in the last 30 days: 2 stories point up, 2 down, 4 steady (weighted by importance and age). Net signal +0.12 on a -1 to +1 scale."
    ],
    "evidence": [
+    {
+     "title": "محافظ البنك المركزي: خفض التضخم يمهد لتراجع أسعار الفائدة بشكل مستدام",
+     "link": "https://www.masrawy.com/news/news_egypt/details/2026/12/24/3098687/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%8A%D9%85%D9%87%D8%AF-%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A8%D8%B4%D9%83%D9%84-%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85",
+     "source": "مصراوي",
+     "published": "2026-12-23T15:35:00+00:00",
+     "dir": "down",
+     "weight": 0.711
+    },
     {
      "title": "محافظ البنك المركزي: قراراتنا مستقلة.. وخفض «الفائدة» في ظل ارتفاع التضخم «كارثة»",
      "link": "https://www.almasryalyoum.com/news/details/4447467",
      "source": "المصري اليوم",
      "published": "2026-12-23T20:31:00+00:00",
      "dir": "down",
-     "weight": 0.669
+     "weight": 0.685
     },
     {
      "title": "من رفع الفائدة إلى الجنيه العربي السعودي.. أبرز محطات \"ساما\" في 2026",
@@ -37,7 +45,7 @@
      "source": "مباشر",
      "published": "2026-12-23T00:03:00+00:00",
      "dir": "up",
-     "weight": 0.639
+     "weight": 0.637
     },
     {
      "title": "الفائدة المرتفعة لا تكبح الغلاء.. هل يدفع الاستثمار الخاص ثمن مواجهة التضخم؟",
@@ -45,7 +53,7 @@
      "source": "مصراوي",
      "published": "2026-12-22T14:05:00+00:00",
      "dir": "up",
-     "weight": 0.596
+     "weight": 0.594
     },
     {
      "title": "\"كايرو كابيتال\": البورصة المصرية ستستفيد من تثبيت سعر الفائدة",
@@ -53,21 +61,13 @@
      "source": "العربية",
      "published": "2026-12-19T19:46:00+00:00",
      "dir": "steady",
-     "weight": 0.478
+     "weight": 0.477
     },
     {
      "title": "بعائد يصل إلى 20%.. شهادات بنك مصر بعد تثبيت الفائدة",
      "link": "https://www.almasryalyoum.com/news/details/4443081",
      "source": "المصري اليوم",
      "published": "2026-12-18T14:46:00+00:00",
-     "dir": "steady",
-     "weight": 0.427
-    },
-    {
-     "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
-     "link": "https://www.egyptindependent.com/egypts-central-bank-issues-its-final-rate-decision-of-2026-amid-inflation-and-price-risks/",
-     "source": "Egypt Independent",
-     "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
      "weight": 0.426
     }
@@ -81,11 +81,11 @@
    "unit": "%",
    "latest": 14.3,
    "previous": 12.699999999999998,
-   "forecast": 15.398682956069313,
-   "low": 14.518156138497039,
-   "high": 16.27920977364159,
+   "forecast": 15.401250888346945,
+   "low": 14.521751243685722,
+   "high": 16.280750533008167,
    "call": "Up",
-   "signal": 0.299,
+   "signal": 0.301,
    "confidence": "Low to medium",
    "stories": 7,
    "reasoning": [
@@ -99,7 +99,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-23T20:31:00+00:00",
      "dir": "up",
-     "weight": 0.669
+     "weight": 0.685
     },
     {
      "title": "مصر تستهدف زيادة النمو الاقتصادي إلى 6.8% بنهاية 2029-2030",
@@ -107,7 +107,7 @@
      "source": "البورصة",
      "published": "2026-12-24T10:02:56+00:00",
      "dir": "up",
-     "weight": 0.619
+     "weight": 0.617
     },
     {
      "title": "مؤشر التضخم المفضل للفيدرالي يرتفع 3.8% في نوفمبر",
@@ -115,7 +115,7 @@
      "source": "سكاي نيوز عربية",
      "published": "2026-12-23T14:13:54+00:00",
      "dir": "up",
-     "weight": 0.522
+     "weight": 0.52
     },
     {
      "title": "الدولار يستقر وسط تراجع نشاط التداول قبيل العطلات",
@@ -123,7 +123,7 @@
      "source": "مباشر",
      "published": "2026-12-21T01:11:00+00:00",
      "dir": "down",
-     "weight": 0.437
+     "weight": 0.436
     },
     {
      "title": "Egypt’s central bank issues its final rate decision of 2026 amid inflation and price risks",
@@ -131,7 +131,7 @@
      "source": "Egypt Independent",
      "published": "2026-12-18T04:11:31+00:00",
      "dir": "steady",
-     "weight": 0.426
+     "weight": 0.425
     },
     {
      "title": "“سى آى كابيتال”: 2027.. عام استعادة القيمة السوقية للأسهم المصرية",
@@ -139,7 +139,7 @@
      "source": "البورصة",
      "published": "2026-12-22T20:41:48+00:00",
      "dir": "down",
-     "weight": 0.169
+     "weight": 0.168
     }
    ],
    "imf": null
@@ -151,11 +151,11 @@
    "unit": "usd",
    "latest": 57570000000,
    "previous": 57500000000.0,
-   "forecast": 57658705050.42817,
-   "low": 57080187070.599434,
-   "high": 58237223030.256905,
+   "forecast": 57658564018.33809,
+   "low": 57079989625.673325,
+   "high": 58237138411.00285,
    "call": "Up",
-   "signal": 0.09,
+   "signal": 0.089,
    "confidence": "Low",
    "stories": 1,
    "reasoning": [
@@ -181,9 +181,9 @@
    "unit": "%",
    "latest": 4.73,
    "previous": 5.0,
-   "forecast": 4.688114525366625,
-   "low": 4.425360335513275,
-   "high": 4.9508687152199755,
+   "forecast": 4.6880264858344,
+   "low": 4.42523708016816,
+   "high": 4.95081589150064,
    "call": "Down",
    "signal": 0.31,
    "confidence": "Low to medium",
@@ -199,7 +199,7 @@
      "source": "الشرق بلومبرغ",
      "published": "2026-12-24T02:45:00+00:00",
      "dir": "up",
-     "weight": 0.737
+     "weight": 0.735
     },
     {
      "title": "مصر تستهدف زيادة النمو الاقتصادي إلى 6.8% بنهاية 2029-2030",
@@ -207,7 +207,7 @@
      "source": "البورصة",
      "published": "2026-12-24T10:02:56+00:00",
      "dir": "up",
-     "weight": 0.619
+     "weight": 0.617
     },
     {
      "title": "تفاصيل البرنامج الوطني للتحول الاقتصادي في مصر 2027-2030",
@@ -215,7 +215,7 @@
      "source": "البورصة",
      "published": "2026-12-24T12:25:06+00:00",
      "dir": "up",
-     "weight": 0.451
+     "weight": 0.449
     },
     {
      "title": "Egypt, UK to establish joint working group on water project financing",
@@ -223,7 +223,7 @@
      "source": "Daily News Egypt",
      "published": "2026-12-20T20:44:03+00:00",
      "dir": "up",
-     "weight": 0.447
+     "weight": 0.445
     },
     {
      "title": "“عمر مهنا”: القطاع الخاص يوفر 80% من فرص العمل",
@@ -231,7 +231,7 @@
      "source": "البورصة",
      "published": "2026-12-19T13:51:46+00:00",
      "dir": "down",
-     "weight": 0.415
+     "weight": 0.414
     },
     {
      "title": "المالية المصرية: تراجع دين أجهزة الموازنة من 96% إلى أقل من 82% من الناتج المحلي",
@@ -239,7 +239,7 @@
      "source": "مباشر",
      "published": "2026-12-20T07:06:00+00:00",
      "dir": "down",
-     "weight": 0.415
+     "weight": 0.414
     }
    ],
    "imf": null
@@ -251,9 +251,9 @@
    "unit": "egp_rate",
    "latest": 53.83,
    "previous": 54.17,
-   "forecast": 53.6447633885384,
-   "low": 52.84340803312304,
-   "high": 54.44611874395376,
+   "forecast": 53.644777821431134,
+   "low": 52.84341669285868,
+   "high": 54.446138950003586,
    "call": "Down",
    "signal": -0.019,
    "confidence": "Low to medium",
@@ -269,7 +269,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-20T09:05:00+00:00",
      "dir": "steady",
-     "weight": 0.446
+     "weight": 0.445
     },
     {
      "title": "بكام الأخضر الآن؟.. آخر تحديث لـ سعر الدولار اليوم الخميس 24 ديسمبر مقابل الجنيه المصري",
@@ -277,7 +277,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-22T02:02:00+00:00",
      "dir": "steady",
-     "weight": 0.389
+     "weight": 0.388
     },
     {
      "title": "استقرار سعر الدولار في بنوك الأهلي ومصر وCIB والإسكندرية عند 54.1 جنيه",
@@ -285,7 +285,7 @@
      "source": "اليوم السابع",
      "published": "2026-12-18T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.371
+     "weight": 0.37
     },
     {
      "title": "بكام الأخضر الآن؟.. آخر تحديث لـ سعر الدولار اليوم الخميس 24 ديسمبر مقابل الجنيه المصري",
@@ -293,7 +293,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T16:00:00+00:00",
      "dir": "steady",
-     "weight": 0.349
+     "weight": 0.348
     },
     {
      "title": "سعر الجنيه الإسترليني يتراجع في أغلب البنوك اليوم الاثنين 21-12-2026",
@@ -301,7 +301,7 @@
      "source": "المال",
      "published": "2026-12-20T04:56:00+00:00",
      "dir": "steady",
-     "weight": 0.341
+     "weight": 0.34
     },
     {
      "title": "سعر الدولار اليوم الأحد في البنوك المصرية.. استقرار صباحي وأعلى سعر 54.43 جنيه",
@@ -309,7 +309,7 @@
      "source": "المصري اليوم",
      "published": "2026-12-19T04:38:00+00:00",
      "dir": "steady",
-     "weight": 0.318
+     "weight": 0.317
     }
    ],
    "imf": null

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:07:33.987689+00:00",
+ "updated": "2026-12-25T08:29:04.062192+00:00",
  "net": 24,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 73,
+   "stories": 72,
    "evidence": [
     {
      "title": "أسعار الذهب فى السعودية تصعد وسط ترقب قرارات الفيدرالى الأمريكى",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 81,
+   "stories": 79,
    "evidence": [
     {
      "title": "الذهب يرتفع عند التسوية لكنه يسجل خسارة للأسبوع الثالث على التوالى",
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 70,
+   "stories": 68,
    "evidence": [
     {
      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 71,
-   "stories": 12,
+   "strength": 69,
+   "stories": 11,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 128,
+   "stories": 129,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 38,
+   "stories": 40,
    "evidence": [
     {
      "title": "UAE 'Spy Sheikh' gives up 49% stake in Trump family's proposed crypto bank, source says",
@@ -233,6 +233,14 @@
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-24T13:23:37+00:00",
+     "signal": "good"
+    },
+    {
+     "title": "مساهمو بنك الإمارات دبي الوطني يصوتون يوم 14 يناير على صفقة شراء حصة بنك دبي الإسلامي",
+     "link": "https://enterpriseam.com/uae-ar/2026/12/25/%d9%85%d8%b3%d8%a7%d9%87%d9%85%d9%88-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d8%a8%d9%8a-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%8a%d8%b5%d9%88%d8%aa%d9%88%d9%86/",
+     "source": "Enterprise",
+     "lang": "ar",
+     "published": "2026-12-24T16:00:00+00:00",
      "signal": "good"
     },
     {
@@ -250,14 +258,6 @@
      "lang": "ar",
      "published": "2026-12-24T03:06:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Saudi Arabia's Umm Al Qura Signs Land Agreement With Foreign Investor for Masar Destination Tower",
-     "link": "https://www.reuters.com/press-releases/umm-al-qura-land-agreement-foreign-investor-masar-destination-tower-2026-12-24/",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-23T18:12:00+00:00",
-     "signal": "good"
     }
    ]
   },

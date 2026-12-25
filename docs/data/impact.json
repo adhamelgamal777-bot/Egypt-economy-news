@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:54:30.846611+00:00",
+ "updated": "2026-12-25T04:58:01.444576+00:00",
  "net": 24,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 75,
+   "stories": 76,
    "evidence": [
+    {
+     "title": "أسعار الذهب فى السعودية تصعد وسط ترقب قرارات الفيدرالى الأمريكى",
+     "link": "https://www.youm7.com/story/2026/12/25/أسعار-الذهب-فى-السعودية-تصعد-وسط-ترقب-قرارات-الفيدرالى-الأمريكى/7667056",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-24T16:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-24T13:07:51+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-     "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-23T20:30:00+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 78,
+   "stories": 81,
    "evidence": [
     {
      "title": "الذهب يرتفع عند التسوية لكنه يسجل خسارة للأسبوع الثالث على التوالى",
@@ -72,19 +72,19 @@
      "signal": "neutral"
     },
     {
+     "title": "أسعار الذهب فى السعودية تصعد وسط ترقب قرارات الفيدرالى الأمريكى",
+     "link": "https://www.youm7.com/story/2026/12/25/أسعار-الذهب-فى-السعودية-تصعد-وسط-ترقب-قرارات-الفيدرالى-الأمريكى/7667056",
+     "source": "اليوم السابع",
+     "lang": "ar",
+     "published": "2026-12-24T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "ارتفاع عوائد السندات الأمريكية مع توقعات التشديد النقدي",
      "link": "https://alborsanews.com/2026/12/24/2015977",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-24T13:07:51+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-     "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-23T20:30:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 40,
+   "stories": 39,
    "evidence": [
     {
      "title": "UAE 'Spy Sheikh' gives up 49% stake in Trump family's proposed crypto bank, source says",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:29:04.062192+00:00",
+ "updated": "2026-12-25T09:21:46.583996+00:00",
  "net": 24,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -12,6 +12,14 @@
    "strength": 100,
    "stories": 72,
    "evidence": [
+    {
+     "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
+     "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-25T08:36:10+00:00",
+     "signal": "bad"
+    },
     {
      "title": "أسعار الذهب فى السعودية تصعد وسط ترقب قرارات الفيدرالى الأمريكى",
      "link": "https://www.youm7.com/story/2026/12/25/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B5%D8%B9%D8%AF-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%89/7667056",
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-24T05:21:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "ارتفاع عوائد السندات الأمريكية مع توقعات التشديد النقدي",
-     "link": "https://alborsanews.com/2026/12/24/2015977",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-24T13:07:51+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 79,
+   "stories": 81,
    "evidence": [
     {
      "title": "الذهب يرتفع عند التسوية لكنه يسجل خسارة للأسبوع الثالث على التوالى",
@@ -99,6 +99,14 @@
    "stories": 68,
    "evidence": [
     {
+     "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
+     "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-25T08:36:10+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
      "link": "https://www.msn.com/en-us/money/top-stocks/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm/ar-AA2khnCL",
      "source": "Reuters",
@@ -121,14 +129,6 @@
      "lang": "ar",
      "published": "2026-12-24T05:21:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "ارتفاع عوائد السندات الأمريكية مع توقعات التشديد النقدي",
-     "link": "https://alborsanews.com/2026/12/24/2015977",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-24T13:07:51+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 69,
-   "stories": 11,
+   "strength": 67,
+   "stories": 10,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 129,
+   "stories": 124,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -272,7 +272,7 @@
    "evidence": [
     {
      "title": "UAE economy set for strong 2027 rebound as non-oil sectors gain momentum",
-     "link": "https://www.msn.com/en-ae/news/other/uae-economy-set-for-strong-2027-rebound-as-non-oil-sectors-gain-momentum/ar-AA2kfrEb",
+     "link": "https://www.khaleejtimes.com/business/uae-economy-set-for-strong-2027-rebound-as-non-oil-sectors-gain-momentum",
      "source": "Khaleej Times",
      "lang": "en",
      "published": "2026-12-23T12:30:00+00:00",

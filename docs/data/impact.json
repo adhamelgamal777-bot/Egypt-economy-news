@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:13:24.989721+00:00",
+ "updated": "2026-12-25T23:11:27.841506+00:00",
  "net": 23,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -96,7 +96,7 @@
    "direction": "negative",
    "assessment": "Pressure: hot US inflation keeps Fed rates high for longer.",
    "strength": 100,
-   "stories": 52,
+   "stories": 51,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 43,
+   "stories": 44,
    "evidence": [
     {
      "title": "5 بنوك تخفض أسعار الريال القطري أمام الجنيه.. وقطر الوطني الأكثر تراجعًا",
@@ -234,6 +234,14 @@
      "lang": "ar",
      "published": "2026-12-24T21:00:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+     "link": "https://www.msn.com/en-us/news/world/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake/ar-AA2klGm8",
+     "source": "Al Jazeera",
+     "lang": "en",
+     "published": "2026-12-25T14:13:39+00:00",
+     "signal": "good"
     },
     {
      "title": "Emirates NBD, EXG and Maroc Telecom each grab majority control while leaving minority holders in place",
@@ -249,14 +257,6 @@
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-24T13:23:37+00:00",
-     "signal": "good"
-    },
-    {
-     "title": "مساهمو بنك الإمارات دبي الوطني يصوتون يوم 14 يناير على صفقة شراء حصة بنك دبي الإسلامي",
-     "link": "https://enterpriseam.com/uae-ar/2026/12/25/%d9%85%d8%b3%d8%a7%d9%87%d9%85%d9%88-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d8%a8%d9%8a-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%8a%d8%b5%d9%88%d8%aa%d9%88%d9%86/",
-     "source": "Enterprise",
-     "lang": "ar",
-     "published": "2026-12-24T16:00:00+00:00",
      "signal": "good"
     }
    ]

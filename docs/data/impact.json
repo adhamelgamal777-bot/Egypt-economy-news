@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:31:56.713380+00:00",
+ "updated": "2026-12-25T14:23:47.060768+00:00",
  "net": 24,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 70,
+   "stories": 69,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 83,
+   "stories": 84,
    "evidence": [
     {
      "title": "تراجع اليوان مع تصاعد توتر الرقائق بين واشنطن وبكين",
@@ -61,6 +61,14 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-25T13:13:59+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "وزيرة الإسكان: مد التسجيل بـ«بيتك في مصر» حتى 31 يناير المقبل",
+     "link": "https://alborsanews.com/2026/12/25/2016106",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-25T14:19:16+00:00",
      "signal": "neutral"
     },
     {
@@ -78,14 +86,6 @@
      "lang": "en",
      "published": "2026-12-24T05:19:07+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "أسعار الذهب فى السعودية تصعد وسط ترقب قرارات الفيدرالى الأمريكى",
-     "link": "https://www.youm7.com/story/2026/12/25/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B5%D8%B9%D8%AF-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%89/7667056",
-     "source": "اليوم السابع",
-     "lang": "ar",
-     "published": "2026-12-24T16:00:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 64,
+   "stories": 63,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 120,
+   "stories": 121,
    "evidence": [
     {
      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",

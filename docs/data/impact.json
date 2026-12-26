@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T08:46:18.038705+00:00",
- "net": -5,
+ "updated": "2026-12-26T09:39:55.528400+00:00",
+ "net": 11,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 40,
+   "stories": 38,
    "evidence": [
+    {
+     "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357033-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%81%D9%8A-2027-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D8%B1%D8%B4",
+     "source": "الشرق الأوسط",
+     "lang": "ar",
+     "published": "2026-12-26T00:30:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
      "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-25T09:47:03+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "الذهب يسجل خسارة أسبوعية ثالثة على التوالي",
-     "link": "https://www.aljazeera.net/ebusiness/2026/12/25/%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%b3%d8%ac%d9%84-%d8%ae%d8%b3%d8%a7%d8%b1%d8%a9-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9%d9%8a%d8%a9-%d8%ab%d8%a7%d9%84%d8%ab%d8%a9-%d8%b9%d9%84%d9%89",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-24T21:21:18+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -50,10 +50,10 @@
    "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
    "region": "us",
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
-   "direction": "negative",
-   "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 63,
+   "stories": 60,
    "evidence": [
     {
      "title": "تراجع اليوان مع تصاعد توتر الرقائق بين واشنطن وبكين",
@@ -96,8 +96,16 @@
    "direction": "negative",
    "assessment": "Pressure: hot US inflation keeps Fed rates high for longer.",
    "strength": 100,
-   "stories": 30,
+   "stories": 29,
    "evidence": [
+    {
+     "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357033-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%81%D9%8A-2027-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D8%B1%D8%B4",
+     "source": "الشرق الأوسط",
+     "lang": "ar",
+     "published": "2026-12-26T00:30:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
      "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
@@ -120,14 +128,6 @@
      "source": "الجزيرة نت",
      "lang": "ar",
      "published": "2026-12-24T21:21:18+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-     "link": "https://www.msn.com/en-us/news/other/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm/ar-AA2khnCL",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-24T05:19:07+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 83,
+   "stories": 81,
    "evidence": [
     {
      "title": "بعد استهداف ناقلات النفط.. وفد عراقي رفيع يصل إلى طهران",
@@ -225,8 +225,16 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 39,
+   "stories": 42,
    "evidence": [
+    {
+     "title": "“جنوب الوادي” تعتزم طرح 9 مناطق للبحث عن البترول والغاز مارس المقبل",
+     "link": "https://alborsanews.com/2026/12/26/2016151",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-26T09:34:49+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "وزير الري يترأس اجتماعي الجمعية العامة العادية للشركة القابضة للري والصرف",
      "link": "https://amwalalghad.com/2026/12/26/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%8a-%d9%8a%d8%aa%d8%b1%d8%a3%d8%b3-%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85/",
@@ -236,28 +244,20 @@
      "signal": "neutral"
     },
     {
-     "title": "السيولة في السعودية تسجل مستوى تاريخيا جديدا",
-     "link": "https://www.independentarabia.com/node/665997/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7",
-     "source": "اندبندنت عربية",
+     "title": "وزير الري يوافق على استثمار أصول شركات الري والصرف بنظام الإيجار أو حق الانتفاع",
+     "link": "https://www.mubasher.info/news/21594967/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A3%D8%B5%D9%88%D9%84-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A-%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D9%81-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A3%D9%88-%D8%AD%D9%82-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%81%D8%A7%D8%B9",
+     "source": "مباشر",
      "lang": "ar",
-     "published": "2026-12-25T06:05:00+00:00",
-     "signal": "neutral"
+     "published": "2026-12-26T01:18:00+00:00",
+     "signal": "good"
     },
     {
-     "title": "3 European Offshore Wind Stocks Worth Watching After Ørsted Hornsea 3 First Power",
-     "link": "https://finance.yahoo.com/energy/articles/3-european-offshore-wind-stocks-001315526.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-25T16:01:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Egypt plans luxury tourism on New Suez City’s 14km waterfront",
-     "link": "https://africa.dailynewsegypt.com/new-suez-city-waterfront-plan/",
-     "source": "Daily News Egypt",
-     "lang": "en",
-     "published": "2026-12-25T14:47:00+00:00",
-     "signal": "neutral"
+     "title": "“القابضة للري” توافق على استثمار الأصول المملوكة للشركات التابعة",
+     "link": "https://alborsanews.com/2026/12/26/2016145",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-26T09:20:03+00:00",
+     "signal": "good"
     }
    ]
   },
@@ -267,9 +267,17 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 55,
-   "stories": 6,
+   "strength": 58,
+   "stories": 7,
    "evidence": [
+    {
+     "title": "Saudi Arabia scraps tourist visas' profession requirement for GCC residents",
+     "link": "https://www.msn.com/en-ae/news/world/saudi-arabia-scraps-tourist-visas-profession-requirement-for-gcc-residents/ar-AA2klZWO",
+     "source": "Khaleej Times",
+     "lang": "en",
+     "published": "2026-12-25T21:24:32+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "300 يوم من الحرب على إيران.. كيف تعيد اقتصادات الخليج رسم خريطة التنويع؟",
      "link": "https://www.aljazeera.net/ebusiness/2026/12/25/300-%d9%8a%d9%88%d9%85-%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%83%d9%8a%d9%81-%d8%aa%d8%b9%d9%8a%d8%af",
@@ -292,14 +300,6 @@
      "source": "Khaleej Times",
      "lang": "en",
      "published": "2026-12-23T12:30:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "هل يقضي الذكاء الاصطناعي على الوظائف التي نجحنا في توطينها؟",
-     "link": "https://www.msn.com/ar-sa/technology/tech-companies/%D9%87%D9%84-%D9%8A%D9%82%D8%B6%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%A7%D9%84%D8%AA%D9%8A-%D9%86%D8%AC%D8%AD%D9%86%D8%A7-%D9%81%D9%8A-%D8%AA%D9%88%D8%B7%D9%8A%D9%86%D9%87%D8%A7/ar-AA2kgvsk",
-     "source": "الاقتصادية",
-     "lang": "ar",
-     "published": "2026-12-24T04:05:11+00:00",
      "signal": "neutral"
     }
    ]

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T23:11:27.841506+00:00",
- "net": 23,
- "overall": "Overall, outside news is supportive for Egypt's economy.",
+ "updated": "2026-12-26T00:06:35.764162+00:00",
+ "net": 8,
+ "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 55,
+   "stories": 51,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -50,10 +50,10 @@
    "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
    "region": "us",
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "direction": "negative",
+   "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 76,
+   "stories": 75,
    "evidence": [
     {
      "title": "تراجع اليوان مع تصاعد توتر الرقائق بين واشنطن وبكين",
@@ -96,7 +96,7 @@
    "direction": "negative",
    "assessment": "Pressure: hot US inflation keeps Fed rates high for longer.",
    "strength": 100,
-   "stories": 51,
+   "stories": 48,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "positive",
    "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 69,
-   "stories": 11,
+   "strength": 71,
+   "stories": 12,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -158,19 +158,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Report: Carmakers Doubt Canada Car Tariff Will Double",
+     "link": "https://finance.yahoo.com/economy/policy/articles/report-carmakers-doubt-canada-car-225000782.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-25T14:50:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
      "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
      "source": "Financial Times",
      "lang": "en",
      "published": "2026-12-25T05:00:09+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "تركيا تبدأ إجراءات التخلي عن ملكية منظومة \"إس-400\" الروسية",
-     "link": "https://www.skynewsarabia.com/world/1913372-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AE%D9%84%D9%8A-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-24T10:43:23+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 104,
+   "stories": 100,
    "evidence": [
     {
      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
@@ -267,8 +267,8 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 83,
-   "stories": 11,
+   "strength": 81,
+   "stories": 10,
    "evidence": [
     {
      "title": "300 يوم من الحرب على إيران.. كيف تعيد اقتصادات الخليج رسم خريطة التنويع؟",

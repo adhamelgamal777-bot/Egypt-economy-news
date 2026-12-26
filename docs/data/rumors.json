@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:39:55.528400+00:00",
+ "updated": "2026-12-26T10:38:55.521551+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,8 +85,37 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 38,
+ "count": 40,
  "stories": [
+  {
+   "id": "c68f93508de5",
+   "title": "غلاء المعيشة يعيد توجيه إنفاق البريطانيين في موسم التخفيضات",
+   "link": "https://alborsanews.com/2026/12/26/2016153",
+   "summary": "يتجه البريطانيون بصورةٍ متزايدةٍ إلى استغلال تخفيضات ما بعد عيد الميلاد المعروفة بـ”بوكسنج داي” لشراء السلع الأساسية والاحتياجات اليومية، بدلًا من المنتجات مرتفعة الثمن، في ظل استمرار ضغوط تكاليف المعيشة وارتفاع أسعار الوقود والرهن العقاري وفواتير الطاقة. وأظهرت دراسةٌ أجرتها شركة “باركليز” البريطانية للخدمات المصرفية والمالية، أن 38% من المتسوقين يخططون لشراء مواد البقالة بأسعارٍ […] المقال غلاء ",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-26T09:43:15+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 18.37,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-26T10:38:55.521551+00:00",
+   "importance": 57,
+   "rank": 17.88
+  },
   {
    "id": "8d819e09a6d0",
    "title": "“جنوب الوادي” تعتزم طرح 9 مناطق للبحث عن البترول والغاز مارس المقبل",
@@ -115,7 +144,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 17.18
+   "rank": 16.7
   },
   {
    "id": "812bb56d5576",
@@ -145,7 +174,35 @@
    "social": false,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 71,
-   "rank": 13.14
+   "rank": 12.77
+  },
+  {
+   "id": "89b232a36f9a",
+   "title": "“الشراء الموحد” تعتزم تطبيق منظومة إلكترونية للتنبؤ بالاحتياجات الطبية مسبقًا",
+   "link": "https://alborsanews.com/2026/12/26/2016155",
+   "summary": "تستعد الهيئة المصرية للشراء الموحد والإمداد والتموين الطبي وإدارة التكنولوجيا الطبية لبدء تطبيق منظومةٍ إلكترونيةٍ للتنبؤ بالاحتياجات الطبية والموازنة؛ بما يتيح للجهات الصحية تحديد احتياجاتها المستقبلية مسبقًا، ووضع خططٍ معتمدةٍ لتأمين احتياجاتها خلال الأعوام المقبلة، بما يضمن استدامة سلاسل الإمداد الطبي. وقال هشام ستيت، رئيس الهيئة، خلال كلمته في المؤتمر العلمي الثامن للإدارة المركزية لمعامل […] ",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-26T09:56:41+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 10.9,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-26T10:38:55.521551+00:00",
+   "importance": 39,
+   "rank": 10.68
   },
   {
    "id": "71a2c60b5f2a",
@@ -176,7 +233,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 68,
-   "rank": 10.42
+   "rank": 10.13
   },
   {
    "id": "cc6c3b7d24b2",
@@ -206,7 +263,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 78,
-   "rank": 8.35
+   "rank": 8.11
   },
   {
    "id": "9f9e45a01656",
@@ -235,7 +292,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 51,
-   "rank": 6.76
+   "rank": 6.57
   },
   {
    "id": "2f73a175182e",
@@ -262,7 +319,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 52,
-   "rank": 5.84
+   "rank": 5.67
   },
   {
    "id": "3b6ec9023813",
@@ -289,7 +346,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 45,
-   "rank": 5.52
+   "rank": 5.36
   },
   {
    "id": "0533a578eece",
@@ -319,7 +376,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 61,
-   "rank": 5.14
+   "rank": 5.0
   },
   {
    "id": "2761d436d961",
@@ -349,7 +406,7 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 57,
-   "rank": 4.68
+   "rank": 4.55
   },
   {
    "id": "759924d3963a",
@@ -378,7 +435,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 54,
-   "rank": 4.15
+   "rank": 4.04
   },
   {
    "id": "83d6d0117eec",
@@ -408,7 +465,7 @@
    "social": false,
    "first_seen": "2026-12-25T01:02:01.731332+00:00",
    "importance": 56,
-   "rank": 4.06
+   "rank": 3.95
   },
   {
    "id": "7a9c276114c5",
@@ -437,7 +494,7 @@
    "social": false,
    "first_seen": "2026-12-25T16:18:40.932961+00:00",
    "importance": 43,
-   "rank": 3.73
+   "rank": 3.62
   },
   {
    "id": "0a9cb51dd107",
@@ -465,7 +522,7 @@
    "social": false,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 45,
-   "rank": 3.7
+   "rank": 3.6
   },
   {
    "id": "7860ae73129f",
@@ -495,7 +552,7 @@
    "social": false,
    "first_seen": "2026-12-25T02:03:41.577572+00:00",
    "importance": 61,
-   "rank": 3.49
+   "rank": 3.39
   },
   {
    "id": "a167c06f2ffb",
@@ -523,7 +580,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 48,
-   "rank": 3.45
+   "rank": 3.35
   },
   {
    "id": "b438ecbbe2ee",
@@ -551,7 +608,7 @@
    "social": false,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 47,
-   "rank": 3.36
+   "rank": 3.26
   },
   {
    "id": "61836a52181a",
@@ -581,7 +638,7 @@
    "social": false,
    "first_seen": "2026-12-23T16:52:51.114253+00:00",
    "importance": 63,
-   "rank": 3.33
+   "rank": 3.24
   },
   {
    "id": "9c373f182d45",
@@ -609,7 +666,7 @@
    "social": false,
    "first_seen": "2026-12-25T10:24:11.855583+00:00",
    "importance": 41,
-   "rank": 3.26
+   "rank": 3.16
   },
   {
    "id": "10a9be24dbc5",
@@ -637,7 +694,7 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 36,
-   "rank": 3.08
+   "rank": 3.0
   },
   {
    "id": "20de0128cfbe",
@@ -665,7 +722,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 3.0
+   "rank": 2.91
   },
   {
    "id": "b2dedba80ac8",
@@ -694,7 +751,7 @@
    "social": false,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 54,
-   "rank": 2.99
+   "rank": 2.91
   },
   {
    "id": "76140178680a",
@@ -723,7 +780,7 @@
    "social": false,
    "first_seen": "2026-12-25T02:54:24.239087+00:00",
    "importance": 43,
-   "rank": 2.85
+   "rank": 2.77
   },
   {
    "id": "7f52ad55da02",
@@ -751,7 +808,7 @@
    "social": false,
    "first_seen": "2026-12-25T10:24:11.855583+00:00",
    "importance": 37,
-   "rank": 2.84
+   "rank": 2.76
   },
   {
    "id": "174f523ca447",
@@ -780,7 +837,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 55,
-   "rank": 2.83
+   "rank": 2.75
   },
   {
    "id": "98836eecf578",
@@ -808,7 +865,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 36,
-   "rank": 2.76
+   "rank": 2.69
   },
   {
    "id": "ef33fbf51d20",
@@ -836,7 +893,7 @@
    "social": false,
    "first_seen": "2026-12-25T14:23:47.060768+00:00",
    "importance": 33,
-   "rank": 2.76
+   "rank": 2.68
   },
   {
    "id": "9b8585fd21a5",
@@ -866,7 +923,7 @@
    "social": false,
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 61,
-   "rank": 2.72
+   "rank": 2.65
   },
   {
    "id": "e2857cd951ca",
@@ -898,7 +955,7 @@
    "social": false,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 51,
-   "rank": 2.66
+   "rank": 2.58
   },
   {
    "id": "48035009a576",
@@ -926,7 +983,7 @@
    "social": false,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 59,
-   "rank": 2.65
+   "rank": 2.58
   },
   {
    "id": "197f382ab75b",
@@ -954,7 +1011,7 @@
    "social": false,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 38,
-   "rank": 2.57
+   "rank": 2.5
   },
   {
    "id": "486ee76dfa6a",
@@ -982,7 +1039,7 @@
    "social": false,
    "first_seen": "2026-12-25T01:02:01.731332+00:00",
    "importance": 40,
-   "rank": 2.46
+   "rank": 2.39
   },
   {
    "id": "c19e35df4776",
@@ -1010,7 +1067,7 @@
    "social": false,
    "first_seen": "2026-12-23T18:53:35.873482+00:00",
    "importance": 47,
-   "rank": 2.21
+   "rank": 2.15
   },
   {
    "id": "7b0cf1927164",
@@ -1038,7 +1095,7 @@
    "social": false,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 45,
-   "rank": 2.15
+   "rank": 2.09
   },
   {
    "id": "2abb7bc6cfaa",
@@ -1066,7 +1123,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 49,
-   "rank": 2.09
+   "rank": 2.03
   },
   {
    "id": "a1870e2373c7",
@@ -1093,7 +1150,7 @@
    "social": false,
    "first_seen": "2026-12-24T17:44:37.587760+00:00",
    "importance": 34,
-   "rank": 2.08
+   "rank": 2.02
   },
   {
    "id": "343221154256",
@@ -1123,7 +1180,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 34,
-   "rank": 1.87
+   "rank": 1.82
   },
   {
    "id": "dd3de3fd2380",
@@ -1151,7 +1208,7 @@
    "social": false,
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 36,
-   "rank": 1.65
+   "rank": 1.61
   },
   {
    "id": "457d3d659a3b",
@@ -1178,7 +1235,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 34,
-   "rank": 1.53
+   "rank": 1.48
   }
  ]
 }

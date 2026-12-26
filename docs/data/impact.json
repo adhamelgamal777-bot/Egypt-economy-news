@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T09:39:55.528400+00:00",
- "net": 11,
- "overall": "Overall, outside news is balanced for Egypt's economy.",
+ "updated": "2026-12-26T10:38:55.521551+00:00",
+ "net": 16,
+ "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 38,
+   "stories": 35,
    "evidence": [
     {
      "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
@@ -50,10 +50,10 @@
    "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
    "region": "us",
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "direction": "positive",
+   "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
    "strength": 100,
-   "stories": 60,
+   "stories": 58,
    "evidence": [
     {
      "title": "تراجع اليوان مع تصاعد توتر الرقائق بين واشنطن وبكين",
@@ -96,7 +96,7 @@
    "direction": "negative",
    "assessment": "Pressure: hot US inflation keeps Fed rates high for longer.",
    "strength": 100,
-   "stories": 29,
+   "stories": 30,
    "evidence": [
     {
      "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-sounds-alarm-investors-100802391.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-26T02:08:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
      "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-25T11:10:06+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الذهب يسجل خسارة أسبوعية ثالثة على التوالي",
-     "link": "https://www.aljazeera.net/ebusiness/2026/12/25/%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%b3%d8%ac%d9%84-%d8%ae%d8%b3%d8%a7%d8%b1%d8%a9-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9%d9%8a%d8%a9-%d8%ab%d8%a7%d9%84%d8%ab%d8%a9-%d8%b9%d9%84%d9%89",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-24T21:21:18+00:00",
      "signal": "neutral"
     }
    ]
@@ -136,10 +136,10 @@
    "channel": "US trade policy and tariffs → Egypt's exports",
    "region": "us",
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
-   "direction": "positive",
-   "assessment": "Supportive: calmer trade policy helps global demand and Egypt's export orders.",
-   "strength": 69,
-   "stories": 11,
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "strength": 47,
+   "stories": 10,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 81,
+   "stories": 79,
    "evidence": [
     {
      "title": "بعد استهداف ناقلات النفط.. وفد عراقي رفيع يصل إلى طهران",
@@ -267,9 +267,17 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 58,
-   "stories": 7,
+   "strength": 61,
+   "stories": 8,
    "evidence": [
+    {
+     "title": "Companies from Qatar, Turkey and Egypt to build $26bn Damascus Gateway project",
+     "link": "https://www.msn.com/en-ae/money/news/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/ar-AA2kmF6h",
+     "source": "The National",
+     "lang": "en",
+     "published": "2026-12-26T01:57:17+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Saudi Arabia scraps tourist visas' profession requirement for GCC residents",
      "link": "https://www.msn.com/en-ae/news/world/saudi-arabia-scraps-tourist-visas-profession-requirement-for-gcc-residents/ar-AA2klZWO",
@@ -292,14 +300,6 @@
      "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-24T17:44:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "UAE economy set for strong 2027 rebound as non-oil sectors gain momentum",
-     "link": "https://www.khaleejtimes.com/business/uae-economy-set-for-strong-2027-rebound-as-non-oil-sectors-gain-momentum",
-     "source": "Khaleej Times",
-     "lang": "en",
-     "published": "2026-12-23T12:30:00+00:00",
      "signal": "neutral"
     }
    ]

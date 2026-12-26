@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:56:49.268020+00:00",
+ "updated": "2026-12-26T07:56:37.469283+00:00",
  "net": -5,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 44,
+   "stories": 42,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -37,11 +37,11 @@
      "signal": "neutral"
     },
     {
-     "title": "أسعار الذهب فى السعودية تستقر وسط ترقب اتجاهات الفيدرالي الأمريكي",
-     "link": "https://www.youm7.com/story/2026/12/26/أسعار-الذهب-فى-السعودية-تستقر-وسط-ترقب-اتجاهات-الفيدرالي-الأمريكي/7668628",
-     "source": "اليوم السابع",
+     "title": "الذهب يسجل خسارة أسبوعية ثالثة على التوالي",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/25/%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%b3%d8%ac%d9%84-%d8%ae%d8%b3%d8%a7%d8%b1%d8%a9-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9%d9%8a%d8%a9-%d8%ab%d8%a7%d9%84%d8%ab%d8%a9-%d8%b9%d9%84%d9%89",
+     "source": "الجزيرة نت",
      "lang": "ar",
-     "published": "2026-12-24T16:00:00+00:00",
+     "published": "2026-12-24T21:21:18+00:00",
      "signal": "neutral"
     }
    ]
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 67,
+   "stories": 65,
    "evidence": [
     {
      "title": "تراجع اليوان مع تصاعد توتر الرقائق بين واشنطن وبكين",
@@ -96,7 +96,7 @@
    "direction": "negative",
    "assessment": "Pressure: hot US inflation keeps Fed rates high for longer.",
    "strength": 100,
-   "stories": 35,
+   "stories": 33,
    "evidence": [
     {
      "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "الذهب يسجل خسارة أسبوعية ثالثة على التوالي",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/25/%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%b3%d8%ac%d9%84-%d8%ae%d8%b3%d8%a7%d8%b1%d8%a9-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9%d9%8a%d8%a9-%d8%ab%d8%a7%d9%84%d8%ab%d8%a9-%d8%b9%d9%84%d9%89",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-24T21:21:18+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
      "link": "https://www.msn.com/en-us/news/other/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm/ar-AA2khnCL",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-24T05:19:07+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-24T00:06:52+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 88,
+   "stories": 85,
    "evidence": [
     {
      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
@@ -190,14 +190,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-25T11:10:06+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الذهب يرتفع عند التسوية لكنه يسجل خسارة للأسبوع الثالث على التوالى",
-     "link": "https://alborsanews.com/2026/12/24/2016070",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-24T21:21:18+00:00",
      "signal": "neutral"
     },
     {
@@ -214,6 +206,14 @@
      "source": "مصراوي",
      "lang": "ar",
      "published": "2026-12-24T22:45:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
+     "link": "https://alborsanews.com/2026/12/24/2016044",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-24T18:52:56+00:00",
      "signal": "neutral"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:12:58.443637+00:00",
+ "updated": "2026-12-26T23:06:15.874592+00:00",
  "net": 26,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 45,
-   "stories": 9,
+   "strength": 42,
+   "stories": 8,
    "evidence": [
     {
      "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
@@ -193,6 +193,14 @@
      "signal": "neutral"
     },
     {
+     "title": "How China’s Electrostate Gamble Turned an Oil Crisis Into Leverage",
+     "link": "https://finance.yahoo.com/energy/articles/china-electrostate-gamble-turned-oil-220000138.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-26T14:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "ماذا حدث في الأسواق العالمية للذهب والدولار والنفط بنهاية الأسبوع؟",
      "link": "https://www.masrawy.com/news/news_economy/details/2026/12/26/3099617/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-",
      "source": "مصراوي",
@@ -207,14 +215,6 @@
      "lang": "ar",
      "published": "2026-12-25T21:33:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Kenya joins a burgeoning club of African oil producers",
-     "link": "https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers",
-     "source": "The Economist",
-     "lang": "en",
-     "published": "2026-12-26T08:37:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 35,
+   "stories": 34,
    "evidence": [
     {
      "title": "“جنوب الوادي” تعتزم طرح 9 مناطق للبحث عن البترول والغاز مارس المقبل",

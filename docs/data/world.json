@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T20:06:31.610954+00:00",
+ "updated": "2026-12-27T20:42:22.473387+00:00",
  "title": "World economy",
- "count": 148,
+ "count": 149,
  "stories": [
   {
    "id": "4175d68bb0a8",
@@ -24,7 +24,7 @@
    "base": 25.25,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 68,
-   "rank": 16.32
+   "rank": 16.04
   },
   {
    "id": "b855c9d80651",
@@ -49,7 +49,7 @@
    "base": 20.0,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 60,
-   "rank": 15.43
+   "rank": 15.16
   },
   {
    "id": "2e1f3b537340",
@@ -72,7 +72,7 @@
    "base": 18.37,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 57,
-   "rank": 14.81
+   "rank": 14.56
   },
   {
    "id": "2dda75162ef4",
@@ -95,7 +95,7 @@
    "base": 19.2,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 58,
-   "rank": 12.49
+   "rank": 12.27
   },
   {
    "id": "6d3796e181b8",
@@ -118,7 +118,7 @@
    "base": 15.5,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 51,
-   "rank": 10.4
+   "rank": 10.22
   },
   {
    "id": "d7fe5a288316",
@@ -142,7 +142,7 @@
    "base": 23.5,
    "first_seen": "2026-12-27T01:58:12.069817+00:00",
    "importance": 66,
-   "rank": 9.92
+   "rank": 9.75
   },
   {
    "id": "b398b74cb396",
@@ -164,7 +164,7 @@
    "base": 15.25,
    "first_seen": "2026-12-27T05:46:41.347634+00:00",
    "importance": 50,
-   "rank": 9.65
+   "rank": 9.48
   },
   {
    "id": "c9da9dae411d",
@@ -186,7 +186,7 @@
    "base": 20.0,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 60,
-   "rank": 9.44
+   "rank": 9.27
   },
   {
    "id": "a7d949e50d2c",
@@ -210,7 +210,7 @@
    "base": 20.0,
    "first_seen": "2026-12-27T04:52:37.668066+00:00",
    "importance": 60,
-   "rank": 8.88
+   "rank": 8.73
   },
   {
    "id": "4d3a3c1d6fa0",
@@ -232,7 +232,29 @@
    "base": 10.9,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 39,
-   "rank": 8.75
+   "rank": 8.6
+  },
+  {
+   "id": "780bdb0f4828",
+   "title": "Will China Hit US With New Tariffs After Trade Probe Verdict?",
+   "link": "https://finance.yahoo.com/economy/policy/articles/china-hit-us-tariffs-trade-195824309.html",
+   "summary": "China withheld its US trade probe findings days after extending the truce. A similar case cost Taiwan 12 tariff breaks.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-27T11:59:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.0,
+   "first_seen": "2026-12-27T20:42:22.473387+00:00",
+   "importance": 39,
+   "rank": 8.55
   },
   {
    "id": "93992b24764a",
@@ -254,7 +276,7 @@
    "base": 14.5,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 48,
-   "rank": 8.59
+   "rank": 8.45
   },
   {
    "id": "5c9127f0eb17",
@@ -276,7 +298,7 @@
    "base": 12.05,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 42,
-   "rank": 8.46
+   "rank": 8.31
   },
   {
    "id": "eb67a3cc181b",
@@ -298,7 +320,7 @@
    "base": 20.1,
    "first_seen": "2026-12-26T13:25:20.613052+00:00",
    "importance": 60,
-   "rank": 8.03
+   "rank": 7.89
   },
   {
    "id": "9282ecb207a2",
@@ -320,7 +342,7 @@
    "base": 11.0,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 39,
-   "rank": 7.56
+   "rank": 7.43
   },
   {
    "id": "9f44d96d469c",
@@ -343,7 +365,7 @@
    "base": 16.0,
    "first_seen": "2026-12-27T05:46:41.347634+00:00",
    "importance": 52,
-   "rank": 7.1
+   "rank": 6.98
   },
   {
    "id": "cd0ca6871cfd",
@@ -366,7 +388,7 @@
    "base": 22.81,
    "first_seen": "2026-12-26T08:46:18.038705+00:00",
    "importance": 65,
-   "rank": 6.42
+   "rank": 6.31
   },
   {
    "id": "bc47dfa096a1",
@@ -388,7 +410,7 @@
    "base": 15.0,
    "first_seen": "2026-12-26T23:06:15.874592+00:00",
    "importance": 49,
-   "rank": 6.29
+   "rank": 6.18
   },
   {
    "id": "754976018388",
@@ -413,7 +435,7 @@
    "base": 36.77,
    "first_seen": "2026-12-25T13:31:56.713380+00:00",
    "importance": 81,
-   "rank": 5.67
+   "rank": 5.57
   },
   {
    "id": "615d422fc87e",
@@ -437,7 +459,7 @@
    "base": 22.5,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 64,
-   "rank": 5.65
+   "rank": 5.56
   },
   {
    "id": "cd9e43f0ead1",
@@ -459,7 +481,7 @@
    "base": 13.0,
    "first_seen": "2026-12-27T01:58:12.069817+00:00",
    "importance": 45,
-   "rank": 5.45
+   "rank": 5.35
   },
   {
    "id": "7a0a3901db4d",
@@ -481,7 +503,7 @@
    "base": 13.45,
    "first_seen": "2026-12-27T06:55:48.433331+00:00",
    "importance": 46,
-   "rank": 5.34
+   "rank": 5.25
   },
   {
    "id": "68eff95c7b96",
@@ -503,7 +525,7 @@
    "base": 18.5,
    "first_seen": "2026-12-27T00:59:37.610190+00:00",
    "importance": 57,
-   "rank": 5.34
+   "rank": 5.25
   },
   {
    "id": "4a0efe7c5374",
@@ -525,7 +547,7 @@
    "base": 13.45,
    "first_seen": "2026-12-26T19:38:52.665949+00:00",
    "importance": 46,
-   "rank": 5.17
+   "rank": 5.08
   },
   {
    "id": "5706691d16b7",
@@ -547,7 +569,7 @@
    "base": 7.55,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 29,
-   "rank": 5.12
+   "rank": 5.03
   },
   {
    "id": "9ed0cdca2127",
@@ -570,7 +592,7 @@
    "base": 17.65,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 55,
-   "rank": 5.01
+   "rank": 4.92
   },
   {
    "id": "a72dcf6ca171",
@@ -594,7 +616,7 @@
    "base": 25.88,
    "first_seen": "2026-12-25T11:17:36.742846+00:00",
    "importance": 69,
-   "rank": 5.0
+   "rank": 4.91
   },
   {
    "id": "c4ef0ae28c8a",
@@ -617,7 +639,7 @@
    "base": 22.02,
    "first_seen": "2026-12-25T16:18:40.932961+00:00",
    "importance": 63,
-   "rank": 4.9
+   "rank": 4.82
   },
   {
    "id": "74e2af1ff42b",
@@ -639,29 +661,7 @@
    "base": 14.5,
    "first_seen": "2026-12-27T00:59:37.610190+00:00",
    "importance": 48,
-   "rank": 4.62
-  },
-  {
-   "id": "7b9ab1eef2a9",
-   "title": "قادة يغيبون في 2027.. مطارد دولي وعازف بحقيبة نووية وسيدة خزائن أوروبا",
-   "link": "https://www.aljazeera.net/politics/2026/12/27/%d9%82%d8%a7%d8%af%d8%a9-%d9%8a%d8%ba%d9%8a%d8%a8%d9%88%d9%86-%d9%81%d9%8a-2027-%d9%85%d8%b7%d8%a7%d8%b1%d8%af-%d8%af%d9%88%d9%84%d9%8a-%d9%88%d8%b9%d8%a7%d8%b2%d9%81",
-   "summary": "وفي 16 مايو/أيار المقبل، سيكون السيد الرئيس قضى ليلته الثانية خارج الجناح الشرقي من القصر، ولن يتلقى موجز الاستخبارات والأمن بالصالون الذهبي صباحاً، ولن يستقبل على الأرجح مكالمة من ترمب أو بوتين.",
-   "source": "الجزيرة نت",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-26T23:56:00+00:00",
-   "sources": [
-    "الجزيرة نت"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.8,
-   "first_seen": "2026-12-27T09:41:25.463914+00:00",
-   "importance": 30,
-   "rank": 4.36
+   "rank": 4.54
   },
   {
    "id": "93bf0ce38e09",
@@ -715,6 +715,28 @@
    "rank": 4.29
   },
   {
+   "id": "7b9ab1eef2a9",
+   "title": "قادة يغيبون في 2027.. مطارد دولي وعازف بحقيبة نووية وسيدة خزائن أوروبا",
+   "link": "https://www.aljazeera.net/politics/2026/12/27/%d9%82%d8%a7%d8%af%d8%a9-%d9%8a%d8%ba%d9%8a%d8%a8%d9%88%d9%86-%d9%81%d9%8a-2027-%d9%85%d8%b7%d8%a7%d8%b1%d8%af-%d8%af%d9%88%d9%84%d9%8a-%d9%88%d8%b9%d8%a7%d8%b2%d9%81",
+   "summary": "وفي 16 مايو/أيار المقبل، سيكون السيد الرئيس قضى ليلته الثانية خارج الجناح الشرقي من القصر، ولن يتلقى موجز الاستخبارات والأمن بالصالون الذهبي صباحاً، ولن يستقبل على الأرجح مكالمة من ترمب أو بوتين.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-26T23:56:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.8,
+   "first_seen": "2026-12-27T09:41:25.463914+00:00",
+   "importance": 30,
+   "rank": 4.28
+  },
+  {
    "id": "37d003cdae89",
    "title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-heading-worst-since-2013-152000475.html",
@@ -736,7 +758,7 @@
    "base": 24.5,
    "first_seen": "2026-12-25T18:11:06.958957+00:00",
    "importance": 67,
-   "rank": 4.24
+   "rank": 4.16
   },
   {
    "id": "d1cac0842ca7",
@@ -758,7 +780,7 @@
    "base": 12.75,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 44,
-   "rank": 4.22
+   "rank": 4.15
   },
   {
    "id": "971e668afdb7",
@@ -781,51 +803,7 @@
    "base": 30.46,
    "first_seen": "2026-12-25T01:02:01.731332+00:00",
    "importance": 75,
-   "rank": 4.21
-  },
-  {
-   "id": "968ff7dd7e0c",
-   "title": "سوق النفط في 2027.. \"أوبك\" تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات النفطية",
-   "link": "https://asharqbusiness.com/power/160882/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%81%D8%B7-2027-%D8%A3%D9%88%D8%A8%D9%83-%D8%AA%D8%B4%D9%83%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B6-%D9%88%D8%B4%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA/",
-   "summary": "تقدر \"أوبك\" ارتفاع الطلب على النفط الخام من دول تحالف \"أوبك+\"، الذي تقوده السعودية وروسيا، بنحو 1.8 مليون برميل يومياً خلال 2027، ليبلغ 43.9 مليون برميل يومياً، ما يعكس رؤية المنظمة الأكثر تفاؤلاً ...",
-   "source": "الشرق بلومبرغ",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-25T21:33:00+00:00",
-   "sources": [
-    "الشرق بلومبرغ"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.0,
-   "first_seen": "2026-12-26T12:13:26.772595+00:00",
-   "importance": 52,
-   "rank": 4.17
-  },
-  {
-   "id": "3ca6c5896e54",
-   "title": "خمسة مخاطر قد تهز الاقتصاد العالمي في 2027 - مقال في الغارديان",
-   "link": "https://www.bbc.com/arabic/articles/cq8rrj003x12o",
-   "summary": ": تتناول جولة الصحافة أبرز التحديات التي تواجه الاقتصاد العالمي في 2027، وكيف أفقدنا الهوس بالإنتاجية متعة الفراغ، والمخاطر الصحية للتناوب بين العمل ليلاً ونهاراً.",
-   "source": "BBC",
-   "lang": "ar",
-   "topics": [
-    "World growth"
-   ],
-   "published": "2026-12-26T01:33:00+00:00",
-   "sources": [
-    "BBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.2,
-   "first_seen": "2026-12-26T11:37:07.485516+00:00",
-   "importance": 48,
-   "rank": 4.15
+   "rank": 4.13
   },
   {
    "id": "2e8c16d423f4",
@@ -852,6 +830,50 @@
    "rank": 4.11
   },
   {
+   "id": "968ff7dd7e0c",
+   "title": "سوق النفط في 2027.. \"أوبك\" تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات النفطية",
+   "link": "https://asharqbusiness.com/power/160882/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%81%D8%B7-2027-%D8%A3%D9%88%D8%A8%D9%83-%D8%AA%D8%B4%D9%83%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B6-%D9%88%D8%B4%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA/",
+   "summary": "تقدر \"أوبك\" ارتفاع الطلب على النفط الخام من دول تحالف \"أوبك+\"، الذي تقوده السعودية وروسيا، بنحو 1.8 مليون برميل يومياً خلال 2027، ليبلغ 43.9 مليون برميل يومياً، ما يعكس رؤية المنظمة الأكثر تفاؤلاً ...",
+   "source": "الشرق بلومبرغ",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-25T21:33:00+00:00",
+   "sources": [
+    "الشرق بلومبرغ"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.0,
+   "first_seen": "2026-12-26T12:13:26.772595+00:00",
+   "importance": 52,
+   "rank": 4.1
+  },
+  {
+   "id": "3ca6c5896e54",
+   "title": "خمسة مخاطر قد تهز الاقتصاد العالمي في 2027 - مقال في الغارديان",
+   "link": "https://www.bbc.com/arabic/articles/cq8rrj003x12o",
+   "summary": ": تتناول جولة الصحافة أبرز التحديات التي تواجه الاقتصاد العالمي في 2027، وكيف أفقدنا الهوس بالإنتاجية متعة الفراغ، والمخاطر الصحية للتناوب بين العمل ليلاً ونهاراً.",
+   "source": "BBC",
+   "lang": "ar",
+   "topics": [
+    "World growth"
+   ],
+   "published": "2026-12-26T01:33:00+00:00",
+   "sources": [
+    "BBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.2,
+   "first_seen": "2026-12-26T11:37:07.485516+00:00",
+   "importance": 48,
+   "rank": 4.08
+  },
+  {
    "id": "d330273f8955",
    "title": "سعر الذهب في مصر يترقب اتجاه الأسواق العالمية.. عيار 21 يستقر عند 5630 جنيها",
    "link": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%B9%D9%8A%D8%A7%D8%B1-21/7670659",
@@ -871,7 +893,7 @@
    "base": 7.5,
    "first_seen": "2026-12-27T19:17:09.047220+00:00",
    "importance": 29,
-   "rank": 4.08
+   "rank": 4.01
   },
   {
    "id": "faa74687572b",
@@ -893,7 +915,7 @@
    "base": 14.5,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 48,
-   "rank": 4.04
+   "rank": 3.97
   },
   {
    "id": "e68219304ab9",
@@ -915,30 +937,7 @@
    "base": 13.0,
    "first_seen": "2026-12-26T14:11:49.286357+00:00",
    "importance": 45,
-   "rank": 3.97
-  },
-  {
-   "id": "89dc833633c4",
-   "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes",
-   "summary": "Tokyo’s inflation accelerated to the fastest pace this year, keeping the Bank of Japan on track for further interest-rate increases just as the central bank’s busiest year of hikes in nearly four decades comes to a close.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Inflation"
-   ],
-   "published": "2026-12-24T23:33:42+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 26.5,
-   "first_seen": "2026-12-24T23:41:11.277927+00:00",
-   "importance": 70,
-   "rank": 3.66
+   "rank": 3.9
   },
   {
    "id": "e0b6d3be42b6",
@@ -964,6 +963,29 @@
    "rank": 3.66
   },
   {
+   "id": "89dc833633c4",
+   "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes",
+   "summary": "Tokyo’s inflation accelerated to the fastest pace this year, keeping the Bank of Japan on track for further interest-rate increases just as the central bank’s busiest year of hikes in nearly four decades comes to a close.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-24T23:33:42+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 26.5,
+   "first_seen": "2026-12-24T23:41:11.277927+00:00",
+   "importance": 70,
+   "rank": 3.6
+  },
+  {
    "id": "3803720b0c88",
    "title": "Gulf war lifts Russia-China trade 33.4% to $271.8bn in 11M26, as Moscow's reliance on Beijing deepens",
    "link": "https://finance.yahoo.com/economy/articles/gulf-war-lifts-russia-china-135123170.html",
@@ -983,29 +1005,7 @@
    "base": 11.0,
    "first_seen": "2026-12-26T17:09:14.974481+00:00",
    "importance": 39,
-   "rank": 3.64
-  },
-  {
-   "id": "9ce6373024a6",
-   "title": "سعر الذهب اليوم في مصر بمستهل التعاملات المسائية.. عيار 21 يسجل 5630 جنيها",
-   "link": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%8A%D8%A7%D8%B1-21/7670653",
-   "summary": "استقر سعر الذهب اليوم في مصر بمستهل التعاملات المسائية، ليسجل جرام الذهب عيار 21 نحو 5630 جنيها، وسط استمرار الضغوط على المعدن الأصفر في الأسواق العالمية ...",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-26T19:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.5,
-   "first_seen": "2026-12-27T15:37:16.255090+00:00",
-   "importance": 29,
-   "rank": 3.63
+   "rank": 3.58
   },
   {
    "id": "aeebd7a7a6ec",
@@ -1031,6 +1031,28 @@
    "rank": 3.58
   },
   {
+   "id": "9ce6373024a6",
+   "title": "سعر الذهب اليوم في مصر بمستهل التعاملات المسائية.. عيار 21 يسجل 5630 جنيها",
+   "link": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%8A%D8%A7%D8%B1-21/7670653",
+   "summary": "استقر سعر الذهب اليوم في مصر بمستهل التعاملات المسائية، ليسجل جرام الذهب عيار 21 نحو 5630 جنيها، وسط استمرار الضغوط على المعدن الأصفر في الأسواق العالمية ...",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-26T19:00:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.5,
+   "first_seen": "2026-12-27T15:37:16.255090+00:00",
+   "importance": 29,
+   "rank": 3.57
+  },
+  {
    "id": "4e0510736133",
    "title": "Egypt sets 6.8% growth target for 2030 as IMF sees slowdown",
    "link": "https://finance.yahoo.com/economy/policy/articles/egypt-sets-6-8-growth-130633867.html",
@@ -1050,7 +1072,7 @@
    "base": 11.0,
    "first_seen": "2026-12-26T13:25:20.613052+00:00",
    "importance": 39,
-   "rank": 3.56
+   "rank": 3.5
   },
   {
    "id": "16bd6d3bfff4",
@@ -1072,7 +1094,7 @@
    "base": 11.0,
    "first_seen": "2026-12-26T14:11:49.286357+00:00",
    "importance": 39,
-   "rank": 3.56
+   "rank": 3.5
   },
   {
    "id": "cbc3b4f38746",
@@ -1123,29 +1145,6 @@
    "rank": 3.46
   },
   {
-   "id": "b52f8c19b311",
-   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-   "summary": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-25T03:05:00+00:00",
-   "sources": [
-    "Bloomberg",
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 22.59,
-   "first_seen": "2026-12-25T11:17:36.742846+00:00",
-   "importance": 64,
-   "rank": 3.45
-  },
-  {
    "id": "e39592a70397",
    "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
    "link": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html",
@@ -1172,6 +1171,29 @@
    "rank": 3.43
   },
   {
+   "id": "b52f8c19b311",
+   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+   "summary": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-25T03:05:00+00:00",
+   "sources": [
+    "Bloomberg",
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 22.59,
+   "first_seen": "2026-12-25T11:17:36.742846+00:00",
+   "importance": 64,
+   "rank": 3.39
+  },
+  {
    "id": "58396b275fdf",
    "title": "خمسة أسئلة ترسم ملامح مستقبلنا الاقتصادي في 2027 - مقال في الغارديان",
    "link": "https://www.msn.com/ar-sa/news/other/%D8%AE%D9%85%D8%B3%D8%A9-%D8%A3%D8%B3%D8%A6%D9%84%D8%A9-%D8%AA%D8%B1%D8%B3%D9%85-%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%86%D8%A7-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D9%81%D9%8A-2027-%D9%85%D9%82%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%BA%D8%A7%D8%B1%D8%AF%D9%8A%D8%A7%D9%86/ar-AA2kmUuX",
@@ -1191,7 +1213,7 @@
    "base": 11.7,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 41,
-   "rank": 3.42
+   "rank": 3.36
   },
   {
    "id": "55be14330e6c",
@@ -1214,53 +1236,7 @@
    "base": 16.65,
    "first_seen": "2026-12-25T13:31:56.713380+00:00",
    "importance": 53,
-   "rank": 3.41
-  },
-  {
-   "id": "b43e7f257467",
-   "title": "3 European Offshore Wind Stocks Worth Watching After Ørsted Hornsea 3 First Power",
-   "link": "https://finance.yahoo.com/energy/articles/3-european-offshore-wind-stocks-001315526.html",
-   "summary": "Offshore wind just produced a fresh signal for investors as Ørsted’s Hornsea 3 project starts feeding power into the grid and attracts multi billion dollar backing from Apollo and Mubadala. Capital is ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies",
-    "Stock markets"
-   ],
-   "published": "2026-12-25T16:01:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.0,
-   "first_seen": "2026-12-26T01:06:39.597898+00:00",
-   "importance": 49,
-   "rank": 3.33
-  },
-  {
-   "id": "449cd825375e",
-   "title": "3 Chinese Tech Stocks Riding Beijing Support for AI Infrastructure",
-   "link": "https://finance.yahoo.com/technology/articles/3-chinese-tech-stocks-riding-030911397.html",
-   "summary": "China’s central bank just fired a warning shot at an overheated bond market while keeping the door open to cheaper money and extra support for technology and new-economy sectors, and that mix of ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Stock markets"
-   ],
-   "published": "2026-12-25T16:01:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.0,
-   "first_seen": "2026-12-26T10:38:55.521551+00:00",
-   "importance": 49,
-   "rank": 3.33
+   "rank": 3.35
   },
   {
    "id": "36b0ea1fa4b9",
@@ -1307,6 +1283,52 @@
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 71,
    "rank": 3.29
+  },
+  {
+   "id": "b43e7f257467",
+   "title": "3 European Offshore Wind Stocks Worth Watching After Ørsted Hornsea 3 First Power",
+   "link": "https://finance.yahoo.com/energy/articles/3-european-offshore-wind-stocks-001315526.html",
+   "summary": "Offshore wind just produced a fresh signal for investors as Ørsted’s Hornsea 3 project starts feeding power into the grid and attracts multi billion dollar backing from Apollo and Mubadala. Capital is ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies",
+    "Stock markets"
+   ],
+   "published": "2026-12-25T16:01:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.0,
+   "first_seen": "2026-12-26T01:06:39.597898+00:00",
+   "importance": 49,
+   "rank": 3.27
+  },
+  {
+   "id": "449cd825375e",
+   "title": "3 Chinese Tech Stocks Riding Beijing Support for AI Infrastructure",
+   "link": "https://finance.yahoo.com/technology/articles/3-chinese-tech-stocks-riding-030911397.html",
+   "summary": "China’s central bank just fired a warning shot at an overheated bond market while keeping the door open to cheaper money and extra support for technology and new-economy sectors, and that mix of ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Stock markets"
+   ],
+   "published": "2026-12-25T16:01:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.0,
+   "first_seen": "2026-12-26T10:38:55.521551+00:00",
+   "importance": 49,
+   "rank": 3.27
   },
   {
    "id": "02592864ec69",
@@ -1381,28 +1403,6 @@
    "rank": 3.23
   },
   {
-   "id": "812bb56d5576",
-   "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
-   "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
-   "summary": "يواصل مجلس الاحتياطي الفيدرالي الأميركي (البنك المركزي) مساره نحو رفع سعر الفائدة على الأموال الفيدرالية بمقدار ربع نقطة مئوية في كل من شهري يناير ومارس المقبلين، وذلك وفقاً لتوقعات خبراء الاقتصاد التي صدرت عقب إعلان بيانات تضخم أسعار المستهلكين الرئيسية هذا الأسبوع.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-25T08:36:10+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.65,
-   "first_seen": "2026-12-25T09:21:46.583996+00:00",
-   "importance": 55,
-   "rank": 3.16
-  },
-  {
    "id": "78a1b7a4f362",
    "title": "يضغط على الفيدرالي لرفع الفائدة.. مؤشر التضخم الأساسي في أمريكا يبلغ أعلى مستوى له خلال 3 سنوات",
    "link": "https://almalnews.com/2155897/%D9%8A%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85/",
@@ -1447,6 +1447,28 @@
    "first_seen": "2026-12-25T02:03:41.577572+00:00",
    "importance": 69,
    "rank": 3.12
+  },
+  {
+   "id": "812bb56d5576",
+   "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
+   "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
+   "summary": "يواصل مجلس الاحتياطي الفيدرالي الأميركي (البنك المركزي) مساره نحو رفع سعر الفائدة على الأموال الفيدرالية بمقدار ربع نقطة مئوية في كل من شهري يناير ومارس المقبلين، وذلك وفقاً لتوقعات خبراء الاقتصاد التي صدرت عقب إعلان بيانات تضخم أسعار المستهلكين الرئيسية هذا الأسبوع.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-25T08:36:10+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.65,
+   "first_seen": "2026-12-25T09:21:46.583996+00:00",
+   "importance": 55,
+   "rank": 3.11
   },
   {
    "id": "aa85fbb6a7c2",
@@ -1629,7 +1651,7 @@
    "base": 15.5,
    "first_seen": "2026-12-25T08:29:04.062192+00:00",
    "importance": 51,
-   "rank": 2.76
+   "rank": 2.72
   },
   {
    "id": "cec552d51c1a",
@@ -1651,7 +1673,7 @@
    "base": 7.55,
    "first_seen": "2026-12-27T04:52:37.668066+00:00",
    "importance": 29,
-   "rank": 2.76
+   "rank": 2.72
   },
   {
    "id": "0a7825aa24cf",
@@ -1679,29 +1701,6 @@
    "rank": 2.69
   },
   {
-   "id": "d4d99b6f4a5b",
-   "title": "تضخّم طوكيو عند أعلى مستوى في عام ونصف العام",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356774-%D8%AA%D8%B6%D8%AE%D9%91%D9%85-%D8%B7%D9%88%D9%83%D9%8A%D9%88-%D8%B9%D9%86%D8%AF-%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-%D9%88%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
-   "summary": "تسارع التضخّم الأساسي في طوكيو إلى 3.1 في المائة على أساس سنوي في ديسمبر (كانون الأول)، مسجّلاً أسرع وتيرة في عام ونصف العام ومتجاوزاً مستهدف «بنك اليابان» البا ...",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Central banks",
-    "Inflation"
-   ],
-   "published": "2026-12-25T02:25:00+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.65,
-   "first_seen": "2026-12-26T02:49:47.011673+00:00",
-   "importance": 55,
-   "rank": 2.65
-  },
-  {
    "id": "0ea16c55899d",
    "title": "الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية",
    "link": "https://alborsanews.com/2026/12/24/2016044",
@@ -1723,7 +1722,30 @@
    "base": 21.82,
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 63,
-   "rank": 2.63
+   "rank": 2.62
+  },
+  {
+   "id": "d4d99b6f4a5b",
+   "title": "تضخّم طوكيو عند أعلى مستوى في عام ونصف العام",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356774-%D8%AA%D8%B6%D8%AE%D9%91%D9%85-%D8%B7%D9%88%D9%83%D9%8A%D9%88-%D8%B9%D9%86%D8%AF-%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-%D9%88%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
+   "summary": "تسارع التضخّم الأساسي في طوكيو إلى 3.1 في المائة على أساس سنوي في ديسمبر (كانون الأول)، مسجّلاً أسرع وتيرة في عام ونصف العام ومتجاوزاً مستهدف «بنك اليابان» البا ...",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-25T02:25:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.65,
+   "first_seen": "2026-12-26T02:49:47.011673+00:00",
+   "importance": 55,
+   "rank": 2.6
   },
   {
    "id": "8d798a289cab",
@@ -1858,7 +1880,7 @@
    "base": 16.89,
    "first_seen": "2026-12-25T08:29:04.062192+00:00",
    "importance": 54,
-   "rank": 2.48
+   "rank": 2.44
   },
   {
    "id": "a3067fb1131b",
@@ -1880,7 +1902,7 @@
    "base": 15.25,
    "first_seen": "2026-12-25T05:56:02.610169+00:00",
    "importance": 50,
-   "rank": 2.47
+   "rank": 2.43
   },
   {
    "id": "35b42f931896",
@@ -1952,28 +1974,6 @@
    "rank": 2.31
   },
   {
-   "id": "dd7ac4ade70d",
-   "title": "China threatens reprisals as Trump says he'll sign chip controls law",
-   "link": "https://www.msn.com/en-us/news/world/china-threatens-reprisals-as-trump-says-hell-sign-chip-controls-law/ar-AA2kk3Xu",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "source": "BBC",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-25T04:50:42+00:00",
-   "sources": [
-    "BBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.2,
-   "first_seen": "2026-12-25T13:31:56.713380+00:00",
-   "importance": 48,
-   "rank": 2.28
-  },
-  {
    "id": "54c70bc8f918",
    "title": "US and China extend trade truce as chip tensions linger",
    "link": "https://finance.yahoo.com/economy/policy/articles/us-china-extend-trade-truce-083600971.html",
@@ -2043,6 +2043,28 @@
    "rank": 2.27
   },
   {
+   "id": "dd7ac4ade70d",
+   "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+   "link": "https://www.msn.com/en-us/news/world/china-threatens-reprisals-as-trump-says-hell-sign-chip-controls-law/ar-AA2kk3Xu",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "source": "BBC",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-25T04:50:42+00:00",
+   "sources": [
+    "BBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.2,
+   "first_seen": "2026-12-25T13:31:56.713380+00:00",
+   "importance": 48,
+   "rank": 2.25
+  },
+  {
    "id": "89adf4949975",
    "title": "المركزي الصيني يحذر من مخاطر سوق السندات",
    "link": "https://www.skynewsarabia.com/business/1913682-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B3%D9%86%D8%AF%D8%A7%D8%AA",
@@ -2062,7 +2084,7 @@
    "base": 13.45,
    "first_seen": "2026-12-25T14:23:47.060768+00:00",
    "importance": 46,
-   "rank": 2.26
+   "rank": 2.22
   },
   {
    "id": "5e3fdbbb96eb",
@@ -2132,30 +2154,6 @@
    "rank": 2.2
   },
   {
-   "id": "29ff59915490",
-   "title": "«وول ستريت» تترقب محضر «الفيدرالي» قبل انطلاقة 2027",
-   "link": "https://www.albayan.ae/economy/business/world-economy/1574574",
-   "summary": "يستعد المستثمرون لطي صفحة عام مضطرب شهدته الأسهم الأمريكية، وسط ترقب حذر خلال الأسبوع المقبل لصدور محضر الاجتماع الأخير ...",
-   "source": "البيان",
-   "lang": "ar",
-   "topics": [
-    "Central banks",
-    "Stock markets"
-   ],
-   "published": "2026-12-24T23:54:00+00:00",
-   "sources": [
-    "البيان",
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-26T01:06:39.597898+00:00",
-   "importance": 51,
-   "rank": 2.17
-  },
-  {
    "id": "d365c3f06384",
    "title": "اليابان تخطط لاستثمارات بنحو تريليون دولار خلال 5 سنوات",
    "link": "https://www.skynewsarabia.com/business/1913400-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%86%D8%AD%D9%88-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-5-%D8%B3%D9%86%D9%88%D8%A7%D8%AA",
@@ -2177,6 +2175,30 @@
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
    "rank": 2.14
+  },
+  {
+   "id": "29ff59915490",
+   "title": "«وول ستريت» تترقب محضر «الفيدرالي» قبل انطلاقة 2027",
+   "link": "https://www.albayan.ae/economy/business/world-economy/1574574",
+   "summary": "يستعد المستثمرون لطي صفحة عام مضطرب شهدته الأسهم الأمريكية، وسط ترقب حذر خلال الأسبوع المقبل لصدور محضر الاجتماع الأخير ...",
+   "source": "البيان",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T23:54:00+00:00",
+   "sources": [
+    "البيان",
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-26T01:06:39.597898+00:00",
+   "importance": 51,
+   "rank": 2.13
   },
   {
    "id": "173bb8ffab40",
@@ -2429,28 +2451,6 @@
    "rank": 2.04
   },
   {
-   "id": "7b17ff73cace",
-   "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
-   "link": "https://www.zawya.com/en/world/global/japans-record-budget-rides-tax-windfall-but-long-term-fiscal-risks-loom-3229350",
-   "summary": "Japan's tax revenue is projected to rise to 99.8 trillion yen in fiscal 2027, up from an estimated 94.1 trillion yen this fiscal year, a jump some government officials privately called \"extraordinary, ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T20:53:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-25T05:56:02.610169+00:00",
-   "importance": 51,
-   "rank": 1.98
-  },
-  {
    "id": "519a62c714b5",
    "title": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
    "link": "https://www.bloomberg.com/news/articles/2026-12-23/takaichi-s-record-budget-allays-bond-fears-while-risks-remain",
@@ -2495,6 +2495,28 @@
    "rank": 1.97
   },
   {
+   "id": "7b17ff73cace",
+   "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+   "link": "https://www.zawya.com/en/world/global/japans-record-budget-rides-tax-windfall-but-long-term-fiscal-risks-loom-3229350",
+   "summary": "Japan's tax revenue is projected to rise to 99.8 trillion yen in fiscal 2027, up from an estimated 94.1 trillion yen this fiscal year, a jump some government officials privately called \"extraordinary, ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T20:53:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.5,
+   "first_seen": "2026-12-25T05:56:02.610169+00:00",
+   "importance": 51,
+   "rank": 1.95
+  },
+  {
    "id": "afc52ddbf88b",
    "title": "الجرام وصل كام؟.. سعر الذهب اليوم السبت 26-12-2026 وعيار 21 الآن بالمصنعية",
    "link": "https://www.almasryalyoum.com/news/details/4449124",
@@ -2514,74 +2536,7 @@
    "base": 7.55,
    "first_seen": "2026-12-26T17:09:14.974481+00:00",
    "importance": 29,
-   "rank": 1.94
-  },
-  {
-   "id": "0836b1f9c46e",
-   "title": "Japan to keep regular bond issuance unchanged, boost retail JGB sales",
-   "link": "https://www.zawya.com/en/capital-markets/china-and-asia-pacific/japan-to-keep-regular-bond-issuance-unchanged-boost-retail-jgb-sales-3229341",
-   "summary": "The Ministry of Finance will auction 168.5 trillion yen ($1.04 trillion) in bonds in the year starting in April ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T20:57:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-25T16:18:40.932961+00:00",
-   "importance": 48,
-   "rank": 1.84
-  },
-  {
-   "id": "8cc35c6de0d4",
-   "title": "Despite geopolitical challenges, Saudi exports continue flowing to global markets",
-   "link": "https://www.msn.com/en-ae/money/economy/despite-geopolitical-challenges-saudi-exports-continue-flowing-to-global-markets/ar-AA2kkSWl",
-   "summary": "Riyadh: The Saudi economy's capacity to maintain export flows and strengthen its global market presence stands out despite escalating geopolitical challenges and regional turmoil pressuring global ...",
-   "source": "الشرق الأوسط",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-25T05:03:26+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-25T15:21:21.154017+00:00",
-   "importance": 40,
-   "rank": 1.84
-  },
-  {
-   "id": "d37aac4d6ad9",
-   "title": "Japan's Nikkei slips as tech shares track declines for US peers",
-   "link": "https://www.zawya.com/en/business/japans-nikkei-slips-as-tech-shares-track-declines-for-us-peers-3229346",
-   "summary": "Japan's Nikkei share average fell on Friday as tech stocks declined, tracking moves in US chip stocks overnight, even as lower oil prices and a stable domestic bond market supported the broader market ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities",
-    "Stock markets"
-   ],
-   "published": "2026-12-24T20:56:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-25T07:07:33.987689+00:00",
-   "importance": 48,
-   "rank": 1.84
+   "rank": 1.91
   },
   {
    "id": "bcc545c7a8ed",
@@ -2651,16 +2606,38 @@
    "rank": 1.83
   },
   {
-   "id": "3dd4b869a1aa",
-   "title": "اقتصاد الهند يتحدى الصدمات العالمية... هل يحافظ على زخمه في 2027؟",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356800-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D8%B2%D8%AE%D9%85%D9%87-%D9%81%D9%8A-2027%D8%9F",
-   "summary": "لم يقتصر تسجيل نمو بنسبة 7.8 في المائة في الربع الأول و7.9 في المائة في الربع الثاني على تجاوز التوقعات، بل كشف أيضاً عن تحول في تركيبة النمو الاقتصادي.",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
+   "id": "0836b1f9c46e",
+   "title": "Japan to keep regular bond issuance unchanged, boost retail JGB sales",
+   "link": "https://www.zawya.com/en/capital-markets/china-and-asia-pacific/japan-to-keep-regular-bond-issuance-unchanged-boost-retail-jgb-sales-3229341",
+   "summary": "The Ministry of Finance will auction 168.5 trillion yen ($1.04 trillion) in bonds in the year starting in April ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
    "topics": [
-    "Growth"
+    "Bonds & currencies"
    ],
-   "published": "2026-12-25T04:35:00+00:00",
+   "published": "2026-12-24T20:57:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-25T16:18:40.932961+00:00",
+   "importance": 48,
+   "rank": 1.81
+  },
+  {
+   "id": "8cc35c6de0d4",
+   "title": "Despite geopolitical challenges, Saudi exports continue flowing to global markets",
+   "link": "https://www.msn.com/en-ae/money/economy/despite-geopolitical-challenges-saudi-exports-continue-flowing-to-global-markets/ar-AA2kkSWl",
+   "summary": "Riyadh: The Saudi economy's capacity to maintain export flows and strengthen its global market presence stands out despite escalating geopolitical challenges and regional turmoil pressuring global ...",
+   "source": "الشرق الأوسط",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-25T05:03:26+00:00",
    "sources": [
     "الشرق الأوسط"
    ],
@@ -2668,8 +2645,31 @@
    "also": [],
    "rumor": null,
    "base": 11.35,
-   "first_seen": "2026-12-26T02:49:47.011673+00:00",
+   "first_seen": "2026-12-25T15:21:21.154017+00:00",
    "importance": 40,
+   "rank": 1.81
+  },
+  {
+   "id": "d37aac4d6ad9",
+   "title": "Japan's Nikkei slips as tech shares track declines for US peers",
+   "link": "https://www.zawya.com/en/business/japans-nikkei-slips-as-tech-shares-track-declines-for-us-peers-3229346",
+   "summary": "Japan's Nikkei share average fell on Friday as tech stocks declined, tracking moves in US chip stocks overnight, even as lower oil prices and a stable domestic bond market supported the broader market ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T20:56:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-25T07:07:33.987689+00:00",
+   "importance": 48,
    "rank": 1.81
   },
   {
@@ -2693,6 +2693,28 @@
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 49,
    "rank": 1.8
+  },
+  {
+   "id": "3dd4b869a1aa",
+   "title": "اقتصاد الهند يتحدى الصدمات العالمية... هل يحافظ على زخمه في 2027؟",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356800-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D8%B2%D8%AE%D9%85%D9%87-%D9%81%D9%8A-2027%D8%9F",
+   "summary": "لم يقتصر تسجيل نمو بنسبة 7.8 في المائة في الربع الأول و7.9 في المائة في الربع الثاني على تجاوز التوقعات، بل كشف أيضاً عن تحول في تركيبة النمو الاقتصادي.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Growth"
+   ],
+   "published": "2026-12-25T04:35:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-26T02:49:47.011673+00:00",
+   "importance": 40,
+   "rank": 1.78
   },
   {
    "id": "df26db829ff3",
@@ -2847,7 +2869,7 @@
    "base": 11.1,
    "first_seen": "2026-12-25T19:23:13.086448+00:00",
    "importance": 40,
-   "rank": 1.63
+   "rank": 1.61
   },
   {
    "id": "28e8146702dd",
@@ -2869,7 +2891,7 @@
    "base": 12.75,
    "first_seen": "2026-12-25T04:58:01.444576+00:00",
    "importance": 44,
-   "rank": 1.61
+   "rank": 1.59
   },
   {
    "id": "71a4c9e9b021",
@@ -2891,7 +2913,7 @@
    "base": 12.75,
    "first_seen": "2026-12-24T20:43:51.513927+00:00",
    "importance": 44,
-   "rank": 1.59
+   "rank": 1.56
   },
   {
    "id": "78e2404cda80",
@@ -2913,7 +2935,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T23:41:11.277927+00:00",
    "importance": 41,
-   "rank": 1.59
+   "rank": 1.56
   },
   {
    "id": "1990183b55ad",
@@ -2980,7 +3002,7 @@
    "base": 10.9,
    "first_seen": "2026-12-24T21:41:06.236844+00:00",
    "importance": 39,
-   "rank": 1.41
+   "rank": 1.38
   },
   {
    "id": "1880589a412f",
@@ -3267,29 +3289,7 @@
    "base": 5.15,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 21,
-   "rank": 1.02
-  },
-  {
-   "id": "56fe3d46a11d",
-   "title": "اليوان يتراجع وسط مخاوف من تجدد التوتر التجاري بين الصين وأمريكا",
-   "link": "https://www.msn.com/ar-ae/news/other/%D8%A7%D9%84%D9%8A%D9%88%D8%A7%D9%86-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/ar-AA2kjfEp",
-   "summary": "شنغهاي 25 ديسمبر كانون الأول (رويترز) - تراجع اليوان الصيني أمام الدولار اليوم الجمعة إذ تأثرت معنويات المستثمرين سلبا بتوقعات بفرض قيود أمريكية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي ...",
-   "source": "Reuters",
-   "lang": "ar",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T20:35:31+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.75,
-   "first_seen": "2026-12-25T04:58:01.444576+00:00",
-   "importance": 30,
-   "rank": 0.98
+   "rank": 1.0
   },
   {
    "id": "ec257714891e",
@@ -3312,6 +3312,28 @@
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 31,
    "rank": 0.98
+  },
+  {
+   "id": "56fe3d46a11d",
+   "title": "اليوان يتراجع وسط مخاوف من تجدد التوتر التجاري بين الصين وأمريكا",
+   "link": "https://www.msn.com/ar-ae/news/other/%D8%A7%D9%84%D9%8A%D9%88%D8%A7%D9%86-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/ar-AA2kjfEp",
+   "summary": "شنغهاي 25 ديسمبر كانون الأول (رويترز) - تراجع اليوان الصيني أمام الدولار اليوم الجمعة إذ تأثرت معنويات المستثمرين سلبا بتوقعات بفرض قيود أمريكية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T20:35:31+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.75,
+   "first_seen": "2026-12-25T04:58:01.444576+00:00",
+   "importance": 30,
+   "rank": 0.97
   },
   {
    "id": "906058103250",

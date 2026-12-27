@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:43:23.675495+00:00",
+ "updated": "2026-12-27T12:52:11.976934+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 25,
+ "count": 28,
  "stories": [
   {
    "id": "7d28490a4c69",
@@ -105,16 +105,45 @@
    "verified": true,
    "also": [],
    "rumor": "Unverified rumor",
-   "base": 23.95,
-   "plausibility": 30,
+   "base": 26.45,
+   "plausibility": 55,
    "why": [
     "Unverified rumor: base 25",
-    "Most trusted outlet reporting it (الخليج): +5"
+    "Most trusted outlet reporting it (الخليج): +5",
+    "Same subject also reported by news outlets (Amwal Al Ghad): +25"
    ],
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
-   "importance": 66,
-   "rank": 13.8
+   "importance": 70,
+   "rank": 14.74
+  },
+  {
+   "id": "f317d404d793",
+   "title": "“بي دبليو سي” تعتزم استثمار 20 مليون دولار سنويًا في مصر خلال عامين",
+   "link": "https://alborsanews.com/2026/12/27/2016336",
+   "summary": "تعتزم شركة بي دبليو سي ضخ استثماراتٍ إضافيةٍ تتجاوز 20 مليون دولارٍ سنويًا، في مركز التكنولوجيا والابتكار التابع لها في مصر، خلال العامين المقبلين. وقالت الشركة في بيانٍ لها إن “بي دبليو سي” استثمرت نحو 22 مليون دولارٍ في مركز التكنولوجيا والابتكار التابع لها في مصر (PwC ETIC) خلال عام 2026؛ ليرتفع إجمالي استثماراتها في […] المقال “بي دبليو سي” تعتزم استثمار 20 مليون دولار سنويًا في مصر خلال عامين",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-27T12:26:24+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 13.4,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-27T12:52:11.976934+00:00",
+   "importance": 46,
+   "rank": 13.23
   },
   {
    "id": "c9111c57e298",
@@ -142,7 +171,35 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 10.8
+   "rank": 10.44
+  },
+  {
+   "id": "2e1f3b537340",
+   "title": "سويسرا تتجه للسحب من احتياطيات الديزل لمواجهة اضطرابات الإمدادات",
+   "link": "https://alborsanews.com/2026/12/27/2016344",
+   "summary": "اضطرت الحكومة الفيدرالية السويسرية خلال الأشهر الأخيرة إلى السحب من احتياطيات الوقود الإلزامية عدة مراتٍ؛ لتجنب حدوث نقصٍ في إمدادات الديزل. وقال رولاند بفستر، مندوب نظام الإمداد الاقتصادي الوطني، إن “الوضع المتعلق بإمدادات المنتجات النفطية يشهد توترًا منذ الصيف”، مرجعًا ذلك إلى الجفاف وتعذر الملاحة في نهر الراين. وأضاف أن اضطراباتٍ أخرى وقعت بصورةٍ متكررةٍ، […] المقال سويسرا تتجه للسحب من احتياطي",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T12:39:19+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 9.75,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-27T12:52:11.976934+00:00",
+   "importance": 36,
+   "rank": 9.69
   },
   {
    "id": "ef4bbcd50cb8",
@@ -171,7 +228,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 9.02
+   "rank": 8.73
   },
   {
    "id": "c68f93508de5",
@@ -200,7 +257,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 8.67
+   "rank": 8.39
   },
   {
    "id": "8d819e09a6d0",
@@ -230,7 +287,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 8.09
+   "rank": 7.83
   },
   {
    "id": "1d6448a9725a",
@@ -259,7 +316,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 6.27
+   "rank": 6.07
   },
   {
    "id": "2298c044401d",
@@ -289,7 +346,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 6.23
+   "rank": 6.03
   },
   {
    "id": "812bb56d5576",
@@ -319,7 +376,35 @@
    "social": false,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 71,
-   "rank": 6.19
+   "rank": 5.99
+  },
+  {
+   "id": "8e2db5d4c474",
+   "title": "6 بنوك تعتزم إطلاق منصه موحدة للخدمات المصرفية مع banknbox │ خاص",
+   "link": "https://www.cairo24.com/2554736",
+   "summary": "بدأت عدد من البنوك العاملة في السوق المصرية مفاوضات مع شركة «banknbox» المتخصصة في تطوير حلول التكنولوجيا المالية والبنية التحتية المصرفية الرقمية،لإطلاق منصة «الخدمات المصرفية كخدمة – Banking-as-a-Se ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-26T16:24:00+00:00",
+   "sources": [
+    "القاهرة 24"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 9.6,
+   "plausibility": 25,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (القاهرة 24): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-27T12:52:11.976934+00:00",
+   "importance": 35,
+   "rank": 5.32
   },
   {
    "id": "89b232a36f9a",
@@ -347,7 +432,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 5.18
+   "rank": 5.01
   },
   {
    "id": "4318f9716544",
@@ -377,7 +462,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 5.1
+   "rank": 4.94
   },
   {
    "id": "5282a8dcfcc7",
@@ -405,7 +490,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 4.99
+   "rank": 4.83
   },
   {
    "id": "71a2c60b5f2a",
@@ -436,7 +521,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 68,
-   "rank": 4.91
+   "rank": 4.75
   },
   {
    "id": "fbea4dbeec80",
@@ -464,7 +549,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 4.09
+   "rank": 3.95
   },
   {
    "id": "9f9e45a01656",
@@ -493,7 +578,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 51,
-   "rank": 3.19
+   "rank": 3.08
   },
   {
    "id": "2f73a175182e",
@@ -520,7 +605,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 52,
-   "rank": 2.75
+   "rank": 2.66
   },
   {
    "id": "3b6ec9023813",
@@ -547,7 +632,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 45,
-   "rank": 2.6
+   "rank": 2.52
   },
   {
    "id": "bc7fcb7b179c",
@@ -575,7 +660,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 2.54
+   "rank": 2.45
   },
   {
    "id": "7a9c276114c5",
@@ -604,7 +689,7 @@
    "social": false,
    "first_seen": "2026-12-25T16:18:40.932961+00:00",
    "importance": 43,
-   "rank": 1.76
+   "rank": 1.7
   },
   {
    "id": "0a9cb51dd107",
@@ -632,7 +717,7 @@
    "social": false,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 45,
-   "rank": 1.74
+   "rank": 1.69
   },
   {
    "id": "9c373f182d45",
@@ -660,7 +745,7 @@
    "social": false,
    "first_seen": "2026-12-25T10:24:11.855583+00:00",
    "importance": 41,
-   "rank": 1.53
+   "rank": 1.48
   },
   {
    "id": "10a9be24dbc5",
@@ -688,7 +773,7 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 36,
-   "rank": 1.45
+   "rank": 1.4
   },
   {
    "id": "20de0128cfbe",
@@ -716,7 +801,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 1.41
+   "rank": 1.37
   },
   {
    "id": "7f52ad55da02",
@@ -744,7 +829,7 @@
    "social": false,
    "first_seen": "2026-12-25T10:24:11.855583+00:00",
    "importance": 37,
-   "rank": 1.34
+   "rank": 1.3
   },
   {
    "id": "98836eecf578",
@@ -772,7 +857,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 36,
-   "rank": 1.3
+   "rank": 1.26
   },
   {
    "id": "ef33fbf51d20",
@@ -800,7 +885,7 @@
    "social": false,
    "first_seen": "2026-12-25T14:23:47.060768+00:00",
    "importance": 33,
-   "rank": 1.3
+   "rank": 1.26
   }
  ]
 }

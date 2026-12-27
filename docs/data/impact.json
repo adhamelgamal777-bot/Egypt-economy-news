@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T11:43:23.675495+00:00",
- "net": 49,
- "overall": "Overall, outside news is supportive for Egypt's economy.",
+ "updated": "2026-12-27T12:52:11.976934+00:00",
+ "net": 12,
+ "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,14 +10,14 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 15,
+   "stories": 16,
    "evidence": [
     {
-     "title": "Gold retains upside potential in 2027 despite market challenges",
-     "link": "https://www.msn.com/en-ae/money/news/gold-retains-upside-potential-in-2027-despite-market-challenges/ar-AA2koPiH",
-     "source": "Khaleej Times",
-     "lang": "en",
-     "published": "2026-12-27T01:25:28+00:00",
+     "title": "سويسرا تتجه للسحب من احتياطيات الديزل لمواجهة اضطرابات الإمدادات",
+     "link": "https://alborsanews.com/2026/12/27/2016344",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-27T12:39:19+00:00",
      "signal": "neutral"
     },
     {
@@ -29,19 +29,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Gold retains upside potential in 2027 despite market challenges",
+     "link": "https://www.khaleejtimes.com/business/gold-retains-upside-potential-in-2027-despite-market-challenges",
+     "source": "Khaleej Times",
+     "lang": "en",
+     "published": "2026-12-26T15:24:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "في أسبوع الأعياد. «وول ستريت» تترقب إشارات «الفيدرالي»",
      "link": "https://www.alkhaleej.ae/2026-12-27/اقتصاد/أسواق-عربية-وعالمية/في-أسبوع-الأعياد-وول-ستريت-تترقب-إشارات-الفيدرالي",
      "source": "الخليج",
      "lang": "ar",
      "published": "2026-12-26T12:09:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "ماذا حدث في الأسواق العالمية للذهب والدولار والنفط بنهاية الأسبوع؟",
-     "link": "https://www.masrawy.com/news/news_economy/details/2026/12/26/3099617/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-",
-     "source": "مصراوي",
-     "lang": "ar",
-     "published": "2026-12-25T20:17:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -50,19 +50,11 @@
    "channel": "Dollar strength and US bond yields → Egypt's borrowing costs",
    "region": "us",
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
-   "direction": "positive",
-   "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 48,
+   "stories": 46,
    "evidence": [
-    {
-     "title": "Gold retains upside potential in 2027 despite market challenges",
-     "link": "https://www.msn.com/en-ae/money/news/gold-retains-upside-potential-in-2027-despite-market-challenges/ar-AA2koPiH",
-     "source": "Khaleej Times",
-     "lang": "en",
-     "published": "2026-12-27T01:25:28+00:00",
-     "signal": "neutral"
-    },
     {
      "title": "لماذا تفوق الدولار على الذهب والبيتكوين في 2026؟",
      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%81%d9%88%d9%82-%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b0%d9%87%d8%a8",
@@ -85,6 +77,14 @@
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-26T14:14:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "أغلى أفراح 2026.. زفاف بـ20 مليون دولار و«سلطان النجيلة» يشعل جدل النصف مليار بمصر",
+     "link": "https://www.alkhaleej.ae/2026-12-27/منوعات/محطات/أغلى-أفراح-2026-زفاف-ب20-مليون-دولار-وسلطان-النجيلة-يشعل-جدل-النصف-مليار-بمصر",
+     "source": "الخليج",
+     "lang": "ar",
+     "published": "2026-12-26T16:38:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -179,11 +179,19 @@
    "channel": "Oil prices → Egypt's import bill and fuel subsidies",
    "region": "both",
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
-   "direction": "positive",
-   "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 50,
+   "stories": 49,
    "evidence": [
+    {
+     "title": "سويسرا تتجه للسحب من احتياطيات الديزل لمواجهة اضطرابات الإمدادات",
+     "link": "https://alborsanews.com/2026/12/27/2016344",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-27T12:39:19+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "‏«شوكو سيريا» للصناعات الغذائية: نصدر 80% من إنتاجنا إلى 10 دول عربية ونستهدف مضاعفة الطاقة الإنتاجية",
      "link": "https://amwalalghad.com/2026/12/27/%d8%b4%d9%88%d9%83%d9%88-%d8%b3%d9%8a%d8%b1%d9%8a%d8%a7-%d9%84%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%ba%d8%b0%d8%a7%d8%a6%d9%8a%d8%a9-%d9%86%d8%b5%d8%af%d8%b1/",
@@ -207,14 +215,6 @@
      "lang": "ar",
      "published": "2026-12-27T02:09:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "التنويع يحصن الاقتصاد السعودي.. وتعافي النفط يمهد لطفرة نمو في 2027",
-     "link": "https://www.mubasher.info/news/21595093/%D8%A7%D9%84%D8%AA%D9%86%D9%88%D9%8A%D8%B9-%D9%8A%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%88%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%85%D9%87%D8%AF-%D9%84%D8%B7%D9%81%D8%B1%D8%A9-%D9%86%D9%85%D9%88-%D9%81%D9%8A-2027",
-     "source": "مباشر",
-     "lang": "ar",
-     "published": "2026-12-27T02:09:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,15 +225,15 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 33,
+   "stories": 34,
    "evidence": [
     {
-     "title": "مصر والبحرين توقعان 3 وثائق تعاون في الاتصالات والتمويل الإسلامي والخدمات البريدية",
-     "link": "https://amwalalghad.com/2026/12/27/%d9%85%d8%b5%d8%b1-%d9%88%d8%a7%d9%84%d8%a8%d8%ad%d8%b1%d9%8a%d9%86-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d9%86-3-%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%a7/",
-     "source": "Amwal Al Ghad",
+     "title": "مصر والبحرين توقعان اتفاقيتي تعاون بمجالات الاتصالات والتمويل الإسلامي",
+     "link": "https://alborsanews.com/2026/12/27/2016323",
+     "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-27T10:48:26+00:00",
-     "signal": "neutral"
+     "signal": "good"
     },
     {
      "title": "“الخليج مصر للفنادق” تطور مشروعًا متعدد الاستخدامات بمساحة 31.8 ألف متر",
@@ -252,11 +252,11 @@
      "signal": "neutral"
     },
     {
-     "title": "“جنوب الوادي” تعتزم طرح 9 مناطق للبحث عن البترول والغاز مارس المقبل",
-     "link": "https://alborsanews.com/2026/12/26/2016151",
-     "source": "البورصة",
+     "title": "كسوف القرن 2027.. هكذا يستعد العالم العربي لأطول دقائق الظلام",
+     "link": "https://www.aljazeera.net/science/2026/12/27/%d9%83%d8%b3%d9%88%d9%81-%d8%a7%d9%84%d9%82%d8%b1%d9%86-2027-%d9%87%d9%83%d8%b0%d8%a7-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a",
+     "source": "الجزيرة نت",
      "lang": "ar",
-     "published": "2026-12-26T09:34:49+00:00",
+     "published": "2026-12-27T03:48:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -267,8 +267,8 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 61,
-   "stories": 7,
+   "strength": 64,
+   "stories": 8,
    "evidence": [
     {
      "title": "التنويع يحصن الاقتصاد السعودي.. وتعافي النفط يمهد لطفرة نمو في 2027",
@@ -277,6 +277,14 @@
      "lang": "ar",
      "published": "2026-12-27T02:09:00+00:00",
      "signal": "good"
+    },
+    {
+     "title": "Iran prioritises military spending as war squeezes finances",
+     "link": "https://www.al-monitor.com/originals/2026/12/iran-prioritises-military-spending-war-squeezes-finances",
+     "source": "Al-Monitor",
+     "lang": "en",
+     "published": "2026-12-27T03:49:00+00:00",
+     "signal": "neutral"
     },
     {
      "title": "Gulf Economies in 2027: A Year of Recovery and a Test of Economic Resilience",
@@ -292,14 +300,6 @@
      "source": "The National",
      "lang": "en",
      "published": "2026-12-26T01:57:17+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Qatar is 112 times richer per head than Yemen as Israel takes top spot in Middle East",
-     "link": "https://finance.yahoo.com/economy/articles/qatar-112-times-richer-per-130634564.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-26T05:05:00+00:00",
      "signal": "neutral"
     }
    ]

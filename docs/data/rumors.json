@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:41:25.463914+00:00",
+ "updated": "2026-12-27T10:39:07.026783+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 25,
+ "count": 23,
  "stories": [
   {
    "id": "ef4bbcd50cb8",
@@ -114,7 +114,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 9.57
+   "rank": 9.31
   },
   {
    "id": "c68f93508de5",
@@ -143,7 +143,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 9.19
+   "rank": 8.94
   },
   {
    "id": "8d819e09a6d0",
@@ -173,7 +173,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 8.58
+   "rank": 8.35
   },
   {
    "id": "1d6448a9725a",
@@ -202,7 +202,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 6.65
+   "rank": 6.47
   },
   {
    "id": "2298c044401d",
@@ -232,7 +232,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 6.61
+   "rank": 6.43
   },
   {
    "id": "812bb56d5576",
@@ -262,7 +262,7 @@
    "social": false,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 71,
-   "rank": 6.57
+   "rank": 6.39
   },
   {
    "id": "89b232a36f9a",
@@ -290,7 +290,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 5.49
+   "rank": 5.34
   },
   {
    "id": "4318f9716544",
@@ -320,7 +320,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 5.41
+   "rank": 5.27
   },
   {
    "id": "5282a8dcfcc7",
@@ -348,7 +348,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 5.3
+   "rank": 5.15
   },
   {
    "id": "71a2c60b5f2a",
@@ -379,7 +379,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 68,
-   "rank": 5.21
+   "rank": 5.06
   },
   {
    "id": "fbea4dbeec80",
@@ -407,37 +407,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 4.33
-  },
-  {
-   "id": "cc6c3b7d24b2",
-   "title": "مجلس الذهب العالمي يتوقع ارتفاع الأسعار بما يصل إلى 20% في 2027",
-   "link": "https://alborsanews.com/2026/12/24/2015946",
-   "summary": "يتوقع مجلس الذهب العالمي ارتفاع أسعار الذهب بنسبة تتراوح بين 10% و20% خلال عام 2027، بدعم من احتمالات خفض أسعار الفائدة واستمرار مشتريات البنوك المركزية، إلى جانب التوترات الجيوسياسية. وقال “أندرو نايلور”، رئيس قسم الشرق الأوسط والسياسات العامة بالمجلس، في مقابلة مع “العربية بيزنس”، إن توقعات المجلس للعام المقبل تستند إلى عدة سيناريوهات، مشيرًا إلى […] المقال مجلس الذهب العالمي يتوقع ارتفاع الأسعا",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Banking sector",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-24T10:07:31+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 32.95,
-   "plausibility": 65,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (البورصة): +15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-24T10:24:17.728377+00:00",
-   "importance": 78,
-   "rank": 4.17
+   "rank": 4.21
   },
   {
    "id": "9f9e45a01656",
@@ -466,7 +436,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 51,
-   "rank": 3.38
+   "rank": 3.29
   },
   {
    "id": "2f73a175182e",
@@ -493,7 +463,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 52,
-   "rank": 2.92
+   "rank": 2.84
   },
   {
    "id": "3b6ec9023813",
@@ -520,7 +490,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 45,
-   "rank": 2.76
+   "rank": 2.68
   },
   {
    "id": "bc7fcb7b179c",
@@ -548,37 +518,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 2.69
-  },
-  {
-   "id": "2761d436d961",
-   "title": "مصر تستعد لطرح 25% على الأقل من \"شل أوت\" في البورصة",
-   "link": "https://www.mubasher.info/news/21594849/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%B7%D8%B1%D8%AD-25-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D9%85%D9%86-%D8%B4%D9%84-%D8%A3%D9%88%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9",
-   "summary": "تعتزم الحكومة المصرية طرح حصة لا تقل عن 25% من شركة \"شل أوت\" لمحطات الوقود في البورصة المصرية قريباً، ضمن برنامج الطروحات الحكومية المستمر الذي يستهدف 30 ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI",
-    "Energy & commodities",
-    "Markets"
-   ],
-   "published": "2026-12-24T09:55:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 18.6,
-   "plausibility": 55,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (مباشر): +10"
-   ],
-   "social": false,
-   "first_seen": "2026-12-24T18:50:42.184607+00:00",
-   "importance": 57,
-   "rank": 2.34
+   "rank": 2.61
   },
   {
    "id": "7a9c276114c5",
@@ -607,7 +547,7 @@
    "social": false,
    "first_seen": "2026-12-25T16:18:40.932961+00:00",
    "importance": 43,
-   "rank": 1.86
+   "rank": 1.81
   },
   {
    "id": "0a9cb51dd107",
@@ -635,7 +575,7 @@
    "social": false,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 45,
-   "rank": 1.85
+   "rank": 1.8
   },
   {
    "id": "9c373f182d45",
@@ -663,7 +603,7 @@
    "social": false,
    "first_seen": "2026-12-25T10:24:11.855583+00:00",
    "importance": 41,
-   "rank": 1.63
+   "rank": 1.58
   },
   {
    "id": "10a9be24dbc5",
@@ -691,7 +631,7 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 36,
-   "rank": 1.54
+   "rank": 1.5
   },
   {
    "id": "20de0128cfbe",
@@ -719,7 +659,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 1.5
+   "rank": 1.46
   },
   {
    "id": "7f52ad55da02",
@@ -747,7 +687,7 @@
    "social": false,
    "first_seen": "2026-12-25T10:24:11.855583+00:00",
    "importance": 37,
-   "rank": 1.42
+   "rank": 1.38
   },
   {
    "id": "98836eecf578",
@@ -775,7 +715,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 36,
-   "rank": 1.38
+   "rank": 1.34
   },
   {
    "id": "ef33fbf51d20",
@@ -803,7 +743,7 @@
    "social": false,
    "first_seen": "2026-12-25T14:23:47.060768+00:00",
    "importance": 33,
-   "rank": 1.38
+   "rank": 1.34
   }
  ]
 }

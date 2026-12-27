@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T20:42:22.473387+00:00",
- "net": 12,
+ "updated": "2026-12-27T21:36:46.406595+00:00",
+ "net": 13,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -12,6 +12,14 @@
    "strength": 100,
    "stories": 15,
    "evidence": [
+    {
+     "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-27T20:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
      "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html",
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-26T16:00:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Gold retains upside potential in 2027 despite market challenges",
-     "link": "https://www.khaleejtimes.com/business/gold-retains-upside-potential-in-2027-despite-market-challenges",
-     "source": "Khaleej Times",
-     "lang": "en",
-     "published": "2026-12-26T15:24:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -52,8 +52,8 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 90,
-   "stories": 36,
+   "strength": 92,
+   "stories": 38,
    "evidence": [
     {
      "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
@@ -65,10 +65,18 @@
     },
     {
      "title": "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return",
-     "link": "https://sg.finance.yahoo.com/news/3-oil-stocks-retail-investors-180645612.html",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/3-oil-stocks-retail-investors-180645612.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-27T05:06:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "إنفوغراف: مصر تستهدف قفزة في إيراداتها الدولارية بحلول 2030",
+     "link": "https://www.asharqbusiness.com/economics/161738/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%82%D9%81%D8%B2%D8%A9-%D9%81%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%AD%D9%84%D9%88%D9%84-2030/",
+     "source": "الشرق بلومبرغ",
+     "lang": "ar",
+     "published": "2026-12-26T19:04:00+00:00",
      "signal": "neutral"
     },
     {
@@ -77,14 +85,6 @@
      "source": "الجزيرة نت",
      "lang": "ar",
      "published": "2026-12-26T16:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Prince Harry’s Invictus Games Foundation Celebrates $2.2 Million Fundraising Milestone As Financial Records Reveal Donations Fell 27% And Fundraising Costs More Than Doubled ...",
-     "link": "https://finance.yahoo.com/small-business/articles/prince-harry-invictus-games-foundation-104500731.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-27T02:46:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 45,
-   "stories": 9,
+   "strength": 42,
+   "stories": 8,
    "evidence": [
     {
      "title": "ليبيا: «عجز محتمل بالموازنة» يزيد مخاوف تفاقم الأزمة المعيشية",
@@ -143,7 +143,7 @@
    "evidence": [
     {
      "title": "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return",
-     "link": "https://sg.finance.yahoo.com/news/3-oil-stocks-retail-investors-180645612.html",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/3-oil-stocks-retail-investors-180645612.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-27T05:06:00+00:00",
@@ -182,7 +182,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 50,
+   "stories": 46,
    "evidence": [
     {
      "title": "ليبيا: «عجز محتمل بالموازنة» يزيد مخاوف تفاقم الأزمة المعيشية",
@@ -210,7 +210,7 @@
     },
     {
      "title": "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return",
-     "link": "https://sg.finance.yahoo.com/news/3-oil-stocks-retail-investors-180645612.html",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/3-oil-stocks-retail-investors-180645612.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-27T05:06:00+00:00",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 40,
+   "stories": 43,
    "evidence": [
     {
      "title": "القابضة لكهرباء مصر تنفذ استثمارات بقيمة 213.6 مليون جنيه خلال 2025/2026",
@@ -279,6 +279,14 @@
      "signal": "good"
     },
     {
+     "title": "Iran prioritises military spending as war squeezes finances",
+     "link": "https://www.msn.com/en-nz/news/other/iran-prioritises-military-spending-as-war-squeezes-finances/ar-AA2kpmPB",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-27T03:49:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "السعودية تقترب من تحقيق مستهدف الإسكان 2030",
      "link": "https://alborsanews.com/2026/12/27/2016341",
      "source": "البورصة",
@@ -287,16 +295,8 @@
      "signal": "neutral"
     },
     {
-     "title": "Iran prioritises military spending as war squeezes finances",
-     "link": "https://www.al-monitor.com/originals/2026/12/iran-prioritises-military-spending-war-squeezes-finances",
-     "source": "Al-Monitor",
-     "lang": "en",
-     "published": "2026-12-27T03:49:00+00:00",
-     "signal": "neutral"
-    },
-    {
      "title": "Gulf economies in 2027: A year of recovery and a test of economic resilience",
-     "link": "https://www.msn.com/en-ae/news/other/gulf-economies-in-2027-a-year-of-recovery-and-a-test-of-economic-resilience/ar-AA2kpR5V",
+     "link": "https://www.msn.com/en-ae/money/economy/gulf-economies-in-2027-a-year-of-recovery-and-a-test-of-economic-resilience/ar-AA2kpR5V",
      "source": "الشرق الأوسط",
      "lang": "en",
      "published": "2026-12-27T03:34:00+00:00",

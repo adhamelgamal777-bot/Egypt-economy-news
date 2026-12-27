@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:17:09.047220+00:00",
+ "updated": "2026-12-27T20:06:31.610954+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 31,
+ "count": 34,
  "stories": [
   {
    "id": "0db9cc9ab075",
@@ -113,7 +113,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 15.02
+   "rank": 14.66
   },
   {
    "id": "9418fb54837e",
@@ -152,7 +152,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 14.66
+   "rank": 14.31
   },
   {
    "id": "20dd42817e49",
@@ -181,7 +181,35 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 13.7
+   "rank": 13.37
+  },
+  {
+   "id": "70a524b0f063",
+   "title": "«الإحصاء»: عدد سكان مصر قد يصل إلى 161 مليون نسمة بحلول 2052",
+   "link": "https://amwalalghad.com/2026/12/27/%d8%a7%d9%84%d8%a5%d8%ad%d8%b5%d8%a7%d8%a1-%d8%b9%d8%af%d8%af-%d8%b3%d9%83%d8%a7%d9%86-%d9%85%d8%b5%d8%b1-%d9%82%d8%af-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-161-%d9%85%d9%84%d9%8a%d9%88/",
+   "summary": "كشف الجهاز المركزي للتعبئة العامة والإحصاء عن توقعات وصول عدد سكان مصر إلى ما يتراوح بين 141 و161 مليون نسمة بحلول عام 2052، وفقاً للفرضيات المختلفة للإسقاطات السكانية التي أعدها… ظهرت المقالة «الإحصاء»: عدد سكان مصر قد يصل إلى 161 مليون نسمة بحلول 2052 أولاً على أموال الغد .",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "Inflation"
+   ],
+   "published": "2026-12-27T20:07:52+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 13.2,
+   "plausibility": 65,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (Amwal Al Ghad): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-27T20:06:31.610954+00:00",
+   "importance": 45,
+   "rank": 13.2
   },
   {
    "id": "eb5275cb67e3",
@@ -210,7 +238,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 13.1
+   "rank": 12.8
   },
   {
    "id": "7d28490a4c69",
@@ -239,7 +267,36 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 12.25
+   "rank": 11.96
+  },
+  {
+   "id": "05688e1ce7a0",
+   "title": "الأطباء تحذر من قانون المنشآت الطبية: تراخيص الـ3 سنوات تهدد الاستثمار",
+   "link": "https://www.elbalad.news/7234216",
+   "summary": "أكد الدكتور أحمد عمر بحلس، عضو مجلس النقابة العامة للأطباء، أن مسودة مشروع قانون المنشآت الطبية لا تتضمن نسبة محددة للمنشآت الطبية الأجنبية بما يضمن إتاحة الفرصة أمام المنشآت المصرية لممارسة نشاطها دا صدى البلد : المصدر الأطباء تحذر من قانون المنشآت الطبية: تراخيص الـ3 سنوات تهدد الاستثمار",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Regulation",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-27T20:08:03+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 11.65,
+   "plausibility": 30,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-27T20:06:31.610954+00:00",
+   "importance": 41,
+   "rank": 11.65
   },
   {
    "id": "f317d404d793",
@@ -267,7 +324,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 11.0
+   "rank": 10.74
   },
   {
    "id": "d710df060c8d",
@@ -295,7 +352,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 9.37
+   "rank": 9.15
   },
   {
    "id": "c9111c57e298",
@@ -323,7 +380,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 8.68
+   "rank": 8.47
   },
   {
    "id": "2e1f3b537340",
@@ -351,7 +408,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 8.05
+   "rank": 7.86
   },
   {
    "id": "ef4bbcd50cb8",
@@ -380,7 +437,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 7.25
+   "rank": 7.08
   },
   {
    "id": "c68f93508de5",
@@ -409,7 +466,35 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 6.97
+   "rank": 6.8
+  },
+  {
+   "id": "dbdff96c35cf",
+   "title": "يوسف الحسيني يشيد بصاحب تريند «اليوسفي»: فيديو واحد عمل دعاية لمصر لا تقدر بملايين الدولارات",
+   "link": "https://www.elbalad.news/7234210",
+   "summary": "أشاد الإعلامي يوسف الحسيني بموقف بائع اليوسفي صاحب الفيديو المتداول على مواقع التواصل الاجتماعي، مؤكدًا أن م صدى البلد : المصدر يوسف الحسيني يشيد بصاحب تريند «اليوسفي»: فيديو واحد عمل دعاية لمصر لا تقدر بملايين الدولارات",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-27T20:06:14+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Unverified rumor",
+   "base": 6.55,
+   "plausibility": 10,
+   "why": [
+    "Unverified rumor: base 25",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-27T20:06:31.610954+00:00",
+   "importance": 26,
+   "rank": 6.55
   },
   {
    "id": "f1fd32e7039d",
@@ -437,7 +522,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 6.56
+   "rank": 6.41
   },
   {
    "id": "8d819e09a6d0",
@@ -467,7 +552,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 6.51
+   "rank": 6.35
   },
   {
    "id": "15a8adb90360",
@@ -496,7 +581,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 5.45
+   "rank": 5.32
   },
   {
    "id": "4ac56fb0dd8a",
@@ -524,7 +609,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 5.41
+   "rank": 5.29
   },
   {
    "id": "1d6448a9725a",
@@ -553,7 +638,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 5.04
+   "rank": 4.92
   },
   {
    "id": "95bfeede089d",
@@ -581,7 +666,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 5.02
+   "rank": 4.9
   },
   {
    "id": "2298c044401d",
@@ -611,7 +696,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 5.01
+   "rank": 4.89
   },
   {
    "id": "812bb56d5576",
@@ -641,7 +726,7 @@
    "social": false,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 71,
-   "rank": 4.98
+   "rank": 4.86
   },
   {
    "id": "8e2db5d4c474",
@@ -669,7 +754,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 4.42
+   "rank": 4.31
   },
   {
    "id": "d9a1277d00f9",
@@ -698,7 +783,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 4.32
+   "rank": 4.22
   },
   {
    "id": "89b232a36f9a",
@@ -726,7 +811,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 4.16
+   "rank": 4.06
   },
   {
    "id": "4318f9716544",
@@ -756,7 +841,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 4.1
+   "rank": 4.01
   },
   {
    "id": "5282a8dcfcc7",
@@ -784,7 +869,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 4.01
+   "rank": 3.92
   },
   {
    "id": "71a2c60b5f2a",
@@ -815,7 +900,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 68,
-   "rank": 3.95
+   "rank": 3.85
   },
   {
    "id": "fbea4dbeec80",
@@ -843,7 +928,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 3.28
+   "rank": 3.21
   },
   {
    "id": "9f9e45a01656",
@@ -872,7 +957,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 51,
-   "rank": 2.56
+   "rank": 2.5
   },
   {
    "id": "2f73a175182e",
@@ -899,7 +984,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 52,
-   "rank": 2.21
+   "rank": 2.16
   },
   {
    "id": "3b6ec9023813",
@@ -926,7 +1011,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 45,
-   "rank": 2.09
+   "rank": 2.04
   },
   {
    "id": "bc7fcb7b179c",
@@ -954,7 +1039,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 2.04
+   "rank": 1.99
   },
   {
    "id": "20de0128cfbe",
@@ -982,7 +1067,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 1.13
+   "rank": 1.11
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T19:17:09.047220+00:00",
- "net": 13,
+ "updated": "2026-12-27T20:06:31.610954+00:00",
+ "net": 12,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 14,
+   "stories": 15,
    "evidence": [
+    {
+     "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-27T11:07:00+00:00",
+     "signal": "bad"
+    },
     {
      "title": "سويسرا تتجه للسحب من احتياطيات الديزل لمواجهة اضطرابات الإمدادات",
      "link": "https://alborsanews.com/2026/12/27/2016344",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-26T15:24:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "في أسبوع الأعياد. «وول ستريت» تترقب إشارات «الفيدرالي»",
-     "link": "https://www.alkhaleej.ae/2026-12-27/اقتصاد/أسواق-عربية-وعالمية/في-أسبوع-الأعياد-وول-ستريت-تترقب-إشارات-الفيدرالي",
-     "source": "الخليج",
-     "lang": "ar",
-     "published": "2026-12-26T12:09:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -55,6 +55,14 @@
    "strength": 90,
    "stories": 36,
    "evidence": [
+    {
+     "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-27T11:07:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return",
      "link": "https://sg.finance.yahoo.com/news/3-oil-stocks-retail-investors-180645612.html",
@@ -78,14 +86,6 @@
      "lang": "en",
      "published": "2026-12-27T02:46:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank to change its tone",
-     "link": "https://finance.yahoo.com/economy/policy/articles/bond-market-warning-china-economy-221311038.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-26T14:14:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,9 +95,25 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 40,
-   "stories": 7,
+   "strength": 45,
+   "stories": 9,
    "evidence": [
+    {
+     "title": "ليبيا: «عجز محتمل بالموازنة» يزيد مخاوف تفاقم الأزمة المعيشية",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5357491-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B9%D8%AC%D8%B2-%D9%85%D8%AD%D8%AA%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%8A%D8%B2%D9%8A%D8%AF-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9",
+     "source": "الشرق الأوسط",
+     "lang": "ar",
+     "published": "2026-12-27T11:37:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-27T11:07:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
      "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
@@ -112,22 +128,6 @@
      "source": "الشرق الأوسط",
      "lang": "ar",
      "published": "2026-12-26T00:30:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
-     "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-25T08:36:10+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-sounds-alarm-investors-100802391.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-26T02:08:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,8 +182,16 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 49,
+   "stories": 50,
    "evidence": [
+    {
+     "title": "ليبيا: «عجز محتمل بالموازنة» يزيد مخاوف تفاقم الأزمة المعيشية",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5357491-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B9%D8%AC%D8%B2-%D9%85%D8%AD%D8%AA%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%8A%D8%B2%D9%8A%D8%AF-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9",
+     "source": "الشرق الأوسط",
+     "lang": "ar",
+     "published": "2026-12-27T11:37:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "زيادة إنتاج النفط فى فنزويلا تفتح فرصًا للاستثمار فى الغاز المهدر",
      "link": "https://alborsanews.com/2026/12/27/2016434",
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-27T05:06:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "نيجيريا تطرح 40 منطقة للنفط والغاز في جولة تراخيص 2026",
-     "link": "https://alborsanews.com/2026/12/27/2016429",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-27T17:37:42+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 41,
+   "stories": 40,
    "evidence": [
     {
      "title": "القابضة لكهرباء مصر تنفذ استثمارات بقيمة 213.6 مليون جنيه خلال 2025/2026",

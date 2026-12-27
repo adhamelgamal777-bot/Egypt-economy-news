@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:46:41.347634+00:00",
+ "updated": "2026-12-27T06:55:48.433331+00:00",
  "net": 38,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,8 +10,24 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 14,
+   "stories": 16,
    "evidence": [
+    {
+     "title": "لماذا تفوق الدولار على الذهب والبيتكوين في 2026؟",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%81%d9%88%d9%82-%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b0%d9%87%d8%a8",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-26T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "في أسبوع الأعياد. «وول ستريت» تترقب إشارات «الفيدرالي»",
+     "link": "https://www.alkhaleej.ae/2026-12-27/اقتصاد/أسواق-عربية-وعالمية/في-أسبوع-الأعياد-وول-ستريت-تترقب-إشارات-الفيدرالي",
+     "source": "الخليج",
+     "lang": "ar",
+     "published": "2026-12-26T12:09:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "ماذا حدث في الأسواق العالمية للذهب والدولار والنفط بنهاية الأسبوع؟",
      "link": "https://www.masrawy.com/news/news_economy/details/2026/12/26/3099617/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-",
@@ -27,22 +43,6 @@
      "lang": "en",
      "published": "2026-12-26T11:00:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
-     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357033-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%81%D9%8A-2027-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D8%B1%D8%B4",
-     "source": "الشرق الأوسط",
-     "lang": "ar",
-     "published": "2026-12-26T00:30:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Trump and Federal Reserve set for confrontation in 2027",
-     "link": "https://finance.yahoo.com/economy/policy/articles/trump-federal-set-confrontation-2027-110000143.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-26T03:00:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,8 +53,16 @@
    "direction": "positive",
    "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
    "strength": 100,
-   "stories": 46,
+   "stories": 47,
    "evidence": [
+    {
+     "title": "لماذا تفوق الدولار على الذهب والبيتكوين في 2026؟",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%81%d9%88%d9%82-%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b0%d9%87%d8%a8",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-26T16:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank to change its tone",
      "link": "https://finance.yahoo.com/economy/policy/articles/bond-market-warning-china-economy-221311038.html",
@@ -77,14 +85,6 @@
      "source": "Daily News Egypt",
      "lang": "en",
      "published": "2026-12-26T17:12:02+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "CBE to offer $750m in dollar-denominated T-bills",
-     "link": "https://dailynewsegypt.com/2026/12/26/cbe-to-offer-750m-in-dollar-denominated-t-bills/",
-     "source": "Daily News Egypt",
-     "lang": "en",
-     "published": "2026-12-26T17:08:30+00:00",
      "signal": "neutral"
     }
    ]
@@ -185,6 +185,14 @@
    "stories": 55,
    "evidence": [
     {
+     "title": "Hormuz attacks cause ‘catastrophic’ oil spills",
+     "link": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+     "source": "Financial Times",
+     "lang": "en",
+     "published": "2026-12-27T05:00:11+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
      "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
      "source": "Bloomberg",
@@ -206,14 +214,6 @@
      "source": "Enterprise",
      "lang": "en",
      "published": "2026-12-26T16:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "How China’s Electrostate Gamble Turned an Oil Crisis Into Leverage",
-     "link": "https://finance.yahoo.com/energy/articles/china-electrostate-gamble-turned-oil-220000138.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-26T14:00:00+00:00",
      "signal": "neutral"
     }
    ]

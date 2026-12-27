@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:46:41.347634+00:00",
+ "updated": "2026-12-27T06:55:48.433331+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 32,
+ "count": 30,
  "stories": [
   {
    "id": "ef4bbcd50cb8",
@@ -114,7 +114,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 10.71
+   "rank": 10.36
   },
   {
    "id": "c68f93508de5",
@@ -143,7 +143,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 10.29
+   "rank": 9.96
   },
   {
    "id": "8d819e09a6d0",
@@ -173,7 +173,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 9.61
+   "rank": 9.29
   },
   {
    "id": "2298c044401d",
@@ -203,7 +203,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 7.4
+   "rank": 7.16
   },
   {
    "id": "812bb56d5576",
@@ -233,7 +233,7 @@
    "social": false,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 71,
-   "rank": 7.35
+   "rank": 7.11
   },
   {
    "id": "89b232a36f9a",
@@ -261,7 +261,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 6.15
+   "rank": 5.95
   },
   {
    "id": "4318f9716544",
@@ -291,7 +291,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 6.06
+   "rank": 5.86
   },
   {
    "id": "5282a8dcfcc7",
@@ -319,7 +319,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 5.93
+   "rank": 5.73
   },
   {
    "id": "71a2c60b5f2a",
@@ -350,7 +350,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 68,
-   "rank": 5.83
+   "rank": 5.64
   },
   {
    "id": "fbea4dbeec80",
@@ -378,7 +378,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 4.85
+   "rank": 4.69
   },
   {
    "id": "cc6c3b7d24b2",
@@ -408,7 +408,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 78,
-   "rank": 4.67
+   "rank": 4.52
   },
   {
    "id": "9f9e45a01656",
@@ -437,7 +437,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 51,
-   "rank": 3.78
+   "rank": 3.66
   },
   {
    "id": "2f73a175182e",
@@ -464,7 +464,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 52,
-   "rank": 3.27
+   "rank": 3.16
   },
   {
    "id": "3b6ec9023813",
@@ -491,7 +491,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 45,
-   "rank": 3.09
+   "rank": 2.99
   },
   {
    "id": "bc7fcb7b179c",
@@ -519,7 +519,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 3.01
+   "rank": 2.91
   },
   {
    "id": "0533a578eece",
@@ -549,7 +549,7 @@
    "social": false,
    "first_seen": "2026-12-24T10:24:17.728377+00:00",
    "importance": 61,
-   "rank": 2.88
+   "rank": 2.78
   },
   {
    "id": "2761d436d961",
@@ -579,7 +579,7 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 57,
-   "rank": 2.62
+   "rank": 2.53
   },
   {
    "id": "759924d3963a",
@@ -608,37 +608,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 54,
-   "rank": 2.32
-  },
-  {
-   "id": "83d6d0117eec",
-   "title": "مصر تخطط لطرح حصص من \"وطنية\" و\"شيل أوت\" في البورصة قريباً",
-   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/25/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B7%D8%B1%D8%AD-%D8%AD%D8%B5%D8%B5-%D9%85%D9%86-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%88%D8%B4%D9%8A%D9%84-%D8%A7%D9%88%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B1%D9%8A%D8%A8%D8%A7-",
-   "summary": "تعتزم الحكومة المصرية طرح حصص من شركتي محطات الوقود \"وطنية\" و\"شيل أوت\" في البورصة خلال الفترة المقبلة، ضمن مساع لتوسيع برنامج الطروحات الحكومية وزيادة ...",
-   "source": "العربية",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI",
-    "Energy & commodities",
-    "Markets"
-   ],
-   "published": "2026-12-24T06:00:00+00:00",
-   "sources": [
-    "العربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 18.05,
-   "plausibility": 50,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (العربية): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-25T01:02:01.731332+00:00",
-   "importance": 56,
-   "rank": 2.27
+   "rank": 2.25
   },
   {
    "id": "7a9c276114c5",
@@ -667,7 +637,7 @@
    "social": false,
    "first_seen": "2026-12-25T16:18:40.932961+00:00",
    "importance": 43,
-   "rank": 2.08
+   "rank": 2.02
   },
   {
    "id": "0a9cb51dd107",
@@ -695,7 +665,7 @@
    "social": false,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 45,
-   "rank": 2.07
+   "rank": 2.0
   },
   {
    "id": "a167c06f2ffb",
@@ -723,7 +693,7 @@
    "social": false,
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 48,
-   "rank": 1.93
+   "rank": 1.87
   },
   {
    "id": "b438ecbbe2ee",
@@ -751,7 +721,7 @@
    "social": false,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 47,
-   "rank": 1.88
+   "rank": 1.82
   },
   {
    "id": "9c373f182d45",
@@ -779,7 +749,7 @@
    "social": false,
    "first_seen": "2026-12-25T10:24:11.855583+00:00",
    "importance": 41,
-   "rank": 1.82
+   "rank": 1.76
   },
   {
    "id": "10a9be24dbc5",
@@ -807,7 +777,7 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 36,
-   "rank": 1.72
+   "rank": 1.67
   },
   {
    "id": "20de0128cfbe",
@@ -835,36 +805,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 1.68
-  },
-  {
-   "id": "76140178680a",
-   "title": "مصر وقضية الديون",
-   "link": "https://www.msn.com/ar-eg/news/featured/%D9%85%D8%B5%D8%B1-%D9%88%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D9%86/ar-AA2kk4D4",
-   "summary": "مقال الدكتور جلال مصطفى السعيد فى «المصرى اليوم» ٢١/١٢/٢٠٢٦، قدم فيه عشر ملاحظات من واقع نبض الشارع المصرى، والحقيقة أن التاريخ والسيرة المهنية للدكتور السعيد: محافظًا للفيوم، وللقاهرة، ثم وزيرًا للنق ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Reserves & debt"
-   ],
-   "published": "2026-12-24T06:44:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Denied by officials",
-   "base": 12.4,
-   "plausibility": 15,
-   "why": [
-    "Denied by officials: base 10",
-    "Most trusted outlet reporting it (المصري اليوم): +5",
-    "Officially denied: capped at 15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-25T02:54:24.239087+00:00",
-   "importance": 43,
-   "rank": 1.59
+   "rank": 1.62
   },
   {
    "id": "7f52ad55da02",
@@ -892,7 +833,7 @@
    "social": false,
    "first_seen": "2026-12-25T10:24:11.855583+00:00",
    "importance": 37,
-   "rank": 1.59
+   "rank": 1.54
   },
   {
    "id": "98836eecf578",
@@ -920,7 +861,7 @@
    "social": false,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 36,
-   "rank": 1.55
+   "rank": 1.5
   },
   {
    "id": "ef33fbf51d20",
@@ -948,7 +889,7 @@
    "social": false,
    "first_seen": "2026-12-25T14:23:47.060768+00:00",
    "importance": 33,
-   "rank": 1.54
+   "rank": 1.49
   },
   {
    "id": "197f382ab75b",
@@ -976,7 +917,7 @@
    "social": false,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 38,
-   "rank": 1.44
+   "rank": 1.39
   },
   {
    "id": "a1870e2373c7",
@@ -1003,7 +944,7 @@
    "social": false,
    "first_seen": "2026-12-24T17:44:37.587760+00:00",
    "importance": 34,
-   "rank": 1.16
+   "rank": 1.13
   }
  ]
 }

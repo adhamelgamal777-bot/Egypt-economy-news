@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:52:11.976934+00:00",
+ "updated": "2026-12-27T13:48:22.849980+00:00",
  "net": 12,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 16,
+   "stories": 15,
    "evidence": [
     {
      "title": "سويسرا تتجه للسحب من احتياطيات الديزل لمواجهة اضطرابات الإمدادات",
@@ -52,8 +52,8 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 100,
-   "stories": 46,
+   "strength": 99,
+   "stories": 44,
    "evidence": [
     {
      "title": "لماذا تفوق الدولار على الذهب والبيتكوين في 2026؟",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 42,
-   "stories": 8,
+   "strength": 40,
+   "stories": 7,
    "evidence": [
     {
      "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
@@ -236,6 +236,14 @@
      "signal": "good"
     },
     {
+     "title": "«أمان للتمويل الاستهلاكي» تحصل على ترخيص الرقابة المالية لمزاولة النشاط باستخدام التكنولوجيا المالية",
+     "link": "https://amwalalghad.com/2026/12/27/%d8%a3%d9%85%d8%a7%d9%86-%d9%84%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%87%d9%84%d8%a7%d9%83%d9%8a-%d8%aa%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d8%aa%d8%b1/",
+     "source": "Amwal Al Ghad",
+     "lang": "ar",
+     "published": "2026-12-27T13:45:02+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "“الخليج مصر للفنادق” تطور مشروعًا متعدد الاستخدامات بمساحة 31.8 ألف متر",
      "link": "https://alborsanews.com/2026/12/27/2016330",
      "source": "البورصة",
@@ -250,14 +258,6 @@
      "lang": "en",
      "published": "2026-12-27T10:41:58+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "كسوف القرن 2027.. هكذا يستعد العالم العربي لأطول دقائق الظلام",
-     "link": "https://www.aljazeera.net/science/2026/12/27/%d9%83%d8%b3%d9%88%d9%81-%d8%a7%d9%84%d9%82%d8%b1%d9%86-2027-%d9%87%d9%83%d8%b0%d8%a7-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-27T03:48:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -267,8 +267,8 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 64,
-   "stories": 8,
+   "strength": 67,
+   "stories": 9,
    "evidence": [
     {
      "title": "التنويع يحصن الاقتصاد السعودي.. وتعافي النفط يمهد لطفرة نمو في 2027",
@@ -279,6 +279,14 @@
      "signal": "good"
     },
     {
+     "title": "السعودية تقترب من تحقيق مستهدف الإسكان 2030",
+     "link": "https://alborsanews.com/2026/12/27/2016341",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-27T13:48:21+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Iran prioritises military spending as war squeezes finances",
      "link": "https://www.al-monitor.com/originals/2026/12/iran-prioritises-military-spending-war-squeezes-finances",
      "source": "Al-Monitor",
@@ -287,19 +295,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Gulf Economies in 2027: A Year of Recovery and a Test of Economic Resilience",
-     "link": "https://english.aawsat.com/business/5357338-gulf-economies-2027-year-recovery-and-test-economic-resilience",
+     "title": "Gulf economies in 2027: A year of recovery and a test of economic resilience",
+     "link": "https://www.msn.com/en-ae/money/economy/gulf-economies-in-2027-a-year-of-recovery-and-a-test-of-economic-resilience/ar-AA2kpR5V",
      "source": "الشرق الأوسط",
      "lang": "en",
      "published": "2026-12-27T03:34:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Companies from Qatar, Turkey and Egypt to build $26bn Damascus Gateway project",
-     "link": "https://www.msn.com/en-ae/news/other/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/ar-AA2kmF6h",
-     "source": "The National",
-     "lang": "en",
-     "published": "2026-12-26T01:57:17+00:00",
      "signal": "neutral"
     }
    ]

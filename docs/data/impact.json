@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:52:37.668066+00:00",
+ "updated": "2026-12-27T05:46:41.347634+00:00",
  "net": 38,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 15,
+   "stories": 14,
    "evidence": [
     {
      "title": "ماذا حدث في الأسواق العالمية للذهب والدولار والنفط بنهاية الأسبوع؟",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 52,
-   "stories": 12,
+   "strength": 47,
+   "stories": 10,
    "evidence": [
     {
      "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 58,
+   "stories": 55,
    "evidence": [
     {
      "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
@@ -190,6 +190,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-26T12:50:24+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "بلومبرغ: ثروات أغنى عائلات العالم تصمد أمام الذكاء الاصطناعي",
+     "link": "https://www.msn.com/ar-sa/money/general/%D8%A8%D9%84%D9%88%D9%85%D8%A8%D8%B1%D8%BA-%D8%AB%D8%B1%D9%88%D8%A7%D8%AA-%D8%A3%D8%BA%D9%86%D9%89-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D8%B5%D9%85%D8%AF-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A/ar-AA2kpcZu",
+     "source": "الاقتصادية",
+     "lang": "ar",
+     "published": "2026-12-26T20:50:09+00:00",
      "signal": "neutral"
     },
     {
@@ -206,14 +214,6 @@
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-26T14:00:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "ماذا حدث في الأسواق العالمية للذهب والدولار والنفط بنهاية الأسبوع؟",
-     "link": "https://www.masrawy.com/news/news_economy/details/2026/12/26/3099617/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-",
-     "source": "مصراوي",
-     "lang": "ar",
-     "published": "2026-12-25T20:17:00+00:00",
      "signal": "neutral"
     }
    ]

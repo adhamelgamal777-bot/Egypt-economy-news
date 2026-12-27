@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T14:38:42.474153+00:00",
- "net": 12,
+ "updated": "2026-12-27T15:37:16.255090+00:00",
+ "net": 13,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
@@ -52,8 +52,8 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 99,
-   "stories": 44,
+   "strength": 96,
+   "stories": 41,
    "evidence": [
     {
      "title": "لماذا تفوق الدولار على الذهب والبيتكوين في 2026؟",
@@ -95,9 +95,17 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 37,
-   "stories": 6,
+   "strength": 40,
+   "stories": 7,
    "evidence": [
+    {
+     "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+     "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-27T06:17:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
      "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357033-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%81%D9%8A-2027-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D8%B1%D8%B4",
@@ -120,14 +128,6 @@
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-26T02:08:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-25T11:10:06+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 34,
+   "stories": 36,
    "evidence": [
     {
      "title": "مصر والبحرين توقعان اتفاقيتي تعاون بمجالات الاتصالات والتمويل الإسلامي",
@@ -267,8 +267,8 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 67,
-   "stories": 9,
+   "strength": 69,
+   "stories": 10,
    "evidence": [
     {
      "title": "التنويع يحصن الاقتصاد السعودي.. وتعافي النفط يمهد لطفرة نمو في 2027",

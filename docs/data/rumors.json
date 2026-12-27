@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:38:42.474153+00:00",
+ "updated": "2026-12-27T15:37:16.255090+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 30,
+ "count": 31,
  "stories": [
   {
    "id": "0db9cc9ab075",
@@ -113,7 +113,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 17.17
+   "rank": 16.69
   },
   {
    "id": "9418fb54837e",
@@ -152,7 +152,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 16.76
+   "rank": 16.29
   },
   {
    "id": "7d28490a4c69",
@@ -181,7 +181,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 14.01
+   "rank": 13.62
   },
   {
    "id": "f317d404d793",
@@ -209,7 +209,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 12.57
+   "rank": 12.22
   },
   {
    "id": "d710df060c8d",
@@ -237,7 +237,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 10.71
+   "rank": 10.41
   },
   {
    "id": "c9111c57e298",
@@ -265,7 +265,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 9.92
+   "rank": 9.65
   },
   {
    "id": "2e1f3b537340",
@@ -293,36 +293,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 9.21
-  },
-  {
-   "id": "15a8adb90360",
-   "title": "الدولار يتراجع أمام الجنيه اليوم الأحد 27 ديسمبر.. وطرح دولاري مرتقب من البنك المركزي غدًا",
-   "link": "https://www.elaosboa.com/3068699/",
-   "summary": "توقف سعر صرف الدولار أمام الجنيه بنهاية تعاملات اليوم الأحد 27 ديسمبر 2026 في البنك المركزي المصري عند 53.82 جنيه للشراء و53.95 جنيه للبيع، ...",
-   "source": "الأسبوع",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-27T06:14:00+00:00",
-   "sources": [
-    "الأسبوع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 10.6,
-   "plausibility": 30,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (الأسبوع): +-20"
-   ],
-   "social": false,
-   "first_seen": "2026-12-27T14:38:42.474153+00:00",
-   "importance": 38,
-   "rank": 8.31
+   "rank": 8.95
   },
   {
    "id": "ef4bbcd50cb8",
@@ -351,7 +322,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 8.29
+   "rank": 8.06
   },
   {
    "id": "c68f93508de5",
@@ -380,7 +351,35 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 7.97
+   "rank": 7.75
+  },
+  {
+   "id": "f1fd32e7039d",
+   "title": "banknbox in Talks with Egyptian Banks to launch «BaaS» platform and accelerate digital financial services delivery",
+   "link": "https://www.zawya.com/en/press-release/companies-news/banknbox-in-talks-with-egyptian-banks-to-launch-baas-platform-and-accelerate-digital-financial-services-delivery-3297973",
+   "summary": "banknbox intends to announce further details of the collaboration and the participating banks once negotiations are concluded, as part of its strategy to strengthen its presence in Egypt’s banking ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-26T22:15:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 12.05,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (Zawya (LSEG)): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-27T15:37:16.255090+00:00",
+   "importance": 42,
+   "rank": 7.3
   },
   {
    "id": "8d819e09a6d0",
@@ -410,7 +409,36 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 7.44
+   "rank": 7.23
+  },
+  {
+   "id": "15a8adb90360",
+   "title": "الدولار يتراجع أمام الجنيه اليوم الأحد 27 ديسمبر.. وطرح دولاري مرتقب من البنك المركزي غدًا",
+   "link": "https://www.elaosboa.com/3068699/",
+   "summary": "توقف سعر صرف الدولار أمام الجنيه بنهاية تعاملات اليوم الأحد 27 ديسمبر 2026 في البنك المركزي المصري عند 53.82 جنيه للشراء و53.95 جنيه للبيع، ...",
+   "source": "الأسبوع",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-26T20:14:00+00:00",
+   "sources": [
+    "الأسبوع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 10.6,
+   "plausibility": 30,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الأسبوع): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-27T14:38:42.474153+00:00",
+   "importance": 38,
+   "rank": 6.06
   },
   {
    "id": "1d6448a9725a",
@@ -439,7 +467,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 5.76
+   "rank": 5.6
   },
   {
    "id": "95bfeede089d",
@@ -467,7 +495,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 5.74
+   "rank": 5.58
   },
   {
    "id": "2298c044401d",
@@ -497,7 +525,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 5.73
+   "rank": 5.57
   },
   {
    "id": "812bb56d5576",
@@ -527,7 +555,7 @@
    "social": false,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 71,
-   "rank": 5.69
+   "rank": 5.53
   },
   {
    "id": "8e2db5d4c474",
@@ -555,7 +583,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 5.05
+   "rank": 4.91
   },
   {
    "id": "d9a1277d00f9",
@@ -584,7 +612,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 4.94
+   "rank": 4.8
   },
   {
    "id": "89b232a36f9a",
@@ -612,7 +640,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 4.76
+   "rank": 4.63
   },
   {
    "id": "4318f9716544",
@@ -642,7 +670,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 4.69
+   "rank": 4.56
   },
   {
    "id": "5282a8dcfcc7",
@@ -670,7 +698,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 4.59
+   "rank": 4.46
   },
   {
    "id": "71a2c60b5f2a",
@@ -701,7 +729,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 68,
-   "rank": 4.51
+   "rank": 4.39
   },
   {
    "id": "fbea4dbeec80",
@@ -729,7 +757,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 3.76
+   "rank": 3.65
   },
   {
    "id": "9f9e45a01656",
@@ -758,7 +786,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 51,
-   "rank": 2.93
+   "rank": 2.85
   },
   {
    "id": "2f73a175182e",
@@ -785,7 +813,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 52,
-   "rank": 2.53
+   "rank": 2.46
   },
   {
    "id": "3b6ec9023813",
@@ -812,7 +840,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 45,
-   "rank": 2.39
+   "rank": 2.32
   },
   {
    "id": "bc7fcb7b179c",
@@ -840,7 +868,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 2.33
+   "rank": 2.27
   },
   {
    "id": "7a9c276114c5",
@@ -869,7 +897,7 @@
    "social": false,
    "first_seen": "2026-12-25T16:18:40.932961+00:00",
    "importance": 43,
-   "rank": 1.61
+   "rank": 1.57
   },
   {
    "id": "10a9be24dbc5",
@@ -897,7 +925,7 @@
    "social": false,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 36,
-   "rank": 1.33
+   "rank": 1.3
   },
   {
    "id": "20de0128cfbe",
@@ -925,7 +953,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 1.3
+   "rank": 1.26
   },
   {
    "id": "ef33fbf51d20",
@@ -953,7 +981,7 @@
    "social": false,
    "first_seen": "2026-12-25T14:23:47.060768+00:00",
    "importance": 33,
-   "rank": 1.19
+   "rank": 1.16
   }
  ]
 }

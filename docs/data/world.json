@@ -1,8 +1,32 @@
 {
- "updated": "2026-12-27T00:59:37.610190+00:00",
+ "updated": "2026-12-27T01:58:12.069817+00:00",
  "title": "World economy",
- "count": 127,
+ "count": 129,
  "stories": [
+  {
+   "id": "d7fe5a288316",
+   "title": "The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank to change its tone",
+   "link": "https://finance.yahoo.com/economy/policy/articles/bond-market-warning-china-economy-221311038.html",
+   "summary": "\"The Chinese 10-year government bond yield fell to a new record low of 1.49% on Friday—which suggests that the economy is in a freefall!\" ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Growth",
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-26T14:14:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 23.5,
+   "first_seen": "2026-12-27T01:58:12.069817+00:00",
+   "importance": 66,
+   "rank": 16.74
+  },
   {
    "id": "eb67a3cc181b",
    "title": "الجارديان: هل يواجه العالم أزمة اقتصادية جديدة في 2027 ؟ 5 تهديدات تحت المجهر",
@@ -23,7 +47,7 @@
    "base": 20.1,
    "first_seen": "2026-12-26T13:25:20.613052+00:00",
    "importance": 60,
-   "rank": 13.95
+   "rank": 13.56
   },
   {
    "id": "cd0ca6871cfd",
@@ -46,7 +70,7 @@
    "base": 22.81,
    "first_seen": "2026-12-26T08:46:18.038705+00:00",
    "importance": 65,
-   "rank": 11.15
+   "rank": 10.84
   },
   {
    "id": "bc47dfa096a1",
@@ -68,7 +92,7 @@
    "base": 15.0,
    "first_seen": "2026-12-26T23:06:15.874592+00:00",
    "importance": 49,
-   "rank": 10.92
+   "rank": 10.62
   },
   {
    "id": "754976018388",
@@ -93,7 +117,7 @@
    "base": 36.77,
    "first_seen": "2026-12-25T13:31:56.713380+00:00",
    "importance": 81,
-   "rank": 9.84
+   "rank": 9.57
   },
   {
    "id": "615d422fc87e",
@@ -117,7 +141,29 @@
    "base": 22.5,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 64,
-   "rank": 9.82
+   "rank": 9.55
+  },
+  {
+   "id": "cd9e43f0ead1",
+   "title": "SBI’s yen stablecoin has ¥32.5 billion and one exchange. On January 6 it reaches Ethereum",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/sbi-yen-stablecoin-32-5-215924106.html",
+   "summary": "SBI Holdings will let holders move its yen stablecoin, JPYSC, to outside Ethereum wallets from January 6, ending six months in which the token could not leave SBI’s own exchange. Deposits and ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-26T13:59:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.0,
+   "first_seen": "2026-12-27T01:58:12.069817+00:00",
+   "importance": 45,
+   "rank": 9.2
   },
   {
    "id": "68eff95c7b96",
@@ -139,7 +185,7 @@
    "base": 18.5,
    "first_seen": "2026-12-27T00:59:37.610190+00:00",
    "importance": 57,
-   "rank": 9.27
+   "rank": 9.02
   },
   {
    "id": "4a0efe7c5374",
@@ -161,7 +207,7 @@
    "base": 13.45,
    "first_seen": "2026-12-26T19:38:52.665949+00:00",
    "importance": 46,
-   "rank": 8.98
+   "rank": 8.73
   },
   {
    "id": "9ed0cdca2127",
@@ -184,7 +230,7 @@
    "base": 17.65,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 55,
-   "rank": 8.7
+   "rank": 8.46
   },
   {
    "id": "a72dcf6ca171",
@@ -208,7 +254,7 @@
    "base": 25.88,
    "first_seen": "2026-12-25T11:17:36.742846+00:00",
    "importance": 69,
-   "rank": 8.68
+   "rank": 8.44
   },
   {
    "id": "c4ef0ae28c8a",
@@ -231,7 +277,7 @@
    "base": 22.02,
    "first_seen": "2026-12-25T16:18:40.932961+00:00",
    "importance": 63,
-   "rank": 8.51
+   "rank": 8.28
   },
   {
    "id": "74e2af1ff42b",
@@ -253,7 +299,7 @@
    "base": 14.5,
    "first_seen": "2026-12-27T00:59:37.610190+00:00",
    "importance": 48,
-   "rank": 8.02
+   "rank": 7.8
   },
   {
    "id": "37d003cdae89",
@@ -277,7 +323,7 @@
    "base": 24.5,
    "first_seen": "2026-12-25T18:11:06.958957+00:00",
    "importance": 67,
-   "rank": 7.36
+   "rank": 7.15
   },
   {
    "id": "d1cac0842ca7",
@@ -299,7 +345,7 @@
    "base": 12.75,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 44,
-   "rank": 7.33
+   "rank": 7.12
   },
   {
    "id": "971e668afdb7",
@@ -322,7 +368,7 @@
    "base": 30.46,
    "first_seen": "2026-12-25T01:02:01.731332+00:00",
    "importance": 75,
-   "rank": 7.31
+   "rank": 7.1
   },
   {
    "id": "968ff7dd7e0c",
@@ -344,7 +390,7 @@
    "base": 16.0,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 52,
-   "rank": 7.24
+   "rank": 7.04
   },
   {
    "id": "3ca6c5896e54",
@@ -366,7 +412,7 @@
    "base": 14.2,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 48,
-   "rank": 7.21
+   "rank": 7.01
   },
   {
    "id": "faa74687572b",
@@ -388,7 +434,7 @@
    "base": 14.5,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 48,
-   "rank": 7.01
+   "rank": 6.82
   },
   {
    "id": "e68219304ab9",
@@ -410,7 +456,7 @@
    "base": 13.0,
    "first_seen": "2026-12-26T14:11:49.286357+00:00",
    "importance": 45,
-   "rank": 6.89
+   "rank": 6.7
   },
   {
    "id": "89dc833633c4",
@@ -433,7 +479,7 @@
    "base": 26.5,
    "first_seen": "2026-12-24T23:41:11.277927+00:00",
    "importance": 70,
-   "rank": 6.36
+   "rank": 6.18
   },
   {
    "id": "3803720b0c88",
@@ -455,7 +501,7 @@
    "base": 11.0,
    "first_seen": "2026-12-26T17:09:14.974481+00:00",
    "importance": 39,
-   "rank": 6.33
+   "rank": 6.15
   },
   {
    "id": "4e0510736133",
@@ -477,7 +523,7 @@
    "base": 11.0,
    "first_seen": "2026-12-26T13:25:20.613052+00:00",
    "importance": 39,
-   "rank": 6.19
+   "rank": 6.02
   },
   {
    "id": "16bd6d3bfff4",
@@ -499,7 +545,7 @@
    "base": 11.0,
    "first_seen": "2026-12-26T14:11:49.286357+00:00",
    "importance": 39,
-   "rank": 6.19
+   "rank": 6.02
   },
   {
    "id": "b52f8c19b311",
@@ -522,7 +568,7 @@
    "base": 22.59,
    "first_seen": "2026-12-25T11:17:36.742846+00:00",
    "importance": 64,
-   "rank": 6.0
+   "rank": 5.83
   },
   {
    "id": "58396b275fdf",
@@ -544,7 +590,7 @@
    "base": 11.7,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 41,
-   "rank": 5.94
+   "rank": 5.78
   },
   {
    "id": "55be14330e6c",
@@ -567,7 +613,7 @@
    "base": 16.65,
    "first_seen": "2026-12-25T13:31:56.713380+00:00",
    "importance": 53,
-   "rank": 5.93
+   "rank": 5.76
   },
   {
    "id": "e0b6d3be42b6",
@@ -590,7 +636,7 @@
    "base": 30.46,
    "first_seen": "2026-12-25T01:02:01.731332+00:00",
    "importance": 75,
-   "rank": 5.82
+   "rank": 5.66
   },
   {
    "id": "b43e7f257467",
@@ -613,7 +659,7 @@
    "base": 15.0,
    "first_seen": "2026-12-26T01:06:39.597898+00:00",
    "importance": 49,
-   "rank": 5.79
+   "rank": 5.63
   },
   {
    "id": "449cd825375e",
@@ -636,7 +682,7 @@
    "base": 15.0,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 49,
-   "rank": 5.79
+   "rank": 5.63
   },
   {
    "id": "812bb56d5576",
@@ -658,7 +704,7 @@
    "base": 17.65,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 55,
-   "rank": 5.5
+   "rank": 5.34
   },
   {
    "id": "f44f673cdf14",
@@ -681,7 +727,7 @@
    "base": 25.96,
    "first_seen": "2026-12-25T02:03:41.577572+00:00",
    "importance": 69,
-   "rank": 5.01
+   "rank": 4.87
   },
   {
    "id": "aa85fbb6a7c2",
@@ -704,7 +750,7 @@
    "base": 25.5,
    "first_seen": "2026-12-25T04:58:01.444576+00:00",
    "importance": 69,
-   "rank": 4.92
+   "rank": 4.78
   },
   {
    "id": "8239f4833433",
@@ -727,7 +773,7 @@
    "base": 15.5,
    "first_seen": "2026-12-25T08:29:04.062192+00:00",
    "importance": 51,
-   "rank": 4.8
+   "rank": 4.67
   },
   {
    "id": "d4d99b6f4a5b",
@@ -750,7 +796,7 @@
    "base": 17.65,
    "first_seen": "2026-12-26T02:49:47.011673+00:00",
    "importance": 55,
-   "rank": 4.6
+   "rank": 4.47
   },
   {
    "id": "0ea16c55899d",
@@ -774,7 +820,7 @@
    "base": 21.82,
    "first_seen": "2026-12-24T19:47:20.128680+00:00",
    "importance": 63,
-   "rank": 4.57
+   "rank": 4.45
   },
   {
    "id": "36b0ea1fa4b9",
@@ -797,7 +843,7 @@
    "base": 27.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 71,
-   "rank": 4.53
+   "rank": 4.4
   },
   {
    "id": "93bf0ce38e09",
@@ -821,52 +867,7 @@
    "base": 35.88,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 80,
-   "rank": 4.37
-  },
-  {
-   "id": "d1b799e97bb9",
-   "title": "الصين تعتزم زيادة الإنفاق لدعم النمو في 2027",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356768-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%85%D9%88-%D9%81%D9%8A-2027",
-   "summary": "تعتزم وزارة المالية الصينية زيادة الإنفاق في 2027 لتوفير «دعم قوي» للنمو الاقتصادي، مع توجيه مزيد من الموارد إلى دعم الاستهلاك والاستثمار الخاص ...",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Growth"
-   ],
-   "published": "2026-12-25T01:41:00+00:00",
-   "sources": [
-    "البورصة",
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.89,
-   "first_seen": "2026-12-25T08:29:04.062192+00:00",
-   "importance": 54,
    "rank": 4.31
-  },
-  {
-   "id": "a3067fb1131b",
-   "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-   "summary": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-25T05:08:12+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-25T05:56:02.610169+00:00",
-   "importance": 50,
-   "rank": 4.3
   },
   {
    "id": "4734f1b1f066",
@@ -894,6 +895,51 @@
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 80,
    "rank": 4.29
+  },
+  {
+   "id": "d1b799e97bb9",
+   "title": "الصين تعتزم زيادة الإنفاق لدعم النمو في 2027",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356768-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%85%D9%88-%D9%81%D9%8A-2027",
+   "summary": "تعتزم وزارة المالية الصينية زيادة الإنفاق في 2027 لتوفير «دعم قوي» للنمو الاقتصادي، مع توجيه مزيد من الموارد إلى دعم الاستهلاك والاستثمار الخاص ...",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Growth"
+   ],
+   "published": "2026-12-25T01:41:00+00:00",
+   "sources": [
+    "البورصة",
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.89,
+   "first_seen": "2026-12-25T08:29:04.062192+00:00",
+   "importance": 54,
+   "rank": 4.19
+  },
+  {
+   "id": "a3067fb1131b",
+   "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+   "summary": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-25T05:08:12+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-25T05:56:02.610169+00:00",
+   "importance": 50,
+   "rank": 4.18
   },
   {
    "id": "2e8c16d423f4",
@@ -941,7 +987,7 @@
    "base": 28.82,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 73,
-   "rank": 4.09
+   "rank": 3.97
   },
   {
    "id": "117a5832a259",
@@ -963,7 +1009,7 @@
    "base": 23.38,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 65,
-   "rank": 4.01
+   "rank": 3.9
   },
   {
    "id": "dd7ac4ade70d",
@@ -985,7 +1031,7 @@
    "base": 14.2,
    "first_seen": "2026-12-25T13:31:56.713380+00:00",
    "importance": 48,
-   "rank": 3.97
+   "rank": 3.86
   },
   {
    "id": "89adf4949975",
@@ -1007,7 +1053,7 @@
    "base": 13.45,
    "first_seen": "2026-12-25T14:23:47.060768+00:00",
    "importance": 46,
-   "rank": 3.93
+   "rank": 3.82
   },
   {
    "id": "35b42f931896",
@@ -1030,7 +1076,7 @@
    "base": 20.0,
    "first_seen": "2026-12-25T07:07:33.987689+00:00",
    "importance": 60,
-   "rank": 3.86
+   "rank": 3.75
   },
   {
    "id": "6db3813094cd",
@@ -1053,7 +1099,7 @@
    "base": 25.46,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 69,
-   "rank": 3.8
+   "rank": 3.7
   },
   {
    "id": "aeebd7a7a6ec",
@@ -1076,7 +1122,7 @@
    "base": 29.84,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 74,
-   "rank": 3.64
+   "rank": 3.58
   },
   {
    "id": "47885020cd00",
@@ -1099,31 +1145,7 @@
    "base": 27.4,
    "first_seen": "2026-12-24T14:53:32.659242+00:00",
    "importance": 71,
-   "rank": 3.6
-  },
-  {
-   "id": "ff08673760ea",
-   "title": "بنك اليابان: الذكاء الاصطناعي ضمن عوامل رئيسية تؤثر على توقيت رفع الفائدة",
-   "link": "https://www.msn.com/ar-ae/money/news/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B6%D9%85%D9%86-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D8%AA%D8%A4%D8%AB%D8%B1-%D8%B9%D9%84%D9%89-%D8%AA%D9%88%D9%82%D9%8A%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/ar-AA2kfiIU",
-   "summary": "من ليكا كيهارا طوكيو 24 ديسمبركانون الاول (رويترز) - قال محافظ بنك اليابان كازو أويدا اليوم الخميس إن الطلب القوي على الذكاء الاصطناعي في أنحاء العالم يدفع التضخم المحلي إلى الارتفاع، مؤكدا أن تداعيات ...",
-   "source": "Reuters",
-   "lang": "ar",
-   "topics": [
-    "Central banks",
-    "Inflation"
-   ],
-   "published": "2026-12-24T06:11:00+00:00",
-   "sources": [
-    "Reuters",
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 24.0,
-   "first_seen": "2026-12-24T14:53:32.659242+00:00",
-   "importance": 66,
-   "rank": 3.49
+   "rank": 3.5
   },
   {
    "id": "cbc3b4f38746",
@@ -1148,28 +1170,6 @@
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 73,
    "rank": 3.48
-  },
-  {
-   "id": "7b17ff73cace",
-   "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
-   "link": "https://www.zawya.com/en/world/global/japans-record-budget-rides-tax-windfall-but-long-term-fiscal-risks-loom-3229350",
-   "summary": "Japan's tax revenue is projected to rise to 99.8 trillion yen in fiscal 2027, up from an estimated 94.1 trillion yen this fiscal year, a jump some government officials privately called \"extraordinary, ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T20:53:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-25T05:56:02.610169+00:00",
-   "importance": 51,
-   "rank": 3.44
   },
   {
    "id": "e39592a70397",
@@ -1198,6 +1198,52 @@
    "rank": 3.43
   },
   {
+   "id": "ff08673760ea",
+   "title": "بنك اليابان: الذكاء الاصطناعي ضمن عوامل رئيسية تؤثر على توقيت رفع الفائدة",
+   "link": "https://www.msn.com/ar-ae/money/news/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B6%D9%85%D9%86-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D8%AA%D8%A4%D8%AB%D8%B1-%D8%B9%D9%84%D9%89-%D8%AA%D9%88%D9%82%D9%8A%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/ar-AA2kfiIU",
+   "summary": "من ليكا كيهارا طوكيو 24 ديسمبركانون الاول (رويترز) - قال محافظ بنك اليابان كازو أويدا اليوم الخميس إن الطلب القوي على الذكاء الاصطناعي في أنحاء العالم يدفع التضخم المحلي إلى الارتفاع، مؤكدا أن تداعيات ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-24T06:11:00+00:00",
+   "sources": [
+    "Reuters",
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 24.0,
+   "first_seen": "2026-12-24T14:53:32.659242+00:00",
+   "importance": 66,
+   "rank": 3.39
+  },
+  {
+   "id": "7b17ff73cace",
+   "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+   "link": "https://www.zawya.com/en/world/global/japans-record-budget-rides-tax-windfall-but-long-term-fiscal-risks-loom-3229350",
+   "summary": "Japan's tax revenue is projected to rise to 99.8 trillion yen in fiscal 2027, up from an estimated 94.1 trillion yen this fiscal year, a jump some government officials privately called \"extraordinary, ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T20:53:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.5,
+   "first_seen": "2026-12-25T05:56:02.610169+00:00",
+   "importance": 51,
+   "rank": 3.35
+  },
+  {
    "id": "7a9a9fd7c1f4",
    "title": "ارتفاع عوائد السندات الأمريكية مع توقعات التشديد النقدي",
    "link": "https://alborsanews.com/2026/12/24/2015977",
@@ -1219,52 +1265,7 @@
    "base": 18.95,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 58,
-   "rank": 3.36
-  },
-  {
-   "id": "936278701075",
-   "title": "الصين تخطط لزيادة الإنفاق المالى خلال 2027 لدعم الاقتصاد",
-   "link": "https://www.youm7.com/story/2026/12/25/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%89-%D8%AE%D9%84%D8%A7%D9%84-2027-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/7668480",
-   "summary": "أعلن لان فوه آن، وزير المالية الصيني، أن بلاده تعتزم زيادة الإنفاق المالي خلال عام 2027، لدعم النمو الاقتصادي.",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Growth"
-   ],
-   "published": "2026-12-24T16:00:00+00:00",
-   "sources": [
-    "Qatar News Agency",
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.24,
-   "first_seen": "2026-12-25T16:18:40.932961+00:00",
-   "importance": 54,
-   "rank": 3.32
-  },
-  {
-   "id": "29ff59915490",
-   "title": "«وول ستريت» تترقب محضر «الفيدرالي» في ختام عام متقلب للأسهم الأميركية",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356717-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%81%D9%8A-%D8%AE%D8%AA%D8%A7%D9%85-%D8%B9%D8%A7%D9%85-%D9%85%D8%AA%D9%82%D9%84%D8%A8-%D9%84%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
-   "summary": "يختتم المستثمرون، الأسبوع المقبل، عاماً مضطرباً للأسهم الأميركية، بالتركيز على محضر الاجتماع الأخير لمجلس الاحتياطي الفيدرالي بحثاً عن إشارات بشأن مسار الفائدة.",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-24T23:54:00+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.45,
-   "first_seen": "2026-12-26T01:06:39.597898+00:00",
-   "importance": 46,
-   "rank": 3.26
+   "rank": 3.27
   },
   {
    "id": "02592864ec69",
@@ -1288,6 +1289,29 @@
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 71,
    "rank": 3.24
+  },
+  {
+   "id": "936278701075",
+   "title": "الصين تخطط لزيادة الإنفاق المالى خلال 2027 لدعم الاقتصاد",
+   "link": "https://www.youm7.com/story/2026/12/25/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%89-%D8%AE%D9%84%D8%A7%D9%84-2027-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/7668480",
+   "summary": "أعلن لان فوه آن، وزير المالية الصيني، أن بلاده تعتزم زيادة الإنفاق المالي خلال عام 2027، لدعم النمو الاقتصادي.",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Growth"
+   ],
+   "published": "2026-12-24T16:00:00+00:00",
+   "sources": [
+    "Qatar News Agency",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.24,
+   "first_seen": "2026-12-25T16:18:40.932961+00:00",
+   "importance": 54,
+   "rank": 3.23
   },
   {
    "id": "c2020f1171fd",
@@ -1339,93 +1363,26 @@
    "rank": 3.23
   },
   {
-   "id": "0836b1f9c46e",
-   "title": "Japan to keep regular bond issuance unchanged, boost retail JGB sales",
-   "link": "https://www.zawya.com/en/capital-markets/china-and-asia-pacific/japan-to-keep-regular-bond-issuance-unchanged-boost-retail-jgb-sales-3229341",
-   "summary": "The Ministry of Finance will auction 168.5 trillion yen ($1.04 trillion) in bonds in the year starting in April ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T20:57:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-25T16:18:40.932961+00:00",
-   "importance": 48,
-   "rank": 3.19
-  },
-  {
-   "id": "8cc35c6de0d4",
-   "title": "Despite geopolitical challenges, Saudi exports continue flowing to global markets",
-   "link": "https://www.msn.com/en-ae/money/economy/despite-geopolitical-challenges-saudi-exports-continue-flowing-to-global-markets/ar-AA2kkSWl",
-   "summary": "Riyadh: The Saudi economy's capacity to maintain export flows and strengthen its global market presence stands out despite escalating geopolitical challenges and regional turmoil pressuring global ...",
-   "source": "الشرق الأوسط",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-25T05:03:26+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-25T15:21:21.154017+00:00",
-   "importance": 40,
-   "rank": 3.19
-  },
-  {
-   "id": "d37aac4d6ad9",
-   "title": "Japan's Nikkei slips as tech shares track declines for US peers",
-   "link": "https://www.zawya.com/en/business/japans-nikkei-slips-as-tech-shares-track-declines-for-us-peers-3229346",
-   "summary": "Japan's Nikkei share average fell on Friday as tech stocks declined, tracking moves in US chip stocks overnight, even as lower oil prices and a stable domestic bond market supported the broader market ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities",
-    "Stock markets"
-   ],
-   "published": "2026-12-24T20:56:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-25T07:07:33.987689+00:00",
-   "importance": 48,
-   "rank": 3.19
-  },
-  {
-   "id": "3dd4b869a1aa",
-   "title": "اقتصاد الهند يتحدى الصدمات العالمية... هل يحافظ على زخمه في 2027؟",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356800-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D8%B2%D8%AE%D9%85%D9%87-%D9%81%D9%8A-2027%D8%9F",
-   "summary": "لم يقتصر تسجيل نمو بنسبة 7.8 في المائة في الربع الأول و7.9 في المائة في الربع الثاني على تجاوز التوقعات، بل كشف أيضاً عن تحول في تركيبة النمو الاقتصادي.",
+   "id": "29ff59915490",
+   "title": "«وول ستريت» تترقب محضر «الفيدرالي» في ختام عام متقلب للأسهم الأميركية",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356717-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%81%D9%8A-%D8%AE%D8%AA%D8%A7%D9%85-%D8%B9%D8%A7%D9%85-%D9%85%D8%AA%D9%82%D9%84%D8%A8-%D9%84%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
+   "summary": "يختتم المستثمرون، الأسبوع المقبل، عاماً مضطرباً للأسهم الأميركية، بالتركيز على محضر الاجتماع الأخير لمجلس الاحتياطي الفيدرالي بحثاً عن إشارات بشأن مسار الفائدة.",
    "source": "الشرق الأوسط",
    "lang": "ar",
    "topics": [
-    "Growth"
+    "Central banks"
    ],
-   "published": "2026-12-25T04:35:00+00:00",
+   "published": "2026-12-24T23:54:00+00:00",
    "sources": [
     "الشرق الأوسط"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-26T02:49:47.011673+00:00",
-   "importance": 40,
-   "rank": 3.15
+   "base": 13.45,
+   "first_seen": "2026-12-26T01:06:39.597898+00:00",
+   "importance": 46,
+   "rank": 3.17
   },
   {
    "id": "78a1b7a4f362",
@@ -1451,6 +1408,95 @@
    "rank": 3.13
   },
   {
+   "id": "0836b1f9c46e",
+   "title": "Japan to keep regular bond issuance unchanged, boost retail JGB sales",
+   "link": "https://www.zawya.com/en/capital-markets/china-and-asia-pacific/japan-to-keep-regular-bond-issuance-unchanged-boost-retail-jgb-sales-3229341",
+   "summary": "The Ministry of Finance will auction 168.5 trillion yen ($1.04 trillion) in bonds in the year starting in April ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T20:57:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-25T16:18:40.932961+00:00",
+   "importance": 48,
+   "rank": 3.1
+  },
+  {
+   "id": "8cc35c6de0d4",
+   "title": "Despite geopolitical challenges, Saudi exports continue flowing to global markets",
+   "link": "https://www.msn.com/en-ae/money/economy/despite-geopolitical-challenges-saudi-exports-continue-flowing-to-global-markets/ar-AA2kkSWl",
+   "summary": "Riyadh: The Saudi economy's capacity to maintain export flows and strengthen its global market presence stands out despite escalating geopolitical challenges and regional turmoil pressuring global ...",
+   "source": "الشرق الأوسط",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-25T05:03:26+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-25T15:21:21.154017+00:00",
+   "importance": 40,
+   "rank": 3.1
+  },
+  {
+   "id": "d37aac4d6ad9",
+   "title": "Japan's Nikkei slips as tech shares track declines for US peers",
+   "link": "https://www.zawya.com/en/business/japans-nikkei-slips-as-tech-shares-track-declines-for-us-peers-3229346",
+   "summary": "Japan's Nikkei share average fell on Friday as tech stocks declined, tracking moves in US chip stocks overnight, even as lower oil prices and a stable domestic bond market supported the broader market ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T20:56:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-25T07:07:33.987689+00:00",
+   "importance": 48,
+   "rank": 3.1
+  },
+  {
+   "id": "3dd4b869a1aa",
+   "title": "اقتصاد الهند يتحدى الصدمات العالمية... هل يحافظ على زخمه في 2027؟",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356800-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D8%B2%D8%AE%D9%85%D9%87-%D9%81%D9%8A-2027%D8%9F",
+   "summary": "لم يقتصر تسجيل نمو بنسبة 7.8 في المائة في الربع الأول و7.9 في المائة في الربع الثاني على تجاوز التوقعات، بل كشف أيضاً عن تحول في تركيبة النمو الاقتصادي.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Growth"
+   ],
+   "published": "2026-12-25T04:35:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-26T02:49:47.011673+00:00",
+   "importance": 40,
+   "rank": 3.06
+  },
+  {
    "id": "788da690907e",
    "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
    "link": "https://www.msn.com/en-us/news/other/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/ar-AA2kfB1m",
@@ -1470,7 +1516,7 @@
    "base": 24.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 66,
-   "rank": 3.03
+   "rank": 2.95
   },
   {
    "id": "5b09fa0749d9",
@@ -1492,7 +1538,7 @@
    "base": 17.0,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 54,
-   "rank": 3.02
+   "rank": 2.94
   },
   {
    "id": "d365c3f06384",
@@ -1515,52 +1561,7 @@
    "base": 17.84,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
-   "rank": 3.01
-  },
-  {
-   "id": "ac5f2e3d1c34",
-   "title": "What Could Knock the Global Economy Off Course in 2027?",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
-   "summary": "It’s weathered the US-Israel war with Iran, higher oil prices and political upheaval in Europe and Washington. Can it do it again? And what role will AI and China play?",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "World growth",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-24T05:00:17+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 20.88,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 61,
    "rank": 2.93
-  },
-  {
-   "id": "2777ef5ae6a6",
-   "title": "Trump Says ‘The Biggest Problem We Have Isn’t China, It’s the Fed’ As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trump-says-biggest-problem-isn-123323273.html",
-   "summary": "Trump blames the Fed's rate hikes for the nation's borrowing costs, yet the central bank is run by his own handpicked chairman. Treasury and CBO numbers point to a different culprit behind the ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-24T04:33:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 21.0,
-   "first_seen": "2026-12-24T13:38:56.797576+00:00",
-   "importance": 62,
-   "rank": 2.91
   },
   {
    "id": "ec810dddc48b",
@@ -1609,6 +1610,51 @@
    "rank": 2.87
   },
   {
+   "id": "ac5f2e3d1c34",
+   "title": "What Could Knock the Global Economy Off Course in 2027?",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
+   "summary": "It’s weathered the US-Israel war with Iran, higher oil prices and political upheaval in Europe and Washington. Can it do it again? And what role will AI and China play?",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "World growth",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-24T05:00:17+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 20.88,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 61,
+   "rank": 2.85
+  },
+  {
+   "id": "2777ef5ae6a6",
+   "title": "Trump Says ‘The Biggest Problem We Have Isn’t China, It’s the Fed’ As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-says-biggest-problem-isn-123323273.html",
+   "summary": "Trump blames the Fed's rate hikes for the nation's borrowing costs, yet the central bank is run by his own handpicked chairman. Treasury and CBO numbers point to a different culprit behind the ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-24T04:33:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 21.0,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 62,
+   "rank": 2.83
+  },
+  {
    "id": "173bb8ffab40",
    "title": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
    "link": "https://www.bloomberg.com/news/articles/2026-12-24/ecb-having-lone-female-rate-setter-is-disgraceful--schnabel-says",
@@ -1628,7 +1674,7 @@
    "base": 17.75,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
-   "rank": 2.86
+   "rank": 2.78
   },
   {
    "id": "2275eeedd81d",
@@ -1650,7 +1696,7 @@
    "base": 11.1,
    "first_seen": "2026-12-25T19:23:13.086448+00:00",
    "importance": 40,
-   "rank": 2.84
+   "rank": 2.76
   },
   {
    "id": "28e8146702dd",
@@ -1672,97 +1718,7 @@
    "base": 12.75,
    "first_seen": "2026-12-25T04:58:01.444576+00:00",
    "importance": 44,
-   "rank": 2.8
-  },
-  {
-   "id": "71a4c9e9b021",
-   "title": "Bloomberg News Now",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-   "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Reports Calm Start to Christmas Ceasefire with Violations (Source: Bloomberg)",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-24T20:00:49+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-24T20:43:51.513927+00:00",
-   "importance": 44,
-   "rank": 2.76
-  },
-  {
-   "id": "78e2404cda80",
-   "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
-   "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-24T23:31:33+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-24T23:41:11.277927+00:00",
-   "importance": 41,
-   "rank": 2.76
-  },
-  {
-   "id": "bcc545c7a8ed",
-   "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
-   "summary": "US stock futures fell as a selloff in chipmakers put a drag on global equities in anticipation of tougher US curbs on semiconductor exports to China, interrupting a recovery in the run-up to Christmas. ASML warned that new US restrictions on exports of chipmaking equipment to China could worsen semiconductor shortages around the world as the European Union vowed to press Washington for exemptions.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping",
-    "Stock markets"
-   ],
-   "published": "2026-12-24T13:23:26+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-24T13:38:56.797576+00:00",
-   "importance": 50,
    "rank": 2.73
-  },
-  {
-   "id": "197da6470828",
-   "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says",
-   "link": "https://finance.yahoo.com/economy/articles/ai-boom-consumer-spending-drive-172839223.html",
-   "summary": "The Congressional Budget Office projects PCE inflation easing from 3.7% at the end of 2026 to 2.1% in late 2029, nearing the Federal Reserve's 2% target.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Inflation"
-   ],
-   "published": "2026-12-24T09:28:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.0,
-   "first_seen": "2026-12-24T20:43:51.513927+00:00",
-   "importance": 54,
-   "rank": 2.71
   },
   {
    "id": "0a7825aa24cf",
@@ -1790,6 +1746,96 @@
    "rank": 2.69
   },
   {
+   "id": "71a4c9e9b021",
+   "title": "Bloomberg News Now",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+   "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Reports Calm Start to Christmas Ceasefire with Violations (Source: Bloomberg)",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-24T20:00:49+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-24T20:43:51.513927+00:00",
+   "importance": 44,
+   "rank": 2.68
+  },
+  {
+   "id": "78e2404cda80",
+   "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+   "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-24T23:31:33+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.5,
+   "first_seen": "2026-12-24T23:41:11.277927+00:00",
+   "importance": 41,
+   "rank": 2.68
+  },
+  {
+   "id": "bcc545c7a8ed",
+   "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+   "summary": "US stock futures fell as a selloff in chipmakers put a drag on global equities in anticipation of tougher US curbs on semiconductor exports to China, interrupting a recovery in the run-up to Christmas. ASML warned that new US restrictions on exports of chipmaking equipment to China could worsen semiconductor shortages around the world as the European Union vowed to press Washington for exemptions.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T13:23:26+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-24T13:38:56.797576+00:00",
+   "importance": 50,
+   "rank": 2.65
+  },
+  {
+   "id": "197da6470828",
+   "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says",
+   "link": "https://finance.yahoo.com/economy/articles/ai-boom-consumer-spending-drive-172839223.html",
+   "summary": "The Congressional Budget Office projects PCE inflation easing from 3.7% at the end of 2026 to 2.1% in late 2029, nearing the Federal Reserve's 2% target.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-24T09:28:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-24T20:43:51.513927+00:00",
+   "importance": 54,
+   "rank": 2.64
+  },
+  {
    "id": "c10ec949b1ae",
    "title": "تراجع الدولار وارتفاع اليورو واليوان الصيني",
    "link": "https://www.mubasher.info/news/4720807/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A",
@@ -1809,29 +1855,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 2.66
-  },
-  {
-   "id": "1990183b55ad",
-   "title": "مع تصاعد التوتر التجاري.. اليوان يتراجع أمام الدولار",
-   "link": "https://www.okaz.com.sa/economy/na/2282570",
-   "summary": "تراجع اليوان الصيني أمام الدولار، اليوم، إذ تأثرت معنويات المستثمرين سلباً بتوقعاتٍ بفرض قيودٍ أمريكيةٍ أكثر صرامةً تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة.",
-   "source": "عكاظ",
-   "lang": "ar",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T17:26:00+00:00",
-   "sources": [
-    "عكاظ"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.0,
-   "first_seen": "2026-12-25T13:31:56.713380+00:00",
-   "importance": 45,
-   "rank": 2.61
+   "rank": 2.58
   },
   {
    "id": "8d798a289cab",
@@ -1857,27 +1881,26 @@
    "rank": 2.57
   },
   {
-   "id": "7cb4fada13a9",
-   "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-   "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
-   "source": "Bloomberg",
-   "lang": "en",
+   "id": "1990183b55ad",
+   "title": "مع تصاعد التوتر التجاري.. اليوان يتراجع أمام الدولار",
+   "link": "https://www.okaz.com.sa/economy/na/2282570",
+   "summary": "تراجع اليوان الصيني أمام الدولار، اليوم، إذ تأثرت معنويات المستثمرين سلباً بتوقعاتٍ بفرض قيودٍ أمريكيةٍ أكثر صرامةً تحد من حصول الصين على رقائق الذكاء الاصطناعي المتطورة.",
+   "source": "عكاظ",
+   "lang": "ar",
    "topics": [
-    "Trade & shipping",
-    "Stock markets"
+    "Bonds & currencies"
    ],
-   "published": "2026-12-24T03:02:48+00:00",
+   "published": "2026-12-24T17:26:00+00:00",
    "sources": [
-    "Bloomberg"
+    "عكاظ"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 19.21,
-   "first_seen": "2026-12-24T20:43:51.513927+00:00",
-   "importance": 58,
-   "rank": 2.55
+   "base": 13.0,
+   "first_seen": "2026-12-25T13:31:56.713380+00:00",
+   "importance": 45,
+   "rank": 2.54
   },
   {
    "id": "7569d890cce3",
@@ -1924,6 +1947,29 @@
    "rank": 2.52
   },
   {
+   "id": "7cb4fada13a9",
+   "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+   "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping",
+    "Stock markets"
+   ],
+   "published": "2026-12-24T03:02:48+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.21,
+   "first_seen": "2026-12-24T20:43:51.513927+00:00",
+   "importance": 58,
+   "rank": 2.48
+  },
+  {
    "id": "6d9abdffb5e0",
    "title": "الأسهم الأوروبية ترتفع عند التسوية وسط تمديد الهدنة التجارية بين أمريكا والصين",
    "link": "https://amwalalghad.com/2026/12/24/%d8%a7%d9%84%d8%a3%d8%b3%d9%87%d9%85-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b1%d8%aa%d9%81%d8%b9-%d8%b9%d9%86%d8%af-%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d9%88%d8%b3-36/",
@@ -1944,7 +1990,7 @@
    "base": 10.9,
    "first_seen": "2026-12-24T21:41:06.236844+00:00",
    "importance": 39,
-   "rank": 2.45
+   "rank": 2.38
   },
   {
    "id": "5e3fdbbb96eb",
@@ -1966,7 +2012,7 @@
    "base": 18.5,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 57,
-   "rank": 2.43
+   "rank": 2.36
   },
   {
    "id": "485e842b09c6",
@@ -1988,7 +2034,7 @@
    "base": 17.2,
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
-   "rank": 2.43
+   "rank": 2.36
   },
   {
    "id": "1e4b63240ca8",
@@ -2010,29 +2056,7 @@
    "base": 15.25,
    "first_seen": "2026-12-24T18:50:42.184607+00:00",
    "importance": 50,
-   "rank": 2.41
-  },
-  {
-   "id": "54c70bc8f918",
-   "title": "US and China extend trade truce as chip tensions linger",
-   "link": "https://finance.yahoo.com/economy/policy/articles/us-china-extend-trade-truce-083600971.html",
-   "summary": "The US and China have agreed to extend their trade truce by six months, easing the immediate threat of fresh tariffs between the world’s two largest economies. The agreement, which was due to expire ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-24T00:36:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 19.0,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 58,
-   "rank": 2.35
+   "rank": 2.34
   },
   {
    "id": "0f54d946a880",
@@ -2058,27 +2082,26 @@
    "rank": 2.34
   },
   {
-   "id": "65a50ef7847a",
-   "title": "Investors eye Fed minutes to close out volatile US stocks year",
-   "link": "https://www.msn.com/en-us/news/other/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/ar-AA2kgBB5",
-   "summary": "By Lewis Krauskopf NEW YORK, Dec 24 (Reuters) - Investors will close out a turbulent year for US stocks next week by scrutinizing minutes from the latest Federal Reserve meeting for signals about ...",
-   "source": "Reuters",
+   "id": "54c70bc8f918",
+   "title": "US and China extend trade truce as chip tensions linger",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-china-extend-trade-truce-083600971.html",
+   "summary": "The US and China have agreed to extend their trade truce by six months, easing the immediate threat of fresh tariffs between the world’s two largest economies. The agreement, which was due to expire ...",
+   "source": "Yahoo Finance",
    "lang": "en",
    "topics": [
-    "Central banks",
-    "Stock markets"
+    "Trade & shipping"
    ],
-   "published": "2026-12-24T02:03:30+00:00",
+   "published": "2026-12-24T00:36:00+00:00",
    "sources": [
-    "Reuters"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 17.75,
+   "base": 19.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 55,
-   "rank": 2.29
+   "importance": 58,
+   "rank": 2.28
   },
   {
    "id": "0ca2f24ea7b3",
@@ -2104,48 +2127,27 @@
    "rank": 2.28
   },
   {
-   "id": "afc52ddbf88b",
-   "title": "الجرام وصل كام؟.. سعر الذهب اليوم السبت 26-12-2026 وعيار 21 الآن بالمصنعية",
-   "link": "https://www.almasryalyoum.com/news/details/4449124",
-   "summary": "استقرت أسعار الذهب في الأسواق العالمية اليوم السبت 26 ديسمبر 2026، عند مستوى 3636.99 دولار للأونصة، بعدما أنهت تداولات الخميس الماضي على ارتفاع قدره 10.84 دولار، بنسبة صعود ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-25T21:05:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.05,
-   "first_seen": "2026-12-26T17:09:14.974481+00:00",
-   "importance": 21,
-   "rank": 2.26
-  },
-  {
-   "id": "1448dffef574",
-   "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trump-xi-extend-u-china-151504766.html",
-   "summary": "The six-month pause preserves a fragile détente, keeping U.S.-China trade from spiraling back into triple-digit tariffs and export controls.",
-   "source": "Yahoo Finance",
+   "id": "65a50ef7847a",
+   "title": "Investors eye Fed minutes to close out volatile US stocks year",
+   "link": "https://www.msn.com/en-us/news/other/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/ar-AA2kgBB5",
+   "summary": "By Lewis Krauskopf NEW YORK, Dec 24 (Reuters) - Investors will close out a turbulent year for US stocks next week by scrutinizing minutes from the latest Federal Reserve meeting for signals about ...",
+   "source": "Reuters",
    "lang": "en",
    "topics": [
-    "Trade & shipping"
+    "Central banks",
+    "Stock markets"
    ],
-   "published": "2026-12-24T07:15:00+00:00",
+   "published": "2026-12-24T02:03:30+00:00",
    "sources": [
-    "Yahoo Finance"
+    "Reuters"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.96,
-   "first_seen": "2026-12-24T19:47:20.128680+00:00",
-   "importance": 49,
-   "rank": 2.24
+   "base": 17.75,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 55,
+   "rank": 2.22
   },
   {
    "id": "48035009a576",
@@ -2193,48 +2195,48 @@
    "rank": 2.2
   },
   {
-   "id": "0fcd41e48daf",
-   "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
-   "link": "https://www.msn.com/en-us/money/economy/fed-s-biggest-hawks-are-losing-their-votes-that-could-mean-fewer-rate-increases-in-2027/ar-AA2kgEuH",
-   "summary": "The Cleveland, Dallas, Minneapolis, and Philadelphia Federal Reserve Bank presidents will rotate off the Fed’s policy committee in January. Those rotating on generally have been less eager to raise ...",
-   "source": "Barron's",
-   "lang": "en",
+   "id": "afc52ddbf88b",
+   "title": "الجرام وصل كام؟.. سعر الذهب اليوم السبت 26-12-2026 وعيار 21 الآن بالمصنعية",
+   "link": "https://www.almasryalyoum.com/news/details/4449124",
+   "summary": "استقرت أسعار الذهب في الأسواق العالمية اليوم السبت 26 ديسمبر 2026، عند مستوى 3636.99 دولار للأونصة، بعدما أنهت تداولات الخميس الماضي على ارتفاع قدره 10.84 دولار، بنسبة صعود ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
    "topics": [
-    "Central banks"
+    "Energy & commodities"
    ],
-   "published": "2026-12-24T02:30:00+00:00",
+   "published": "2026-12-25T21:05:00+00:00",
    "sources": [
-    "Barron's"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 16.4,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 53,
-   "rank": 2.14
+   "base": 5.05,
+   "first_seen": "2026-12-26T17:09:14.974481+00:00",
+   "importance": 21,
+   "rank": 2.19
   },
   {
-   "id": "2d61f64004e0",
-   "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-   "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
-   "source": "Bloomberg",
+   "id": "1448dffef574",
+   "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-xi-extend-u-china-151504766.html",
+   "summary": "The six-month pause preserves a fragile détente, keeping U.S.-China trade from spiraling back into triple-digit tariffs and export controls.",
+   "source": "Yahoo Finance",
    "lang": "en",
    "topics": [
-    "Stock markets"
+    "Trade & shipping"
    ],
-   "published": "2026-12-24T10:31:09+00:00",
+   "published": "2026-12-24T07:15:00+00:00",
    "sources": [
-    "Bloomberg"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 12.96,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 45,
-   "rank": 2.13
+   "base": 14.96,
+   "first_seen": "2026-12-24T19:47:20.128680+00:00",
+   "importance": 49,
+   "rank": 2.18
   },
   {
    "id": "4a140f4f7f86",
@@ -2257,28 +2259,6 @@
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 55,
    "rank": 2.13
-  },
-  {
-   "id": "48ab5501834f",
-   "title": "China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports",
-   "link": "https://finance.yahoo.com/economy/policy/articles/china-hits-japanese-owned-firms-033611355.html",
-   "summary": "China has fined two Japanese-owned companies CNY518.55mn ($77.4mn) for unlicensed gallium exports, including the largest penalty yet disclosed under its export control law, the commerce ministry said ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-24T16:00:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-25T04:58:01.444576+00:00",
-   "importance": 39,
-   "rank": 2.12
   },
   {
    "id": "43e2a8bae8f2",
@@ -2328,48 +2308,70 @@
    "rank": 2.12
   },
   {
-   "id": "3cbe0540fa1f",
-   "title": "الصين تحذر من المخاطر بسوق السندات وتراقب ممارسات كبار المستثمرين",
-   "link": "https://www.okaz.com.sa/economy/na/2282579",
-   "summary": "حذّر البنك المركزي الصيني من المخاطر في سوق السندات، مؤكداً أنه سيراقب عن كثب ممارسات التداول غير الرشيدة لدى كبار المستثمرين، في مؤشرٍ على تنامي القلق بعدما دفعت موجة صعود عوائد السندات إلى مستوى قيا ...",
-   "source": "عكاظ",
-   "lang": "ar",
+   "id": "0fcd41e48daf",
+   "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+   "link": "https://www.msn.com/en-us/money/economy/fed-s-biggest-hawks-are-losing-their-votes-that-could-mean-fewer-rate-increases-in-2027/ar-AA2kgEuH",
+   "summary": "The Cleveland, Dallas, Minneapolis, and Philadelphia Federal Reserve Bank presidents will rotate off the Fed’s policy committee in January. Those rotating on generally have been less eager to raise ...",
+   "source": "Barron's",
+   "lang": "en",
    "topics": [
-    "Bonds & currencies"
+    "Central banks"
    ],
-   "published": "2026-12-24T18:13:00+00:00",
+   "published": "2026-12-24T02:30:00+00:00",
    "sources": [
-    "عكاظ"
+    "Barron's"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.0,
-   "first_seen": "2026-12-25T13:31:56.713380+00:00",
-   "importance": 37,
-   "rank": 2.06
+   "base": 16.4,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 53,
+   "rank": 2.08
   },
   {
-   "id": "f804a2f451f4",
-   "title": "هيكل للعربية: 2027 عام التحول لشركة \"القلعة\" ومصر أمام فرص اقتصادية واعدة",
-   "link": "https://www.alarabiya.net/aswaq/exclusive/2026/12/24/%D9%87%D9%8A%D9%83%D9%84-%D9%84%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2027-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9-%D9%88%D9%85%D8%B5%D8%B1-%D8%A7%D9%85%D8%A7%D9%85-%D9%81%D8%B1%D8%B5-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D8%B9%D8%AF%D8%A9",
-   "summary": "قال الدكتور أحمد هيكل، المؤسس ورئيس شركة \"القلعة للاستثمارات المالية\"، إن الاقتصاد العالمي يواجه مجموعة من التحديات المتشابكة التي تنذر بمرحلة صعبة خلال ...",
-   "source": "العربية",
-   "lang": "ar",
+   "id": "2d61f64004e0",
+   "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+   "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
+   "source": "Bloomberg",
+   "lang": "en",
    "topics": [
-    "World growth"
+    "Stock markets"
    ],
-   "published": "2026-12-24T05:13:00+00:00",
+   "published": "2026-12-24T10:31:09+00:00",
    "sources": [
-    "العربية"
+    "Bloomberg"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-24T17:44:37.587760+00:00",
-   "importance": 48,
-   "rank": 2.05
+   "base": 12.96,
+   "first_seen": "2026-12-24T11:23:50.789190+00:00",
+   "importance": 45,
+   "rank": 2.07
+  },
+  {
+   "id": "48ab5501834f",
+   "title": "China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports",
+   "link": "https://finance.yahoo.com/economy/policy/articles/china-hits-japanese-owned-firms-033611355.html",
+   "summary": "China has fined two Japanese-owned companies CNY518.55mn ($77.4mn) for unlicensed gallium exports, including the largest penalty yet disclosed under its export control law, the commerce ministry said ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-24T16:00:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.0,
+   "first_seen": "2026-12-25T04:58:01.444576+00:00",
+   "importance": 39,
+   "rank": 2.06
   },
   {
    "id": "3edf93eaf260",
@@ -2393,6 +2395,50 @@
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 54,
    "rank": 2.04
+  },
+  {
+   "id": "3cbe0540fa1f",
+   "title": "الصين تحذر من المخاطر بسوق السندات وتراقب ممارسات كبار المستثمرين",
+   "link": "https://www.okaz.com.sa/economy/na/2282579",
+   "summary": "حذّر البنك المركزي الصيني من المخاطر في سوق السندات، مؤكداً أنه سيراقب عن كثب ممارسات التداول غير الرشيدة لدى كبار المستثمرين، في مؤشرٍ على تنامي القلق بعدما دفعت موجة صعود عوائد السندات إلى مستوى قيا ...",
+   "source": "عكاظ",
+   "lang": "ar",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T18:13:00+00:00",
+   "sources": [
+    "عكاظ"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.0,
+   "first_seen": "2026-12-25T13:31:56.713380+00:00",
+   "importance": 37,
+   "rank": 2.0
+  },
+  {
+   "id": "f804a2f451f4",
+   "title": "هيكل للعربية: 2027 عام التحول لشركة \"القلعة\" ومصر أمام فرص اقتصادية واعدة",
+   "link": "https://www.alarabiya.net/aswaq/exclusive/2026/12/24/%D9%87%D9%8A%D9%83%D9%84-%D9%84%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2027-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9-%D9%88%D9%85%D8%B5%D8%B1-%D8%A7%D9%85%D8%A7%D9%85-%D9%81%D8%B1%D8%B5-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D8%B9%D8%AF%D8%A9",
+   "summary": "قال الدكتور أحمد هيكل، المؤسس ورئيس شركة \"القلعة للاستثمارات المالية\"، إن الاقتصاد العالمي يواجه مجموعة من التحديات المتشابكة التي تنذر بمرحلة صعبة خلال ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "World growth"
+   ],
+   "published": "2026-12-24T05:13:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-24T17:44:37.587760+00:00",
+   "importance": 48,
+   "rank": 1.99
   },
   {
    "id": "519a62c714b5",
@@ -2436,29 +2482,7 @@
    "base": 14.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
-   "rank": 1.89
-  },
-  {
-   "id": "3c0cdf6b32dd",
-   "title": "Stocks edge higher following US-China trade truce extension",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-   "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-24T03:02:48+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.0,
-   "first_seen": "2026-12-24T15:51:21.105349+00:00",
-   "importance": 47,
-   "rank": 1.86
+   "rank": 1.84
   },
   {
    "id": "0a00b9ac76f7",
@@ -2481,6 +2505,28 @@
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 50,
    "rank": 1.83
+  },
+  {
+   "id": "3c0cdf6b32dd",
+   "title": "Stocks edge higher following US-China trade truce extension",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+   "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-24T03:02:48+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.0,
+   "first_seen": "2026-12-24T15:51:21.105349+00:00",
+   "importance": 47,
+   "rank": 1.81
   },
   {
    "id": "df26db829ff3",
@@ -2524,7 +2570,7 @@
    "base": 5.15,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 21,
-   "rank": 1.77
+   "rank": 1.72
   },
   {
    "id": "1305aad7ba3e",
@@ -2547,28 +2593,6 @@
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 48,
    "rank": 1.72
-  },
-  {
-   "id": "56fe3d46a11d",
-   "title": "اليوان يتراجع وسط مخاوف من تجدد التوتر التجاري بين الصين وأمريكا",
-   "link": "https://www.msn.com/ar-ae/news/other/%D8%A7%D9%84%D9%8A%D9%88%D8%A7%D9%86-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/ar-AA2kjfEp",
-   "summary": "شنغهاي 25 ديسمبر كانون الأول (رويترز) - تراجع اليوان الصيني أمام الدولار اليوم الجمعة إذ تأثرت معنويات المستثمرين سلبا بتوقعات بفرض قيود أمريكية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي ...",
-   "source": "Reuters",
-   "lang": "ar",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-24T20:35:31+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.75,
-   "first_seen": "2026-12-25T04:58:01.444576+00:00",
-   "importance": 30,
-   "rank": 1.71
   },
   {
    "id": "622595538f9c",
@@ -2594,6 +2618,28 @@
    "rank": 1.68
   },
   {
+   "id": "56fe3d46a11d",
+   "title": "اليوان يتراجع وسط مخاوف من تجدد التوتر التجاري بين الصين وأمريكا",
+   "link": "https://www.msn.com/ar-ae/news/other/%D8%A7%D9%84%D9%8A%D9%88%D8%A7%D9%86-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/ar-AA2kjfEp",
+   "summary": "شنغهاي 25 ديسمبر كانون الأول (رويترز) - تراجع اليوان الصيني أمام الدولار اليوم الجمعة إذ تأثرت معنويات المستثمرين سلبا بتوقعات بفرض قيود أمريكية أكثر صرامة تحد من حصول الصين على رقائق الذكاء الاصطناعي ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-24T20:35:31+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.75,
+   "first_seen": "2026-12-25T04:58:01.444576+00:00",
+   "importance": 30,
+   "rank": 1.66
+  },
+  {
    "id": "979cbca57414",
    "title": "رغم التحديات الجيوسياسية... الصادرات السعودية تواصل تدفقها إلى الأسواق العالمية",
    "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5356474-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%AF%D9%81%D9%82%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
@@ -2613,7 +2659,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T13:38:56.797576+00:00",
    "importance": 40,
-   "rank": 1.58
+   "rank": 1.54
   },
   {
    "id": "c5cbe0ec0d26",
@@ -2635,7 +2681,7 @@
    "base": 11.0,
    "first_seen": "2026-12-25T04:58:01.444576+00:00",
    "importance": 39,
-   "rank": 1.57
+   "rank": 1.53
   },
   {
    "id": "1880589a412f",
@@ -2658,7 +2704,7 @@
    "base": 11.5,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 41,
-   "rank": 1.43
+   "rank": 1.39
   },
   {
    "id": "ece2942cb520",
@@ -2680,7 +2726,7 @@
    "base": 11.35,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 40,
-   "rank": 1.4
+   "rank": 1.36
   },
   {
    "id": "1ea1fd68dae4",
@@ -2702,7 +2748,7 @@
    "base": 10.3,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 37,
-   "rank": 1.38
+   "rank": 1.34
   },
   {
    "id": "279cae3c7b7b",
@@ -2724,7 +2770,7 @@
    "base": 8.6,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 32,
-   "rank": 1.37
+   "rank": 1.33
   },
   {
    "id": "6d444755c48b",
@@ -2746,7 +2792,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T15:51:21.105349+00:00",
    "importance": 34,
-   "rank": 1.35
+   "rank": 1.32
   },
   {
    "id": "e9bc3c757eef",
@@ -2790,7 +2836,7 @@
    "base": 9.0,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 34,
-   "rank": 1.14
+   "rank": 1.11
   },
   {
    "id": "76d78b73fb3e",
@@ -2856,7 +2902,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 21,
-   "rank": 0.89
+   "rank": 0.86
   },
   {
    "id": "62acd79fac85",
@@ -2878,7 +2924,7 @@
    "base": 5.15,
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 21,
-   "rank": 0.83
+   "rank": 0.81
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:59:37.610190+00:00",
+ "updated": "2026-12-27T01:58:12.069817+00:00",
  "net": 26,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -53,8 +53,16 @@
    "direction": "positive",
    "assessment": "Supportive: cheaper global dollar funding helps Egypt refinance its external debt.",
    "strength": 100,
-   "stories": 49,
+   "stories": 48,
    "evidence": [
+    {
+     "title": "The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank to change its tone",
+     "link": "https://finance.yahoo.com/economy/policy/articles/bond-market-warning-china-economy-221311038.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-26T14:14:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "ماذا حدث في الأسواق العالمية للذهب والدولار والنفط بنهاية الأسبوع؟",
      "link": "https://www.masrawy.com/news/news_economy/details/2026/12/26/3099617/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-",
@@ -77,14 +85,6 @@
      "source": "Daily News Egypt",
      "lang": "en",
      "published": "2026-12-26T17:08:30+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "BTIG Identifies US Dollar and Real Yields as Potential Drivers of Further Precious Metals Gains",
-     "link": "https://finance.yahoo.com/markets/commodities/articles/btig-identifies-us-dollar-real-112000211.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-26T03:21:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 32,
+   "stories": 30,
    "evidence": [
     {
      "title": "“جنوب الوادي” تعتزم طرح 9 مناطق للبحث عن البترول والغاز مارس المقبل",

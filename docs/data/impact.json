@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T01:49:46.506220+00:00",
- "net": 13,
- "overall": "Overall, outside news is balanced for Egypt's economy.",
+ "updated": "2026-12-28T02:53:40.793550+00:00",
+ "net": 32,
+ "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 16,
+   "stories": 17,
    "evidence": [
     {
      "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
@@ -56,6 +56,14 @@
    "stories": 35,
    "evidence": [
     {
+     "title": "Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-27T22:04:48+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "3 US Defense Stocks With Federal Revenue That Could Hold Up Better",
      "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-defense-stocks-federal-231314328.html",
      "source": "Yahoo Finance",
@@ -72,19 +80,11 @@
      "signal": "neutral"
     },
     {
-     "title": "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return",
-     "link": "https://sg.finance.yahoo.com/news/3-oil-stocks-retail-investors-180645612.html",
-     "source": "Yahoo Finance",
+     "title": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+     "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-27T05:06:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "إنفوغراف: مصر تستهدف قفزة في إيراداتها الدولارية بحلول 2030",
-     "link": "https://www.asharqbusiness.com/economics/161738/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%82%D9%81%D8%B2%D8%A9-%D9%81%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%AD%D9%84%D9%88%D9%84-2030/",
-     "source": "الشرق بلومبرغ",
-     "lang": "ar",
-     "published": "2026-12-26T19:04:00+00:00",
+     "published": "2026-12-28T00:06:55+00:00",
      "signal": "neutral"
     }
    ]
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 34,
-   "stories": 5,
+   "strength": 30,
+   "stories": 4,
    "evidence": [
     {
      "title": "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return",
@@ -166,11 +166,11 @@
      "signal": "neutral"
     },
     {
-     "title": "بعد تصريحات ترمب.. الصين تتعهد بمواصلة دعم كوبا ضد التدخل الخارجي",
-     "link": "https://www.aljazeera.net/news/2026/12/25/%d8%a8%d8%b9%d8%af-%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad%d8%a7%d8%aa-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a8%d9%83%d9%8a%d9%86-%d8%aa%d8%aa%d8%b9%d9%87%d8%af-%d8%a8%d9%85%d9%88%d8%a7%d8%b5%d9%84%d8%a9",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-25T02:26:00+00:00",
+     "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+     "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "published": "2026-12-25T05:00:09+00:00",
      "signal": "neutral"
     }
    ]
@@ -179,25 +179,25 @@
    "channel": "Oil prices → Egypt's import bill and fuel subsidies",
    "region": "both",
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "direction": "positive",
+   "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 48,
+   "stories": 49,
    "evidence": [
+    {
+     "title": "Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-27T22:04:48+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "ليبيا: «عجز محتمل بالموازنة» يزيد مخاوف تفاقم الأزمة المعيشية",
      "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5357491-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B9%D8%AC%D8%B2-%D9%85%D8%AD%D8%AA%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%8A%D8%B2%D9%8A%D8%AF-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9",
      "source": "الشرق الأوسط",
      "lang": "ar",
      "published": "2026-12-27T11:37:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-27T22:04:48+00:00",
      "signal": "neutral"
     },
     {

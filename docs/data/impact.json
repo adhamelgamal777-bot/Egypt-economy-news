@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T05:10:58.723083+00:00",
- "net": 32,
+ "updated": "2026-12-28T06:30:05.559739+00:00",
+ "net": 34,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
   {
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 17,
+   "stories": 18,
    "evidence": [
+    {
+     "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh",
+     "link": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-27T16:00:00+00:00",
+     "signal": "bad"
+    },
     {
      "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
      "link": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
@@ -29,14 +37,6 @@
      "signal": "neutral"
     },
     {
-     "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-27T11:07:00+00:00",
-     "signal": "bad"
-    },
-    {
      "title": "The Federal Reserve is the 'most dangerous enemy' of the US, Trump says, calling for lower rates",
      "link": "https://www.msn.com/en-us/money/markets/the-federal-reserve-is-the-most-dangerous-enemy-of-the-us-trump-says-calling-for-lower-rates/ar-AA2kqNC2",
      "source": "CNBC",
@@ -52,9 +52,17 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 90,
-   "stories": 36,
+   "strength": 92,
+   "stories": 38,
    "evidence": [
+    {
+     "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh",
+     "link": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-27T16:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
@@ -78,14 +86,6 @@
      "lang": "en",
      "published": "2026-12-27T11:07:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-28T00:06:55+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,9 +95,17 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 42,
-   "stories": 8,
+   "strength": 47,
+   "stories": 10,
    "evidence": [
+    {
+     "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh",
+     "link": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-27T16:00:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "ليبيا: «عجز محتمل بالموازنة» يزيد مخاوف تفاقم الأزمة المعيشية",
      "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5357491-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B9%D8%AC%D8%B2-%D9%85%D8%AD%D8%AA%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%8A%D8%B2%D9%8A%D8%AF-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9",
@@ -107,27 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "الاقتصاد العالمي 2026: النفط والذهب واقتصادات الخليج في الصدارة في عام الصدمات الكبرى",
+     "link": "https://www.bbc.com/arabic/articles/cqp995nz0lrgo",
+     "source": "BBC",
+     "lang": "ar",
+     "published": "2026-12-27T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
      "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-27T11:07:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-     "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-27T06:17:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
-     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357033-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%81%D9%8A-2027-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D8%B1%D8%B4",
-     "source": "الشرق الأوسط",
-     "lang": "ar",
-     "published": "2026-12-26T00:30:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -185,19 +185,19 @@
      "signal": "neutral"
     },
     {
-     "title": "Latest Oil Market News and Analysis for Dec. 28",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-27T23:05:58+00:00",
+     "title": "الاقتصاد العالمي 2026: النفط والذهب واقتصادات الخليج في الصدارة في عام الصدمات الكبرى",
+     "link": "https://www.bbc.com/arabic/articles/cqp995nz0lrgo",
+     "source": "BBC",
+     "lang": "ar",
+     "published": "2026-12-27T16:00:00+00:00",
      "signal": "neutral"
     },
     {
-     "title": "زيادة إنتاج النفط فى فنزويلا تفتح فرصًا للاستثمار فى الغاز المهدر",
-     "link": "https://alborsanews.com/2026/12/27/2016434",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-27T18:36:00+00:00",
+     "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-28T05:36:29+00:00",
      "signal": "neutral"
     }
    ]
@@ -209,7 +209,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 44,
+   "stories": 46,
    "evidence": [
     {
      "title": "القابضة لكهرباء مصر تنفذ استثمارات بقيمة 213.6 مليون جنيه خلال 2025/2026",
@@ -228,20 +228,20 @@
      "signal": "good"
     },
     {
+     "title": "سيرا للتعليم تسعى للاستحواذ الكامل على ذراعها السعودية",
+     "link": "https://enterpriseam.com/egypt-ar/2026/12/28/%d8%b3%d9%8a%d8%b1%d8%a7-%d9%84%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%aa%d8%b3%d8%b9%d9%89-%d9%84%d9%84%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84-%d8%b9%d9%84/",
+     "source": "Enterprise",
+     "lang": "ar",
+     "published": "2026-12-27T16:00:00+00:00",
+     "signal": "good"
+    },
+    {
      "title": "السعودية تمول مشروعات صغيرة ومتوسطة في مصر بمليار جنيه",
      "link": "https://asharqbusiness.com/economics/161910/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%85%D9%88%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D9%88%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87/",
      "source": "الشرق بلومبرغ",
      "lang": "ar",
      "published": "2026-12-27T09:26:00+00:00",
      "signal": "good"
-    },
-    {
-     "title": "ننشر نص البيان المشترك بمناسبة زيارة «رئيس الوزراء» إلى البحرين",
-     "link": "https://amwalalghad.com/2026/12/27/%d9%86%d9%86%d8%b4%d8%b1-%d9%86%d8%b5-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86-%d8%a7%d9%84%d9%85%d8%b4%d8%aa%d8%b1%d9%83-%d8%a8%d9%85%d9%86%d8%a7%d8%b3%d8%a8%d8%a9-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9/",
-     "source": "Amwal Al Ghad",
-     "lang": "ar",
-     "published": "2026-12-27T15:51:29+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -251,9 +251,17 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 67,
-   "stories": 9,
+   "strength": 85,
+   "stories": 10,
    "evidence": [
+    {
+     "title": "Qatar advances industrial growth, trade and investment in 2026",
+     "link": "https://www.zawya.com/en/economy/qatar-advances-industrial-growth-trade-and-investment-in-2026-3297740",
+     "source": "Zawya (LSEG)",
+     "lang": "en",
+     "published": "2026-12-27T21:02:00+00:00",
+     "signal": "good"
+    },
     {
      "title": "التنويع يحصن الاقتصاد السعودي.. وتعافي النفط يمهد لطفرة نمو في 2027",
      "link": "https://www.mubasher.info/news/21595093/%D8%A7%D9%84%D8%AA%D9%86%D9%88%D9%8A%D8%B9-%D9%8A%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%88%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%85%D9%87%D8%AF-%D9%84%D8%B7%D9%81%D8%B1%D8%A9-%D9%86%D9%85%D9%88-%D9%81%D9%8A-2027",
@@ -276,14 +284,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-27T13:48:21+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gulf economies in 2027: A year of recovery and a test of economic resilience",
-     "link": "https://www.msn.com/en-ae/money/economy/gulf-economies-in-2027-a-year-of-recovery-and-a-test-of-economic-resilience/ar-AA2kpR5V",
-     "source": "الشرق الأوسط",
-     "lang": "en",
-     "published": "2026-12-27T03:34:00+00:00",
      "signal": "neutral"
     }
    ]

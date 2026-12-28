@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:59:44.685551+00:00",
+ "updated": "2026-12-28T14:10:07.831394+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 53,
+ "count": 54,
  "stories": [
   {
    "id": "1b9aad97738f",
@@ -116,7 +116,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 80,
-   "rank": 26.17
+   "rank": 25.3
   },
   {
    "id": "5b5954938d99",
@@ -136,24 +136,18 @@
     "صدى البلد"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "صدى البلد",
-     "link": "https://www.elbalad.news/7234898"
-    }
-   ],
+   "also": [],
    "rumor": "Analyst forecast",
    "base": 24.16,
-   "plausibility": 73,
+   "plausibility": 65,
    "why": [
     "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (البورصة): +15",
-    "Reported by 2 independent outlets: +8"
+    "Most trusted outlet reporting it (البورصة): +15"
    ],
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 24.04
+   "rank": 23.24
   },
   {
    "id": "ca3cbf3c7f66",
@@ -183,7 +177,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 23.5
+   "rank": 22.71
   },
   {
    "id": "44b3996e45e1",
@@ -215,7 +209,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 23.48
+   "rank": 22.7
   },
   {
    "id": "a0ebe92b3004",
@@ -247,7 +241,45 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 23.02
+   "rank": 22.25
+  },
+  {
+   "id": "65f2828fc41d",
+   "title": "الذهب يتراجع بأكثر من 1% تحت ضغط الدولار وتوقعات رفع الفائدة الأمريكية",
+   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/28/3100525/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1-%D8%AA%D8%AD%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+   "summary": "تعرف على أسباب تراجع أسعار الذهب عالمي ا بأكثر من 1 مع ارتفاع الدولار وتزايد توقعات رفع الفائدة الأمريكية وترقب محضر اجتماع الاحتياطي الفيدرالي | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Currency (EGP)",
+    "Reserves & debt",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T18:11:00+00:00",
+   "sources": [
+    "Reuters",
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "Reuters",
+     "link": "https://www.msn.com/ar-ae/money/economy/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%AA%D8%AD%D8%AA-%D9%88%D8%B7%D8%A3%D8%A9-%D8%B6%D8%BA%D9%88%D8%B7-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/ar-AA2ktZsI"
+    }
+   ],
+   "rumor": "Analyst forecast",
+   "base": 37.34,
+   "plausibility": 83,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (مصراوي): +25",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 82,
+   "rank": 20.97
   },
   {
    "id": "2602ce9737e9",
@@ -276,37 +308,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 63,
-   "rank": 20.7
-  },
-  {
-   "id": "65f2828fc41d",
-   "title": "الذهب يتراجع بأكثر من 1% تحت ضغط الدولار وتوقعات رفع الفائدة الأمريكية",
-   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/28/3100525/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1-%D8%AA%D8%AD%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
-   "summary": "تعرف على أسباب تراجع أسعار الذهب عالمي ا بأكثر من 1 مع ارتفاع الدولار وتزايد توقعات رفع الفائدة الأمريكية وترقب محضر اجتماع الاحتياطي الفيدرالي | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Currency (EGP)",
-    "Reserves & debt",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-27T18:11:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 35.0,
-   "plausibility": 50,
-   "why": [
-    "Analyst forecast: base 50"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T12:59:44.685551+00:00",
-   "importance": 80,
-   "rank": 20.33
+   "rank": 20.01
   },
   {
    "id": "0321c2a2e891",
@@ -335,7 +337,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 68,
-   "rank": 17.87
+   "rank": 17.28
   },
   {
    "id": "a8d74abd0cbd",
@@ -365,7 +367,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 17.33
+   "rank": 16.75
   },
   {
    "id": "218daede779a",
@@ -395,7 +397,7 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 15.82
+   "rank": 15.29
   },
   {
    "id": "8a2882c27eb5",
@@ -426,7 +428,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 71,
-   "rank": 13.78
+   "rank": 13.32
   },
   {
    "id": "a7065f44818a",
@@ -456,7 +458,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 12.54
+   "rank": 12.12
   },
   {
    "id": "95ce6ec8e8a6",
@@ -486,7 +488,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 53,
-   "rank": 12.27
+   "rank": 11.86
   },
   {
    "id": "70ccc05725d9",
@@ -515,7 +517,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 11.96
+   "rank": 11.56
   },
   {
    "id": "4114fa36a410",
@@ -543,7 +545,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 11.93
+   "rank": 11.53
   },
   {
    "id": "b2f5e99449a0",
@@ -570,7 +572,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 52,
-   "rank": 11.53
+   "rank": 11.15
   },
   {
    "id": "64bd300d53af",
@@ -598,7 +600,43 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 10.99
+   "rank": 10.63
+  },
+  {
+   "id": "2992f93ca3f7",
+   "title": "استقرار سعر الذهب في مصر.. عيار 21 عند 5625 جنيهًا رغم الأحداث العالمية",
+   "link": "https://www.cairo24.com/2555404",
+   "summary": "استقرت أسعار الذهب في مصر خلال بداية تعاملات الاثنين 28 ديسمبر 2026، رغم تراجع المعدن الأصفر عالمياً مع افتتاح التداولات، تحت ضغط صعود الدولار الأمريكي وتجدد توقعات تشديد السياسة النقدية، بالتزامن مع ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Currency (EGP)",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T13:00:00+00:00",
+   "sources": [
+    "القاهرة 24",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%B9%D9%8A%D8%A7%D8%B1-21/7670659"
+    }
+   ],
+   "rumor": "Analyst forecast",
+   "base": 18.44,
+   "plausibility": 58,
+   "why": [
+    "Analyst forecast: base 50",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T14:10:07.831394+00:00",
+   "importance": 57,
+   "rank": 8.91
   },
   {
    "id": "0db9cc9ab075",
@@ -626,7 +664,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 9.0
+   "rank": 8.7
   },
   {
    "id": "9418fb54837e",
@@ -665,7 +703,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 8.79
+   "rank": 8.5
   },
   {
    "id": "20dd42817e49",
@@ -694,7 +732,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 8.21
+   "rank": 7.94
   },
   {
    "id": "70a524b0f063",
@@ -722,7 +760,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 8.11
+   "rank": 7.84
   },
   {
    "id": "ef53c9db802d",
@@ -750,7 +788,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 8.07
+   "rank": 7.8
   },
   {
    "id": "eb5275cb67e3",
@@ -779,7 +817,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 7.86
+   "rank": 7.6
   },
   {
    "id": "7d28490a4c69",
@@ -808,7 +846,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 7.34
+   "rank": 7.1
   },
   {
    "id": "05688e1ce7a0",
@@ -837,7 +875,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 7.16
+   "rank": 6.92
   },
   {
    "id": "f317d404d793",
@@ -865,7 +903,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 6.59
+   "rank": 6.37
   },
   {
    "id": "2ae8c8fa57b4",
@@ -893,7 +931,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 45,
-   "rank": 6.47
+   "rank": 6.25
   },
   {
    "id": "a1fa7237a208",
@@ -930,7 +968,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 43,
-   "rank": 6.43
+   "rank": 6.21
   },
   {
    "id": "8d49e5e827a9",
@@ -958,7 +996,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 6.15
+   "rank": 5.94
   },
   {
    "id": "13c3d428defc",
@@ -987,7 +1025,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 41,
-   "rank": 5.69
+   "rank": 5.5
   },
   {
    "id": "d710df060c8d",
@@ -1015,7 +1053,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 5.62
+   "rank": 5.43
   },
   {
    "id": "325f9d8a2a6f",
@@ -1046,7 +1084,7 @@
    "social": false,
    "first_seen": "2026-12-28T08:00:46.246599+00:00",
    "importance": 37,
-   "rank": 5.21
+   "rank": 5.04
   },
   {
    "id": "c9111c57e298",
@@ -1074,7 +1112,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 5.2
+   "rank": 5.03
   },
   {
    "id": "487097d2c1e2",
@@ -1102,7 +1140,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 5.2
+   "rank": 5.02
   },
   {
    "id": "2e1f3b537340",
@@ -1130,7 +1168,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 4.83
+   "rank": 4.67
   },
   {
    "id": "ef4bbcd50cb8",
@@ -1159,7 +1197,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 4.35
+   "rank": 4.2
   },
   {
    "id": "c68f93508de5",
@@ -1188,7 +1226,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 4.18
+   "rank": 4.04
   },
   {
    "id": "dbdff96c35cf",
@@ -1216,7 +1254,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 4.02
+   "rank": 3.89
   },
   {
    "id": "f1fd32e7039d",
@@ -1244,7 +1282,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 3.94
+   "rank": 3.8
   },
   {
    "id": "8d819e09a6d0",
@@ -1274,7 +1312,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 3.9
+   "rank": 3.77
   },
   {
    "id": "15a8adb90360",
@@ -1303,7 +1341,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 3.27
+   "rank": 3.16
   },
   {
    "id": "4ac56fb0dd8a",
@@ -1331,7 +1369,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 3.25
+   "rank": 3.14
   },
   {
    "id": "1d6448a9725a",
@@ -1360,7 +1398,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 3.02
+   "rank": 2.92
   },
   {
    "id": "95bfeede089d",
@@ -1388,7 +1426,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 3.01
+   "rank": 2.91
   },
   {
    "id": "2298c044401d",
@@ -1418,7 +1456,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 3.0
+   "rank": 2.9
   },
   {
    "id": "8e2db5d4c474",
@@ -1446,7 +1484,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 2.65
+   "rank": 2.56
   },
   {
    "id": "d9a1277d00f9",
@@ -1475,7 +1513,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 2.59
+   "rank": 2.5
   },
   {
    "id": "89b232a36f9a",
@@ -1503,7 +1541,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 2.5
+   "rank": 2.41
   },
   {
    "id": "4318f9716544",
@@ -1533,7 +1571,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 2.46
+   "rank": 2.38
   },
   {
    "id": "5282a8dcfcc7",
@@ -1561,7 +1599,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 2.41
+   "rank": 2.33
   },
   {
    "id": "fbea4dbeec80",
@@ -1589,7 +1627,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 1.97
+   "rank": 1.9
   },
   {
    "id": "bc7fcb7b179c",
@@ -1617,7 +1655,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 1.22
+   "rank": 1.18
   },
   {
    "id": "20de0128cfbe",
@@ -1645,7 +1683,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 0.68
+   "rank": 0.66
   }
  ]
 }

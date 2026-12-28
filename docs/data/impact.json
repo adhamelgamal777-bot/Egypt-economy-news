@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:07:31.512390+00:00",
+ "updated": "2026-12-28T01:49:46.506220+00:00",
  "net": 13,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 15,
+   "stories": 16,
    "evidence": [
     {
      "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
@@ -52,8 +52,8 @@
    "why": "Egypt borrows abroad in dollars (Eurobonds, sukuk). A strong dollar and high US yields make new borrowing and servicing existing debt more expensive, and make emerging markets less attractive.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 91,
-   "stories": 37,
+   "strength": 89,
+   "stories": 35,
    "evidence": [
     {
      "title": "3 US Defense Stocks With Federal Revenue That Could Hold Up Better",
@@ -182,7 +182,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 45,
+   "stories": 48,
    "evidence": [
     {
      "title": "ليبيا: «عجز محتمل بالموازنة» يزيد مخاوف تفاقم الأزمة المعيشية",
@@ -190,6 +190,14 @@
      "source": "الشرق الأوسط",
      "lang": "ar",
      "published": "2026-12-27T11:37:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-27T22:04:48+00:00",
      "signal": "neutral"
     },
     {
@@ -206,14 +214,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-27T12:39:19+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-27T22:04:48+00:00",
      "signal": "neutral"
     }
    ]
@@ -296,7 +296,7 @@
     },
     {
      "title": "Gulf economies in 2027: A year of recovery and a test of economic resilience",
-     "link": "https://www.msn.com/en-ae/news/other/gulf-economies-in-2027-a-year-of-recovery-and-a-test-of-economic-resilience/ar-AA2kpR5V",
+     "link": "https://www.msn.com/en-ae/money/economy/gulf-economies-in-2027-a-year-of-recovery-and-a-test-of-economic-resilience/ar-AA2kpR5V",
      "source": "الشرق الأوسط",
      "lang": "en",
      "published": "2026-12-27T03:34:00+00:00",

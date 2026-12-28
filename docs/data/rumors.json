@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:07:50.628150+00:00",
+ "updated": "2026-12-28T00:07:31.512390+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 34,
+ "count": 35,
  "stories": [
   {
    "id": "218daede779a",
@@ -106,7 +106,7 @@
    "verified": true,
    "also": [],
    "rumor": "Under consideration",
-   "base": 23.75,
+   "base": 25.21,
    "plausibility": 60,
    "why": [
     "Under consideration: base 45",
@@ -114,8 +114,8 @@
    ],
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
-   "importance": 66,
-   "rank": 22.24
+   "importance": 68,
+   "rank": 22.94
   },
   {
    "id": "0db9cc9ab075",
@@ -143,7 +143,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 13.44
+   "rank": 13.06
   },
   {
    "id": "9418fb54837e",
@@ -182,7 +182,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 13.12
+   "rank": 12.75
   },
   {
    "id": "20dd42817e49",
@@ -211,7 +211,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 12.26
+   "rank": 11.91
   },
   {
    "id": "70a524b0f063",
@@ -239,7 +239,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 12.1
+   "rank": 11.76
   },
   {
    "id": "eb5275cb67e3",
@@ -268,7 +268,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 11.73
+   "rank": 11.4
   },
   {
    "id": "7d28490a4c69",
@@ -297,7 +297,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 10.96
+   "rank": 10.65
   },
   {
    "id": "05688e1ce7a0",
@@ -326,7 +326,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 10.68
+   "rank": 10.38
   },
   {
    "id": "f317d404d793",
@@ -354,7 +354,35 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 9.84
+   "rank": 9.56
+  },
+  {
+   "id": "8d49e5e827a9",
+   "title": "الاتحاد يوفر حافلات مجانية لنقل جماهيره إلى القاهرة لمساندة الفريق أمام الأهلي",
+   "link": "https://www.elbalad.news/7234444",
+   "summary": "حرص مجلس إدارة نادي الاتحاد السكندري على تقديم الدعم لجماهير زعيم الثغر، من خلال توفير حافلات مجانية لنقل المشجعين من مدينة الإسكندرية إلى القاهرة، لمساندة الفريق الأول لكرة القدم خلال مواجهته المرتقب صدى البلد : المصدر الاتحاد يوفر حافلات مجانية لنقل جماهيره إلى القاهرة لمساندة الفريق أمام الأهلي",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-27T23:25:41+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 9.1,
+   "plausibility": 35,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T00:07:31.512390+00:00",
+   "importance": 34,
+   "rank": 8.92
   },
   {
    "id": "d710df060c8d",
@@ -382,7 +410,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 8.38
+   "rank": 8.14
   },
   {
    "id": "c9111c57e298",
@@ -410,7 +438,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 7.77
+   "rank": 7.55
   },
   {
    "id": "2e1f3b537340",
@@ -438,7 +466,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 7.2
+   "rank": 7.0
   },
   {
    "id": "ef4bbcd50cb8",
@@ -467,7 +495,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 6.49
+   "rank": 6.31
   },
   {
    "id": "c68f93508de5",
@@ -496,7 +524,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 6.24
+   "rank": 6.06
   },
   {
    "id": "dbdff96c35cf",
@@ -524,7 +552,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 6.0
+   "rank": 5.83
   },
   {
    "id": "f1fd32e7039d",
@@ -552,7 +580,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 5.87
+   "rank": 5.71
   },
   {
    "id": "8d819e09a6d0",
@@ -582,7 +610,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 5.82
+   "rank": 5.66
   },
   {
    "id": "15a8adb90360",
@@ -611,7 +639,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 4.87
+   "rank": 4.74
   },
   {
    "id": "4ac56fb0dd8a",
@@ -639,7 +667,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 4.84
+   "rank": 4.71
   },
   {
    "id": "1d6448a9725a",
@@ -668,7 +696,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 4.51
+   "rank": 4.38
   },
   {
    "id": "95bfeede089d",
@@ -696,7 +724,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 4.49
+   "rank": 4.37
   },
   {
    "id": "2298c044401d",
@@ -726,7 +754,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 4.48
+   "rank": 4.36
   },
   {
    "id": "812bb56d5576",
@@ -756,7 +784,7 @@
    "social": false,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 71,
-   "rank": 4.45
+   "rank": 4.33
   },
   {
    "id": "8e2db5d4c474",
@@ -784,7 +812,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 3.95
+   "rank": 3.84
   },
   {
    "id": "d9a1277d00f9",
@@ -813,7 +841,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 3.87
+   "rank": 3.76
   },
   {
    "id": "89b232a36f9a",
@@ -841,7 +869,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 3.72
+   "rank": 3.62
   },
   {
    "id": "4318f9716544",
@@ -871,7 +899,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 3.67
+   "rank": 3.57
   },
   {
    "id": "5282a8dcfcc7",
@@ -899,7 +927,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 3.59
+   "rank": 3.49
   },
   {
    "id": "71a2c60b5f2a",
@@ -930,7 +958,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 68,
-   "rank": 3.53
+   "rank": 3.43
   },
   {
    "id": "fbea4dbeec80",
@@ -958,7 +986,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 2.94
+   "rank": 2.86
   },
   {
    "id": "9f9e45a01656",
@@ -987,7 +1015,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 51,
-   "rank": 2.29
+   "rank": 2.23
   },
   {
    "id": "3b6ec9023813",
@@ -1014,7 +1042,7 @@
    "social": false,
    "first_seen": "2026-12-25T12:14:23.101283+00:00",
    "importance": 45,
-   "rank": 1.87
+   "rank": 1.82
   },
   {
    "id": "bc7fcb7b179c",
@@ -1042,7 +1070,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 1.82
+   "rank": 1.77
   },
   {
    "id": "20de0128cfbe",
@@ -1070,7 +1098,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 1.02
+   "rank": 0.99
   }
  ]
 }

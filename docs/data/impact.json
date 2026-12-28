@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:58:55.243442+00:00",
+ "updated": "2026-12-28T05:10:58.723083+00:00",
  "net": 32,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -37,12 +37,12 @@
      "signal": "bad"
     },
     {
-     "title": "سويسرا تتجه للسحب من احتياطيات الديزل لمواجهة اضطرابات الإمدادات",
-     "link": "https://alborsanews.com/2026/12/27/2016344",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-27T12:39:19+00:00",
-     "signal": "neutral"
+     "title": "The Federal Reserve is the 'most dangerous enemy' of the US, Trump says, calling for lower rates",
+     "link": "https://www.msn.com/en-us/money/markets/the-federal-reserve-is-the-most-dangerous-enemy-of-the-us-trump-says-calling-for-lower-rates/ar-AA2kqNC2",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-27T16:00:00+00:00",
+     "signal": "good"
     }
    ]
   },
@@ -138,23 +138,15 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 30,
-   "stories": 4,
+   "strength": 21,
+   "stories": 2,
    "evidence": [
     {
      "title": "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return",
-     "link": "https://sg.finance.yahoo.com/news/3-oil-stocks-retail-investors-180645612.html",
+     "link": "https://uk.finance.yahoo.com/news/3-oil-stocks-retail-investors-180645612.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-27T05:06:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "China threatens reprisals as Trump says he'll sign chip controls law",
-     "link": "https://www.msn.com/en-us/news/world/china-threatens-reprisals-as-trump-says-hell-sign-chip-controls-law/ar-AA2kk3Xu",
-     "source": "BBC",
-     "lang": "en",
-     "published": "2026-12-25T04:50:42+00:00",
      "signal": "neutral"
     },
     {
@@ -163,14 +155,6 @@
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-25T14:50:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-     "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "lang": "en",
-     "published": "2026-12-25T05:00:09+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +166,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 49,
+   "stories": 51,
    "evidence": [
     {
      "title": "Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap",
@@ -225,7 +209,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 43,
+   "stories": 44,
    "evidence": [
     {
      "title": "القابضة لكهرباء مصر تنفذ استثمارات بقيمة 213.6 مليون جنيه خلال 2025/2026",

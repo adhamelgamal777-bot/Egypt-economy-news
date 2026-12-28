@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T03:58:55.243442+00:00",
+ "updated": "2026-12-28T05:10:58.723083+00:00",
  "title": "Gulf economy",
- "count": 219,
+ "count": 220,
  "stories": [
   {
    "id": "520b7d2ec6e2",
@@ -24,7 +24,7 @@
    "base": 26.62,
    "first_seen": "2026-12-27T19:17:09.047220+00:00",
    "importance": 70,
-   "rank": 20.7
+   "rank": 19.99
   },
   {
    "id": "0c2985f104bc",
@@ -47,7 +47,7 @@
    "base": 28.72,
    "first_seen": "2026-12-27T19:17:09.047220+00:00",
    "importance": 73,
-   "rank": 16.9
+   "rank": 16.32
   },
   {
    "id": "341ee46aacbc",
@@ -70,7 +70,7 @@
    "base": 27.4,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 71,
-   "rank": 16.04
+   "rank": 15.49
   },
   {
    "id": "3a082ab108a3",
@@ -92,7 +92,35 @@
    "base": 20.1,
    "first_seen": "2026-12-27T16:39:50.583524+00:00",
    "importance": 60,
-   "rank": 14.16
+   "rank": 13.68
+  },
+  {
+   "id": "42a88499265e",
+   "title": "Egypt, Bahrain seek to double bilateral trade, expand investment partnerships",
+   "link": "https://www.zawya.com/en/economy/egypt-bahrain-seek-to-double-bilateral-trade-expand-investment-partnerships-3298184",
+   "summary": "Egypt and Bahrain are seeking to double bilateral trade and expand investment partnerships across priority sectors, as bilateral trade reached approximately $315m in 2025, Prime Minister Mostafa ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Gulf investment in Egypt"
+   ],
+   "published": "2026-12-27T19:27:00+00:00",
+   "sources": [
+    "Daily News Egypt",
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "Daily News Egypt",
+     "link": "https://dailynewsegypt.com/2026/12/27/egypt-bahrain-seek-to-double-bilateral-trade-expand-investment-partnerships/"
+    }
+   ],
+   "rumor": null,
+   "base": 17.84,
+   "first_seen": "2026-12-27T21:36:46.406595+00:00",
+   "importance": 56,
+   "rank": 13.47
   },
   {
    "id": "71da966a9036",
@@ -114,7 +142,7 @@
    "base": 17.5,
    "first_seen": "2026-12-27T19:17:09.047220+00:00",
    "importance": 55,
-   "rank": 13.45
+   "rank": 12.99
   },
   {
    "id": "979b4c6a3592",
@@ -136,7 +164,7 @@
    "base": 15.25,
    "first_seen": "2026-12-28T03:58:55.243442+00:00",
    "importance": 50,
-   "rank": 13.24
+   "rank": 12.79
   },
   {
    "id": "7cafb336ed06",
@@ -158,7 +186,7 @@
    "base": 15.5,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 51,
-   "rank": 12.65
+   "rank": 12.22
   },
   {
    "id": "56f929f95976",
@@ -180,7 +208,7 @@
    "base": 15.5,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 51,
-   "rank": 12.59
+   "rank": 12.16
   },
   {
    "id": "eb51200beb47",
@@ -203,7 +231,7 @@
    "base": 20.14,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 60,
-   "rank": 12.26
+   "rank": 11.85
   },
   {
    "id": "99bd348cbce5",
@@ -225,29 +253,7 @@
    "base": 15.0,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 49,
-   "rank": 12.15
-  },
-  {
-   "id": "42a88499265e",
-   "title": "Egypt, Bahrain seek to double bilateral trade, expand investment partnerships",
-   "link": "https://dailynewsegypt.com/2026/12/27/egypt-bahrain-seek-to-double-bilateral-trade-expand-investment-partnerships/",
-   "summary": "Egypt and Bahrain are seeking to double bilateral trade and expand investment partnerships across priority sectors, as bilateral trade reached approximately $315m in 2025, Prime Minister Mostafa Madbouly said during an official visit to Manama on Sunday. Madbouly held talks with Bahrain’s Crown Prince and Prime Minister Salman bin Hamad Al Khalifa, who also co-chaired […] The post Egypt, Bahrain s",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "Gulf investment in Egypt"
-   ],
-   "published": "2026-12-27T20:35:29+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.0,
-   "first_seen": "2026-12-27T21:36:46.406595+00:00",
-   "importance": 49,
-   "rank": 12.12
+   "rank": 11.73
   },
   {
    "id": "24024821a3d7",
@@ -269,7 +275,7 @@
    "base": 16.65,
    "first_seen": "2026-12-27T16:39:50.583524+00:00",
    "importance": 53,
-   "rank": 11.74
+   "rank": 11.34
   },
   {
    "id": "331731ab626b",
@@ -292,7 +298,34 @@
    "base": 17.75,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 55,
-   "rank": 11.17
+   "rank": 10.79
+  },
+  {
+   "id": "ddee19b30024",
+   "title": "الاقتصاد العالمي 2026: النفط والذهب واقتصادات الخليج في الصدارة في عام الصدمات الكبرى",
+   "link": "https://www.msn.com/ar-eg/news/other/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B5%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89/ar-AA2kr2Sd",
+   "summary": "2026 شهدت قفزات هائلة للنفط مع انهيار الذهب وأحداث غيرت ملامح الاقتصاد العالمي.",
+   "source": "BBC",
+   "lang": "ar",
+   "topics": [
+    "Oil & OPEC+"
+   ],
+   "published": "2026-12-27T20:15:02+00:00",
+   "sources": [
+    "BBC"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "BBC",
+     "link": "https://www.msn.com/ar-sa/news/other/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-2026-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B5%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89/ar-AA2kqxmA"
+    }
+   ],
+   "rumor": null,
+   "base": 13.9,
+   "first_seen": "2026-12-28T05:10:58.723083+00:00",
+   "importance": 47,
+   "rank": 10.74
   },
   {
    "id": "53f79a839d79",
@@ -317,7 +350,7 @@
    "base": 20.71,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 61,
-   "rank": 10.9
+   "rank": 10.53
   },
   {
    "id": "10589b5305d8",
@@ -339,7 +372,7 @@
    "base": 14.55,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 10.85
+   "rank": 10.48
   },
   {
    "id": "08534ac74283",
@@ -362,7 +395,7 @@
    "base": 25.0,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 68,
-   "rank": 10.65
+   "rank": 10.29
   },
   {
    "id": "3c0687b45831",
@@ -386,7 +419,7 @@
    "base": 23.3,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 65,
-   "rank": 10.11
+   "rank": 9.77
   },
   {
    "id": "e787dec0c396",
@@ -408,7 +441,7 @@
    "base": 16.5,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 53,
-   "rank": 9.79
+   "rank": 9.45
   },
   {
    "id": "c9111c57e298",
@@ -430,7 +463,7 @@
    "base": 15.5,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 51,
-   "rank": 9.6
+   "rank": 9.27
   },
   {
    "id": "e73cc47e1926",
@@ -452,7 +485,29 @@
    "base": 14.5,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 48,
-   "rank": 8.8
+   "rank": 8.5
+  },
+  {
+   "id": "eaa40e84a758",
+   "title": "الاتحاد للطيران تمدد إلغاء رحلاتها إلى الرياض والدمام + الإمارات تعدل قائمة الأدوية المعفاة من ...",
+   "link": "https://enterpriseam.com/uae-ar/2026/12/28/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d9%84%d9%84%d8%b7%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d9%85%d8%af%d8%af-%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d8%b1%d8%ad%d9%84%d8%a7%d8%aa%d9%87%d8%a7-%d8%a5%d9%84/",
+   "summary": "في عدد اليوم: نستعرض أسباب توجه شركات تعدين البيتكوين في الإمارات نحو الذكاء الاصطناعي، وما الذي تسعى إليه شركة \"إكس آر جي\" التابعة لأدنوك من الاستحواذ على حصة ثانية في قطاع الغاز الأسترالي. كما نتناو ...",
+   "source": "Enterprise",
+   "lang": "ar",
+   "topics": [
+    "Sovereign funds & deals"
+   ],
+   "published": "2026-12-27T16:00:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.4,
+   "first_seen": "2026-12-28T05:10:58.723083+00:00",
+   "importance": 43,
+   "rank": 8.47
   },
   {
    "id": "a01a607c74b7",
@@ -474,7 +529,7 @@
    "base": 14.35,
    "first_seen": "2026-12-27T09:41:25.463914+00:00",
    "importance": 48,
-   "rank": 8.43
+   "rank": 8.15
   },
   {
    "id": "9f04c8071090",
@@ -497,7 +552,7 @@
    "base": 17.2,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 54,
-   "rank": 8.16
+   "rank": 7.88
   },
   {
    "id": "5a32f93fd583",
@@ -519,7 +574,7 @@
    "base": 13.2,
    "first_seen": "2026-12-27T09:41:25.463914+00:00",
    "importance": 45,
-   "rank": 7.7
+   "rank": 7.43
   },
   {
    "id": "addfd08f385c",
@@ -541,7 +596,7 @@
    "base": 18.0,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 56,
-   "rank": 7.57
+   "rank": 7.31
   },
   {
    "id": "85e23b94e209",
@@ -563,7 +618,7 @@
    "base": 13.5,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 6.71
+   "rank": 6.49
   },
   {
    "id": "8d819e09a6d0",
@@ -587,7 +642,7 @@
    "base": 22.4,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 64,
-   "rank": 6.58
+   "rank": 6.36
   },
   {
    "id": "577e794d8bdf",
@@ -609,7 +664,7 @@
    "base": 10.9,
    "first_seen": "2026-12-27T08:47:34.485711+00:00",
    "importance": 39,
-   "rank": 6.22
+   "rank": 6.01
   },
   {
    "id": "a91fbd0b0654",
@@ -631,7 +686,7 @@
    "base": 11.7,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 41,
-   "rank": 5.96
+   "rank": 5.76
   },
   {
    "id": "443224bd7245",
@@ -653,7 +708,7 @@
    "base": 11.0,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 39,
-   "rank": 5.88
+   "rank": 5.68
   },
   {
    "id": "66d118e48bae",
@@ -676,7 +731,7 @@
    "base": 15.43,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 50,
-   "rank": 5.72
+   "rank": 5.53
   },
   {
    "id": "60ead2350a14",
@@ -699,7 +754,7 @@
    "base": 11.5,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 41,
-   "rank": 5.72
+   "rank": 5.53
   },
   {
    "id": "06a3b2f812b7",
@@ -721,7 +776,7 @@
    "base": 8.6,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 32,
-   "rank": 5.71
+   "rank": 5.52
   },
   {
    "id": "49ed89a1e1f9",
@@ -743,7 +798,7 @@
    "base": 15.0,
    "first_seen": "2026-12-26T19:38:52.665949+00:00",
    "importance": 49,
-   "rank": 5.69
+   "rank": 5.49
   },
   {
    "id": "3e3236b5cf22",
@@ -765,7 +820,7 @@
    "base": 9.75,
    "first_seen": "2026-12-27T08:47:34.485711+00:00",
    "importance": 36,
-   "rank": 5.59
+   "rank": 5.4
   },
   {
    "id": "b4ad6349e699",
@@ -788,7 +843,7 @@
    "base": 18.57,
    "first_seen": "2026-12-26T08:46:18.038705+00:00",
    "importance": 57,
-   "rank": 5.33
+   "rank": 5.15
   },
   {
    "id": "0ad6fab8cf5d",
@@ -810,7 +865,7 @@
    "base": 15.0,
    "first_seen": "2026-12-27T06:55:48.433331+00:00",
    "importance": 49,
-   "rank": 5.31
+   "rank": 5.13
   },
   {
    "id": "e1b39ac19bf3",
@@ -832,7 +887,7 @@
    "base": 10.3,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 37,
-   "rank": 5.09
+   "rank": 4.92
   },
   {
    "id": "761bb1ac1b70",
@@ -854,7 +909,7 @@
    "base": 14.5,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 48,
-   "rank": 5.0
+   "rank": 4.83
   },
   {
    "id": "7356ccda1c2a",
@@ -876,7 +931,7 @@
    "base": 20.8,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 61,
-   "rank": 4.81
+   "rank": 4.65
   },
   {
    "id": "b8f5e719dff1",
@@ -898,7 +953,7 @@
    "base": 15.5,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 51,
-   "rank": 4.52
+   "rank": 4.37
   },
   {
    "id": "a1220fc6b8eb",
@@ -921,7 +976,7 @@
    "base": 18.85,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 58,
-   "rank": 4.44
+   "rank": 4.29
   },
   {
    "id": "3a88227d80f4",
@@ -944,7 +999,7 @@
    "base": 9.0,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 34,
-   "rank": 4.33
+   "rank": 4.18
   },
   {
    "id": "03789f7aaf85",
@@ -968,7 +1023,7 @@
    "base": 13.33,
    "first_seen": "2026-12-27T08:47:34.485711+00:00",
    "importance": 45,
-   "rank": 4.26
+   "rank": 4.12
   },
   {
    "id": "413817c98769",
@@ -990,7 +1045,7 @@
    "base": 13.5,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 46,
-   "rank": 3.95
+   "rank": 3.82
   },
   {
    "id": "968ff7dd7e0c",
@@ -1012,7 +1067,7 @@
    "base": 18.4,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 57,
-   "rank": 3.82
+   "rank": 3.69
   },
   {
    "id": "d682071680d1",
@@ -1034,7 +1089,7 @@
    "base": 15.0,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 49,
-   "rank": 3.75
+   "rank": 3.62
   },
   {
    "id": "80eb00486e79",
@@ -1056,7 +1111,7 @@
    "base": 14.5,
    "first_seen": "2026-12-27T01:58:12.069817+00:00",
    "importance": 48,
-   "rank": 3.73
+   "rank": 3.6
   },
   {
    "id": "5ab38c369152",
@@ -1078,7 +1133,7 @@
    "base": 5.15,
    "first_seen": "2026-12-27T16:39:50.583524+00:00",
    "importance": 21,
-   "rank": 3.62
+   "rank": 3.5
   },
   {
    "id": "853205da78b6",
@@ -1100,7 +1155,7 @@
    "base": 5.15,
    "first_seen": "2026-12-27T16:39:50.583524+00:00",
    "importance": 21,
-   "rank": 3.52
+   "rank": 3.4
   },
   {
    "id": "3803720b0c88",
@@ -1122,7 +1177,7 @@
    "base": 13.0,
    "first_seen": "2026-12-26T17:09:14.974481+00:00",
    "importance": 45,
-   "rank": 3.43
+   "rank": 3.31
   },
   {
    "id": "ec76ca4031f3",
@@ -1144,7 +1199,7 @@
    "base": 11.35,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 40,
-   "rank": 3.42
+   "rank": 3.31
   },
   {
    "id": "61836a52181a",
@@ -1190,28 +1245,6 @@
    "first_seen": "2026-12-21T13:08:02.954135+00:00",
    "importance": 69,
    "rank": 3.1
-  },
-  {
-   "id": "fa045668f897",
-   "title": "السيولة في السعودية تسجل مستوى تاريخيا جديدا",
-   "link": "https://www.independentarabia.com/node/665997/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7",
-   "summary": "سجلت السيولة في الاقتصاد السعودي مستوى قياسياً جديداً، مدفوعة بنمو مكونات عرض النقود، وفي مقدمتها الودائع، بما يعزز قدرة القطاع المصرفي على تمويل الأنشطة الاقتصادية.",
-   "source": "اندبندنت عربية",
-   "lang": "ar",
-   "topics": [
-    "Gulf investment in Egypt"
-   ],
-   "published": "2026-12-25T06:05:00+00:00",
-   "sources": [
-    "اندبندنت عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 22.9,
-   "first_seen": "2026-12-26T03:47:47.851433+00:00",
-   "importance": 65,
-   "rank": 3.04
   },
   {
    "id": "63e652abada8",
@@ -1261,49 +1294,26 @@
    "rank": 2.99
   },
   {
-   "id": "b43e7f257467",
-   "title": "3 European Offshore Wind Stocks Worth Watching After Ørsted Hornsea 3 First Power",
-   "link": "https://finance.yahoo.com/energy/articles/3-european-offshore-wind-stocks-001315526.html",
-   "summary": "Offshore wind just produced a fresh signal for investors as Ørsted’s Hornsea 3 project starts feeding power into the grid and attracts multi billion dollar backing from Apollo and Mubadala. Capital is ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Sovereign funds & deals",
-    "Banking & markets"
-   ],
-   "published": "2026-12-25T16:01:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.5,
-   "first_seen": "2026-12-26T01:06:39.597898+00:00",
-   "importance": 53,
-   "rank": 2.92
-  },
-  {
-   "id": "68eff95c7b96",
-   "title": "بنك قطر الوطني: الاقتصاد العالمي يصمد خلال 2026 رغم صدمة الطاقة",
-   "link": "https://qna.org.qa/ar-QA/News-Area/News/2026-12/26/بنك-قطر-الوطني-الاقتصاد-العالمي-يصمد-خلال-2026-رغم-صدمة-الطاقة",
-   "summary": "الدوحة في 26 ديسمبر /قنا/ أكد بنك قطر الوطني /QNB/ قدرة الاقتصاد العالمي على الصمود خلال عام 2026، رغم تعرضه لصدمة كبيرة في أسواق الطاقة جراء التوترات بين الولايات المتحدة وإيران، وما نتج عنها من اضطر ...",
-   "source": "Qatar News Agency",
+   "id": "fa045668f897",
+   "title": "السيولة في السعودية تسجل مستوى تاريخيا جديدا",
+   "link": "https://www.independentarabia.com/node/665997/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7",
+   "summary": "سجلت السيولة في الاقتصاد السعودي مستوى قياسياً جديداً، مدفوعة بنمو مكونات عرض النقود، وفي مقدمتها الودائع، بما يعزز قدرة القطاع المصرفي على تمويل الأنشطة الاقتصادية.",
+   "source": "اندبندنت عربية",
    "lang": "ar",
    "topics": [
-    "Banking & markets"
+    "Gulf investment in Egypt"
    ],
-   "published": "2026-12-26T01:05:00+00:00",
+   "published": "2026-12-25T06:05:00+00:00",
    "sources": [
-    "Qatar News Agency"
+    "اندبندنت عربية"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 12.5,
-   "first_seen": "2026-12-27T00:59:37.610190+00:00",
-   "importance": 43,
-   "rank": 2.87
+   "base": 22.9,
+   "first_seen": "2026-12-26T03:47:47.851433+00:00",
+   "importance": 65,
+   "rank": 2.94
   },
   {
    "id": "a2eb3f369726",
@@ -1332,6 +1342,29 @@
    "rank": 2.87
   },
   {
+   "id": "b43e7f257467",
+   "title": "3 European Offshore Wind Stocks Worth Watching After Ørsted Hornsea 3 First Power",
+   "link": "https://finance.yahoo.com/energy/articles/3-european-offshore-wind-stocks-001315526.html",
+   "summary": "Offshore wind just produced a fresh signal for investors as Ørsted’s Hornsea 3 project starts feeding power into the grid and attracts multi billion dollar backing from Apollo and Mubadala. Capital is ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Sovereign funds & deals",
+    "Banking & markets"
+   ],
+   "published": "2026-12-25T16:01:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.5,
+   "first_seen": "2026-12-26T01:06:39.597898+00:00",
+   "importance": 53,
+   "rank": 2.82
+  },
+  {
    "id": "5c71ebf79ee9",
    "title": "أسعار الذهب في السعودية تتراجع مع صعود الدولار وتزايد رهانات رفع الفائدة",
    "link": "https://www.youm7.com/story/2026/12/23/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF-%D8%B1%D9%87%D8%A7%D9%86%D8%A7%D8%AA/7665245",
@@ -1353,6 +1386,28 @@
    "first_seen": "2026-12-23T04:55:48.248233+00:00",
    "importance": 66,
    "rank": 2.82
+  },
+  {
+   "id": "68eff95c7b96",
+   "title": "بنك قطر الوطني: الاقتصاد العالمي يصمد خلال 2026 رغم صدمة الطاقة",
+   "link": "https://qna.org.qa/ar-QA/News-Area/News/2026-12/26/بنك-قطر-الوطني-الاقتصاد-العالمي-يصمد-خلال-2026-رغم-صدمة-الطاقة",
+   "summary": "الدوحة في 26 ديسمبر /قنا/ أكد بنك قطر الوطني /QNB/ قدرة الاقتصاد العالمي على الصمود خلال عام 2026، رغم تعرضه لصدمة كبيرة في أسواق الطاقة جراء التوترات بين الولايات المتحدة وإيران، وما نتج عنها من اضطر ...",
+   "source": "Qatar News Agency",
+   "lang": "ar",
+   "topics": [
+    "Banking & markets"
+   ],
+   "published": "2026-12-26T01:05:00+00:00",
+   "sources": [
+    "Qatar News Agency"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.5,
+   "first_seen": "2026-12-27T00:59:37.610190+00:00",
+   "importance": 43,
+   "rank": 2.78
   },
   {
    "id": "30b2286c6443",
@@ -1423,28 +1478,6 @@
    "rank": 2.71
   },
   {
-   "id": "cd0ca6871cfd",
-   "title": "قطر الوطني: 3 محركات دعمت صمود الاقتصاد العالمي في 2026.. وتحديات تواجه نمو 2027",
-   "link": "https://www.mubasher.info/news/21594964/%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-3-%D9%85%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%AF%D8%B9%D9%85%D8%AA-%D8%B5%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%81%D9%8A-2026-%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D9%86%D9%85%D9%88-2027",
-   "summary": "أكد بنك قطر الوطني قدرة الاقتصاد العالمي على الصمود في 2026 بنمو 3.1%، رغم صدمة الطاقة الناجمة عن التوترات بين الولايات المتحدة وإيران وإغلاق مضيق هرمز، ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Banking & markets"
-   ],
-   "published": "2026-12-26T00:13:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.0,
-   "first_seen": "2026-12-26T08:46:18.038705+00:00",
-   "importance": 42,
-   "rank": 2.69
-  },
-  {
    "id": "e9450a7d716a",
    "title": "باقات الـ«VIP» تقود أرباح الترفيه فى حفلات رأس السنة",
    "link": "https://alborsanews.com/2026/12/23/2015745",
@@ -1513,26 +1546,26 @@
    "rank": 2.65
   },
   {
-   "id": "16bd6d3bfff4",
-   "title": "Qatar is 112 times richer per head than Yemen as Israel takes top spot in Middle East",
-   "link": "https://finance.yahoo.com/economy/articles/qatar-112-times-richer-per-130634564.html",
-   "summary": "Qatar's income per head this year will be 112 times Yemen's, but Israel has overtaken the gas-rich emirate as the Middle East's richest economy per person, IMF projections show. Qatar's GDP per head ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
+   "id": "cd0ca6871cfd",
+   "title": "قطر الوطني: 3 محركات دعمت صمود الاقتصاد العالمي في 2026.. وتحديات تواجه نمو 2027",
+   "link": "https://www.mubasher.info/news/21594964/%D9%82%D8%B7%D8%B1-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-3-%D9%85%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%AF%D8%B9%D9%85%D8%AA-%D8%B5%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%81%D9%8A-2026-%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D9%86%D9%85%D9%88-2027",
+   "summary": "أكد بنك قطر الوطني قدرة الاقتصاد العالمي على الصمود في 2026 بنمو 3.1%، رغم صدمة الطاقة الناجمة عن التوترات بين الولايات المتحدة وإيران وإغلاق مضيق هرمز، ...",
+   "source": "مباشر",
+   "lang": "ar",
    "topics": [
-    "Growth & budgets"
+    "Banking & markets"
    ],
-   "published": "2026-12-26T05:05:00+00:00",
+   "published": "2026-12-26T00:13:00+00:00",
    "sources": [
-    "Yahoo Finance"
+    "مباشر"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.0,
-   "first_seen": "2026-12-26T14:11:49.286357+00:00",
-   "importance": 37,
-   "rank": 2.58
+   "base": 12.0,
+   "first_seen": "2026-12-26T08:46:18.038705+00:00",
+   "importance": 42,
+   "rank": 2.6
   },
   {
    "id": "327bf3c9eb44",
@@ -1556,28 +1589,6 @@
    "first_seen": "2026-12-24T01:00:38.805570+00:00",
    "importance": 62,
    "rank": 2.58
-  },
-  {
-   "id": "641a967309ef",
-   "title": "Egypt plans luxury tourism on New Suez City’s 14km waterfront",
-   "link": "https://africa.dailynewsegypt.com/new-suez-city-waterfront-plan/",
-   "summary": "New Suez City could offer land on its 14km Gulf of Suez waterfront to tourism investors by the end of 2027, an Egyptian official told Asharq Business.",
-   "source": "Daily News Egypt",
-   "lang": "en",
-   "topics": [
-    "Gulf investment in Egypt"
-   ],
-   "published": "2026-12-25T14:47:00+00:00",
-   "sources": [
-    "Daily News Egypt"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.0,
-   "first_seen": "2026-12-26T03:47:47.851433+00:00",
-   "importance": 49,
-   "rank": 2.56
   },
   {
    "id": "ed6ec5939de1",
@@ -1673,6 +1684,28 @@
    "rank": 2.5
   },
   {
+   "id": "16bd6d3bfff4",
+   "title": "Qatar is 112 times richer per head than Yemen as Israel takes top spot in Middle East",
+   "link": "https://finance.yahoo.com/economy/articles/qatar-112-times-richer-per-130634564.html",
+   "summary": "Qatar's income per head this year will be 112 times Yemen's, but Israel has overtaken the gas-rich emirate as the Middle East's richest economy per person, IMF projections show. Qatar's GDP per head ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Growth & budgets"
+   ],
+   "published": "2026-12-26T05:05:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.0,
+   "first_seen": "2026-12-26T14:11:49.286357+00:00",
+   "importance": 37,
+   "rank": 2.49
+  },
+  {
    "id": "93648af0bc09",
    "title": "شركة إماراتية تستثمر 1.25 مليار دولار فى أعمال الطاقة لـ”إيسار”",
    "link": "https://alborsanews.com/2026/12/23/2015809",
@@ -1694,6 +1727,28 @@
    "first_seen": "2026-12-23T21:41:50.913475+00:00",
    "importance": 61,
    "rank": 2.48
+  },
+  {
+   "id": "641a967309ef",
+   "title": "Egypt plans luxury tourism on New Suez City’s 14km waterfront",
+   "link": "https://africa.dailynewsegypt.com/new-suez-city-waterfront-plan/",
+   "summary": "New Suez City could offer land on its 14km Gulf of Suez waterfront to tourism investors by the end of 2027, an Egyptian official told Asharq Business.",
+   "source": "Daily News Egypt",
+   "lang": "en",
+   "topics": [
+    "Gulf investment in Egypt"
+   ],
+   "published": "2026-12-25T14:47:00+00:00",
+   "sources": [
+    "Daily News Egypt"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.0,
+   "first_seen": "2026-12-26T03:47:47.851433+00:00",
+   "importance": 49,
+   "rank": 2.47
   },
   {
    "id": "e8d45d1e5c47",
@@ -1741,28 +1796,6 @@
    "rank": 2.41
   },
   {
-   "id": "ba6c79a31c61",
-   "title": "Video: Egyptian sailors return home following drone attack on oil tanker",
-   "link": "https://www.egyptindependent.com/video-egyptian-sailors-return-home-following-drone-attack-on-oil-tanker/",
-   "summary": "The Egyptian Foreign Ministry announced that several Egyptian sailors have safely returned home following a drone attack on the oil tanker aboard which they were serving in the waters of the Arabian Gulf. The ministry released a video documenting the efforts taken to ensure their safe return and their evacuation from the vessel. The release … The post Video: Egyptian sailors return home following ",
-   "source": "Egypt Independent",
-   "lang": "en",
-   "topics": [
-    "Oil & OPEC+"
-   ],
-   "published": "2026-12-26T14:14:27+00:00",
-   "sources": [
-    "Egypt Independent"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.15,
-   "first_seen": "2026-12-26T16:08:29.301828+00:00",
-   "importance": 28,
-   "rank": 2.4
-  },
-  {
    "id": "840d89a723d8",
    "title": "Citi receives approval to open full-service banking branch in Saudi Arabia",
    "link": "https://www.msn.com/en-ae/money/news/citi-receives-approval-to-open-full-service-banking-branch-in-saudi-arabia/ar-AA2kby5C",
@@ -1784,28 +1817,6 @@
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 59,
    "rank": 2.37
-  },
-  {
-   "id": "7a35f5d25a8f",
-   "title": "Saudi Arabia scraps tourist visas' profession requirement for GCC residents",
-   "link": "https://www.msn.com/en-ae/news/world/saudi-arabia-scraps-tourist-visas-profession-requirement-for-gcc-residents/ar-AA2klZWO",
-   "summary": "Saudi Arabia has introduced new tourist visa regulations, including allowing holders of the single-entry visas to stay for 90 days instead of 30 days. The official Saudi Gazette, Umm Al Qura, reported ...",
-   "source": "Khaleej Times",
-   "lang": "en",
-   "topics": [
-    "Jobs & expats"
-   ],
-   "published": "2026-12-25T21:24:32+00:00",
-   "sources": [
-    "Khaleej Times"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-26T09:39:55.528400+00:00",
-   "importance": 40,
-   "rank": 2.35
   },
   {
    "id": "b0bac3b609fe",
@@ -1852,6 +1863,28 @@
    "first_seen": "2026-12-23T11:19:48.114123+00:00",
    "importance": 59,
    "rank": 2.34
+  },
+  {
+   "id": "ba6c79a31c61",
+   "title": "Video: Egyptian sailors return home following drone attack on oil tanker",
+   "link": "https://www.egyptindependent.com/video-egyptian-sailors-return-home-following-drone-attack-on-oil-tanker/",
+   "summary": "The Egyptian Foreign Ministry announced that several Egyptian sailors have safely returned home following a drone attack on the oil tanker aboard which they were serving in the waters of the Arabian Gulf. The ministry released a video documenting the efforts taken to ensure their safe return and their evacuation from the vessel. The release … The post Video: Egyptian sailors return home following ",
+   "source": "Egypt Independent",
+   "lang": "en",
+   "topics": [
+    "Oil & OPEC+"
+   ],
+   "published": "2026-12-26T14:14:27+00:00",
+   "sources": [
+    "Egypt Independent"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.15,
+   "first_seen": "2026-12-26T16:08:29.301828+00:00",
+   "importance": 28,
+   "rank": 2.32
   },
   {
    "id": "7e88ceb7d043",
@@ -1919,6 +1952,28 @@
    "first_seen": "2026-12-23T14:56:30.852933+00:00",
    "importance": 58,
    "rank": 2.28
+  },
+  {
+   "id": "7a35f5d25a8f",
+   "title": "Saudi Arabia scraps tourist visas' profession requirement for GCC residents",
+   "link": "https://www.msn.com/en-ae/news/world/saudi-arabia-scraps-tourist-visas-profession-requirement-for-gcc-residents/ar-AA2klZWO",
+   "summary": "Saudi Arabia has introduced new tourist visa regulations, including allowing holders of the single-entry visas to stay for 90 days instead of 30 days. The official Saudi Gazette, Umm Al Qura, reported ...",
+   "source": "Khaleej Times",
+   "lang": "en",
+   "topics": [
+    "Jobs & expats"
+   ],
+   "published": "2026-12-25T21:24:32+00:00",
+   "sources": [
+    "Khaleej Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-26T09:39:55.528400+00:00",
+   "importance": 40,
+   "rank": 2.27
   },
   {
    "id": "886cf3cb808f",
@@ -2248,28 +2303,6 @@
    "rank": 2.13
   },
   {
-   "id": "4840ffc6037e",
-   "title": "أسعار الذهب فى السعودية تستقر وسط ترقب اتجاهات الفيدرالي الأمريكي",
-   "link": "https://www.youm7.com/story/2026/12/26/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D8%AA%D8%AC%D8%A7%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A/7668628",
-   "summary": "استقرت أسعار الذهب في السوق السعودي خلال تعاملات السبت، بالتزامن مع توقف التداولات في الأسواق العالمية، بعد ارتفاع محدود للمعدن الأصفر ...",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Banking & markets"
-   ],
-   "published": "2026-12-25T16:01:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.0,
-   "first_seen": "2026-12-26T04:49:49.803513+00:00",
-   "importance": 42,
-   "rank": 2.12
-  },
-  {
    "id": "e5e69b19bba5",
    "title": "«اي اكس جي»: اتفاق لاستحواذ 51% في «جلف ماريتايم» بـ 3.2 مليار درهم",
    "link": "https://www.alkhaleej.ae/2026-12-23/اقتصاد/أسواق-الإمارات/اي-اكس-جي-اتفاق-لاستحواذ-51-في-جلف-ماريتايم-ب-32-مليار-درهم",
@@ -2290,29 +2323,6 @@
    "first_seen": "2026-12-23T09:25:59.071481+00:00",
    "importance": 55,
    "rank": 2.12
-  },
-  {
-   "id": "e9c2fabd3dc9",
-   "title": "How the UAE is transforming cross-border payments with digital innovation",
-   "link": "https://www.khaleejtimes.com/business-technology-review/how-the-uae-is-transforming-cross-border-payments-with-digital-innovation",
-   "summary": "As digital wallets, new payment networks and central bank-backed infrastructure expand, the UAE is building faster and more connected ways for money to move across borders ...",
-   "source": "Khaleej Times",
-   "lang": "en",
-   "topics": [
-    "Monetary policy",
-    "Banking & markets"
-   ],
-   "published": "2026-12-25T10:30:00+00:00",
-   "sources": [
-    "Khaleej Times"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.97,
-   "first_seen": "2026-12-26T04:49:49.803513+00:00",
-   "importance": 47,
-   "rank": 2.11
   },
   {
    "id": "5dba1cc61377",
@@ -2387,6 +2397,28 @@
    "rank": 2.06
   },
   {
+   "id": "4840ffc6037e",
+   "title": "أسعار الذهب فى السعودية تستقر وسط ترقب اتجاهات الفيدرالي الأمريكي",
+   "link": "https://www.youm7.com/story/2026/12/26/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D8%AA%D8%AC%D8%A7%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A/7668628",
+   "summary": "استقرت أسعار الذهب في السوق السعودي خلال تعاملات السبت، بالتزامن مع توقف التداولات في الأسواق العالمية، بعد ارتفاع محدود للمعدن الأصفر ...",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Banking & markets"
+   ],
+   "published": "2026-12-25T16:01:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.0,
+   "first_seen": "2026-12-26T04:49:49.803513+00:00",
+   "importance": 42,
+   "rank": 2.05
+  },
+  {
    "id": "cfe8f9659547",
    "title": "\"مبادلة للطاقة\" تقرر تطوير مشروع \"تانجكولو\" للغاز بإندونيسيا",
    "link": "https://www.skynewsarabia.com/business/1912643-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D8%A9-%D9%84%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%AA%D8%A7%D9%86%D8%AC%D9%83%D9%88%D9%84%D9%88-%D9%84%D9%84%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7",
@@ -2408,6 +2440,29 @@
    "first_seen": "2026-12-21T10:56:13.889879+00:00",
    "importance": 54,
    "rank": 2.05
+  },
+  {
+   "id": "e9c2fabd3dc9",
+   "title": "How the UAE is transforming cross-border payments with digital innovation",
+   "link": "https://www.khaleejtimes.com/business-technology-review/how-the-uae-is-transforming-cross-border-payments-with-digital-innovation",
+   "summary": "As digital wallets, new payment networks and central bank-backed infrastructure expand, the UAE is building faster and more connected ways for money to move across borders ...",
+   "source": "Khaleej Times",
+   "lang": "en",
+   "topics": [
+    "Monetary policy",
+    "Banking & markets"
+   ],
+   "published": "2026-12-25T10:30:00+00:00",
+   "sources": [
+    "Khaleej Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.97,
+   "first_seen": "2026-12-26T04:49:49.803513+00:00",
+   "importance": 47,
+   "rank": 2.04
   },
   {
    "id": "c28fdafd9a6a",
@@ -3050,73 +3105,6 @@
    "rank": 1.8
   },
   {
-   "id": "f1bc8f2cd9c8",
-   "title": "تابعتان لصندوق الاستثمارات العامة توقعان اتفاقية ضمن برنامج تمويل سلاسل الإمداد",
-   "link": "https://www.mubasher.info/news/21594082/%D8%AA%D8%A7%D8%A8%D8%B9%D8%AA%D8%A7%D9%86-%D9%84%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%B6%D9%85%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%B3%D9%84%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D8%A5%D9%85%D8%AF%D8%A7%D8%AF",
-   "summary": "وقعت شركتا \"نوبكو\" و\"توريد\" التابعتان لصندوق الاستثمارات العامة اتفاقية لرقمنة وأتمتة تمويل موردي قطاع الرعاية الصحية في المملكة، مما يتيح للموردين ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Sovereign funds & deals"
-   ],
-   "published": "2026-12-21T04:04:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.0,
-   "first_seen": "2026-12-21T22:43:39.450194+00:00",
-   "importance": 49,
-   "rank": 1.8
-  },
-  {
-   "id": "f9e4f1c6a628",
-   "title": "300 يوم من الحرب على إيران.. كيف تعيد اقتصادات الخليج رسم خريطة التنويع؟",
-   "link": "https://www.aljazeera.net/ebusiness/2026/12/25/300-%d9%8a%d9%88%d9%85-%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%83%d9%8a%d9%81-%d8%aa%d8%b9%d9%8a%d8%af",
-   "summary": "بعد 300 يوم من اندلاع الحرب على إيران، تتسع أولويات التنويع الاقتصادي في دول الخليج لتشمل تأمين مسارات بديلة لصادرات الطاقة وحركة التجارة، إلى جانب تنمية القطاعات غير النفطية وتنويع الاستثمارات.",
-   "source": "الجزيرة نت",
-   "lang": "ar",
-   "topics": [
-    "Oil & OPEC+",
-    "Growth & budgets"
-   ],
-   "published": "2026-12-25T08:34:00+00:00",
-   "sources": [
-    "الجزيرة نت"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.55,
-   "first_seen": "2026-12-25T18:11:06.958957+00:00",
-   "importance": 43,
-   "rank": 1.79
-  },
-  {
-   "id": "ffd77cbad0e6",
-   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "link": "https://www.msn.com/en-us/news/world/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake/ar-AA2klGm8",
-   "summary": "Iran’s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topics": [
-    "Sovereign funds & deals"
-   ],
-   "published": "2026-12-25T14:13:39+00:00",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.65,
-   "first_seen": "2026-12-25T23:11:27.841506+00:00",
-   "importance": 38,
-   "rank": 1.79
-  },
-  {
    "id": "c060bfa4df29",
    "title": "Mideast Stocks: Most Gulf shares little changed as investors eschew risk",
    "link": "https://www.zawya.com/en/capital-markets/mideast-stocks-most-gulf-shares-little-changed-as-investors-eschew-risk-3209731",
@@ -3226,6 +3214,51 @@
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 48,
    "rank": 1.74
+  },
+  {
+   "id": "f9e4f1c6a628",
+   "title": "300 يوم من الحرب على إيران.. كيف تعيد اقتصادات الخليج رسم خريطة التنويع؟",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/25/300-%d9%8a%d9%88%d9%85-%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%83%d9%8a%d9%81-%d8%aa%d8%b9%d9%8a%d8%af",
+   "summary": "بعد 300 يوم من اندلاع الحرب على إيران، تتسع أولويات التنويع الاقتصادي في دول الخليج لتشمل تأمين مسارات بديلة لصادرات الطاقة وحركة التجارة، إلى جانب تنمية القطاعات غير النفطية وتنويع الاستثمارات.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Oil & OPEC+",
+    "Growth & budgets"
+   ],
+   "published": "2026-12-25T08:34:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.55,
+   "first_seen": "2026-12-25T18:11:06.958957+00:00",
+   "importance": 43,
+   "rank": 1.73
+  },
+  {
+   "id": "ffd77cbad0e6",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "link": "https://www.msn.com/en-us/news/world/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake/ar-AA2klGm8",
+   "summary": "Iran’s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topics": [
+    "Sovereign funds & deals"
+   ],
+   "published": "2026-12-25T14:13:39+00:00",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.65,
+   "first_seen": "2026-12-25T23:11:27.841506+00:00",
+   "importance": 38,
+   "rank": 1.73
   },
   {
    "id": "42940307d208",
@@ -3361,28 +3394,6 @@
    "first_seen": "2026-12-24T09:26:27.568940+00:00",
    "importance": 46,
    "rank": 1.63
-  },
-  {
-   "id": "08b90ca1ce4e",
-   "title": "UAE markets subdued as US interest rate expectations weigh",
-   "link": "https://www.reuters.com/world/middle-east/uae-markets-subdued-us-interest-rate-expectations-weigh-2026-12-25/",
-   "summary": "United Arab Emirates stock markets were subdued on Friday after US inflation ​data on Wednesday raised the prospect of ‌higher interest rates in January.",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Monetary policy"
-   ],
-   "published": "2026-12-25T04:30:00+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-25T13:31:56.713380+00:00",
-   "importance": 44,
-   "rank": 1.62
   },
   {
    "id": "75df9f4e26c4",
@@ -3537,6 +3548,28 @@
    "first_seen": "2026-12-21T15:52:19.115147+00:00",
    "importance": 45,
    "rank": 1.58
+  },
+  {
+   "id": "08b90ca1ce4e",
+   "title": "UAE markets subdued as US interest rate expectations weigh",
+   "link": "https://www.reuters.com/world/middle-east/uae-markets-subdued-us-interest-rate-expectations-weigh-2026-12-25/",
+   "summary": "United Arab Emirates stock markets were subdued on Friday after US inflation ​data on Wednesday raised the prospect of ‌higher interest rates in January.",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Monetary policy"
+   ],
+   "published": "2026-12-25T04:30:00+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-25T13:31:56.713380+00:00",
+   "importance": 44,
+   "rank": 1.56
   },
   {
    "id": "1ba838df36f7",
@@ -4160,28 +4193,6 @@
    "rank": 1.38
   },
   {
-   "id": "5c77146d2bf2",
-   "title": "أداء فاتر بسوقي دبي وأبوظبي بتأثير من توقعات رفع الفائدة الأمريكية",
-   "link": "https://www.msn.com/ar-ae/money/news/%D8%A3%D8%AF%D8%A7%D8%A1-%D9%81%D8%A7%D8%AA%D8%B1-%D8%A8%D8%B3%D9%88%D9%82%D9%8A-%D8%AF%D8%A8%D9%8A-%D9%88%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A8%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D9%85%D9%86-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/ar-AA2kkAXD",
-   "summary": "25 ديسمبر كانون الأول (رويترز) - شهدت سوقا دبي وأبوظبي أداء فاترا اليوم الجمعة بعد أن دعمت بيانات تضخم أمريكية صدرت يوم الأربعاء توقعات رفع أسعار الفائدة في الولايات المتحدة في يناير كانون الثاني. ووف ...",
-   "source": "Reuters",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy"
-   ],
-   "published": "2026-12-25T05:14:01+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.25,
-   "first_seen": "2026-12-25T13:31:56.713380+00:00",
-   "importance": 37,
-   "rank": 1.33
-  },
-  {
    "id": "02e7e19d4bb6",
    "title": "General Catalyst held talks with Qataris on investment, Doha office",
    "link": "https://finance.yahoo.com/small-business/articles/general-catalyst-held-talks-qataris-110005071.html",
@@ -4268,6 +4279,28 @@
    "first_seen": "2026-12-22T09:24:57.679796+00:00",
    "importance": 39,
    "rank": 1.31
+  },
+  {
+   "id": "5c77146d2bf2",
+   "title": "أداء فاتر بسوقي دبي وأبوظبي بتأثير من توقعات رفع الفائدة الأمريكية",
+   "link": "https://www.msn.com/ar-ae/money/news/%D8%A3%D8%AF%D8%A7%D8%A1-%D9%81%D8%A7%D8%AA%D8%B1-%D8%A8%D8%B3%D9%88%D9%82%D9%8A-%D8%AF%D8%A8%D9%8A-%D9%88%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A8%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D9%85%D9%86-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/ar-AA2kkAXD",
+   "summary": "25 ديسمبر كانون الأول (رويترز) - شهدت سوقا دبي وأبوظبي أداء فاترا اليوم الجمعة بعد أن دعمت بيانات تضخم أمريكية صدرت يوم الأربعاء توقعات رفع أسعار الفائدة في الولايات المتحدة في يناير كانون الثاني. ووف ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy"
+   ],
+   "published": "2026-12-25T05:14:01+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.25,
+   "first_seen": "2026-12-25T13:31:56.713380+00:00",
+   "importance": 37,
+   "rank": 1.28
   },
   {
    "id": "27a3969130c7",
@@ -4577,7 +4610,7 @@
    "base": 9.25,
    "first_seen": "2026-12-25T21:13:44.079609+00:00",
    "importance": 34,
-   "rank": 1.13
+   "rank": 1.11
   },
   {
    "id": "70098c602eca",
@@ -4801,7 +4834,7 @@
    "base": 5.0,
    "first_seen": "2026-12-26T07:56:37.469283+00:00",
    "importance": 20,
-   "rank": 0.88
+   "rank": 0.85
   },
   {
    "id": "51825c7d0615",
@@ -4867,7 +4900,7 @@
    "base": 5.05,
    "first_seen": "2026-12-25T09:21:46.583996+00:00",
    "importance": 21,
-   "rank": 0.73
+   "rank": 0.71
   },
   {
    "id": "c936f61a246f",

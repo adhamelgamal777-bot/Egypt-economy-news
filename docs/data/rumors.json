@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:03:22.700521+00:00",
+ "updated": "2026-12-28T10:03:17.287302+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 38,
+ "count": 42,
  "stories": [
   {
    "id": "a0ebe92b3004",
@@ -117,7 +117,36 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 25.79
+   "rank": 25.06
+  },
+  {
+   "id": "0321c2a2e891",
+   "title": "معلومات الوزراء: توقعات المؤسسات الدولية تشير لتراجع التضخم في مصر إلى 11.1% خلال 2027",
+   "link": "https://almalnews.com/2156851/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%AA%D8%B4%D9%8A%D8%B1-%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9/",
+   "summary": "أصدر مركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء، تقريرًا جديدًا بعنوان \"ملامح الأداء في عام 2026 وآفاق عام 2027\"، استعرض من خلاله أبرز تطورات الاقتصاد العالمي.",
+   "source": "المال",
+   "lang": "ar",
+   "topics": [
+    "Inflation",
+    "Regulation"
+   ],
+   "published": "2026-12-28T01:14:00+00:00",
+   "sources": [
+    "المال"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 24.06,
+   "plausibility": 65,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (المال): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 67,
+   "rank": 18.65
   },
   {
    "id": "218daede779a",
@@ -147,7 +176,37 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 17.73
+   "rank": 17.22
+  },
+  {
+   "id": "8a2882c27eb5",
+   "title": "صندوق النقد يتوقع ارتفاع الاستثمار الأجنبي المباشر لمصر لـ18.2 مليار دولار 2030",
+   "link": "https://www.youm7.com/story/2026/12/28/صندوق-النقد-يتوقع-ارتفاع-الاستثمار-الأجنبي-المباشر-لمصر-لـ18-2/7671268",
+   "summary": "أصدر مركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء، تقريرًا جديدًا بعنوان \"ملامح الأداء في عام 2026 وآفاق عام 2027\"، استعرض من خلاله أبرز تطورات الاقتصاد العالمي.",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Regulation",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-27T13:17:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 25.0,
+   "plausibility": 60,
+   "why": [
+    "Analyst forecast: base 50",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 68,
+   "rank": 13.72
   },
   {
    "id": "a7065f44818a",
@@ -177,7 +236,62 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 14.05
+   "rank": 13.65
+  },
+  {
+   "id": "64bd300d53af",
+   "title": "وسط ضغوط معيشية.. إيران تتجه لرفع الرواتب بنسب تصل لـ60%",
+   "link": "https://www.msn.com/ar-eg/money/economy/%D9%88%D8%B3%D8%B7-%D8%B6%D8%BA%D9%88%D8%B7-%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D8%A8%D9%86%D8%B3%D8%A8-%D8%AA%D8%B5%D9%84-%D9%84%D9%8060/ar-AA2kt1TB",
+   "summary": "أعلن محافظ البنك المركزي الإيراني، عبدالناصر همتي، تأييد البنك مقترح الرئيس مسعود بزشكيان برفع متوسط الزيادة في الرواتب من 35% إلى 60%، ضمن مشروع موازنة العام المالي الجديد، الذي يبدأ في 21 مارس المقب ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-28T00:59:23+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 15.55,
+   "plausibility": 50,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (المصري اليوم): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 51,
+   "rank": 11.97
+  },
+  {
+   "id": "b2f5e99449a0",
+   "title": "\"مجلس الوزراء\": مؤسسات دولية تتوقع تراجع البطالة في مصر إلى 5.7% خلال 2027",
+   "link": "https://www.masrawy.com/news/news_egypt/details/2026/12/28/3100417/-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A5%D9%84%D9%89-5-7-%D8%AE%D9%84%D8%A7%D9%84-2027",
+   "summary": "أصدر مركز المعلومات التابع لمجلس الوزراء تقرير ا حول توقعات المؤسسات الدولية للاقتصاد المصري التفاصيل من هنا | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Growth & data"
+   ],
+   "published": "2026-12-28T01:45:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 14.5,
+   "plausibility": 50,
+   "why": [
+    "Analyst forecast: base 50"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 48,
+   "rank": 11.41
   },
   {
    "id": "0db9cc9ab075",
@@ -205,7 +319,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 10.09
+   "rank": 9.8
   },
   {
    "id": "9418fb54837e",
@@ -244,7 +358,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 9.85
+   "rank": 9.57
   },
   {
    "id": "20dd42817e49",
@@ -273,7 +387,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 9.2
+   "rank": 8.94
   },
   {
    "id": "70a524b0f063",
@@ -301,7 +415,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 9.09
+   "rank": 8.83
   },
   {
    "id": "ef53c9db802d",
@@ -329,7 +443,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 9.04
+   "rank": 8.79
   },
   {
    "id": "eb5275cb67e3",
@@ -358,7 +472,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 8.8
+   "rank": 8.55
   },
   {
    "id": "7d28490a4c69",
@@ -387,7 +501,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 8.23
+   "rank": 8.0
   },
   {
    "id": "05688e1ce7a0",
@@ -416,7 +530,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 8.02
+   "rank": 7.79
   },
   {
    "id": "f317d404d793",
@@ -444,12 +558,12 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 7.39
+   "rank": 7.18
   },
   {
    "id": "2ae8c8fa57b4",
    "title": "السياحة الصحراوية والنيلية.. الحكومة تستهدف تنويع المنتجات السياحية وزيادة الإنفاق",
-   "link": "https://www.youm7.com/story/2026/12/28/السياحة-الصحراوية-والنيلية-الحكومة-تستهدف-تنويع-المنتجات-السياحية-وزيادة-الإنفاق/7671158",
+   "link": "https://www.youm7.com/story/2026/12/28/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D9%86%D9%88%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-%D9%88%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82/7671158",
    "summary": "تتجه الحكومة إلى تعزيز تنوع المنتجات السياحية المصرية، من خلال التوسع في تنمية أنماط سياحية جديدة، وفي مقدمتها السياحة الصحراوية والسياحة النيلية.",
    "source": "اليوم السابع",
    "lang": "ar",
@@ -472,7 +586,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 45,
-   "rank": 7.25
+   "rank": 7.04
   },
   {
    "id": "8d49e5e827a9",
@@ -500,7 +614,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 6.89
+   "rank": 6.7
   },
   {
    "id": "13c3d428defc",
@@ -529,7 +643,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 41,
-   "rank": 6.37
+   "rank": 6.19
   },
   {
    "id": "d710df060c8d",
@@ -557,7 +671,37 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 6.29
+   "rank": 6.11
+  },
+  {
+   "id": "325f9d8a2a6f",
+   "title": "أسعار الذهب اليوم في مصر الاثنين 28 ديسمبر 2026.. عيار 21 يسجل 5625 جنيهاً",
+   "link": "https://www.alkhaleej.ae/2026-12-28/اقتصاد/أسواق-عربية-وعالمية/أسعار-الذهب-اليوم-في-مصر-الاثنين-28-ديسمبر-2026-عيار-21-يسجل-5625-جنيها",
+   "summary": "واصلت أسعار الذهب في مصر تراجعها خلال تعاملات اليوم الاثنين 28 ديسمبر 2026، لتسجل العيارات المختلفة مستويات أقل مقارنة بأسعار أمس، وسط انخفاض المعدن النفيس في الأسواق العالمية بأكثر من 1%.",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T14:38:00+00:00",
+   "sources": [
+    "الخليج",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 10.05,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (الخليج): +5",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T08:00:46.246599+00:00",
+   "importance": 37,
+   "rank": 5.74
   },
   {
    "id": "c9111c57e298",
@@ -585,7 +729,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 5.83
+   "rank": 5.66
   },
   {
    "id": "487097d2c1e2",
@@ -613,7 +757,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 5.82
+   "rank": 5.66
   },
   {
    "id": "2e1f3b537340",
@@ -641,7 +785,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 5.41
+   "rank": 5.26
   },
   {
    "id": "ef4bbcd50cb8",
@@ -670,7 +814,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 4.87
+   "rank": 4.73
   },
   {
    "id": "c68f93508de5",
@@ -699,34 +843,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 4.68
-  },
-  {
-   "id": "325f9d8a2a6f",
-   "title": "توقعات أسعار الذهب في مصر اليوم الإثنين.. هل يواصل عيار 21 التراجع؟",
-   "link": "https://www.youm7.com/story/2026/12/28/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-%D9%87%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%B9%D9%8A%D8%A7%D8%B1/7670670",
-   "summary": "تترقب أسواق الذهب في مصر تحركات الأسعار خلال تعاملات اليوم الاثنين 28 ديسمبر، وسط تساؤلات بشأن إمكانية استمرار التراجع أم عودة المعدن الأصفر للصعود..",
-   "source": "اليوم السابع",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-27T16:00:00+00:00",
-   "sources": [
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 7.5,
-   "plausibility": 50,
-   "why": [
-    "Analyst forecast: base 50"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T08:00:46.246599+00:00",
-   "importance": 29,
-   "rank": 4.58
+   "rank": 4.55
   },
   {
    "id": "dbdff96c35cf",
@@ -754,7 +871,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 4.51
+   "rank": 4.38
   },
   {
    "id": "f1fd32e7039d",
@@ -782,7 +899,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 4.41
+   "rank": 4.28
   },
   {
    "id": "8d819e09a6d0",
@@ -812,7 +929,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 4.37
+   "rank": 4.25
   },
   {
    "id": "15a8adb90360",
@@ -841,7 +958,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 3.66
+   "rank": 3.56
   },
   {
    "id": "4ac56fb0dd8a",
@@ -869,7 +986,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 3.64
+   "rank": 3.53
   },
   {
    "id": "1d6448a9725a",
@@ -898,7 +1015,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 3.39
+   "rank": 3.29
   },
   {
    "id": "95bfeede089d",
@@ -926,7 +1043,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 3.37
+   "rank": 3.28
   },
   {
    "id": "2298c044401d",
@@ -956,7 +1073,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 3.37
+   "rank": 3.27
   },
   {
    "id": "8e2db5d4c474",
@@ -984,7 +1101,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 2.97
+   "rank": 2.88
   },
   {
    "id": "d9a1277d00f9",
@@ -1013,7 +1130,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 2.9
+   "rank": 2.82
   },
   {
    "id": "89b232a36f9a",
@@ -1041,7 +1158,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 2.8
+   "rank": 2.72
   },
   {
    "id": "4318f9716544",
@@ -1071,7 +1188,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 2.76
+   "rank": 2.68
   },
   {
    "id": "5282a8dcfcc7",
@@ -1099,7 +1216,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 2.7
+   "rank": 2.62
   },
   {
    "id": "fbea4dbeec80",
@@ -1127,7 +1244,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 2.21
+   "rank": 2.14
   },
   {
    "id": "bc7fcb7b179c",
@@ -1155,7 +1272,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 1.37
+   "rank": 1.33
   },
   {
    "id": "20de0128cfbe",
@@ -1183,7 +1300,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 0.76
+   "rank": 0.74
   }
  ]
 }

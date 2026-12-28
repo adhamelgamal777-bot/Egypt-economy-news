@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:00:46.246599+00:00",
+ "updated": "2026-12-28T09:03:22.700521+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,8 +85,40 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 35,
+ "count": 38,
  "stories": [
+  {
+   "id": "a0ebe92b3004",
+   "title": "تراجع أسعار الذهب مع توقعات رفع الفائدة الأمريكية",
+   "link": "https://alborsanews.com/2026/12/28/2016475",
+   "summary": "تراجعت أسعار الذهب في تعاملات اليوم الإثنين، تحت ضغط توقعات استمرار مجلس الاحتياطي الفيدرالي في رفع أسعار الفائدة خلال العام المقبل، فيما يترقب المستثمرون محضر الاجتماع الأخير للبنك المركزي بحثًا عن مؤشرات بشأن مسار السياسة النقدية. بينما ارتفع مؤشر الدولار -الذي يقيس أداء العملة الأمريكية أمام سلة من ست عملات رئيسية بنسبة 0.25% ليتداول عند […] المقال تراجع أسعار الذهب مع توقعات رفع الفائدة الأمري",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Currency (EGP)",
+    "Reserves & debt",
+    "Banking sector",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T08:13:07+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 26.42,
+   "plausibility": 65,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 70,
+   "rank": 25.79
+  },
   {
    "id": "218daede779a",
    "title": "وزارة المالية تعتزم طرح عملة معدنية جديدة فئة 2 جنيه بنهاية مارس 2027",
@@ -115,7 +147,37 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 18.27
+   "rank": 17.73
+  },
+  {
+   "id": "a7065f44818a",
+   "title": "هل يظل ملاذا آمنا؟ خبراء يرسمون سيناريوهات تقلبات الذهب في 2027",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/28/%d9%87%d9%84-%d9%8a%d8%b8%d9%84-%d9%85%d9%84%d8%a7%d8%b0%d8%a7-%d8%a2%d9%85%d9%86%d8%a7-%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1-%d9%8a%d8%b1%d8%b3%d9%85%d9%88%d9%86",
+   "summary": "خسر الذهب 16% من قيمته حتى نهاية نوفمبر/تشرين الثاني 2026 رغم استمرار مشتريات البنوك المركزية، في حين تتباين توقعات أدائه في 2027 بين التعافي واستمرار الضغوط، بفعل الفائدة والدولار والمضاربات.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T00:00:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 18.25,
+   "plausibility": 45,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الجزيرة نت): +-5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 56,
+   "rank": 14.05
   },
   {
    "id": "0db9cc9ab075",
@@ -143,7 +205,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 10.4
+   "rank": 10.09
   },
   {
    "id": "9418fb54837e",
@@ -182,7 +244,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 10.15
+   "rank": 9.85
   },
   {
    "id": "20dd42817e49",
@@ -211,7 +273,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 9.48
+   "rank": 9.2
   },
   {
    "id": "70a524b0f063",
@@ -239,7 +301,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 9.37
+   "rank": 9.09
   },
   {
    "id": "ef53c9db802d",
@@ -267,7 +329,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 9.32
+   "rank": 9.04
   },
   {
    "id": "eb5275cb67e3",
@@ -296,7 +358,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 9.07
+   "rank": 8.8
   },
   {
    "id": "7d28490a4c69",
@@ -325,7 +387,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 8.48
+   "rank": 8.23
   },
   {
    "id": "05688e1ce7a0",
@@ -354,7 +416,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 8.27
+   "rank": 8.02
   },
   {
    "id": "f317d404d793",
@@ -382,7 +444,35 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 7.61
+   "rank": 7.39
+  },
+  {
+   "id": "2ae8c8fa57b4",
+   "title": "السياحة الصحراوية والنيلية.. الحكومة تستهدف تنويع المنتجات السياحية وزيادة الإنفاق",
+   "link": "https://www.youm7.com/story/2026/12/28/السياحة-الصحراوية-والنيلية-الحكومة-تستهدف-تنويع-المنتجات-السياحية-وزيادة-الإنفاق/7671158",
+   "summary": "تتجه الحكومة إلى تعزيز تنوع المنتجات السياحية المصرية، من خلال التوسع في تنمية أنماط سياحية جديدة، وفي مقدمتها السياحة الصحراوية والسياحة النيلية.",
+   "source": "اليوم السابع",
+   "lang": "ar",
+   "topics": [
+    "Fiscal & budget",
+    "External sector"
+   ],
+   "published": "2026-12-27T12:49:00+00:00",
+   "sources": [
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 13.0,
+   "plausibility": 45,
+   "why": [
+    "Under consideration: base 45"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 45,
+   "rank": 7.25
   },
   {
    "id": "8d49e5e827a9",
@@ -410,7 +500,36 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 7.1
+   "rank": 6.89
+  },
+  {
+   "id": "13c3d428defc",
+   "title": "طرح عملة 2 جنيه فكة قريباً في مصر.. هل يتم إصدار ورقة بـ1000 جنيه؟",
+   "link": "https://www.elbalad.news/7234594",
+   "summary": "تستعد مصر لطرح عملة معدنية جديدة فئة 2 جنيه، بالتزامن مع تطوير مواصفات العملات المعدنية المتداولة حاليًا، في إطار خطة وزارة المالية لزيادة المعروض من «الفكة» ...",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI",
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-27T12:10:00+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Unverified rumor",
+   "base": 11.65,
+   "plausibility": 10,
+   "why": [
+    "Unverified rumor: base 25",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 41,
+   "rank": 6.37
   },
   {
    "id": "d710df060c8d",
@@ -438,7 +557,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 6.49
+   "rank": 6.29
   },
   {
    "id": "c9111c57e298",
@@ -466,7 +585,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 6.01
+   "rank": 5.83
   },
   {
    "id": "487097d2c1e2",
@@ -494,7 +613,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 6.0
+   "rank": 5.82
   },
   {
    "id": "2e1f3b537340",
@@ -522,7 +641,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 5.57
+   "rank": 5.41
   },
   {
    "id": "ef4bbcd50cb8",
@@ -551,7 +670,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 5.02
+   "rank": 4.87
   },
   {
    "id": "c68f93508de5",
@@ -580,7 +699,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 4.82
+   "rank": 4.68
   },
   {
    "id": "325f9d8a2a6f",
@@ -607,7 +726,7 @@
    "social": false,
    "first_seen": "2026-12-28T08:00:46.246599+00:00",
    "importance": 29,
-   "rank": 4.72
+   "rank": 4.58
   },
   {
    "id": "dbdff96c35cf",
@@ -635,7 +754,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 4.64
+   "rank": 4.51
   },
   {
    "id": "f1fd32e7039d",
@@ -663,7 +782,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 4.54
+   "rank": 4.41
   },
   {
    "id": "8d819e09a6d0",
@@ -693,7 +812,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 4.5
+   "rank": 4.37
   },
   {
    "id": "15a8adb90360",
@@ -722,7 +841,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 3.77
+   "rank": 3.66
   },
   {
    "id": "4ac56fb0dd8a",
@@ -750,7 +869,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 3.75
+   "rank": 3.64
   },
   {
    "id": "1d6448a9725a",
@@ -779,7 +898,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 3.49
+   "rank": 3.39
   },
   {
    "id": "95bfeede089d",
@@ -807,7 +926,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 3.48
+   "rank": 3.37
   },
   {
    "id": "2298c044401d",
@@ -837,37 +956,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 3.47
-  },
-  {
-   "id": "812bb56d5576",
-   "title": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
-   "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
-   "summary": "يواصل مجلس الاحتياطي الفيدرالي الأميركي (البنك المركزي) مساره نحو رفع سعر الفائدة على الأموال الفيدرالية بمقدار ربع نقطة مئوية في كل من شهري يناير ومارس المقبلين، وذلك وفقاً لتوقعات خبراء الاقتصاد التي صدرت عقب إعلان بيانات تضخم أسعار المستهلكين الرئيسية هذا الأسبوع.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Inflation",
-    "Reserves & debt"
-   ],
-   "published": "2026-12-25T08:36:10+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 27.1,
-   "plausibility": 55,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (سكاي نيوز عربية): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-25T09:21:46.583996+00:00",
-   "importance": 71,
-   "rank": 3.45
+   "rank": 3.37
   },
   {
    "id": "8e2db5d4c474",
@@ -895,7 +984,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 3.06
+   "rank": 2.97
   },
   {
    "id": "d9a1277d00f9",
@@ -924,7 +1013,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 2.99
+   "rank": 2.9
   },
   {
    "id": "89b232a36f9a",
@@ -952,7 +1041,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 2.88
+   "rank": 2.8
   },
   {
    "id": "4318f9716544",
@@ -982,7 +1071,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 2.84
+   "rank": 2.76
   },
   {
    "id": "5282a8dcfcc7",
@@ -1010,7 +1099,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 2.78
+   "rank": 2.7
   },
   {
    "id": "fbea4dbeec80",
@@ -1038,7 +1127,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 2.27
+   "rank": 2.21
   },
   {
    "id": "bc7fcb7b179c",
@@ -1066,7 +1155,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 1.41
+   "rank": 1.37
   },
   {
    "id": "20de0128cfbe",
@@ -1094,7 +1183,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 0.79
+   "rank": 0.76
   }
  ]
 }

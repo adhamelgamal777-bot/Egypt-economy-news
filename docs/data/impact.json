@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:27:32.355313+00:00",
+ "updated": "2026-12-28T17:25:36.459627+00:00",
  "net": 17,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 28,
+   "stories": 30,
    "evidence": [
     {
      "title": "تراجع عوائد السندات الأمريكية بشكل طفيف وسط هدوء التداولات",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 63,
+   "stories": 64,
    "evidence": [
     {
      "title": "صفقات بـ5.1 تريليون دولار في 2026.. هل يتكرر الإنجاز؟",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 45,
-   "stories": 9,
+   "strength": 47,
+   "stories": 10,
    "evidence": [
     {
      "title": "Gold slips as firm dollar, Fed rate-hike bets weigh",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "New year, same squeeze: Americans blame inflation over spending for mounting debt",
+     "link": "https://finance.yahoo.com/economy/articles/same-squeeze-americans-blame-inflation-162240408.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-28T08:22:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "أسعار الذهب العالمية تتراجع والخسائر 13% خلال الربع الأخير",
      "link": "https://almalnews.com/2156839/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-13-%D8%AE%D9%84%D8%A7%D9%84/",
      "source": "المال",
      "lang": "ar",
      "published": "2026-12-28T00:41:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "ليبيا: «عجز محتمل بالموازنة» يزيد مخاوف تفاقم الأزمة المعيشية",
-     "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5357491-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B9%D8%AC%D8%B2-%D9%85%D8%AD%D8%AA%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%8A%D8%B2%D9%8A%D8%AF-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9",
-     "source": "الشرق الأوسط",
-     "lang": "ar",
-     "published": "2026-12-27T11:37:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 76,
+   "stories": 75,
    "evidence": [
     {
      "title": "المركزي يتوقع نمو اقتصاد الإمارات 9.4% في 2027",
@@ -190,14 +190,6 @@
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-28T15:57:18+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
-     "link": "https://www.msn.com/en-ae/money/news/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/ar-AA2ktH8d",
-     "source": "The National",
-     "lang": "en",
-     "published": "2026-12-28T08:14:49+00:00",
      "signal": "neutral"
     },
     {
@@ -215,6 +207,14 @@
      "lang": "ar",
      "published": "2026-12-28T14:09:41+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "المركزي يتوقع نمو اقتصاد الإمارات 9.4% في 2027",
+     "link": "https://www.skynewsarabia.com/business/1914244-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-9-4-2027",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-28T15:57:18+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 52,
+   "stories": 53,
    "evidence": [
     {
      "title": "المركزي يتوقع نمو اقتصاد الإمارات 9.4% في 2027",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 18,
+   "stories": 19,
    "evidence": [
     {
      "title": "المركزي يتوقع نمو اقتصاد الإمارات 9.4% في 2027",
@@ -276,14 +276,6 @@
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-28T15:57:18+00:00",
-     "signal": "good"
-    },
-    {
-     "title": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
-     "link": "https://www.msn.com/en-ae/money/news/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/ar-AA2ktH8d",
-     "source": "The National",
-     "lang": "en",
-     "published": "2026-12-28T08:14:49+00:00",
      "signal": "good"
     },
     {
@@ -295,12 +287,20 @@
      "signal": "neutral"
     },
     {
-     "title": "UAE: Ministry of Foreign Trade to pilot AI-based talent, labor market analytics platform",
-     "link": "https://www.zawya.com/en/economy/uae-ministry-of-foreign-trade-to-pilot-ai-based-talent-labor-market-analytics-platform-3298588",
-     "source": "Zawya (LSEG)",
+     "title": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
+     "link": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/",
+     "source": "The National",
      "lang": "en",
-     "published": "2026-12-27T19:09:00+00:00",
-     "signal": "neutral"
+     "published": "2026-12-28T01:03:00+00:00",
+     "signal": "good"
+    },
+    {
+     "title": "32 اقتصاداً تقود النمو العالمي.. والإمارات تراهن على أسواق المليارات",
+     "link": "https://www.albayan.ae/economy/business/uae-economy/1574825",
+     "source": "البيان",
+     "lang": "ar",
+     "published": "2026-12-28T00:43:00+00:00",
+     "signal": "good"
     }
    ]
   }

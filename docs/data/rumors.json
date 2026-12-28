@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:10:07.831394+00:00",
+ "updated": "2026-12-28T15:23:21.459290+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 54,
+ "count": 55,
  "stories": [
   {
    "id": "1b9aad97738f",
@@ -116,7 +116,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 80,
-   "rank": 25.3
+   "rank": 24.42
   },
   {
    "id": "5b5954938d99",
@@ -147,7 +147,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 23.24
+   "rank": 22.43
   },
   {
    "id": "ca3cbf3c7f66",
@@ -177,7 +177,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 22.71
+   "rank": 21.93
   },
   {
    "id": "44b3996e45e1",
@@ -209,7 +209,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 22.7
+   "rank": 21.91
   },
   {
    "id": "a0ebe92b3004",
@@ -241,7 +241,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 22.25
+   "rank": 21.48
   },
   {
    "id": "65f2828fc41d",
@@ -262,53 +262,17 @@
     "مصراوي"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Reuters",
-     "link": "https://www.msn.com/ar-ae/money/economy/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%AA%D8%AD%D8%AA-%D9%88%D8%B7%D8%A3%D8%A9-%D8%B6%D8%BA%D9%88%D8%B7-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/ar-AA2ktZsI"
-    }
-   ],
+   "also": [],
    "rumor": "Analyst forecast",
    "base": 37.34,
-   "plausibility": 83,
+   "plausibility": 50,
    "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (مصراوي): +25",
-    "Reported by 2 independent outlets: +8"
+    "Analyst forecast: base 50"
    ],
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 82,
-   "rank": 20.97
-  },
-  {
-   "id": "2602ce9737e9",
-   "title": "فيتش تتوقع ارتفاع السياح الوافدين إلى مصر إلى 21.3 مليونًا خلال 2027",
-   "link": "https://amwalalghad.com/2026/12/28/%d9%81%d9%8a%d8%aa%d8%b4-%d8%aa%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%ad-%d8%a7%d9%84%d9%88%d8%a7%d9%81%d8%af%d9%8a%d9%86-%d8%a5%d9%84%d9%89/",
-   "summary": "توقعت وكالة فيتش ارتفاع أعداد السائحين الوافدين إلى مصر بنسبة 6.3% خلال عام 2026، لتصل إلى 20.2 مليون سائح، مقابل 19 مليون سائح خلال 2025، مع استمرار الزيادة إلى 21.3… ظهرت المقالة فيتش تتوقع ارتفاع السياح الوافدين إلى مصر إلى 21.3 مليونًا خلال 2027 أولاً على أموال الغد .",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
-   "topics": [
-    "Credit rating"
-   ],
-   "published": "2026-12-28T11:26:21+00:00",
-   "sources": [
-    "Amwal Al Ghad"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 21.65,
-   "plausibility": 75,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (Amwal Al Ghad): +15",
-    "Named bank, rating agency or institution behind it: +10"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 63,
-   "rank": 20.01
+   "rank": 20.24
   },
   {
    "id": "0321c2a2e891",
@@ -337,7 +301,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 68,
-   "rank": 17.28
+   "rank": 16.68
   },
   {
    "id": "a8d74abd0cbd",
@@ -367,7 +331,36 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 16.75
+   "rank": 16.17
+  },
+  {
+   "id": "2602ce9737e9",
+   "title": "فيتش تتوقع ارتفاع السياح الوافدين إلى مصر إلى 21.3 مليونًا خلال 2027",
+   "link": "https://amwalalghad.com/2026/12/28/%d9%81%d9%8a%d8%aa%d8%b4-%d8%aa%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%ad-%d8%a7%d9%84%d9%88%d8%a7%d9%81%d8%af%d9%8a%d9%86-%d8%a5%d9%84%d9%89/",
+   "summary": "توقعت وكالة فيتش ارتفاع أعداد السائحين الوافدين إلى مصر بنسبة 6.3% خلال عام 2026، لتصل إلى 20.2 مليون سائح، مقابل 19 مليون سائح خلال 2025 ...",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "Credit rating"
+   ],
+   "published": "2026-12-28T03:26:00+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 21.65,
+   "plausibility": 75,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (Amwal Al Ghad): +15",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 63,
+   "rank": 15.33
   },
   {
    "id": "218daede779a",
@@ -397,7 +390,7 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 15.29
+   "rank": 14.76
   },
   {
    "id": "8a2882c27eb5",
@@ -428,7 +421,38 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 71,
-   "rank": 13.32
+   "rank": 12.86
+  },
+  {
+   "id": "734e5f4c5d72",
+   "title": "سعر الذهب اليوم في مصر والعالم.. المعدن الأصفر يتراجع بأكثر من 1% بضغط من الدولار وتوقعات الفيدرالي",
+   "link": "https://www.almasryalyoum.com/news/details/4450923",
+   "summary": "شهد سعر الذهب اليوم الاثنين 28 ديسمبر 2026 تراجعًا في الأسواق العالمية، متأثرًا بارتفاع الدولار الأمريكي وتزايد توقعات رفع أسعار الفائدة من جانب مجلس الاحتياطي ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Currency (EGP)",
+    "Reserves & debt",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T19:08:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 22.92,
+   "plausibility": 55,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (المصري اليوم): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T15:23:21.459290+00:00",
+   "importance": 65,
+   "rank": 12.77
   },
   {
    "id": "a7065f44818a",
@@ -458,7 +482,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 12.12
+   "rank": 11.7
   },
   {
    "id": "95ce6ec8e8a6",
@@ -488,7 +512,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 53,
-   "rank": 11.86
+   "rank": 11.45
   },
   {
    "id": "70ccc05725d9",
@@ -517,7 +541,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 11.56
+   "rank": 11.16
   },
   {
    "id": "4114fa36a410",
@@ -545,7 +569,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 11.53
+   "rank": 11.13
   },
   {
    "id": "b2f5e99449a0",
@@ -572,7 +596,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 52,
-   "rank": 11.15
+   "rank": 10.76
   },
   {
    "id": "64bd300d53af",
@@ -600,7 +624,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 10.63
+   "rank": 10.26
   },
   {
    "id": "2992f93ca3f7",
@@ -636,7 +660,7 @@
    "social": false,
    "first_seen": "2026-12-28T14:10:07.831394+00:00",
    "importance": 57,
-   "rank": 8.91
+   "rank": 8.61
   },
   {
    "id": "0db9cc9ab075",
@@ -664,7 +688,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 8.7
+   "rank": 8.4
   },
   {
    "id": "9418fb54837e",
@@ -703,7 +727,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 8.5
+   "rank": 8.2
   },
   {
    "id": "20dd42817e49",
@@ -732,7 +756,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 7.94
+   "rank": 7.66
   },
   {
    "id": "70a524b0f063",
@@ -760,7 +784,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 7.84
+   "rank": 7.57
   },
   {
    "id": "ef53c9db802d",
@@ -788,7 +812,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 7.8
+   "rank": 7.53
   },
   {
    "id": "eb5275cb67e3",
@@ -817,7 +841,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 7.6
+   "rank": 7.33
   },
   {
    "id": "7d28490a4c69",
@@ -846,7 +870,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 7.1
+   "rank": 6.85
   },
   {
    "id": "05688e1ce7a0",
@@ -875,7 +899,44 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 6.92
+   "rank": 6.68
+  },
+  {
+   "id": "a1fa7237a208",
+   "title": "سعر الذهب اليوم الاثنين 28 ديسمبر 2026 في مصر والعالم.. «عيار 21 بكام؟»",
+   "link": "https://www.almasryalyoum.com/news/details/4450626",
+   "summary": "سجلت أسعار الذهب في مصر، اليوم الاثنين 28 ديسمبر 2026، المستويات التالية وفقًا لآخر تحديث لسوق الذهب، إذ بلغ سعر جرام الذهب عيار 21 نحو 5620 جنيهًا للبيع، مقابل 5580 ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T14:16:00+00:00",
+   "sources": [
+    "الخليج",
+    "المصري اليوم",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "الخليج",
+     "link": "https://www.alkhaleej.ae/2026-12-28/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5625-%D8%AC%D9%86%D9%8A%D9%87%D8%A7"
+    }
+   ],
+   "rumor": "Denied by officials",
+   "base": 13.19,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (المصري اليوم): +5",
+    "Reported by 2 independent outlets: +8",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 45,
+   "rank": 6.38
   },
   {
    "id": "f317d404d793",
@@ -903,7 +964,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 6.37
+   "rank": 6.15
   },
   {
    "id": "2ae8c8fa57b4",
@@ -931,44 +992,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 45,
-   "rank": 6.25
-  },
-  {
-   "id": "a1fa7237a208",
-   "title": "أسعار الذهب اليوم في مصر الاثنين 28 ديسمبر 2026.. عيار 21 يسجل 5625 جنيهاً",
-   "link": "https://www.alkhaleej.ae/2026-12-28/اقتصاد/أسواق-عربية-وعالمية/أسعار-الذهب-اليوم-في-مصر-الاثنين-28-ديسمبر-2026-عيار-21-يسجل-5625-جنيها",
-   "summary": "واصلت أسعار الذهب في مصر تراجعها خلال تعاملات اليوم الاثنين 28 ديسمبر 2026، لتسجل العيارات المختلفة مستويات أقل مقارنة بأسعار أمس، وسط انخفاض المعدن النفيس في الأسواق العالمية بأكثر من 1%.",
-   "source": "الخليج",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-27T14:16:00+00:00",
-   "sources": [
-    "الخليج",
-    "المصري اليوم",
-    "اليوم السابع"
-   ],
-   "verified": true,
-   "also": [
-    {
-     "source": "اليوم السابع",
-     "link": "https://www.youm7.com/story/2026/12/28/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-%D9%87%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%B9%D9%8A%D8%A7%D8%B1/7670670"
-    }
-   ],
-   "rumor": "Denied by officials",
-   "base": 12.39,
-   "plausibility": 15,
-   "why": [
-    "Denied by officials: base 10",
-    "Most trusted outlet reporting it (المصري اليوم): +5",
-    "Reported by 2 independent outlets: +8",
-    "Officially denied: capped at 15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 43,
-   "rank": 6.21
+   "rank": 6.03
   },
   {
    "id": "8d49e5e827a9",
@@ -996,7 +1020,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 5.94
+   "rank": 5.74
   },
   {
    "id": "13c3d428defc",
@@ -1025,7 +1049,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 41,
-   "rank": 5.5
+   "rank": 5.31
   },
   {
    "id": "d710df060c8d",
@@ -1053,7 +1077,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 5.43
+   "rank": 5.24
   },
   {
    "id": "325f9d8a2a6f",
@@ -1074,7 +1098,7 @@
    "verified": true,
    "also": [],
    "rumor": "Denied by officials",
-   "base": 10.05,
+   "base": 10.8,
    "plausibility": 15,
    "why": [
     "Denied by officials: base 10",
@@ -1083,8 +1107,8 @@
    ],
    "social": false,
    "first_seen": "2026-12-28T08:00:46.246599+00:00",
-   "importance": 37,
-   "rank": 5.04
+   "importance": 39,
+   "rank": 5.23
   },
   {
    "id": "c9111c57e298",
@@ -1112,7 +1136,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 5.03
+   "rank": 4.86
   },
   {
    "id": "487097d2c1e2",
@@ -1140,7 +1164,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 5.02
+   "rank": 4.85
   },
   {
    "id": "2e1f3b537340",
@@ -1168,7 +1192,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 4.67
+   "rank": 4.5
   },
   {
    "id": "ef4bbcd50cb8",
@@ -1197,7 +1221,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 4.2
+   "rank": 4.06
   },
   {
    "id": "c68f93508de5",
@@ -1226,7 +1250,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 4.04
+   "rank": 3.9
   },
   {
    "id": "dbdff96c35cf",
@@ -1254,7 +1278,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 3.89
+   "rank": 3.75
   },
   {
    "id": "f1fd32e7039d",
@@ -1282,7 +1306,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 3.8
+   "rank": 3.67
   },
   {
    "id": "8d819e09a6d0",
@@ -1312,7 +1336,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 3.77
+   "rank": 3.64
   },
   {
    "id": "15a8adb90360",
@@ -1341,7 +1365,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 3.16
+   "rank": 3.05
   },
   {
    "id": "4ac56fb0dd8a",
@@ -1369,7 +1393,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 3.14
+   "rank": 3.03
   },
   {
    "id": "1d6448a9725a",
@@ -1398,7 +1422,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 2.92
+   "rank": 2.82
   },
   {
    "id": "95bfeede089d",
@@ -1426,7 +1450,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 2.91
+   "rank": 2.81
   },
   {
    "id": "2298c044401d",
@@ -1456,7 +1480,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 2.9
+   "rank": 2.8
   },
   {
    "id": "8e2db5d4c474",
@@ -1484,7 +1508,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 2.56
+   "rank": 2.47
   },
   {
    "id": "d9a1277d00f9",
@@ -1513,7 +1537,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 2.5
+   "rank": 2.42
   },
   {
    "id": "89b232a36f9a",
@@ -1541,7 +1565,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 2.41
+   "rank": 2.33
   },
   {
    "id": "4318f9716544",
@@ -1571,7 +1595,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 2.38
+   "rank": 2.3
   },
   {
    "id": "5282a8dcfcc7",
@@ -1599,7 +1623,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 2.33
+   "rank": 2.25
   },
   {
    "id": "fbea4dbeec80",
@@ -1627,7 +1651,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 1.9
+   "rank": 1.84
   },
   {
    "id": "bc7fcb7b179c",
@@ -1655,7 +1679,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 1.18
+   "rank": 1.14
   },
   {
    "id": "20de0128cfbe",
@@ -1683,7 +1707,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 0.66
+   "rank": 0.63
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:10:07.831394+00:00",
+ "updated": "2026-12-28T15:23:21.459290+00:00",
  "net": 17,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 27,
+   "stories": 28,
    "evidence": [
     {
      "title": "تراجع عوائد السندات الأمريكية بشكل طفيف وسط هدوء التداولات",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 59,
+   "stories": 63,
    "evidence": [
     {
      "title": "تراجع عوائد السندات الأمريكية بشكل طفيف وسط هدوء التداولات",
@@ -150,6 +150,14 @@
      "signal": "neutral"
     },
     {
+     "title": "توقعات بارتفاع رسوم السيارات الكندية بأمريكا إلى 50% الجمعة المقبلة",
+     "link": "https://www.mubasher.info/news/4721985/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A%D8%A9-%D8%A8%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A5%D9%84%D9%89-50-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
+     "source": "مباشر",
+     "lang": "ar",
+     "published": "2026-12-28T06:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Trump’s tariff report card: It’s ugly",
      "link": "https://www.washingtonpost.com/opinions/interactive/2026/12/28/trump-tariffs-have-not-lowered-prices-or-revived-manufacturing/",
      "source": "Washington Post",
@@ -164,14 +172,6 @@
      "lang": "en",
      "published": "2026-12-27T05:06:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Report: Carmakers Doubt Canada Car Tariff Will Double",
-     "link": "https://finance.yahoo.com/economy/policy/articles/report-carmakers-doubt-canada-car-225000782.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-25T14:50:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 69,
+   "stories": 71,
    "evidence": [
     {
      "title": "تراجع مخزونات النفط الاستراتيجية الأمريكية إلى أدنى مستوياتها على الإطلاق",

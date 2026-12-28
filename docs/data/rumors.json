@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:51:41.669626+00:00",
+ "updated": "2026-12-28T12:59:44.685551+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 49,
+ "count": 53,
  "stories": [
   {
    "id": "1b9aad97738f",
@@ -116,7 +116,44 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 80,
-   "rank": 27.04
+   "rank": 26.17
+  },
+  {
+   "id": "5b5954938d99",
+   "title": "مليارديرات العالم يعيدون رسم خريطة استثماراتهم في 2027",
+   "link": "https://alborsanews.com/2026/12/28/2016586",
+   "summary": "أظهر استطلاعٌ حديثٌ، أن أسهم الأسواق المتقدمة تتصدر أولويات المستثمرين من أصحاب الثروات الضخمة؛ إذ يعتزم 54% من المشاركين في الاستطلاع، البالغ عددهم 111 مليارديرًا، زيادة استثماراتهم في هذه الأسهم خلال الأشهر الاثني عشر المقبلة. وجاءت أسهم الأسواق الناشئة في المرتبة التالية بالاستطلاع الذي أجرته مجموعة “يو بي إس” المصرفية السويسرية، تحت عنوان “طموحات المليارديرات […] المقال مليارديرات العالم يعيدو",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Banking sector",
+    "Investment & FDI",
+    "Markets"
+   ],
+   "published": "2026-12-28T12:49:17+00:00",
+   "sources": [
+    "البورصة",
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "صدى البلد",
+     "link": "https://www.elbalad.news/7234898"
+    }
+   ],
+   "rumor": "Analyst forecast",
+   "base": 24.16,
+   "plausibility": 73,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (البورصة): +15",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 67,
+   "rank": 24.04
   },
   {
    "id": "ca3cbf3c7f66",
@@ -146,7 +183,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 24.28
+   "rank": 23.5
   },
   {
    "id": "44b3996e45e1",
@@ -178,7 +215,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 24.26
+   "rank": 23.48
   },
   {
    "id": "a0ebe92b3004",
@@ -210,7 +247,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 23.78
+   "rank": 23.02
   },
   {
    "id": "2602ce9737e9",
@@ -239,7 +276,37 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 63,
-   "rank": 21.39
+   "rank": 20.7
+  },
+  {
+   "id": "65f2828fc41d",
+   "title": "الذهب يتراجع بأكثر من 1% تحت ضغط الدولار وتوقعات رفع الفائدة الأمريكية",
+   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/28/3100525/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1-%D8%AA%D8%AD%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+   "summary": "تعرف على أسباب تراجع أسعار الذهب عالمي ا بأكثر من 1 مع ارتفاع الدولار وتزايد توقعات رفع الفائدة الأمريكية وترقب محضر اجتماع الاحتياطي الفيدرالي | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Currency (EGP)",
+    "Reserves & debt",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T18:11:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 35.0,
+   "plausibility": 50,
+   "why": [
+    "Analyst forecast: base 50"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 80,
+   "rank": 20.33
   },
   {
    "id": "0321c2a2e891",
@@ -268,7 +335,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 68,
-   "rank": 18.47
+   "rank": 17.87
   },
   {
    "id": "a8d74abd0cbd",
@@ -298,7 +365,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 17.91
+   "rank": 17.33
   },
   {
    "id": "218daede779a",
@@ -328,7 +395,7 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 16.35
+   "rank": 15.82
   },
   {
    "id": "8a2882c27eb5",
@@ -359,7 +426,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 71,
-   "rank": 14.24
+   "rank": 13.78
   },
   {
    "id": "a7065f44818a",
@@ -389,7 +456,37 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 12.96
+   "rank": 12.54
+  },
+  {
+   "id": "95ce6ec8e8a6",
+   "title": "مصر.. 13 صندوقاً للمعادن النفيسة بأصول 12 مليار جنيه بنهاية الربع الثالث من 2026",
+   "link": "https://www.mubasher.info/news/21595304/%D9%85%D8%B5%D8%B1-13-%D8%B5%D9%86%D8%AF%D9%88%D9%82%D8%A7-%D9%84%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3%D8%A9-%D8%A8%D8%A3%D8%B5%D9%88%D9%84-12-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D9%86-2026",
+   "summary": "ارتفع عدد صناديق الاستثمار المرخصة في الذهب والمعادن النفيسة بالسوق المصرية إلى 13 صندوقًا حتى ديسمبر 2026، مع توسع المنتجات لتشمل الفضة، وتجاوزت صافي ...",
+   "source": "مباشر",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T02:25:00+00:00",
+   "sources": [
+    "مباشر"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 16.65,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (مباشر): +10",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 53,
+   "rank": 12.27
   },
   {
    "id": "70ccc05725d9",
@@ -418,7 +515,35 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 12.36
+   "rank": 11.96
+  },
+  {
+   "id": "4114fa36a410",
+   "title": "أويدا يحث البنوك اليابانية على تعزيز الحماية من الهجمات السيبرانية",
+   "link": "https://alborsanews.com/2026/12/28/2016571",
+   "summary": "حث محافظ بنك اليابان “كازو أويدا” قادة البنوك في مختلف أنحاء البلاد على تكثيف جهودهم لمواجهة المخاطر السيبرانية المتزايدة، في ظل تنامي المخاوف بشأن الثغرات الأمنية داخل النظام المصرفي، وفقًا لمصادر مطلعة لوكالة “بلومبرج”. وذكرت المصادر أن “أويدا” أعرب عن قلقه من مخاطر الهجمات السيبرانية في اجتماع مع قادة البنوك عُقد في منتصف نوفمبر الماضي، […] المقال أويدا يحث البنوك اليابانية على تعزيز الحماية من",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Banking sector"
+   ],
+   "published": "2026-12-28T12:38:41+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Insider leak",
+   "base": 12.05,
+   "plausibility": 70,
+   "why": [
+    "Insider leak: base 55",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 42,
+   "rank": 11.93
   },
   {
    "id": "b2f5e99449a0",
@@ -445,7 +570,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 52,
-   "rank": 11.92
+   "rank": 11.53
   },
   {
    "id": "64bd300d53af",
@@ -473,7 +598,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 11.36
+   "rank": 10.99
   },
   {
    "id": "0db9cc9ab075",
@@ -501,7 +626,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 9.3
+   "rank": 9.0
   },
   {
    "id": "9418fb54837e",
@@ -540,7 +665,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 9.08
+   "rank": 8.79
   },
   {
    "id": "20dd42817e49",
@@ -569,7 +694,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 8.49
+   "rank": 8.21
   },
   {
    "id": "70a524b0f063",
@@ -597,7 +722,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 8.38
+   "rank": 8.11
   },
   {
    "id": "ef53c9db802d",
@@ -625,7 +750,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 8.34
+   "rank": 8.07
   },
   {
    "id": "eb5275cb67e3",
@@ -654,7 +779,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 8.12
+   "rank": 7.86
   },
   {
    "id": "7d28490a4c69",
@@ -683,7 +808,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 7.59
+   "rank": 7.34
   },
   {
    "id": "05688e1ce7a0",
@@ -712,7 +837,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 7.4
+   "rank": 7.16
   },
   {
    "id": "f317d404d793",
@@ -740,7 +865,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 6.81
+   "rank": 6.59
   },
   {
    "id": "2ae8c8fa57b4",
@@ -768,7 +893,44 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 45,
-   "rank": 6.68
+   "rank": 6.47
+  },
+  {
+   "id": "a1fa7237a208",
+   "title": "أسعار الذهب اليوم في مصر الاثنين 28 ديسمبر 2026.. عيار 21 يسجل 5625 جنيهاً",
+   "link": "https://www.alkhaleej.ae/2026-12-28/اقتصاد/أسواق-عربية-وعالمية/أسعار-الذهب-اليوم-في-مصر-الاثنين-28-ديسمبر-2026-عيار-21-يسجل-5625-جنيها",
+   "summary": "واصلت أسعار الذهب في مصر تراجعها خلال تعاملات اليوم الاثنين 28 ديسمبر 2026، لتسجل العيارات المختلفة مستويات أقل مقارنة بأسعار أمس، وسط انخفاض المعدن النفيس في الأسواق العالمية بأكثر من 1%.",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T14:16:00+00:00",
+   "sources": [
+    "الخليج",
+    "المصري اليوم",
+    "اليوم السابع"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/28/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-%D9%87%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%B9%D9%8A%D8%A7%D8%B1/7670670"
+    }
+   ],
+   "rumor": "Denied by officials",
+   "base": 12.39,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (المصري اليوم): +5",
+    "Reported by 2 independent outlets: +8",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 43,
+   "rank": 6.43
   },
   {
    "id": "8d49e5e827a9",
@@ -796,43 +958,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 6.35
-  },
-  {
-   "id": "a1fa7237a208",
-   "title": "سعر الذهب اليوم الاثنين 28 ديسمبر 2026 في مصر والعالم.. «عيار 21 بكام؟»",
-   "link": "https://www.almasryalyoum.com/news/details/4450626",
-   "summary": "سجلت أسعار الذهب في مصر، اليوم الاثنين 28 ديسمبر 2026، المستويات التالية وفقًا لآخر تحديث لسوق الذهب، إذ بلغ سعر جرام الذهب عيار 21 نحو 5620 جنيهًا للبيع، مقابل 5580 ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-27T14:16:00+00:00",
-   "sources": [
-    "الخليج",
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [
-    {
-     "source": "الخليج",
-     "link": "https://www.alkhaleej.ae/2026-12-28/اقتصاد/أسواق-عربية-وعالمية/أسعار-الذهب-اليوم-في-مصر-الاثنين-28-ديسمبر-2026-عيار-21-يسجل-5625-جنيها"
-    }
-   ],
-   "rumor": "Denied by officials",
-   "base": 11.35,
-   "plausibility": 15,
-   "why": [
-    "Denied by officials: base 10",
-    "Most trusted outlet reporting it (المصري اليوم): +5",
-    "Reported by 2 independent outlets: +8",
-    "Officially denied: capped at 15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 40,
-   "rank": 6.08
+   "rank": 6.15
   },
   {
    "id": "13c3d428defc",
@@ -861,7 +987,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 41,
-   "rank": 5.88
+   "rank": 5.69
   },
   {
    "id": "d710df060c8d",
@@ -889,7 +1015,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 5.8
+   "rank": 5.62
   },
   {
    "id": "325f9d8a2a6f",
@@ -920,7 +1046,7 @@
    "social": false,
    "first_seen": "2026-12-28T08:00:46.246599+00:00",
    "importance": 37,
-   "rank": 5.39
+   "rank": 5.21
   },
   {
    "id": "c9111c57e298",
@@ -948,7 +1074,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 5.38
+   "rank": 5.2
   },
   {
    "id": "487097d2c1e2",
@@ -976,7 +1102,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 5.37
+   "rank": 5.2
   },
   {
    "id": "2e1f3b537340",
@@ -1004,7 +1130,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 4.99
+   "rank": 4.83
   },
   {
    "id": "ef4bbcd50cb8",
@@ -1033,7 +1159,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 4.49
+   "rank": 4.35
   },
   {
    "id": "c68f93508de5",
@@ -1062,7 +1188,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 4.32
+   "rank": 4.18
   },
   {
    "id": "dbdff96c35cf",
@@ -1090,7 +1216,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 4.16
+   "rank": 4.02
   },
   {
    "id": "f1fd32e7039d",
@@ -1118,7 +1244,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 4.07
+   "rank": 3.94
   },
   {
    "id": "8d819e09a6d0",
@@ -1148,7 +1274,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 4.03
+   "rank": 3.9
   },
   {
    "id": "15a8adb90360",
@@ -1177,7 +1303,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 3.37
+   "rank": 3.27
   },
   {
    "id": "4ac56fb0dd8a",
@@ -1205,7 +1331,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 3.35
+   "rank": 3.25
   },
   {
    "id": "1d6448a9725a",
@@ -1234,7 +1360,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 3.12
+   "rank": 3.02
   },
   {
    "id": "95bfeede089d",
@@ -1262,7 +1388,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 3.11
+   "rank": 3.01
   },
   {
    "id": "2298c044401d",
@@ -1292,7 +1418,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 3.1
+   "rank": 3.0
   },
   {
    "id": "8e2db5d4c474",
@@ -1320,7 +1446,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 2.74
+   "rank": 2.65
   },
   {
    "id": "d9a1277d00f9",
@@ -1349,7 +1475,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 2.68
+   "rank": 2.59
   },
   {
    "id": "89b232a36f9a",
@@ -1377,7 +1503,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 2.58
+   "rank": 2.5
   },
   {
    "id": "4318f9716544",
@@ -1407,7 +1533,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 2.54
+   "rank": 2.46
   },
   {
    "id": "5282a8dcfcc7",
@@ -1435,7 +1561,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 2.49
+   "rank": 2.41
   },
   {
    "id": "fbea4dbeec80",
@@ -1463,7 +1589,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 2.03
+   "rank": 1.97
   },
   {
    "id": "bc7fcb7b179c",
@@ -1491,7 +1617,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 1.26
+   "rank": 1.22
   },
   {
    "id": "20de0128cfbe",
@@ -1519,7 +1645,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 0.7
+   "rank": 0.68
   }
  ]
 }

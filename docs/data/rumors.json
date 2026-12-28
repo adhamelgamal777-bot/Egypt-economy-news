@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:57:00.291558+00:00",
+ "updated": "2026-12-28T11:51:41.669626+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,8 +85,39 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 45,
+ "count": 49,
  "stories": [
+  {
+   "id": "1b9aad97738f",
+   "title": "\"فيتش\": 500 نقطة أساس خفضًا متوقعًا للفائدة في مصر خلال 2027",
+   "link": "https://www.masrawy.com/news/news_egypt/details/2026/12/28/3100474/-%D9%81%D9%8A%D8%AA%D8%B4-500-%D9%86%D9%82%D8%B7%D8%A9-%D8%A3%D8%B3%D8%A7%D8%B3-%D8%AE%D9%81%D8%B6-%D8%A7-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A7-%D9%84%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-2027",
+   "summary": "توقع صندوق النقد الدولي ارتفاع تدفقات الاستثمار الأجنبي المباشر إلى مصر لتصل إلى نحو 18 2 مليار دولار بحلول العام المالي 2030ـ2031 التفاصيل من هنا | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "IMF & financing",
+    "Credit rating",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-28T02:56:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 35.0,
+   "plausibility": 60,
+   "why": [
+    "Analyst forecast: base 50",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 80,
+   "rank": 27.04
+  },
   {
    "id": "ca3cbf3c7f66",
    "title": "جولدمان ساكس وفيتش يتوقعان تراجع التضخم في مصر إلى 11.1% و11.5% خلال 2027",
@@ -115,7 +146,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 24.93
+   "rank": 24.28
   },
   {
    "id": "44b3996e45e1",
@@ -147,7 +178,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 24.91
+   "rank": 24.26
   },
   {
    "id": "a0ebe92b3004",
@@ -179,7 +210,36 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 24.42
+   "rank": 23.78
+  },
+  {
+   "id": "2602ce9737e9",
+   "title": "فيتش تتوقع ارتفاع السياح الوافدين إلى مصر إلى 21.3 مليونًا خلال 2027",
+   "link": "https://amwalalghad.com/2026/12/28/%d9%81%d9%8a%d8%aa%d8%b4-%d8%aa%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%ad-%d8%a7%d9%84%d9%88%d8%a7%d9%81%d8%af%d9%8a%d9%86-%d8%a5%d9%84%d9%89/",
+   "summary": "توقعت وكالة فيتش ارتفاع أعداد السائحين الوافدين إلى مصر بنسبة 6.3% خلال عام 2026، لتصل إلى 20.2 مليون سائح، مقابل 19 مليون سائح خلال 2025، مع استمرار الزيادة إلى 21.3… ظهرت المقالة فيتش تتوقع ارتفاع السياح الوافدين إلى مصر إلى 21.3 مليونًا خلال 2027 أولاً على أموال الغد .",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "Credit rating"
+   ],
+   "published": "2026-12-28T11:26:21+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 21.65,
+   "plausibility": 75,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (Amwal Al Ghad): +15",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 63,
+   "rank": 21.39
   },
   {
    "id": "0321c2a2e891",
@@ -208,7 +268,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 68,
-   "rank": 18.96
+   "rank": 18.47
   },
   {
    "id": "a8d74abd0cbd",
@@ -238,7 +298,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 18.38
+   "rank": 17.91
   },
   {
    "id": "218daede779a",
@@ -268,12 +328,12 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 16.78
+   "rank": 16.35
   },
   {
    "id": "8a2882c27eb5",
    "title": "صندوق النقد يتوقع ارتفاع الاستثمار الأجنبي المباشر لمصر لـ18.2 مليار دولار 2030",
-   "link": "https://www.youm7.com/story/2026/12/28/صندوق-النقد-يتوقع-ارتفاع-الاستثمار-الأجنبي-المباشر-لمصر-لـ18-2/7671268",
+   "link": "https://www.youm7.com/story/2026/12/28/%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%B5%D8%B1-%D9%84%D9%8018-2/7671268",
    "summary": "أصدر مركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء، تقريرًا جديدًا بعنوان \"ملامح الأداء في عام 2026 وآفاق عام 2027\"، استعرض من خلاله أبرز تطورات الاقتصاد العالمي.",
    "source": "اليوم السابع",
    "lang": "ar",
@@ -288,25 +348,18 @@
     "اليوم السابع"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Amwal Al Ghad",
-     "link": "https://amwalalghad.com/2026/12/28/%d8%b5%d9%86%d8%af%d9%88%d9%82-%d8%a7%d9%84%d9%86%d9%82%d8%af-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d9%88%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d8%ac-2/"
-    }
-   ],
+   "also": [],
    "rumor": "Analyst forecast",
    "base": 27.34,
-   "plausibility": 83,
+   "plausibility": 60,
    "why": [
     "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (اليوم السابع): +15",
-    "Reported by 2 independent outlets: +8",
     "Named bank, rating agency or institution behind it: +10"
    ],
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 71,
-   "rank": 14.62
+   "rank": 14.24
   },
   {
    "id": "a7065f44818a",
@@ -336,7 +389,36 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 13.3
+   "rank": 12.96
+  },
+  {
+   "id": "70ccc05725d9",
+   "title": "مصر تقترب من تحقيق رقم قياسي.. توقعات بارتفاع أعداد السائحين لـ 23.8 مليون سائح",
+   "link": "https://www.elaosboa.com/3069385/",
+   "summary": "توقعت وكالة «فيتش» استمرار ارتفاع أعداد السائحين الوافدين إلى مصر نحو 6.3% وذلك خلال عام 2026، لتصل إلى 20.2 مليون سائح مقابل 19 مليون ...",
+   "source": "الأسبوع",
+   "lang": "ar",
+   "topics": [
+    "Credit rating"
+   ],
+   "published": "2026-12-28T02:55:00+00:00",
+   "sources": [
+    "الأسبوع"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 16.0,
+   "plausibility": 40,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (الأسبوع): +-20",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 52,
+   "rank": 12.36
   },
   {
    "id": "b2f5e99449a0",
@@ -363,7 +445,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 52,
-   "rank": 12.24
+   "rank": 11.92
   },
   {
    "id": "64bd300d53af",
@@ -391,7 +473,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 11.66
+   "rank": 11.36
   },
   {
    "id": "0db9cc9ab075",
@@ -419,7 +501,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 9.55
+   "rank": 9.3
   },
   {
    "id": "9418fb54837e",
@@ -458,7 +540,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 9.32
+   "rank": 9.08
   },
   {
    "id": "20dd42817e49",
@@ -487,7 +569,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 8.71
+   "rank": 8.49
   },
   {
    "id": "70a524b0f063",
@@ -515,7 +597,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 8.6
+   "rank": 8.38
   },
   {
    "id": "ef53c9db802d",
@@ -543,7 +625,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 8.56
+   "rank": 8.34
   },
   {
    "id": "eb5275cb67e3",
@@ -572,7 +654,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 8.34
+   "rank": 8.12
   },
   {
    "id": "7d28490a4c69",
@@ -601,7 +683,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 7.79
+   "rank": 7.59
   },
   {
    "id": "05688e1ce7a0",
@@ -630,7 +712,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 7.59
+   "rank": 7.4
   },
   {
    "id": "f317d404d793",
@@ -658,7 +740,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 6.99
+   "rank": 6.81
   },
   {
    "id": "2ae8c8fa57b4",
@@ -686,7 +768,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 45,
-   "rank": 6.86
+   "rank": 6.68
   },
   {
    "id": "8d49e5e827a9",
@@ -714,7 +796,43 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 6.52
+   "rank": 6.35
+  },
+  {
+   "id": "a1fa7237a208",
+   "title": "سعر الذهب اليوم الاثنين 28 ديسمبر 2026 في مصر والعالم.. «عيار 21 بكام؟»",
+   "link": "https://www.almasryalyoum.com/news/details/4450626",
+   "summary": "سجلت أسعار الذهب في مصر، اليوم الاثنين 28 ديسمبر 2026، المستويات التالية وفقًا لآخر تحديث لسوق الذهب، إذ بلغ سعر جرام الذهب عيار 21 نحو 5620 جنيهًا للبيع، مقابل 5580 ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T14:16:00+00:00",
+   "sources": [
+    "الخليج",
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "الخليج",
+     "link": "https://www.alkhaleej.ae/2026-12-28/اقتصاد/أسواق-عربية-وعالمية/أسعار-الذهب-اليوم-في-مصر-الاثنين-28-ديسمبر-2026-عيار-21-يسجل-5625-جنيها"
+    }
+   ],
+   "rumor": "Denied by officials",
+   "base": 11.35,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (المصري اليوم): +5",
+    "Reported by 2 independent outlets: +8",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 40,
+   "rank": 6.08
   },
   {
    "id": "13c3d428defc",
@@ -743,7 +861,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 41,
-   "rank": 6.03
+   "rank": 5.88
   },
   {
    "id": "d710df060c8d",
@@ -771,7 +889,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 5.96
+   "rank": 5.8
   },
   {
    "id": "325f9d8a2a6f",
@@ -802,7 +920,7 @@
    "social": false,
    "first_seen": "2026-12-28T08:00:46.246599+00:00",
    "importance": 37,
-   "rank": 5.53
+   "rank": 5.39
   },
   {
    "id": "c9111c57e298",
@@ -830,7 +948,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 5.52
+   "rank": 5.38
   },
   {
    "id": "487097d2c1e2",
@@ -858,7 +976,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 5.51
+   "rank": 5.37
   },
   {
    "id": "2e1f3b537340",
@@ -886,7 +1004,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 5.12
+   "rank": 4.99
   },
   {
    "id": "ef4bbcd50cb8",
@@ -915,7 +1033,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 4.61
+   "rank": 4.49
   },
   {
    "id": "c68f93508de5",
@@ -944,7 +1062,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 4.43
+   "rank": 4.32
   },
   {
    "id": "dbdff96c35cf",
@@ -972,7 +1090,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 4.27
+   "rank": 4.16
   },
   {
    "id": "f1fd32e7039d",
@@ -1000,7 +1118,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 4.18
+   "rank": 4.07
   },
   {
    "id": "8d819e09a6d0",
@@ -1030,7 +1148,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 4.14
+   "rank": 4.03
   },
   {
    "id": "15a8adb90360",
@@ -1059,7 +1177,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 3.46
+   "rank": 3.37
   },
   {
    "id": "4ac56fb0dd8a",
@@ -1087,7 +1205,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 3.44
+   "rank": 3.35
   },
   {
    "id": "1d6448a9725a",
@@ -1116,7 +1234,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 3.21
+   "rank": 3.12
   },
   {
    "id": "95bfeede089d",
@@ -1144,7 +1262,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 3.19
+   "rank": 3.11
   },
   {
    "id": "2298c044401d",
@@ -1174,7 +1292,7 @@
    "social": false,
    "first_seen": "2026-12-26T22:12:58.443637+00:00",
    "importance": 53,
-   "rank": 3.19
+   "rank": 3.1
   },
   {
    "id": "8e2db5d4c474",
@@ -1202,7 +1320,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 2.81
+   "rank": 2.74
   },
   {
    "id": "d9a1277d00f9",
@@ -1231,7 +1349,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 2.75
+   "rank": 2.68
   },
   {
    "id": "89b232a36f9a",
@@ -1259,7 +1377,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 2.65
+   "rank": 2.58
   },
   {
    "id": "4318f9716544",
@@ -1289,7 +1407,7 @@
    "social": false,
    "first_seen": "2026-12-26T16:08:29.301828+00:00",
    "importance": 52,
-   "rank": 2.61
+   "rank": 2.54
   },
   {
    "id": "5282a8dcfcc7",
@@ -1317,7 +1435,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 2.55
+   "rank": 2.49
   },
   {
    "id": "fbea4dbeec80",
@@ -1345,7 +1463,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 2.09
+   "rank": 2.03
   },
   {
    "id": "bc7fcb7b179c",
@@ -1373,7 +1491,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 1.3
+   "rank": 1.26
   },
   {
    "id": "20de0128cfbe",
@@ -1401,7 +1519,7 @@
    "social": false,
    "first_seen": "2026-12-25T17:16:29.210055+00:00",
    "importance": 20,
-   "rank": 0.72
+   "rank": 0.7
   }
  ]
 }

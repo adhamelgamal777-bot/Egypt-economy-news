@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:39:26.000291+00:00",
+ "updated": "2026-12-29T23:40:26.374424+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 108,
+   "stories": 111,
    "evidence": [
+    {
+     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-29T23:32:32+00:00",
+     "signal": "bad"
+    },
     {
      "title": "استقرار الأسهم الأمريكية وسط ترقب محضر الفيدرالى",
      "link": "https://alborsanews.com/2026/12/29/2016908",
@@ -78,14 +86,6 @@
      "lang": "ar",
      "published": "2026-12-29T11:51:54+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "أسواق الأسهم والسلع العالمية تمتص صدمة كوبا سريعاً",
-     "link": "https://alborsanews.com/2026/12/29/2016848",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-29T11:32:20+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 67,
-   "stories": 20,
+   "strength": 69,
+   "stories": 21,
    "evidence": [
     {
      "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
@@ -104,6 +104,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-29T20:47:51+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-29T23:32:32+00:00",
      "signal": "neutral"
     },
     {
@@ -120,14 +128,6 @@
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-29T04:07:40+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "How high could the Federal Reserve push interest rates in 2027?",
-     "link": "https://finance.yahoo.com/economy/policy/articles/high-could-federal-push-interest-192914104.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-29T11:29:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 122,
+   "stories": 123,
    "evidence": [
     {
      "title": "النفط يعاود الارتفاع مع تجدد المخاوف من اضطراب الإمدادات",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 60,
+   "stories": 59,
    "evidence": [
     {
      "title": "2027.. تعافٍ اقتصادى تحت ضغوط خارجية",

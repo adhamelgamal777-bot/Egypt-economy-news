@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:54:07.724112+00:00",
+ "updated": "2026-12-29T15:51:55.304573+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -29,19 +29,19 @@
      "signal": "neutral"
     },
     {
+     "title": "استقرار الأسهم الأمريكية وسط ترقب محضر الفيدرالى",
+     "link": "https://alborsanews.com/2026/12/29/2016908",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-29T15:16:57+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Carsten Brzeski on global economic growth, inflation and central bank policy",
      "link": "https://www.msn.com/en-us/money/economy/carsten-brzeski-on-global-economic-growth-inflation-and-central-bank-policy/vi-AA2kxiFE",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-29T04:07:40+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "ارتفاع عوائد السندات العشرية الأمريكية بنحو 7 نقاط أساس",
-     "link": "https://alborsanews.com/2026/12/29/2016856",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-29T11:51:54+00:00",
      "signal": "neutral"
     }
    ]
@@ -53,8 +53,24 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 96,
+   "stories": 97,
    "evidence": [
+    {
+     "title": "استقرار الأسهم الأمريكية وسط ترقب محضر الفيدرالى",
+     "link": "https://alborsanews.com/2026/12/29/2016908",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-29T15:16:57+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "واشنطن تسيطر على نفط فنزويلا.. من المستفيد الحقيقي؟",
+     "link": "https://www.skynewsarabia.com/business/1914438-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B3%D9%8A%D8%B7%D8%B1-%D9%86%D9%81%D8%B7-%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-29T15:24:28+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "ارتفاع عوائد السندات العشرية الأمريكية بنحو 7 نقاط أساس",
      "link": "https://alborsanews.com/2026/12/29/2016856",
@@ -69,22 +85,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-29T11:32:20+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Treasury yields rise as investors await Fed minutes",
-     "link": "https://www.msn.com/en-us/money/general/treasury-yields-rise-as-investors-await-fed-minutes/ar-AA2kwRHG",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-29T01:23:15+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the US into recession?",
-     "link": "https://www.msn.com/en-us/money/economy/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-us-into-recession/ar-AA2kxAAe",
-     "source": "MarketWatch",
-     "lang": "en",
-     "published": "2026-12-29T04:28:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -115,7 +115,7 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold Gives Up Gains as Treasury Yields Climb Over Cuba Attack",
+     "title": "Gold Edges Lower as Treasury Yields Climb Over Cuba Attack",
      "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
      "source": "Bloomberg",
      "lang": "en",
@@ -123,7 +123,7 @@
      "signal": "neutral"
     },
     {
-     "title": "Treasuries Fall as Cuba Attack Stokes Fiscal and Inflation Angst",
+     "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
      "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
      "source": "Bloomberg",
      "lang": "en",
@@ -182,8 +182,16 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 109,
+   "stories": 114,
    "evidence": [
+    {
+     "title": "النفط يعاود الارتفاع مع تجدد المخاوف من اضطراب الإمدادات",
+     "link": "https://alborsanews.com/2026/12/29/2016919",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-29T15:38:36+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "الأسهم السعودية 2027.. تقييمات منخفضة بمواجهة فائدة مرتفعة وتوقعات بنفط أرخص",
      "link": "https://alborsanews.com/2026/12/29/2016811",
@@ -201,19 +209,11 @@
      "signal": "bad"
     },
     {
-     "title": "الأسهم السعودية 2027.. تقييمات منخفضة بمواجهة فائدة مرتفعة وتوقعات بنفط أرخص",
-     "link": "https://alborsanews.com/2026/12/29/2016811",
-     "source": "البورصة",
+     "title": "واشنطن تسيطر على نفط فنزويلا.. من المستفيد الحقيقي؟",
+     "link": "https://www.skynewsarabia.com/business/1914438-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B3%D9%8A%D8%B7%D8%B1-%D9%86%D9%81%D8%B7-%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A",
+     "source": "سكاي نيوز عربية",
      "lang": "ar",
-     "published": "2026-12-28T21:33:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T11:57:18+00:00",
+     "published": "2026-12-29T15:24:28+00:00",
      "signal": "neutral"
     }
    ]

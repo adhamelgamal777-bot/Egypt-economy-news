@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:50:40.185679+00:00",
+ "updated": "2026-12-29T18:57:06.655830+00:00",
  "total": {
   "title": "Egypt’s $40 bln foreign debt holdings: Renewed confidence or high-yield bet?",
   "link": "https://english.ahram.org.eg/NewsContent/3/12/576378/Business/Economy/Egypt%E2%80%99s--bln-foreign-debt-holdings-Renewed-confide.aspx",
@@ -21,15 +21,33 @@
   }
  ],
  "latest_flow": {
-  "title": "الأجانب يشترون أدوات دين حكومية بـ507 ملايين دولار الأسبوع الماضى",
-  "link": "https://alborsanews.com/2026/12/19/2014693",
+  "title": "535 مليون دولار صافى مشتريات الأجانب والعرب بأذون الخزانة",
+  "link": "https://alborsanews.com/2026/12/29/2016957",
   "source": "البورصة",
   "lang": "ar",
-  "published": "2026-12-19T21:44:31+00:00",
+  "published": "2026-12-29T18:39:56+00:00",
   "kind": "inflow",
-  "amount_usd": 507000000.0
+  "amount_usd": 535000000.0
  },
  "flows": [
+  {
+   "title": "535 مليون دولار صافى مشتريات الأجانب والعرب بأذون الخزانة",
+   "link": "https://alborsanews.com/2026/12/29/2016957",
+   "source": "البورصة",
+   "lang": "ar",
+   "published": "2026-12-29T18:39:56+00:00",
+   "kind": "inflow",
+   "amount_usd": 535000000.0
+  },
+  {
+   "title": "تدفقات الأموال الساخنة في مصر تسجل صافي شراء بقيمة 610 ملايين دولار خلال يومين",
+   "link": "https://www.mubasher.info/news/21595611/%D8%AA%D8%AF%D9%81%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%A7%D8%AE%D9%86%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AC%D9%84-%D8%B5%D8%A7%D9%81%D9%8A-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-610-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D9%85%D9%8A%D9%86",
+   "source": "مباشر",
+   "lang": "ar",
+   "published": "2026-12-29T09:13:00+00:00",
+   "kind": "inflow",
+   "amount_usd": 610000000.0
+  },
   {
    "title": "الأجانب يشترون أدوات دين حكومية بـ507 ملايين دولار الأسبوع الماضى",
    "link": "https://alborsanews.com/2026/12/19/2014693",
@@ -76,9 +94,27 @@
    "amount_usd": 1130000000.0
   }
  ],
- "net_90d": -5243600000.0,
- "flows_90d": 5,
+ "net_90d": -4098600000.0,
+ "flows_90d": 7,
  "reports": [
+  {
+   "title": "535 مليون دولار صافى مشتريات الأجانب والعرب بأذون الخزانة",
+   "link": "https://alborsanews.com/2026/12/29/2016957",
+   "source": "البورصة",
+   "lang": "ar",
+   "published": "2026-12-29T18:39:56+00:00",
+   "kind": "inflow",
+   "amount_usd": 535000000.0
+  },
+  {
+   "title": "تدفقات الأموال الساخنة في مصر تسجل صافي شراء بقيمة 610 ملايين دولار خلال يومين",
+   "link": "https://www.mubasher.info/news/21595611/%D8%AA%D8%AF%D9%81%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%A7%D8%AE%D9%86%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AC%D9%84-%D8%B5%D8%A7%D9%81%D9%8A-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-610-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D9%85%D9%8A%D9%86",
+   "source": "مباشر",
+   "lang": "ar",
+   "published": "2026-12-29T09:13:00+00:00",
+   "kind": "inflow",
+   "amount_usd": 610000000.0
+  },
   {
    "title": "البنك المركزي يقبل عروضاً بقيمة 791.6 مليون دولار في عطاء أذون الخزانة الدولارية بمتوسط عائد 4.8%",
    "link": "https://amwalalghad.com/2026/12/28/%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d9%8a%d9%82%d8%a8%d9%84-%d8%b9%d8%b1%d9%88%d8%b6%d8%a7%d9%8b-%d8%a8%d9%82%d9%8a%d9%85%d8%a9-791-6-%d9%85%d9%84%d9%8a%d9%88/",
@@ -330,24 +366,6 @@
    "published": "2026-10-28T09:50:00+00:00",
    "kind": "outflow",
    "amount_usd": 1670000000.0
-  },
-  {
-   "title": "تخارجات الأموال الساخنة من مصر ترتفع إلى 1.13 مليار دولار خلال 3 أيام",
-   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/10/21/%D8%AA%D8%AE%D8%A7%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%A7%D8%AE%D9%86%D8%A9-%D9%85%D9%86-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D8%A7%D9%84%D9%89-113-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-3-%D8%A7%D9%8A%D8%A7%D9%850",
-   "source": "العربية",
-   "lang": "ar",
-   "published": "2026-10-21T02:04:00+00:00",
-   "kind": "outflow",
-   "amount_usd": 1130000000.0
-  },
-  {
-   "title": "Egypt’s $40 bln foreign debt holdings: Renewed confidence or high-yield bet?",
-   "link": "https://english.ahram.org.eg/NewsContent/3/12/576378/Business/Economy/Egypt%E2%80%99s--bln-foreign-debt-holdings-Renewed-confide.aspx",
-   "source": "Ahram Online",
-   "lang": "en",
-   "published": "2026-09-09T17:00:00+00:00",
-   "kind": "total",
-   "amount_usd": 40000000000.0
   }
  ]
 }

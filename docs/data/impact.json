@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:54:36.923793+00:00",
+ "updated": "2026-12-29T19:53:29.822200+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 99,
+   "stories": 98,
    "evidence": [
     {
      "title": "استقرار الأسهم الأمريكية وسط ترقب محضر الفيدرالى",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 62,
-   "stories": 17,
+   "strength": 64,
+   "stories": 18,
    "evidence": [
     {
      "title": "111 مليون أميركي تحت ضغط الديون.. ورفع الفائدة يعمق الأزمة",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "How high could the Federal Reserve push interest rates in 2027?",
+     "link": "https://finance.yahoo.com/economy/policy/articles/high-could-federal-push-interest-192914104.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-29T11:29:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "التضخم يدفع أصحاب امتيازات المطاعم فى أمريكا إلى الإفلاس",
      "link": "https://alborsanews.com/2026/12/29/2016938",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-29T16:38:54+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold Edges Lower as Treasury Yields Climb Over Cuba Attack",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T00:07:45+00:00",
      "signal": "neutral"
     }
    ]
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 22,
+   "stories": 23,
    "evidence": [
     {
      "title": "UAE Sees Hydrocarbon GDP Rise 19% on Higher Oil Output Next Year",

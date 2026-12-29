@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:57:42.925757+00:00",
+ "updated": "2026-12-29T09:54:38.535247+00:00",
  "net": -17,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 39,
+   "stories": 40,
    "evidence": [
     {
      "title": "111 مليون أميركي تحت ضغط الديون.. ورفع الفائدة يعمق الأزمة",
@@ -19,6 +19,14 @@
      "lang": "ar",
      "published": "2026-12-29T07:26:25+00:00",
      "signal": "bad"
+    },
+    {
+     "title": "Treasury yields rise as investors await Fed minutes",
+     "link": "https://www.msn.com/en-us/money/general/treasury-yields-rise-as-investors-await-fed-minutes/ar-AA2kwRHG",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-29T01:23:15+00:00",
+     "signal": "neutral"
     },
     {
      "title": "ارتفاع أسعار الذهب مع صعود الفضة بنحو 2%",
@@ -35,14 +43,6 @@
      "lang": "ar",
      "published": "2026-12-29T08:35:29+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "الذهب يرتفع بدعم عمليات الشراء وترقب محضر «الفيدرالي»",
-     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357984-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D8%A8%D8%AF%D8%B9%D9%85-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-%D9%88%D8%AA%D8%B1%D9%82%D8%A8-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A",
-     "source": "الشرق الأوسط",
-     "lang": "ar",
-     "published": "2026-12-28T23:18:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 82,
+   "stories": 83,
    "evidence": [
+    {
+     "title": "Treasury yields rise as investors await Fed minutes",
+     "link": "https://www.msn.com/en-us/money/general/treasury-yields-rise-as-investors-await-fed-minutes/ar-AA2kwRHG",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-29T01:23:15+00:00",
+     "signal": "bad"
+    },
     {
      "title": "ارتفاع أسعار الذهب مع صعود الفضة بنحو 2%",
      "link": "https://alborsanews.com/2026/12/29/2016754",
@@ -78,14 +86,6 @@
      "lang": "en",
      "published": "2026-12-29T03:58:23+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T00:07:45+00:00",
-     "signal": "good"
     }
    ]
   },
@@ -182,8 +182,16 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 91,
+   "stories": 93,
    "evidence": [
+    {
+     "title": "UAE’s GDP forecast to grow 9.4% in 2027 as oil production levels expand",
+     "link": "https://www.msn.com/en-ae/news/national/uae-s-gdp-forecast-to-grow-94-in-2027-as-oil-production-levels-expand/ar-AA2kwEbe",
+     "source": "Khaleej Times",
+     "lang": "en",
+     "published": "2026-12-29T01:01:21+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "النفط يدفع \"المركزي\" الإماراتي لخفض توقعات النمو إلى 9.4% في 2027",
      "link": "https://www.asharqbusiness.com/economics/162041/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%AF%D9%81%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%84%D8%AE%D9%81%D8%B6-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%85%D9%88-%D9%81%D9%8A-2027/",
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-29T06:47:40+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "CBUAE still predicts GDP rebound in 2027",
-     "link": "https://enterpriseam.com/uae/2026/12/29/cbuae-still-predicts-gdp-rebound-in-2027/",
-     "source": "Enterprise",
-     "lang": "en",
-     "published": "2026-12-28T15:59:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,10 +225,18 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 58,
+   "stories": 59,
    "evidence": [
     {
-     "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
+     "title": "«Urbnlanes» الكويتية تستعرض حصاد أعمالها بمصر خلال 2026",
+     "link": "https://alborsanews.com/2026/12/29/2016796",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-29T09:39:37+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
      "link": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
      "source": "Bloomberg",
      "lang": "en",
@@ -250,14 +258,6 @@
      "lang": "ar",
      "published": "2026-12-28T15:57:18+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "عمومية “ايه كابيتال” تُقر عقود معاوضة مع “عامر جروب” وشركاتها التابعة",
-     "link": "https://alborsanews.com/2026/12/29/2016773",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-29T08:51:50+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -270,6 +270,14 @@
    "strength": 100,
    "stories": 20,
    "evidence": [
+    {
+     "title": "UAE’s GDP forecast to grow 9.4% in 2027 as oil production levels expand",
+     "link": "https://www.msn.com/en-ae/news/national/uae-s-gdp-forecast-to-grow-94-in-2027-as-oil-production-levels-expand/ar-AA2kwEbe",
+     "source": "Khaleej Times",
+     "lang": "en",
+     "published": "2026-12-29T01:01:21+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "النفط يدفع \"المركزي\" الإماراتي لخفض توقعات النمو إلى 9.4% في 2027",
      "link": "https://www.asharqbusiness.com/economics/162041/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%AF%D9%81%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%84%D8%AE%D9%81%D8%B6-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%85%D9%88-%D9%81%D9%8A-2027/",
@@ -292,14 +300,6 @@
      "source": "Enterprise",
      "lang": "en",
      "published": "2026-12-28T15:59:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "بنك الكويت الوطنى: الاقتصاد مرشح للتعافى بقوة فى 2027",
-     "link": "https://alborsanews.com/2026/12/28/2016618",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-28T14:09:41+00:00",
      "signal": "neutral"
     }
    ]

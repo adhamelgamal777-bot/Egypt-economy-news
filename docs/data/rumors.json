@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:57:42.925757+00:00",
+ "updated": "2026-12-29T09:54:38.535247+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,8 +85,36 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 66,
+ "count": 67,
  "stories": [
+  {
+   "id": "53db0f249de8",
+   "title": "«المركزي» يرفع الحد الأقصى للتمويل بمبادرة دعم الصناعة إلى 200 مليون جنيه",
+   "link": "https://alborsanews.com/2026/12/29/2016794",
+   "summary": "قرر البنك المركزي المصري زيادة الحدود القصوى للتمويل الممنوح ضمن مبادرة تمويل القطاعات الصناعية ذات الأولوية، لتصل إلى 200 مليون جنيه للعميل الواحد، و250 مليون جنيه للعميل والأطراف المرتبطة به، مع توسيع نطاق المبادرة ليشمل جميع الأنشطة الصناعية، وإتاحة تمويل احتياجات رأس المال العامل إلى جانب شراء الآلات والمعدات. وأوضح البنك المركزي، في منشور دوري، […] المقال «المركزي» يرفع الحد الأقصى للتمويل بم",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-29T09:32:41+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Unverified rumor",
+   "base": 22.4,
+   "plausibility": 40,
+   "why": [
+    "Unverified rumor: base 25",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-29T09:54:38.535247+00:00",
+   "importance": 64,
+   "rank": 22.16
+  },
   {
    "id": "1b9aad97738f",
    "title": "\"فيتش\": 500 نقطة أساس خفضًا متوقعًا للفائدة في مصر خلال 2027",
@@ -124,7 +152,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 82,
-   "rank": 15.69
+   "rank": 15.26
   },
   {
    "id": "1c2776586959",
@@ -152,7 +180,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 14.3
+   "rank": 13.92
   },
   {
    "id": "5b5954938d99",
@@ -183,7 +211,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 13.5
+   "rank": 13.14
   },
   {
    "id": "3c88ba8c7f75",
@@ -212,7 +240,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 71,
-   "rank": 13.25
+   "rank": 12.89
   },
   {
    "id": "ca3cbf3c7f66",
@@ -242,7 +270,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 13.2
+   "rank": 12.84
   },
   {
    "id": "44b3996e45e1",
@@ -274,7 +302,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 13.19
+   "rank": 12.83
   },
   {
    "id": "a0ebe92b3004",
@@ -306,7 +334,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 12.93
+   "rank": 12.58
   },
   {
    "id": "65f2828fc41d",
@@ -337,7 +365,37 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 82,
-   "rank": 12.18
+   "rank": 11.85
+  },
+  {
+   "id": "c999a8f31bb8",
+   "title": "Goldman Sachs, Fitch Solutions expect Egypt's inflation to ease in 2027: IDSC",
+   "link": "https://www.zawya.com/en/economy/goldman-sachs-fitch-solutions-expect-egypts-inflation-to-ease-in-2027-idsc-3298797",
+   "summary": "The forecasts align with Egypt’s National Economic Transformation Program for 2027-2030, which targets reducing inflation to between 5% and 7% by ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Inflation",
+    "Credit rating"
+   ],
+   "published": "2026-12-28T16:09:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 17.8,
+   "plausibility": 75,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (Zawya (LSEG)): +15",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-29T09:54:38.535247+00:00",
+   "importance": 55,
+   "rank": 10.66
   },
   {
    "id": "31e00fe177b3",
@@ -364,7 +422,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 65,
-   "rank": 10.56
+   "rank": 10.27
   },
   {
    "id": "0f43b6326f74",
@@ -393,7 +451,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 10.48
+   "rank": 10.19
   },
   {
    "id": "0321c2a2e891",
@@ -422,7 +480,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 69,
-   "rank": 10.36
+   "rank": 10.08
   },
   {
    "id": "a8d74abd0cbd",
@@ -452,7 +510,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 9.73
+   "rank": 9.47
   },
   {
    "id": "3b91febba686",
@@ -481,7 +539,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 9.43
+   "rank": 9.18
   },
   {
    "id": "2602ce9737e9",
@@ -510,7 +568,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 63,
-   "rank": 9.23
+   "rank": 8.98
   },
   {
    "id": "218daede779a",
@@ -540,7 +598,7 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 8.89
+   "rank": 8.65
   },
   {
    "id": "43e472b60f04",
@@ -569,7 +627,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 8.46
+   "rank": 8.23
   },
   {
    "id": "931a6320d4bf",
@@ -598,7 +656,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 46,
-   "rank": 8.21
+   "rank": 7.98
   },
   {
    "id": "4d6dbc1c7cc2",
@@ -617,27 +675,28 @@
    "published": "2026-12-27T21:02:00+00:00",
    "sources": [
     "القاهرة 24",
+    "المال",
     "فيتو"
    ],
    "verified": true,
    "also": [
     {
-     "source": "القاهرة 24",
-     "link": "https://www.cairo24.com/2555574"
+     "source": "المال",
+     "link": "https://almalnews.com/2156873/%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%B7%D8%B1%D8%AD-%D8%A3%D8%B0%D9%88%D9%86-%D8%AE%D8%B2%D8%A7%D9%86%D8%A9-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D9%8A%D8%A9/"
     }
    ],
    "rumor": "Analyst forecast",
    "base": 22.44,
-   "plausibility": 38,
+   "plausibility": 73,
    "why": [
     "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (فيتو): +-20",
+    "Most trusted outlet reporting it (فيتو): +15",
     "Reported by 2 independent outlets: +8"
    ],
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 64,
-   "rank": 7.95
+   "rank": 7.74
   },
   {
    "id": "8a2882c27eb5",
@@ -675,7 +734,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 71,
-   "rank": 7.74
+   "rank": 7.53
   },
   {
    "id": "734e5f4c5d72",
@@ -706,7 +765,7 @@
    "social": false,
    "first_seen": "2026-12-28T15:23:21.459290+00:00",
    "importance": 65,
-   "rank": 7.69
+   "rank": 7.48
   },
   {
    "id": "a7065f44818a",
@@ -736,7 +795,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 7.04
+   "rank": 6.85
   },
   {
    "id": "b2f5e99449a0",
@@ -763,7 +822,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 54,
-   "rank": 6.9
+   "rank": 6.72
   },
   {
    "id": "95ce6ec8e8a6",
@@ -793,7 +852,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 53,
-   "rank": 6.89
+   "rank": 6.7
   },
   {
    "id": "70ccc05725d9",
@@ -822,7 +881,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 6.72
+   "rank": 6.54
   },
   {
    "id": "4114fa36a410",
@@ -850,7 +909,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 6.7
+   "rank": 6.52
   },
   {
    "id": "13c68332a907",
@@ -879,7 +938,36 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 56,
-   "rank": 6.64
+   "rank": 6.46
+  },
+  {
+   "id": "0fe93f324048",
+   "title": "مجلس الوزراء: مصر وجهة جاذبة للاستثمارات الأجنبية بمشروعات الطاقة المتجددة",
+   "link": "https://amwalalghad.com/2026/12/29/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%85%d8%b5%d8%b1-%d9%88%d8%ac%d9%87%d8%a9-%d8%ac%d8%a7%d8%b0%d8%a8%d8%a9-%d9%84%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1/",
+   "summary": "نشر المركز الإعلامي لمجلس الوزراء إنفوجرافات عبر منصاته على مواقع التواصل الاجتماعي، سلط من خلالها الضوء على جاذبية مصر للاستثمارات الأجنبية في مجال الطاقة المتجددة، والتوسع الذي تشهده مشروعات كبرى… ظهرت المقالة مجلس الوزراء: مصر وجهة جاذبة للاستثمارات الأجنبية بمشروعات الطاقة المتجددة أولاً على أموال الغد .",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-29T09:52:46+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 6.3,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (Amwal Al Ghad): +15",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-29T09:54:38.535247+00:00",
+   "importance": 25,
+   "rank": 6.29
   },
   {
    "id": "61b34d2d6f90",
@@ -909,7 +997,7 @@
    "social": false,
    "first_seen": "2026-12-29T02:53:14.508832+00:00",
    "importance": 49,
-   "rank": 6.23
+   "rank": 6.06
   },
   {
    "id": "64bd300d53af",
@@ -937,7 +1025,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 6.18
+   "rank": 6.01
   },
   {
    "id": "ab36b9542089",
@@ -965,7 +1053,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 6.13
+   "rank": 5.97
   },
   {
    "id": "b29ff6f25bc3",
@@ -993,7 +1081,7 @@
    "social": false,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 37,
-   "rank": 6.12
+   "rank": 5.96
   },
   {
    "id": "f0e03a4e3b8e",
@@ -1021,7 +1109,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 44,
-   "rank": 5.23
+   "rank": 5.09
   },
   {
    "id": "2992f93ca3f7",
@@ -1057,7 +1145,7 @@
    "social": false,
    "first_seen": "2026-12-28T14:10:07.831394+00:00",
    "importance": 57,
-   "rank": 5.18
+   "rank": 5.04
   },
   {
    "id": "0db9cc9ab075",
@@ -1085,7 +1173,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 5.06
+   "rank": 4.92
   },
   {
    "id": "9418fb54837e",
@@ -1124,7 +1212,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 4.94
+   "rank": 4.8
   },
   {
    "id": "20dd42817e49",
@@ -1153,7 +1241,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 4.61
+   "rank": 4.49
   },
   {
    "id": "70a524b0f063",
@@ -1181,7 +1269,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 4.56
+   "rank": 4.43
   },
   {
    "id": "ef53c9db802d",
@@ -1209,7 +1297,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 4.53
+   "rank": 4.41
   },
   {
    "id": "1de07f4bc92d",
@@ -1237,7 +1325,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 34,
-   "rank": 4.43
+   "rank": 4.31
   },
   {
    "id": "eb5275cb67e3",
@@ -1266,7 +1354,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 4.41
+   "rank": 4.29
   },
   {
    "id": "7d28490a4c69",
@@ -1295,7 +1383,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 4.13
+   "rank": 4.01
   },
   {
    "id": "05688e1ce7a0",
@@ -1324,7 +1412,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 4.02
+   "rank": 3.91
   },
   {
    "id": "a1fa7237a208",
@@ -1346,6 +1434,10 @@
    "also": [
     {
      "source": "اليوم السابع",
+     "link": "https://www.youm7.com/story/2026/12/28/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D8%A8%D8%AF%D9%88%D9%86/7671975"
+    },
+    {
+     "source": "اليوم السابع",
      "link": "https://www.youm7.com/story/2026/12/29/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-29-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21/7671977"
     }
    ],
@@ -1361,7 +1453,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 45,
-   "rank": 3.84
+   "rank": 3.74
   },
   {
    "id": "f317d404d793",
@@ -1389,7 +1481,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 3.7
+   "rank": 3.6
   },
   {
    "id": "190109628bd5",
@@ -1417,7 +1509,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 36,
-   "rank": 3.7
+   "rank": 3.6
   },
   {
    "id": "2ae8c8fa57b4",
@@ -1445,7 +1537,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 45,
-   "rank": 3.63
+   "rank": 3.53
   },
   {
    "id": "8d49e5e827a9",
@@ -1473,7 +1565,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 3.45
+   "rank": 3.36
   },
   {
    "id": "13c3d428defc",
@@ -1502,7 +1594,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 41,
-   "rank": 3.19
+   "rank": 3.11
   },
   {
    "id": "d710df060c8d",
@@ -1530,7 +1622,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 3.16
+   "rank": 3.07
   },
   {
    "id": "325f9d8a2a6f",
@@ -1561,7 +1653,7 @@
    "social": false,
    "first_seen": "2026-12-28T08:00:46.246599+00:00",
    "importance": 39,
-   "rank": 3.15
+   "rank": 3.06
   },
   {
    "id": "c9111c57e298",
@@ -1589,7 +1681,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 2.92
+   "rank": 2.84
   },
   {
    "id": "487097d2c1e2",
@@ -1617,7 +1709,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 2.92
+   "rank": 2.84
   },
   {
    "id": "2e1f3b537340",
@@ -1645,7 +1737,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 2.71
+   "rank": 2.64
   },
   {
    "id": "ef4bbcd50cb8",
@@ -1674,36 +1766,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 2.44
-  },
-  {
-   "id": "c68f93508de5",
-   "title": "غلاء المعيشة يعيد توجيه إنفاق البريطانيين في موسم التخفيضات",
-   "link": "https://alborsanews.com/2026/12/26/2016153",
-   "summary": "يتجه البريطانيون بصورةٍ متزايدةٍ إلى استغلال تخفيضات ما بعد عيد الميلاد المعروفة بـ”بوكسنج داي” لشراء السلع الأساسية والاحتياجات اليومية، بدلًا من المنتجات مرتفعة الثمن، في ظل استمرار ضغوط تكاليف المعيشة وارتفاع أسعار الوقود والرهن العقاري وفواتير الطاقة. وأظهرت دراسةٌ أجرتها شركة “باركليز” البريطانية للخدمات المصرفية والمالية، أن 38% من المتسوقين يخططون لشراء مواد البقالة بأسعارٍ […] المقال غلاء ",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-26T09:43:15+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 18.37,
-   "plausibility": 60,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (البورصة): +15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-26T10:38:55.521551+00:00",
-   "importance": 57,
-   "rank": 2.35
+   "rank": 2.38
   },
   {
    "id": "dbdff96c35cf",
@@ -1731,7 +1794,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 2.26
+   "rank": 2.2
   },
   {
    "id": "f1fd32e7039d",
@@ -1759,37 +1822,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 2.21
-  },
-  {
-   "id": "8d819e09a6d0",
-   "title": "“جنوب الوادي” تعتزم طرح 9 مناطق للبحث عن البترول والغاز مارس المقبل",
-   "link": "https://alborsanews.com/2026/12/26/2016151",
-   "summary": "تستعد شركة جنوب الوادي القابضة للبترول لطرح مناطق جديدةٍ للبحث عن البترول والغاز خلال مؤتمر ومعرض مصر للطاقة “إيجبس”، المقرر عقده في شهر مارس المقبل، بواقع 6 مناطق بجنوب مصر و3 مناطق بالبحر الأحمر. يأتي ذلك ضمن جهود وزارة البترول والثروة المعدنية؛ لفتح آفاقٍ جديدةٍ للاستثمار في البحث والاستكشاف عن البترول والغاز بمنطقتي جنوب مصر […] المقال “جنوب الوادي” تعتزم طرح 9 مناطق للبحث عن البترول والغاز ما",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI",
-    "External sector",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-26T09:34:49+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 17.22,
-   "plausibility": 60,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (البورصة): +15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-26T09:39:55.528400+00:00",
-   "importance": 54,
-   "rank": 2.19
+   "rank": 2.15
   },
   {
    "id": "15a8adb90360",
@@ -1818,7 +1851,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 1.83
+   "rank": 1.79
   },
   {
    "id": "4ac56fb0dd8a",
@@ -1846,7 +1879,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 1.82
+   "rank": 1.77
   },
   {
    "id": "1d6448a9725a",
@@ -1875,7 +1908,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 1.7
+   "rank": 1.65
   },
   {
    "id": "95bfeede089d",
@@ -1903,7 +1936,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 1.69
+   "rank": 1.65
   },
   {
    "id": "8e2db5d4c474",
@@ -1931,7 +1964,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 1.49
+   "rank": 1.45
   },
   {
    "id": "d9a1277d00f9",
@@ -1960,7 +1993,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 1.46
+   "rank": 1.42
   },
   {
    "id": "89b232a36f9a",
@@ -1988,7 +2021,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 1.4
+   "rank": 1.36
   },
   {
    "id": "5282a8dcfcc7",
@@ -2016,7 +2049,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 1.35
+   "rank": 1.32
   },
   {
    "id": "bc7fcb7b179c",
@@ -2044,7 +2077,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 0.69
+   "rank": 0.67
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:51:55.304573+00:00",
+ "updated": "2026-12-29T16:52:23.771097+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 46,
+   "stories": 45,
    "evidence": [
     {
      "title": "111 مليون أميركي تحت ضغط الديون.. ورفع الفائدة يعمق الأزمة",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 97,
+   "stories": 95,
    "evidence": [
     {
      "title": "استقرار الأسهم الأمريكية وسط ترقب محضر الفيدرالى",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 60,
-   "stories": 16,
+   "strength": 62,
+   "stories": 17,
    "evidence": [
     {
      "title": "111 مليون أميركي تحت ضغط الديون.. ورفع الفائدة يعمق الأزمة",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "التضخم يدفع أصحاب امتيازات المطاعم فى أمريكا إلى الإفلاس",
+     "link": "https://alborsanews.com/2026/12/29/2016938",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-29T16:38:54+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold Edges Lower as Treasury Yields Climb Over Cuba Attack",
      "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-29T00:07:45+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T03:58:23+00:00",
      "signal": "neutral"
     }
    ]

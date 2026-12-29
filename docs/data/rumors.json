@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:01:40.297490+00:00",
+ "updated": "2026-12-29T06:29:17.454459+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 62,
+ "count": 63,
  "stories": [
   {
    "id": "1b9aad97738f",
@@ -124,7 +124,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 82,
-   "rank": 17.57
+   "rank": 16.85
   },
   {
    "id": "5b5954938d99",
@@ -155,7 +155,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 15.13
+   "rank": 14.5
   },
   {
    "id": "3c88ba8c7f75",
@@ -184,7 +184,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 71,
-   "rank": 14.84
+   "rank": 14.23
   },
   {
    "id": "ca3cbf3c7f66",
@@ -214,7 +214,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 14.79
+   "rank": 14.18
   },
   {
    "id": "44b3996e45e1",
@@ -246,7 +246,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 14.78
+   "rank": 14.17
   },
   {
    "id": "a0ebe92b3004",
@@ -278,7 +278,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 14.49
+   "rank": 13.89
   },
   {
    "id": "65f2828fc41d",
@@ -309,7 +309,34 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 82,
-   "rank": 13.65
+   "rank": 13.09
+  },
+  {
+   "id": "31e00fe177b3",
+   "title": "تراجع أم صعود.. ما مصير سعر الدولار خلال 2027؟ خبراء يتوقعون",
+   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/28/3100587/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D9%85-%D8%B5%D8%B9%D9%88%D8%AF-%D9%85%D8%A7-%D9%85%D8%B5%D9%8A%D8%B1-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-2027-%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D9%8A%D8%AA%D9%88%D9%82%D8%B9%D9%88%D9%86",
+   "summary": "خبراء يرسمون 3 سيناريوهات لسعر الدولار خلال 2027 بين التراجع إلى 52 جنيها والارتفاع لمستويات تتجاوز 56 جنيها | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-28T06:04:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 22.96,
+   "plausibility": 50,
+   "why": [
+    "Analyst forecast: base 50"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T18:18:35.744701+00:00",
+   "importance": 65,
+   "rank": 11.34
   },
   {
    "id": "0f43b6326f74",
@@ -338,7 +365,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 11.74
+   "rank": 11.25
   },
   {
    "id": "0321c2a2e891",
@@ -367,7 +394,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 69,
-   "rank": 11.61
+   "rank": 11.13
   },
   {
    "id": "a8d74abd0cbd",
@@ -397,7 +424,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 10.91
+   "rank": 10.46
   },
   {
    "id": "3b91febba686",
@@ -426,7 +453,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 10.57
+   "rank": 10.13
   },
   {
    "id": "2602ce9737e9",
@@ -455,7 +482,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 63,
-   "rank": 10.34
+   "rank": 9.91
   },
   {
    "id": "218daede779a",
@@ -485,34 +512,7 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 9.96
-  },
-  {
-   "id": "31e00fe177b3",
-   "title": "تراجع أم صعود.. ما مصير سعر الدولار خلال 2027؟ خبراء يتوقعون",
-   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/28/3100587/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D9%85-%D8%B5%D8%B9%D9%88%D8%AF-%D9%85%D8%A7-%D9%85%D8%B5%D9%8A%D8%B1-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-2027-%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D9%8A%D8%AA%D9%88%D9%82%D8%B9%D9%88%D9%86",
-   "summary": "خبراء يرسمون 3 سيناريوهات لسعر الدولار خلال 2027 بين التراجع إلى 52 جنيها والارتفاع لمستويات تتجاوز 56 جنيها | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-28T06:04:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 19.0,
-   "plausibility": 50,
-   "why": [
-    "Analyst forecast: base 50"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T18:18:35.744701+00:00",
-   "importance": 58,
-   "rank": 9.79
+   "rank": 9.55
   },
   {
    "id": "8a2882c27eb5",
@@ -543,7 +543,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 71,
-   "rank": 8.68
+   "rank": 8.32
   },
   {
    "id": "734e5f4c5d72",
@@ -574,37 +574,46 @@
    "social": false,
    "first_seen": "2026-12-28T15:23:21.459290+00:00",
    "importance": 65,
-   "rank": 8.61
+   "rank": 8.26
   },
   {
    "id": "4d6dbc1c7cc2",
-   "title": "البنك المركزي يبيع أذون خزانة بالدولار بقيمة 791.6 مليون دولار لأجل عام",
-   "link": "https://www.cairo24.com/2555574",
-   "summary": "أعلن البنك المركزي المصري، نيابة عن وزارة المالية، بيع أذون خزانة مقومة بالدولار الأمريكي بقيمة إجمالية بلغت 791.6 مليون دولار، بمشاركة 19 بنكًا، وبمتوسط عائد مرجح بلغ 4.8%، لأجل عام واحد بما يعادل 36 ...",
-   "source": "القاهرة 24",
+   "title": "البنك المركزي يبيع أذون خزانة بالدولار بقيمة 791.6 مليون دولار بعائد 4.8%",
+   "link": "https://www.vetogate.com/5800910",
+   "summary": "نجحت وزارة المالية المصرية في جمع تمويلات دولارية بقيمة 791.6 مليون دولار من خلال طرح أذون خزانة لأجل عام، وذلك عبر عطاء نفذه البنك المركزي المصري نيابة عنها، بمشاركة 19 بنكًا، وبمتوسط عائد مرجح بلغ 4 ...",
+   "source": "فيتو",
    "lang": "ar",
    "topics": [
     "Currency (EGP)",
+    "IMF & financing",
     "Banking sector",
+    "Investment & FDI",
     "Fiscal & budget"
    ],
    "published": "2026-12-27T21:02:00+00:00",
    "sources": [
-    "القاهرة 24"
+    "القاهرة 24",
+    "فيتو"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "القاهرة 24",
+     "link": "https://www.cairo24.com/2555574"
+    }
+   ],
    "rumor": "Analyst forecast",
    "base": 20.36,
-   "plausibility": 30,
+   "plausibility": 38,
    "why": [
     "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (القاهرة 24): +-20"
+    "Most trusted outlet reporting it (فيتو): +-20",
+    "Reported by 2 independent outlets: +8"
    ],
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 60,
-   "rank": 8.08
+   "rank": 7.75
   },
   {
    "id": "a7065f44818a",
@@ -634,7 +643,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 7.89
+   "rank": 7.57
   },
   {
    "id": "b2f5e99449a0",
@@ -661,7 +670,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 54,
-   "rank": 7.73
+   "rank": 7.41
   },
   {
    "id": "95ce6ec8e8a6",
@@ -691,7 +700,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 53,
-   "rank": 7.72
+   "rank": 7.4
   },
   {
    "id": "70ccc05725d9",
@@ -720,7 +729,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 7.53
+   "rank": 7.22
   },
   {
    "id": "4114fa36a410",
@@ -748,7 +757,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 7.51
+   "rank": 7.2
   },
   {
    "id": "13c68332a907",
@@ -777,7 +786,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 56,
-   "rank": 7.44
+   "rank": 7.13
   },
   {
    "id": "61b34d2d6f90",
@@ -807,7 +816,7 @@
    "social": false,
    "first_seen": "2026-12-29T02:53:14.508832+00:00",
    "importance": 49,
-   "rank": 6.98
+   "rank": 6.69
   },
   {
    "id": "64bd300d53af",
@@ -835,7 +844,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 6.92
+   "rank": 6.63
   },
   {
    "id": "ab36b9542089",
@@ -863,7 +872,35 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 6.87
+   "rank": 6.59
+  },
+  {
+   "id": "b29ff6f25bc3",
+   "title": "Gulf importers head into 2027 with freight rates falling and port volumes rebounding, but Hormuz still carries a premium",
+   "link": "https://enterpriseam.com/infrastructure/2026/12/29/gulf-importers-head-into-2027-with-freight-rates-falling-and-port-volumes-rebounding-but-hormuz-still-carries-a-premium/",
+   "summary": "Global container fleet growth is set to outpace demand just as shipping lines shorten their voyages through Suez. Xeneta expects global spot freight rates to average 30% below 3Q 2026 levels next year ...",
+   "source": "Enterprise",
+   "lang": "en",
+   "topics": [
+    "Growth & data"
+   ],
+   "published": "2026-12-28T15:59:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 10.0,
+   "plausibility": 70,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (Enterprise): +20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-29T06:29:17.454459+00:00",
+   "importance": 37,
+   "rank": 6.58
   },
   {
    "id": "f0e03a4e3b8e",
@@ -891,7 +928,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 44,
-   "rank": 5.86
+   "rank": 5.62
   },
   {
    "id": "2992f93ca3f7",
@@ -927,7 +964,7 @@
    "social": false,
    "first_seen": "2026-12-28T14:10:07.831394+00:00",
    "importance": 57,
-   "rank": 5.8
+   "rank": 5.56
   },
   {
    "id": "0db9cc9ab075",
@@ -955,7 +992,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 5.67
+   "rank": 5.43
   },
   {
    "id": "9418fb54837e",
@@ -994,7 +1031,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 5.53
+   "rank": 5.3
   },
   {
    "id": "20dd42817e49",
@@ -1023,7 +1060,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 5.17
+   "rank": 4.95
   },
   {
    "id": "70a524b0f063",
@@ -1051,7 +1088,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 5.1
+   "rank": 4.89
   },
   {
    "id": "ef53c9db802d",
@@ -1079,7 +1116,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 5.08
+   "rank": 4.87
   },
   {
    "id": "1de07f4bc92d",
@@ -1107,7 +1144,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 34,
-   "rank": 4.96
+   "rank": 4.76
   },
   {
    "id": "eb5275cb67e3",
@@ -1136,7 +1173,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 4.95
+   "rank": 4.74
   },
   {
    "id": "7d28490a4c69",
@@ -1165,7 +1202,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 4.62
+   "rank": 4.43
   },
   {
    "id": "05688e1ce7a0",
@@ -1194,7 +1231,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 4.51
+   "rank": 4.32
   },
   {
    "id": "a1fa7237a208",
@@ -1220,10 +1257,6 @@
     },
     {
      "source": "اليوم السابع",
-     "link": "https://www.youm7.com/story/2026/12/28/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D8%A8%D8%AF%D9%88%D9%86/7671975"
-    },
-    {
-     "source": "اليوم السابع",
      "link": "https://www.youm7.com/story/2026/12/29/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-29-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21/7671977"
     }
    ],
@@ -1239,7 +1272,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 45,
-   "rank": 4.31
+   "rank": 4.13
   },
   {
    "id": "f317d404d793",
@@ -1267,7 +1300,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 4.15
+   "rank": 3.98
   },
   {
    "id": "190109628bd5",
@@ -1295,7 +1328,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 36,
-   "rank": 4.15
+   "rank": 3.98
   },
   {
    "id": "2ae8c8fa57b4",
@@ -1323,7 +1356,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 45,
-   "rank": 4.07
+   "rank": 3.9
   },
   {
    "id": "8d49e5e827a9",
@@ -1351,7 +1384,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 3.87
+   "rank": 3.71
   },
   {
    "id": "13c3d428defc",
@@ -1380,7 +1413,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 41,
-   "rank": 3.58
+   "rank": 3.43
   },
   {
    "id": "d710df060c8d",
@@ -1408,7 +1441,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 3.53
+   "rank": 3.39
   },
   {
    "id": "325f9d8a2a6f",
@@ -1439,7 +1472,7 @@
    "social": false,
    "first_seen": "2026-12-28T08:00:46.246599+00:00",
    "importance": 39,
-   "rank": 3.53
+   "rank": 3.38
   },
   {
    "id": "c9111c57e298",
@@ -1467,7 +1500,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 3.27
+   "rank": 3.14
   },
   {
    "id": "487097d2c1e2",
@@ -1495,7 +1528,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 3.27
+   "rank": 3.14
   },
   {
    "id": "2e1f3b537340",
@@ -1523,7 +1556,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 3.04
+   "rank": 2.91
   },
   {
    "id": "ef4bbcd50cb8",
@@ -1552,7 +1585,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 2.74
+   "rank": 2.62
   },
   {
    "id": "c68f93508de5",
@@ -1581,7 +1614,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 2.63
+   "rank": 2.52
   },
   {
    "id": "dbdff96c35cf",
@@ -1609,7 +1642,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 2.53
+   "rank": 2.43
   },
   {
    "id": "f1fd32e7039d",
@@ -1637,7 +1670,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 2.48
+   "rank": 2.37
   },
   {
    "id": "8d819e09a6d0",
@@ -1667,7 +1700,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 2.45
+   "rank": 2.35
   },
   {
    "id": "15a8adb90360",
@@ -1696,7 +1729,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 2.06
+   "rank": 1.97
   },
   {
    "id": "4ac56fb0dd8a",
@@ -1724,7 +1757,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 2.04
+   "rank": 1.96
   },
   {
    "id": "1d6448a9725a",
@@ -1753,7 +1786,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 1.9
+   "rank": 1.82
   },
   {
    "id": "95bfeede089d",
@@ -1781,7 +1814,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 1.89
+   "rank": 1.82
   },
   {
    "id": "8e2db5d4c474",
@@ -1809,7 +1842,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 1.67
+   "rank": 1.6
   },
   {
    "id": "d9a1277d00f9",
@@ -1838,7 +1871,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 1.63
+   "rank": 1.56
   },
   {
    "id": "89b232a36f9a",
@@ -1866,7 +1899,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 1.57
+   "rank": 1.51
   },
   {
    "id": "5282a8dcfcc7",
@@ -1894,7 +1927,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 1.51
+   "rank": 1.45
   },
   {
    "id": "bc7fcb7b179c",
@@ -1922,7 +1955,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 0.77
+   "rank": 0.74
   }
  ]
 }

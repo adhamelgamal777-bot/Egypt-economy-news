@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:22:51.960999+00:00",
+ "updated": "2026-12-29T02:53:14.508832+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -102,21 +102,29 @@
    ],
    "published": "2026-12-28T02:56:00+00:00",
    "sources": [
+    "المصري اليوم",
     "مصراوي"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4451468"
+    }
+   ],
    "rumor": "Analyst forecast",
-   "base": 35.0,
-   "plausibility": 60,
+   "base": 37.34,
+   "plausibility": 73,
    "why": [
     "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (مصراوي): +5",
+    "Reported by 2 independent outlets: +8",
     "Named bank, rating agency or institution behind it: +10"
    ],
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 80,
-   "rank": 18.84
+   "importance": 82,
+   "rank": 18.69
   },
   {
    "id": "5b5954938d99",
@@ -147,7 +155,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 17.3
+   "rank": 16.09
   },
   {
    "id": "3c88ba8c7f75",
@@ -176,7 +184,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 71,
-   "rank": 16.97
+   "rank": 15.79
   },
   {
    "id": "ca3cbf3c7f66",
@@ -206,7 +214,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 16.91
+   "rank": 15.73
   },
   {
    "id": "44b3996e45e1",
@@ -238,7 +246,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 16.9
+   "rank": 15.72
   },
   {
    "id": "a0ebe92b3004",
@@ -270,7 +278,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 16.57
+   "rank": 15.41
   },
   {
    "id": "65f2828fc41d",
@@ -301,7 +309,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 82,
-   "rank": 15.61
+   "rank": 14.52
   },
   {
    "id": "0f43b6326f74",
@@ -330,7 +338,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 13.42
+   "rank": 12.48
   },
   {
    "id": "0321c2a2e891",
@@ -359,7 +367,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 69,
-   "rank": 13.27
+   "rank": 12.35
   },
   {
    "id": "a8d74abd0cbd",
@@ -389,7 +397,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 12.47
+   "rank": 11.6
   },
   {
    "id": "3b91febba686",
@@ -418,7 +426,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 12.09
+   "rank": 11.24
   },
   {
    "id": "2602ce9737e9",
@@ -447,7 +455,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 63,
-   "rank": 11.82
+   "rank": 11.0
   },
   {
    "id": "218daede779a",
@@ -477,7 +485,7 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 11.39
+   "rank": 10.59
   },
   {
    "id": "31e00fe177b3",
@@ -504,7 +512,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 58,
-   "rank": 11.2
+   "rank": 10.41
   },
   {
    "id": "8a2882c27eb5",
@@ -535,7 +543,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 71,
-   "rank": 9.92
+   "rank": 9.23
   },
   {
    "id": "734e5f4c5d72",
@@ -566,7 +574,37 @@
    "social": false,
    "first_seen": "2026-12-28T15:23:21.459290+00:00",
    "importance": 65,
-   "rank": 9.85
+   "rank": 9.16
+  },
+  {
+   "id": "4d6dbc1c7cc2",
+   "title": "البنك المركزي يبيع أذون خزانة بالدولار بقيمة 791.6 مليون دولار لأجل عام",
+   "link": "https://www.cairo24.com/2555574",
+   "summary": "أعلن البنك المركزي المصري، نيابة عن وزارة المالية، بيع أذون خزانة مقومة بالدولار الأمريكي بقيمة إجمالية بلغت 791.6 مليون دولار، بمشاركة 19 بنكًا، وبمتوسط عائد مرجح بلغ 4.8%، لأجل عام واحد بما يعادل 36 ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector",
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-27T21:02:00+00:00",
+   "sources": [
+    "القاهرة 24"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 20.36,
+   "plausibility": 30,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (القاهرة 24): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T18:18:35.744701+00:00",
+   "importance": 60,
+   "rank": 8.6
   },
   {
    "id": "a7065f44818a",
@@ -596,7 +634,34 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 9.03
+   "rank": 8.39
+  },
+  {
+   "id": "b2f5e99449a0",
+   "title": "\"مجلس الوزراء\": مؤسسات دولية تتوقع تراجع البطالة في مصر إلى 5.7% خلال 2027",
+   "link": "https://www.masrawy.com/news/news_egypt/details/2026/12/28/3100417/-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A5%D9%84%D9%89-5-7-%D8%AE%D9%84%D8%A7%D9%84-2027",
+   "summary": "أصدر مركز المعلومات التابع لمجلس الوزراء تقرير ا حول توقعات المؤسسات الدولية للاقتصاد المصري التفاصيل من هنا | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Growth & data"
+   ],
+   "published": "2026-12-28T01:45:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 17.0,
+   "plausibility": 50,
+   "why": [
+    "Analyst forecast: base 50"
+   ],
+   "social": false,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 54,
+   "rank": 8.23
   },
   {
    "id": "95ce6ec8e8a6",
@@ -626,7 +691,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 53,
-   "rank": 8.83
+   "rank": 8.21
   },
   {
    "id": "70ccc05725d9",
@@ -655,7 +720,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 8.61
+   "rank": 8.01
   },
   {
    "id": "4114fa36a410",
@@ -683,37 +748,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 8.59
-  },
-  {
-   "id": "4d6dbc1c7cc2",
-   "title": "البنك المركزي يبيع أذون خزانة بالدولار بقيمة 791.6 مليون دولار لأجل عام",
-   "link": "https://www.cairo24.com/2555574",
-   "summary": "أعلن البنك المركزي المصري، نيابة عن وزارة المالية، بيع أذون خزانة مقومة بالدولار الأمريكي بقيمة إجمالية بلغت 791.6 مليون دولار، بمشاركة 19 بنكًا، وبمتوسط عائد مرجح بلغ 4.8%، لأجل عام واحد بما يعادل 36 ...",
-   "source": "القاهرة 24",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Banking sector",
-    "Fiscal & budget"
-   ],
-   "published": "2026-12-27T21:02:00+00:00",
-   "sources": [
-    "القاهرة 24"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 18.9,
-   "plausibility": 30,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (القاهرة 24): +-20"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T18:18:35.744701+00:00",
-   "importance": 58,
-   "rank": 8.58
+   "rank": 7.99
   },
   {
    "id": "13c68332a907",
@@ -742,34 +777,37 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 56,
-   "rank": 8.51
+   "rank": 7.91
   },
   {
-   "id": "b2f5e99449a0",
-   "title": "\"مجلس الوزراء\": مؤسسات دولية تتوقع تراجع البطالة في مصر إلى 5.7% خلال 2027",
-   "link": "https://www.masrawy.com/news/news_egypt/details/2026/12/28/3100417/-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A5%D9%84%D9%89-5-7-%D8%AE%D9%84%D8%A7%D9%84-2027",
-   "summary": "أصدر مركز المعلومات التابع لمجلس الوزراء تقرير ا حول توقعات المؤسسات الدولية للاقتصاد المصري التفاصيل من هنا | مصراوي ...",
-   "source": "مصراوي",
+   "id": "61b34d2d6f90",
+   "title": "الاقتصاد المصري في 2027 بين فرص التعافي ومخاطر الركود التضخمي، الصناعة والصادرات كلمة السر",
+   "link": "https://www.vetogate.com/5800916",
+   "summary": "يستعرض التقرير تباين التوقعات بشأن مسار الاقتصاد المصري خلال عام 2027 بين سيناريوهات التفاؤل بانحسار التوترات ومخاطر الركود التضخمي، وسط تركيز مجتمع الأعمال على توطين الصناعة وزيادة الصادرات لمواجهة ا ...",
+   "source": "فيتو",
    "lang": "ar",
    "topics": [
+    "Inflation",
+    "External sector",
     "Growth & data"
    ],
-   "published": "2026-12-28T01:45:00+00:00",
+   "published": "2026-12-28T02:59:00+00:00",
    "sources": [
-    "مصراوي"
+    "فيتو"
    ],
    "verified": true,
    "also": [],
    "rumor": "Analyst forecast",
-   "base": 15.96,
-   "plausibility": 50,
+   "base": 14.8,
+   "plausibility": 30,
    "why": [
-    "Analyst forecast: base 50"
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (فيتو): +-20"
    ],
    "social": false,
-   "first_seen": "2026-12-28T10:03:17.287302+00:00",
-   "importance": 52,
-   "rank": 8.3
+   "first_seen": "2026-12-29T02:53:14.508832+00:00",
+   "importance": 49,
+   "rank": 7.42
   },
   {
    "id": "64bd300d53af",
@@ -797,7 +835,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 7.91
+   "rank": 7.36
   },
   {
    "id": "ab36b9542089",
@@ -825,7 +863,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 7.86
+   "rank": 7.31
   },
   {
    "id": "f0e03a4e3b8e",
@@ -853,7 +891,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 44,
-   "rank": 6.71
+   "rank": 6.24
   },
   {
    "id": "2992f93ca3f7",
@@ -889,7 +927,7 @@
    "social": false,
    "first_seen": "2026-12-28T14:10:07.831394+00:00",
    "importance": 57,
-   "rank": 6.64
+   "rank": 6.17
   },
   {
    "id": "0db9cc9ab075",
@@ -917,7 +955,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 56,
-   "rank": 6.48
+   "rank": 6.03
   },
   {
    "id": "9418fb54837e",
@@ -956,7 +994,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 67,
-   "rank": 6.33
+   "rank": 5.88
   },
   {
    "id": "20dd42817e49",
@@ -985,7 +1023,7 @@
    "social": false,
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
-   "rank": 5.91
+   "rank": 5.5
   },
   {
    "id": "70a524b0f063",
@@ -1013,7 +1051,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 5.84
+   "rank": 5.43
   },
   {
    "id": "ef53c9db802d",
@@ -1041,7 +1079,7 @@
    "social": false,
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 49,
-   "rank": 5.81
+   "rank": 5.4
   },
   {
    "id": "1de07f4bc92d",
@@ -1069,7 +1107,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 34,
-   "rank": 5.68
+   "rank": 5.28
   },
   {
    "id": "eb5275cb67e3",
@@ -1098,7 +1136,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 47,
-   "rank": 5.66
+   "rank": 5.26
   },
   {
    "id": "7d28490a4c69",
@@ -1127,7 +1165,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 70,
-   "rank": 5.29
+   "rank": 4.92
   },
   {
    "id": "05688e1ce7a0",
@@ -1156,7 +1194,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 5.15
+   "rank": 4.79
   },
   {
    "id": "a1fa7237a208",
@@ -1182,7 +1220,7 @@
     },
     {
      "source": "اليوم السابع",
-     "link": "https://www.youm7.com/story/2026/12/28/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D8%A8%D8%AF%D9%88%D9%86/7671975"
+     "link": "https://www.youm7.com/story/2026/12/29/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-29-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21/7671977"
     }
    ],
    "rumor": "Denied by officials",
@@ -1197,7 +1235,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 45,
-   "rank": 4.92
+   "rank": 4.58
   },
   {
    "id": "f317d404d793",
@@ -1225,7 +1263,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 46,
-   "rank": 4.75
+   "rank": 4.41
   },
   {
    "id": "190109628bd5",
@@ -1253,7 +1291,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 36,
-   "rank": 4.75
+   "rank": 4.41
   },
   {
    "id": "2ae8c8fa57b4",
@@ -1281,7 +1319,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 45,
-   "rank": 4.65
+   "rank": 4.33
   },
   {
    "id": "8d49e5e827a9",
@@ -1309,7 +1347,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 4.43
+   "rank": 4.12
   },
   {
    "id": "13c3d428defc",
@@ -1338,7 +1376,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 41,
-   "rank": 4.09
+   "rank": 3.81
   },
   {
    "id": "d710df060c8d",
@@ -1366,7 +1404,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 39,
-   "rank": 4.04
+   "rank": 3.76
   },
   {
    "id": "325f9d8a2a6f",
@@ -1397,7 +1435,7 @@
    "social": false,
    "first_seen": "2026-12-28T08:00:46.246599+00:00",
    "importance": 39,
-   "rank": 4.03
+   "rank": 3.75
   },
   {
    "id": "c9111c57e298",
@@ -1425,7 +1463,7 @@
    "social": false,
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 39,
-   "rank": 3.74
+   "rank": 3.48
   },
   {
    "id": "487097d2c1e2",
@@ -1453,7 +1491,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 3.74
+   "rank": 3.48
   },
   {
    "id": "2e1f3b537340",
@@ -1481,7 +1519,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 36,
-   "rank": 3.47
+   "rank": 3.23
   },
   {
    "id": "ef4bbcd50cb8",
@@ -1510,7 +1548,7 @@
    "social": false,
    "first_seen": "2026-12-26T21:36:37.871547+00:00",
    "importance": 47,
-   "rank": 3.13
+   "rank": 2.91
   },
   {
    "id": "c68f93508de5",
@@ -1539,7 +1577,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 57,
-   "rank": 3.01
+   "rank": 2.8
   },
   {
    "id": "dbdff96c35cf",
@@ -1567,7 +1605,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 2.89
+   "rank": 2.69
   },
   {
    "id": "f1fd32e7039d",
@@ -1595,7 +1633,7 @@
    "social": false,
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 42,
-   "rank": 2.83
+   "rank": 2.63
   },
   {
    "id": "8d819e09a6d0",
@@ -1625,7 +1663,7 @@
    "social": false,
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 54,
-   "rank": 2.81
+   "rank": 2.61
   },
   {
    "id": "15a8adb90360",
@@ -1654,7 +1692,7 @@
    "social": false,
    "first_seen": "2026-12-27T14:38:42.474153+00:00",
    "importance": 38,
-   "rank": 2.35
+   "rank": 2.19
   },
   {
    "id": "4ac56fb0dd8a",
@@ -1682,7 +1720,7 @@
    "social": false,
    "first_seen": "2026-12-27T17:35:53.990895+00:00",
    "importance": 37,
-   "rank": 2.34
+   "rank": 2.17
   },
   {
    "id": "1d6448a9725a",
@@ -1711,7 +1749,7 @@
    "social": false,
    "first_seen": "2026-12-27T07:55:23.739320+00:00",
    "importance": 44,
-   "rank": 2.18
+   "rank": 2.02
   },
   {
    "id": "95bfeede089d",
@@ -1739,37 +1777,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 37,
-   "rank": 2.17
-  },
-  {
-   "id": "2298c044401d",
-   "title": "«المالية» تحسم حقيقة إلغاء الجنيه المعدني وتكشف مصير «النصف جنيه»",
-   "link": "https://www.almasryalyoum.com/news/details/4449376",
-   "summary": "أكد شريف حازم، مستشار وزير المالية، استمرار تداول عملتي الجنيه والنصف جنيه المعدنيتين، نافيا أن يكون طرح العملة الجديدة من فئة الجنيهين بديلا عن الجنيه أو مقدمة ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-26T01:48:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Denied by officials",
-   "base": 16.6,
-   "plausibility": 15,
-   "why": [
-    "Denied by officials: base 10",
-    "Most trusted outlet reporting it (المصري اليوم): +5",
-    "Officially denied: capped at 15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-26T22:12:58.443637+00:00",
-   "importance": 53,
-   "rank": 2.16
+   "rank": 2.02
   },
   {
    "id": "8e2db5d4c474",
@@ -1797,7 +1805,7 @@
    "social": false,
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 35,
-   "rank": 1.91
+   "rank": 1.77
   },
   {
    "id": "d9a1277d00f9",
@@ -1826,7 +1834,7 @@
    "social": false,
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 34,
-   "rank": 1.86
+   "rank": 1.73
   },
   {
    "id": "89b232a36f9a",
@@ -1854,7 +1862,7 @@
    "social": false,
    "first_seen": "2026-12-26T10:38:55.521551+00:00",
    "importance": 39,
-   "rank": 1.8
+   "rank": 1.67
   },
   {
    "id": "5282a8dcfcc7",
@@ -1882,7 +1890,7 @@
    "social": false,
    "first_seen": "2026-12-26T15:08:11.336173+00:00",
    "importance": 34,
-   "rank": 1.73
+   "rank": 1.61
   },
   {
    "id": "fbea4dbeec80",
@@ -1910,7 +1918,7 @@
    "social": false,
    "first_seen": "2026-12-26T12:13:26.772595+00:00",
    "importance": 37,
-   "rank": 1.42
+   "rank": 1.32
   },
   {
    "id": "bc7fcb7b179c",
@@ -1938,7 +1946,7 @@
    "social": false,
    "first_seen": "2026-12-26T11:37:07.485516+00:00",
    "importance": 21,
-   "rank": 0.88
+   "rank": 0.82
   }
  ]
 }

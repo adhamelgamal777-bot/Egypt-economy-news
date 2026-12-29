@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:22:51.960999+00:00",
+ "updated": "2026-12-29T02:53:14.508832+00:00",
  "net": 17,
  "overall": "Overall, outside news is supportive for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 31,
+   "stories": 32,
    "evidence": [
     {
      "title": "الذهب يتراجع عند التسوية تحت ضغط قوة الدولار وتوقعات رفع الفائدة الأميركية",
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 70,
+   "stories": 76,
    "evidence": [
+    {
+     "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-29T00:07:45+00:00",
+     "signal": "good"
+    },
     {
      "title": "ثروات كوبا النفطية مقابل رفع العقوبات.. ماذا يريد ترامب من هافانا؟",
      "link": "https://www.msn.com/ar-sa/money/news/%D8%AB%D8%B1%D9%88%D8%A7%D8%AA-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D9%86%D9%81%D8%B7%D9%8A%D8%A9-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D9%8A%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7/ar-AA2kucMr",
@@ -78,14 +86,6 @@
      "lang": "en",
      "published": "2026-12-28T22:17:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "صفقات بـ5.1 تريليون دولار في 2026.. هل يتكرر الإنجاز؟",
-     "link": "https://www.skynewsarabia.com/business/1914236-%D8%B5%D9%81%D9%82%D8%A7%D8%AA-%D8%A85-1-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-2026-%D9%8A%D8%AA%D9%83%D8%B1%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B2",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-28T15:39:33+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 52,
-   "stories": 12,
+   "strength": 47,
+   "stories": 10,
    "evidence": [
     {
      "title": "الذهب يتراجع عند التسوية تحت ضغط قوة الدولار وتوقعات رفع الفائدة الأميركية",
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 42,
-   "stories": 8,
+   "strength": 45,
+   "stories": 9,
    "evidence": [
     {
      "title": "ثروات كوبا النفطية مقابل رفع العقوبات.. ماذا يريد ترامب من هافانا؟",
@@ -158,19 +158,19 @@
      "signal": "neutral"
     },
     {
+     "title": "قبل الضربة الأميركية.. محطات مفصلية في \"أزمة كوبا\"",
+     "link": "https://www.skynewsarabia.com/world/1914136-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%AD%D8%B7%D8%A7%D8%AA-%D9%85%D9%81%D8%B5%D9%84%D9%8A%D8%A9-%D8%A3%D8%B2%D9%85%D8%A9-%D9%83%D9%88%D8%A8%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-29T01:34:12+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "إيران تربط التفاوض مع واشنطن برفع العقوبات والحصار",
      "link": "https://www.skynewsarabia.com/world/1914186-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1",
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-28T12:17:08+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "توقعات بارتفاع رسوم السيارات الكندية بأمريكا إلى 50% الجمعة المقبلة",
-     "link": "https://www.mubasher.info/news/4721985/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A%D8%A9-%D8%A8%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A5%D9%84%D9%89-50-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
-     "source": "مباشر",
-     "lang": "ar",
-     "published": "2026-12-28T06:00:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "positive",
    "assessment": "Mostly supportive: cheaper oil eases Egypt's import bill and inflation (but trims Gulf windfalls).",
    "strength": 100,
-   "stories": 78,
+   "stories": 81,
    "evidence": [
     {
      "title": "النفط يدفع \"المركزي\" الإماراتي لخفض توقعات النمو إلى 9.4% في 2027",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 55,
+   "stories": 53,
    "evidence": [
     {
      "title": "النفط يدفع \"المركزي\" الإماراتي لخفض توقعات النمو إلى 9.4% في 2027",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 19,
+   "stories": 18,
    "evidence": [
     {
      "title": "النفط يدفع \"المركزي\" الإماراتي لخفض توقعات النمو إلى 9.4% في 2027",

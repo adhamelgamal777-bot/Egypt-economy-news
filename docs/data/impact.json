@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:53:05.285806+00:00",
+ "updated": "2026-12-30T20:46:45.319179+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,15 +10,15 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 86,
+   "stories": 89,
    "evidence": [
     {
-     "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+     "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
      "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-30T16:51:28+00:00",
-     "signal": "neutral"
+     "published": "2026-12-30T19:58:10+00:00",
+     "signal": "bad"
     },
     {
      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
@@ -29,20 +29,20 @@
      "signal": "bad"
     },
     {
+     "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T16:51:28+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "ارتفاع عائد السندات الحكومية الكندية لأجل 10 سنوات",
      "link": "https://alborsanews.com/2026/12/30/2017110",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-30T14:12:36+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-     "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-30T11:12:00+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -95,9 +95,17 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 79,
-   "stories": 28,
+   "strength": 86,
+   "stories": 33,
    "evidence": [
+    {
+     "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T19:58:10+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
      "link": "https://www.msn.com/en-us/news/other/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/ar-AA2kD9CF",
@@ -115,19 +123,11 @@
      "signal": "neutral"
     },
     {
-     "title": "US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T12:48:36+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "US Stocks Slip With Tech Down on Mounting AI-Related Jitters",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T12:48:36+00:00",
+     "title": "محضر الفدرالي يكشف توجها لرفع الفائدة في 2027",
+     "link": "https://www.aljazeera.net/ebusiness/2026/12/30/%d9%85%d8%ad%d8%b6%d8%b1-%d8%a7%d9%84%d9%81%d8%af%d8%b1%d8%a7%d9%84%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d9%88%d8%ac%d9%87%d8%a7-%d9%84%d8%b1%d9%81%d8%b9-%d8%a7%d9%84%d9%81%d8%a7%d8%a6%d8%af%d8%a9",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2026-12-30T12:12:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 143,
+   "stories": 144,
    "evidence": [
     {
      "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 43,
+   "stories": 42,
    "evidence": [
     {
      "title": "المطورون العرب تتصدر الأسهم النشطة بالبورصة المصرية بتداولات 266 مليون جنيه",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 23,
+   "stories": 22,
    "evidence": [
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",

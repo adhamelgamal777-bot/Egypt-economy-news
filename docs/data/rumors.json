@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:53:05.285806+00:00",
+ "updated": "2026-12-30T20:46:45.319179+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,8 +85,37 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 82,
+ "count": 81,
  "stories": [
+  {
+   "id": "dd30440c7e7a",
+   "title": "رهان على القطاع الخاص لتوليد 3 مليارات جنيه سنويًا من أصول الطرق والكبارى",
+   "link": "https://alborsanews.com/2026/12/30/2017066",
+   "summary": "الأنشطة تشمل محطات وقود وساحات انتظار وجراجات ومطاعم تتجه شركة إم أو تى للاستثمار والتنمية (الذراع الاستثمارية لوزارة النقل والهيئة القومية لسكك حديد مصر) إلى طرح نحو 160 ألف متر مربع من الأراضى غير المستغلة فى 4 محافظات للشراكة مع القطاع الخاص، فى خطة تستهدف توليد 3 مليارات جنيه سنوياً لتمويل صيانة شبكة الطرق ورفع […] المقال رهان على القطاع الخاص لتوليد 3 مليارات جنيه سنويًا من أصول الطرق والكبار",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing",
+    "Investment & FDI"
+   ],
+   "published": "2026-12-30T20:42:28+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 25.85,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-30T20:46:45.319179+00:00",
+   "importance": 69,
+   "rank": 25.8
+  },
   {
    "id": "ee089a257dc3",
    "title": "«الاتصالات» تتيح شرائح «eSIM» للمصريين بالخارج لحل أزمة التطبيقات البنكية",
@@ -122,7 +151,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 20.4
+   "rank": 19.88
   },
   {
    "id": "38a9d0222883",
@@ -156,7 +185,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 16.97
+   "rank": 16.54
   },
   {
    "id": "b3be6730e459",
@@ -184,7 +213,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 75,
-   "rank": 14.92
+   "rank": 14.54
   },
   {
    "id": "40557567dcc1",
@@ -213,7 +242,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 14.04
+   "rank": 13.69
   },
   {
    "id": "a96d313224a9",
@@ -243,7 +272,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 13.93
+   "rank": 13.57
   },
   {
    "id": "396074d01ded",
@@ -271,7 +300,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 13.55
+   "rank": 13.2
   },
   {
    "id": "e51c0358e52f",
@@ -299,7 +328,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 13.27
+   "rank": 12.94
   },
   {
    "id": "73821734faa2",
@@ -329,7 +358,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 12.59
+   "rank": 12.27
   },
   {
    "id": "1b73b6b4eb07",
@@ -358,7 +387,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 11.63
+   "rank": 11.33
   },
   {
    "id": "0d3a29dfee12",
@@ -387,7 +416,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 11.19
+   "rank": 10.91
   },
   {
    "id": "707399affdd7",
@@ -414,7 +443,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 10.21
+   "rank": 9.95
   },
   {
    "id": "1c2eef58e13c",
@@ -443,7 +472,7 @@
    "social": false,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 56,
-   "rank": 9.4
+   "rank": 9.16
   },
   {
    "id": "3a6a97b23949",
@@ -472,7 +501,35 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 9.37
+   "rank": 9.13
+  },
+  {
+   "id": "f80d9786b833",
+   "title": "«مستقبل مصر» يدرس إنشاء صندوق لحماية المستثمرين الزراعيين",
+   "link": "https://alborsanews.com/2026/12/30/2017122",
+   "summary": "يدرس جهاز مستقبل مصر للتنمية المستدامة إنشاء صندوق لحماية المستثمرين الزراعيين وإدارة المخاطر، حسبما أعلن بهاء الغنام، رئيس مجلس إدارة الجهاز، خلال اجتماع مع المستثمرين أمس الأربعاء. وناقش الاجتماع مطالب المستثمرين بشأن توفير المياه وتطوير الطرق والخدمات اللوجستية، وسرعة توفير الأسمدة والتقاوى، وصيانة أجهزة الرى والتسميد، إلى جانب تيسير إقامة المخازن والمنشآت الإدارية وأماكن إعاشة […] المقال «مستق",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-30T14:31:09+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 10.9,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (البورصة): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-30T20:46:45.319179+00:00",
+   "importance": 39,
+   "rank": 9.1
   },
   {
    "id": "d4addfae42bd",
@@ -500,7 +557,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 9.06
+   "rank": 8.82
   },
   {
    "id": "decbb7279bf5",
@@ -528,7 +585,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 8.83
+   "rank": 8.6
   },
   {
    "id": "98b50d91dd66",
@@ -558,7 +615,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 8.52
+   "rank": 8.31
   },
   {
    "id": "4497921d904d",
@@ -587,7 +644,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 51,
-   "rank": 8.36
+   "rank": 8.15
   },
   {
    "id": "53db0f249de8",
@@ -615,7 +672,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 8.31
+   "rank": 8.1
   },
   {
    "id": "f8fc383e0534",
@@ -645,7 +702,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 73,
-   "rank": 8.14
+   "rank": 7.93
   },
   {
    "id": "44907ba12793",
@@ -673,7 +730,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 7.95
+   "rank": 7.74
   },
   {
    "id": "bd1d60af6784",
@@ -701,7 +758,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 7.9
+   "rank": 7.7
   },
   {
    "id": "c715bcf914ac",
@@ -731,7 +788,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 48,
-   "rank": 7.82
+   "rank": 7.62
   },
   {
    "id": "2d3848a0a4f0",
@@ -760,7 +817,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 7.4
+   "rank": 7.21
   },
   {
    "id": "9f32df5abe08",
@@ -788,7 +845,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 7.38
+   "rank": 7.2
   },
   {
    "id": "6b85d08470b5",
@@ -816,7 +873,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 7.38
+   "rank": 7.2
   },
   {
    "id": "9725b62cce33",
@@ -845,7 +902,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 7.09
+   "rank": 6.91
   },
   {
    "id": "f449cc3cda35",
@@ -873,7 +930,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 6.92
+   "rank": 6.74
   },
   {
    "id": "5e2a0e0c4758",
@@ -902,7 +959,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 6.71
+   "rank": 6.54
   },
   {
    "id": "96014d7f96e4",
@@ -930,7 +987,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 6.68
+   "rank": 6.51
   },
   {
    "id": "749f0c710a34",
@@ -960,7 +1017,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 6.53
+   "rank": 6.36
   },
   {
    "id": "96f8ebf52987",
@@ -989,7 +1046,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 70,
-   "rank": 6.2
+   "rank": 6.04
   },
   {
    "id": "55947fb90624",
@@ -1017,7 +1074,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 6.14
+   "rank": 5.98
   },
   {
    "id": "33379b2daa73",
@@ -1046,7 +1103,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 5.98
+   "rank": 5.83
   },
   {
    "id": "0d0c2ac81b6b",
@@ -1074,7 +1131,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 5.93
+   "rank": 5.78
   },
   {
    "id": "0d1260c3edc9",
@@ -1104,7 +1161,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 5.9
+   "rank": 5.75
   },
   {
    "id": "1b9aad97738f",
@@ -1136,7 +1193,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 82,
-   "rank": 5.72
+   "rank": 5.58
   },
   {
    "id": "be410157cba6",
@@ -1166,7 +1223,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 5.24
+   "rank": 5.1
   },
   {
    "id": "1c2776586959",
@@ -1194,7 +1251,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 5.22
+   "rank": 5.08
   },
   {
    "id": "d2f0e4455ff5",
@@ -1222,7 +1279,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 5.04
+   "rank": 4.92
   },
   {
    "id": "5b5954938d99",
@@ -1253,7 +1310,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 4.93
+   "rank": 4.8
   },
   {
    "id": "3c88ba8c7f75",
@@ -1282,7 +1339,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 71,
-   "rank": 4.83
+   "rank": 4.71
   },
   {
    "id": "ca3cbf3c7f66",
@@ -1312,7 +1369,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 4.81
+   "rank": 4.69
   },
   {
    "id": "44b3996e45e1",
@@ -1344,7 +1401,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 4.81
+   "rank": 4.69
   },
   {
    "id": "b791f8134f4c",
@@ -1372,7 +1429,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 4.73
+   "rank": 4.61
   },
   {
    "id": "a0ebe92b3004",
@@ -1404,7 +1461,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 4.72
+   "rank": 4.6
   },
   {
    "id": "4c8213ff892f",
@@ -1432,7 +1489,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 4.33
+   "rank": 4.22
   },
   {
    "id": "b19c52ee149d",
@@ -1460,7 +1517,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 4.31
+   "rank": 4.2
   },
   {
    "id": "a23de00f5fa4",
@@ -1489,7 +1546,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 4.31
+   "rank": 4.2
   },
   {
    "id": "0fe93f324048",
@@ -1524,7 +1581,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 4.28
+   "rank": 4.18
   },
   {
    "id": "cb6f6078fa4d",
@@ -1553,7 +1610,7 @@
    "social": false,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 49,
-   "rank": 4.0
+   "rank": 3.9
   },
   {
    "id": "c999a8f31bb8",
@@ -1583,7 +1640,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 55,
-   "rank": 3.99
+   "rank": 3.89
   },
   {
    "id": "31e00fe177b3",
@@ -1610,7 +1667,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 65,
-   "rank": 3.85
+   "rank": 3.75
   },
   {
    "id": "0f43b6326f74",
@@ -1639,7 +1696,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 3.82
+   "rank": 3.72
   },
   {
    "id": "0321c2a2e891",
@@ -1668,7 +1725,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 69,
-   "rank": 3.78
+   "rank": 3.68
   },
   {
    "id": "4c291d34da2f",
@@ -1696,7 +1753,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 44,
-   "rank": 3.68
+   "rank": 3.58
   },
   {
    "id": "a8d74abd0cbd",
@@ -1726,7 +1783,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 3.55
+   "rank": 3.46
   },
   {
    "id": "3b91febba686",
@@ -1755,7 +1812,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 3.44
+   "rank": 3.35
   },
   {
    "id": "2602ce9737e9",
@@ -1784,7 +1841,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 63,
-   "rank": 3.37
+   "rank": 3.28
   },
   {
    "id": "218daede779a",
@@ -1814,7 +1871,7 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 3.24
+   "rank": 3.16
   },
   {
    "id": "43e472b60f04",
@@ -1843,7 +1900,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 3.08
+   "rank": 3.01
   },
   {
    "id": "931a6320d4bf",
@@ -1872,7 +1929,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 46,
-   "rank": 2.99
+   "rank": 2.92
   },
   {
    "id": "4d6dbc1c7cc2",
@@ -1912,7 +1969,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 64,
-   "rank": 2.9
+   "rank": 2.83
   },
   {
    "id": "a7065f44818a",
@@ -1942,7 +1999,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 2.57
+   "rank": 2.5
   },
   {
    "id": "b2f5e99449a0",
@@ -1969,7 +2026,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 54,
-   "rank": 2.52
+   "rank": 2.45
   },
   {
    "id": "95ce6ec8e8a6",
@@ -1999,7 +2056,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 53,
-   "rank": 2.51
+   "rank": 2.45
   },
   {
    "id": "70ccc05725d9",
@@ -2028,7 +2085,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 2.45
+   "rank": 2.39
   },
   {
    "id": "4114fa36a410",
@@ -2056,7 +2113,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 2.44
+   "rank": 2.38
   },
   {
    "id": "13c68332a907",
@@ -2085,7 +2142,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 56,
-   "rank": 2.42
+   "rank": 2.36
   },
   {
    "id": "61b34d2d6f90",
@@ -2115,7 +2172,7 @@
    "social": false,
    "first_seen": "2026-12-29T02:53:14.508832+00:00",
    "importance": 49,
-   "rank": 2.27
+   "rank": 2.21
   },
   {
    "id": "310179f891f3",
@@ -2142,7 +2199,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 34,
-   "rank": 2.26
+   "rank": 2.2
   },
   {
    "id": "64bd300d53af",
@@ -2170,7 +2227,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 2.25
+   "rank": 2.2
   },
   {
    "id": "ab36b9542089",
@@ -2198,7 +2255,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 2.24
+   "rank": 2.18
   },
   {
    "id": "b29ff6f25bc3",
@@ -2226,7 +2283,7 @@
    "social": false,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 37,
-   "rank": 2.23
+   "rank": 2.18
   },
   {
    "id": "0ee57497d8ad",
@@ -2254,7 +2311,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 30,
-   "rank": 2.21
+   "rank": 2.15
   },
   {
    "id": "f0e03a4e3b8e",
@@ -2282,35 +2339,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 44,
-   "rank": 1.91
-  },
-  {
-   "id": "70a524b0f063",
-   "title": "«الإحصاء»: عدد سكان مصر قد يصل إلى 161 مليون نسمة بحلول 2052",
-   "link": "https://amwalalghad.com/2026/12/27/%d8%a7%d9%84%d8%a5%d8%ad%d8%b5%d8%a7%d8%a1-%d8%b9%d8%af%d8%af-%d8%b3%d9%83%d8%a7%d9%86-%d9%85%d8%b5%d8%b1-%d9%82%d8%af-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-161-%d9%85%d9%84%d9%8a%d9%88/",
-   "summary": "كشف الجهاز المركزي للتعبئة العامة والإحصاء عن توقعات وصول عدد سكان مصر إلى ما يتراوح بين 141 و161 مليون نسمة بحلول عام 2052، وفقاً للفرضيات المختلفة للإسقاطات السكانية التي أعدها… ظهرت المقالة «الإحصاء»: عدد سكان مصر قد يصل إلى 161 مليون نسمة بحلول 2052 أولاً على أموال الغد .",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
-   "topics": [
-    "Inflation"
-   ],
-   "published": "2026-12-27T20:07:52+00:00",
-   "sources": [
-    "Amwal Al Ghad"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 13.2,
-   "plausibility": 65,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (Amwal Al Ghad): +15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-27T20:06:31.610954+00:00",
-   "importance": 45,
-   "rank": 1.66
+   "rank": 1.86
   },
   {
    "id": "1de07f4bc92d",
@@ -2338,36 +2367,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 34,
-   "rank": 1.62
-  },
-  {
-   "id": "05688e1ce7a0",
-   "title": "الأطباء تحذر من قانون المنشآت الطبية: تراخيص الـ3 سنوات تهدد الاستثمار",
-   "link": "https://www.elbalad.news/7234216",
-   "summary": "أكد الدكتور أحمد عمر بحلس، عضو مجلس النقابة العامة للأطباء، أن مسودة مشروع قانون المنشآت الطبية لا تتضمن نسبة محددة للمنشآت الطبية الأجنبية بما يضمن إتاحة الفرصة أمام المنشآت المصرية لممارسة نشاطها دا صدى البلد : المصدر الأطباء تحذر من قانون المنشآت الطبية: تراخيص الـ3 سنوات تهدد الاستثمار",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Regulation",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-27T20:08:03+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 11.65,
-   "plausibility": 30,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-27T20:06:31.610954+00:00",
-   "importance": 41,
-   "rank": 1.47
+   "rank": 1.58
   },
   {
    "id": "190109628bd5",
@@ -2395,7 +2395,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 36,
-   "rank": 1.35
+   "rank": 1.32
   },
   {
    "id": "8d49e5e827a9",
@@ -2423,7 +2423,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 1.26
+   "rank": 1.23
   },
   {
    "id": "487097d2c1e2",
@@ -2451,35 +2451,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 1.07
-  },
-  {
-   "id": "dbdff96c35cf",
-   "title": "يوسف الحسيني يشيد بصاحب تريند «اليوسفي»: فيديو واحد عمل دعاية لمصر لا تقدر بملايين الدولارات",
-   "link": "https://www.elbalad.news/7234210",
-   "summary": "أشاد الإعلامي يوسف الحسيني بموقف بائع اليوسفي صاحب الفيديو المتداول على مواقع التواصل الاجتماعي، مؤكدًا أن م صدى البلد : المصدر يوسف الحسيني يشيد بصاحب تريند «اليوسفي»: فيديو واحد عمل دعاية لمصر لا تقدر بملايين الدولارات",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-27T20:06:14+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Unverified rumor",
-   "base": 6.55,
-   "plausibility": 10,
-   "why": [
-    "Unverified rumor: base 25",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-27T20:06:31.610954+00:00",
-   "importance": 26,
-   "rank": 0.82
+   "rank": 1.04
   }
  ]
 }

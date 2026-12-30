@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:55:17.787849+00:00",
+ "updated": "2026-12-30T04:58:18.255741+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 55,
+   "stories": 57,
    "evidence": [
     {
      "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
@@ -29,20 +29,20 @@
      "signal": "neutral"
     },
     {
+     "title": "Dollar perched near 22-month high ahead of Fed minutes",
+     "link": "https://www.msn.com/en-us/money/economy/dollar-perched-near-22-month-high-ahead-of-fed-minutes/ar-AA2kzVfY",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-29T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "111 مليون أميركي تحت ضغط الديون.. ورفع الفائدة يعمق الأزمة",
      "link": "https://www.skynewsarabia.com/business/1914330-111-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D9%86-%D9%88%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D8%B9%D9%85%D9%82-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9",
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-29T07:26:25+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "الأسهم السعودية 2027.. تقييمات منخفضة بمواجهة فائدة مرتفعة وتوقعات بنفط أرخص",
-     "link": "https://alborsanews.com/2026/12/29/2016811",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-28T21:33:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 111,
+   "stories": 114,
    "evidence": [
     {
      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
@@ -72,19 +72,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Dollar perched near 22-month high ahead of Fed minutes",
+     "link": "https://www.msn.com/en-us/money/economy/dollar-perched-near-22-month-high-ahead-of-fed-minutes/ar-AA2kzVfY",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-29T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "استقرار الأسهم الأمريكية وسط ترقب محضر الفيدرالى",
      "link": "https://alborsanews.com/2026/12/29/2016908",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-29T15:16:57+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "واشنطن تسيطر على نفط فنزويلا.. من المستفيد الحقيقي؟",
-     "link": "https://www.skynewsarabia.com/business/1914438-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B3%D9%8A%D8%B7%D8%B1-%D9%86%D9%81%D8%B7-%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-29T15:24:28+00:00",
      "signal": "neutral"
     }
    ]
@@ -124,7 +124,7 @@
     },
     {
      "title": "Carsten Brzeski on global economic growth, inflation and central bank policy",
-     "link": "https://www.msn.com/en-us/news/other/carsten-brzeski-on-global-economic-growth-inflation-and-central-bank-policy/vi-AA2kxiFE",
+     "link": "https://www.msn.com/en-us/money/economy/carsten-brzeski-on-global-economic-growth-inflation-and-central-bank-policy/vi-AA2kxiFE",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-29T04:07:40+00:00",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 130,
+   "stories": 132,
    "evidence": [
     {
      "title": "النفط يعاود الارتفاع مع تجدد المخاوف من اضطراب الإمدادات",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 57,
+   "stories": 56,
    "evidence": [
     {
      "title": "2027.. تعافٍ اقتصادى تحت ضغوط خارجية",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:20:11.454492+00:00",
+ "updated": "2026-12-30T12:17:06.392574+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 66,
+   "stories": 72,
    "evidence": [
+    {
+     "title": "Sterling slips as dollar firms ahead of Fed minutes",
+     "link": "https://www.msn.com/en-gb/money/economy/sterling-slips-as-dollar-firms-ahead-of-fed-minutes/ar-AA2kBNS0",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-30T03:30:45+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Gold Climbs as Dollar Consolidates Ahead of Fed Meeting Minutes",
      "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-29T23:49:43+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Euro yields hover near 1-month highs, capping inflation-scarred 2026",
-     "link": "https://finance.yahoo.com/economy/policy/articles/euro-yields-hover-near-1-104207877.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-30T02:42:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 124,
+   "stories": 125,
    "evidence": [
+    {
+     "title": "Sterling slips as dollar firms ahead of Fed minutes",
+     "link": "https://www.msn.com/en-gb/money/economy/sterling-slips-as-dollar-firms-ahead-of-fed-minutes/ar-AA2kBNS0",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-30T03:30:45+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "انخفاض أسهم كوريا الجنوبية لكنها تحقق مكاسب سنوية بنحو 23%",
      "link": "https://alborsanews.com/2026/12/30/2017026",
@@ -77,14 +85,6 @@
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-29T23:49:43+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Euro yields hover near 1-month highs, capping inflation-scarred 2026",
-     "link": "https://finance.yahoo.com/economy/policy/articles/euro-yields-hover-near-1-104207877.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-30T02:42:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Fed minutes to detail debate over inflation, longer-term economic changes",
+     "link": "https://www.msn.com/en-us/money/economy/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/ar-AA2kAMDF",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-30T03:02:55+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
      "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-29T19:49:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "All the Reasons the Dollar Kept Its Crown in 2026",
-     "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/all-the-reasons-the-dollar-kept-its-crown-in-2026",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T02:40:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 139,
+   "stories": 138,
    "evidence": [
     {
      "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 52,
+   "stories": 51,
    "evidence": [
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",

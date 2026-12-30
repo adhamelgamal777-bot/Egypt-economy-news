@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:43:04.603242+00:00",
+ "updated": "2026-12-30T22:43:45.599959+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 90,
+   "stories": 92,
    "evidence": [
+    {
+     "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
+     "link": "https://alborsanews.com/2026/12/31/2017211",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-30T22:17:24+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
      "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
@@ -21,28 +29,20 @@
      "signal": "bad"
     },
     {
-     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-     "link": "https://www.msn.com/en-us/news/other/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/ar-AA2kDaci",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-30T11:00:07+00:00",
-     "signal": "bad"
-    },
-    {
-     "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T16:51:28+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "ارتفاع عائد السندات الحكومية الكندية لأجل 10 سنوات",
-     "link": "https://alborsanews.com/2026/12/30/2017110",
+     "title": "وول ستريت 2026.. قطاع خدمات الاتصالات الأسوأ أداءً فى السوق الأمريكية",
+     "link": "https://alborsanews.com/2026/12/30/2017201",
      "source": "البورصة",
      "lang": "ar",
-     "published": "2026-12-30T14:12:36+00:00",
+     "published": "2026-12-30T21:47:08+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T22:16:28+00:00",
+     "signal": "bad"
     }
    ]
   },
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 126,
+   "stories": 120,
    "evidence": [
+    {
+     "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
+     "link": "https://alborsanews.com/2026/12/31/2017211",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-30T22:17:24+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
@@ -78,14 +86,6 @@
      "lang": "ar",
      "published": "2026-12-30T04:46:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "انخفاض أسهم كوريا الجنوبية لكنها تحقق مكاسب سنوية بنحو 23%",
-     "link": "https://alborsanews.com/2026/12/30/2017026",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-30T09:45:26+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 85,
-   "stories": 32,
+   "strength": 87,
+   "stories": 34,
    "evidence": [
     {
      "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
@@ -107,8 +107,16 @@
      "signal": "neutral"
     },
     {
+     "title": "وول ستريت 2026.. قطاع خدمات الاتصالات الأسوأ أداءً فى السوق الأمريكية",
+     "link": "https://alborsanews.com/2026/12/30/2017201",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-30T21:47:08+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-     "link": "https://www.msn.com/en-us/news/other/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/ar-AA2kDaci",
+     "link": "https://www.msn.com/en-us/money/economy/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/ar-AA2kDaci",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-30T11:00:07+00:00",
@@ -120,14 +128,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-30T14:12:36+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "محضر الفدرالي يكشف توجها لرفع الفائدة في 2027",
-     "link": "https://www.aljazeera.net/ebusiness/2026/12/30/%d9%85%d8%ad%d8%b6%d8%b1-%d8%a7%d9%84%d9%81%d8%af%d8%b1%d8%a7%d9%84%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d9%88%d8%ac%d9%87%d8%a7-%d9%84%d8%b1%d9%81%d8%b9-%d8%a7%d9%84%d9%81%d8%a7%d8%a6%d8%af%d8%a9",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-30T12:12:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -170,7 +170,7 @@
      "link": "https://www.msn.com/en-us/news/other/trump-s-tariffs-have-been-abject-failure-in-achieving-any-goals-experts/ar-AA2kC9X3",
      "source": "Al Jazeera",
      "lang": "en",
-     "published": "2026-12-30T06:27:00+00:00",
+     "published": "2026-12-30T06:26:40+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,8 +182,16 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 145,
+   "stories": 149,
    "evidence": [
+    {
+     "title": "النفط يتراجع بأكثر من 2.5% فى الختام مع ارتفاع المخزونات الأمريكية",
+     "link": "https://alborsanews.com/2026/12/31/2017212",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-30T22:10:24+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
@@ -206,14 +214,6 @@
      "source": "الجزيرة نت",
      "lang": "ar",
      "published": "2026-12-30T09:55:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T12:48:36+00:00",
      "signal": "neutral"
     }
    ]
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 21,
+   "stories": 22,
    "evidence": [
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",
@@ -287,19 +287,19 @@
      "signal": "neutral"
     },
     {
+     "title": "عيد الإمارات الـ 55.. احتفال بالمنجز ومسيرة للقبائل وختامها بـ «حصن الاتحاد»",
+     "link": "https://www.alkhaleej.ae/2026-12-31/الإمارات/أخبار-الدار/عيد-الإمارات-ال-55-احتفال-بالمنجز-ومسيرة-للقبائل-وختامها-ب-حصن-الاتحاد",
+     "source": "الخليج",
+     "lang": "ar",
+     "published": "2026-12-30T03:37:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion",
      "link": "https://www.msn.com/en-ae/money/news/dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billion/ar-AA2kCurX",
      "source": "Khaleej Times",
      "lang": "en",
      "published": "2026-12-30T07:09:13+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "UAE Sees Hydrocarbon GDP Rise 19% on Higher Output Next Year",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/uae-sees-hydrocarbon-gdp-rise-19-on-higher-oil-output-next-year",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T05:15:00+00:00",
      "signal": "neutral"
     }
    ]

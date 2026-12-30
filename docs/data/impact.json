@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T16:49:49.396297+00:00",
- "net": 0,
- "overall": "Overall, outside news is balanced for Egypt's economy.",
+ "updated": "2026-12-30T17:46:40.772899+00:00",
+ "net": -16,
+ "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,8 +10,16 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 75,
+   "stories": 78,
    "evidence": [
+    {
+     "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T16:51:28+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "ارتفاع عائد السندات الحكومية الكندية لأجل 10 سنوات",
      "link": "https://alborsanews.com/2026/12/30/2017110",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-30T07:35:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target",
-     "link": "https://finance.yahoo.com/economy/policy/articles/morgan-stanley-forecasts-three-federal-142400527.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-30T06:24:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 123,
+   "stories": 125,
    "evidence": [
+    {
+     "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T16:51:28+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "الإسترليني يتراجع مع صعود الدولار وسط ترقب محضر «الفيدرالي»",
      "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5358488-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A",
@@ -78,14 +86,6 @@
      "lang": "en",
      "published": "2026-12-29T21:10:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "World stocks, dollar steady ahead of Fed minutes",
-     "link": "https://www.msn.com/en-gb/money/economy/world-stocks-dollar-steady-ahead-of-fed-minutes/ar-AA2kC6tu",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-29T17:33:11+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 76,
-   "stories": 26,
+   "strength": 78,
+   "stories": 27,
    "evidence": [
     {
      "title": "ارتفاع عائد السندات الحكومية الكندية لأجل 10 سنوات",
@@ -179,11 +179,27 @@
    "channel": "Oil prices → Egypt's import bill and fuel subsidies",
    "region": "both",
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "direction": "negative",
+   "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
    "stories": 146,
    "evidence": [
+    {
+     "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T16:05:06+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T16:05:06+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
@@ -198,22 +214,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-30T12:48:36+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T12:48:36+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
-     "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-30T07:35:00+00:00",
      "signal": "neutral"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:58:18.255741+00:00",
+ "updated": "2026-12-30T05:55:21.443502+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 57,
+   "stories": 58,
    "evidence": [
     {
      "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
@@ -30,7 +30,7 @@
     },
     {
      "title": "Dollar perched near 22-month high ahead of Fed minutes",
-     "link": "https://www.msn.com/en-us/money/economy/dollar-perched-near-22-month-high-ahead-of-fed-minutes/ar-AA2kzVfY",
+     "link": "https://www.msn.com/en-us/money/economy/dollar-perched-near-22-month-high-ahead-of-fed-minutes/ar-AA2kzVja",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-29T16:00:00+00:00",
@@ -53,16 +53,8 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 114,
+   "stories": 113,
    "evidence": [
-    {
-     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T23:32:32+00:00",
-     "signal": "bad"
-    },
     {
      "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
      "link": "https://www.msn.com/en-us/money/economy/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes/ar-AA2kA0kt",
@@ -72,8 +64,16 @@
      "signal": "neutral"
     },
     {
+     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-29T19:49:00+00:00",
+     "signal": "bad"
+    },
+    {
      "title": "Dollar perched near 22-month high ahead of Fed minutes",
-     "link": "https://www.msn.com/en-us/money/economy/dollar-perched-near-22-month-high-ahead-of-fed-minutes/ar-AA2kzVfY",
+     "link": "https://www.msn.com/en-us/money/economy/dollar-perched-near-22-month-high-ahead-of-fed-minutes/ar-AA2kzVja",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-29T16:00:00+00:00",
@@ -111,7 +111,7 @@
      "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
      "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-29T23:32:32+00:00",
+     "published": "2026-12-29T19:49:00+00:00",
      "signal": "neutral"
     },
     {
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 52,
-   "stories": 12,
+   "strength": 50,
+   "stories": 11,
    "evidence": [
     {
      "title": "ثروات كوبا النفطية مقابل رفع العقوبات.. ماذا يريد ترامب من هافانا؟",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 132,
+   "stories": 129,
    "evidence": [
     {
      "title": "النفط يعاود الارتفاع مع تجدد المخاوف من اضطراب الإمدادات",

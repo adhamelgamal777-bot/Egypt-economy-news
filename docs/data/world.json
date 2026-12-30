@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:43:45.599959+00:00",
+ "updated": "2026-12-30T23:40:04.308941+00:00",
  "title": "World economy",
  "count": 326,
  "stories": [
@@ -25,7 +25,7 @@
    "base": 33.32,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 78,
-   "rank": 32.9
+   "rank": 32.02
   },
   {
    "id": "0a8813e195f1",
@@ -48,13 +48,13 @@
    "base": 32.3,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 77,
-   "rank": 29.83
+   "rank": 29.03
   },
   {
    "id": "71c07c181696",
    "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
    "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-   "summary": "Asian stocks were poised to decline after the latest Federal Reserve minutes signaled broad support for further interest-rate hikes, while the threat of Chinese retaliation against US chip export restrictions clouded the outlook for tech firms.",
+   "summary": "Asian stocks were poised to decline in holiday-thinned trading on the final day of the year after minutes of the Federal Reserve’s latest meeting signaled broad support for further interest-rate hikes.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
@@ -68,10 +68,10 @@
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 26.5,
+   "base": 27.96,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
-   "importance": 70,
-   "rank": 26.15
+   "importance": 72,
+   "rank": 26.86
   },
   {
    "id": "88713f41e378",
@@ -94,7 +94,7 @@
    "base": 32.3,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 77,
-   "rank": 23.02
+   "rank": 22.4
   },
   {
    "id": "62de1500fa2f",
@@ -118,7 +118,30 @@
    "base": 28.15,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 72,
-   "rank": 22.01
+   "rank": 21.42
+  },
+  {
+   "id": "2ed819813f6d",
+   "title": "US stocks slip after Fed minutes hint at further rate rises",
+   "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+   "summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+   "source": "Financial Times",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Stock markets"
+   ],
+   "published": "2026-12-30T21:14:13+00:00",
+   "sources": [
+    "Financial Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 22.75,
+   "first_seen": "2026-12-30T23:40:04.308941+00:00",
+   "importance": 64,
+   "rank": 21.21
   },
   {
    "id": "bfcf2a476fcd",
@@ -141,7 +164,7 @@
    "base": 25.25,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 68,
-   "rank": 21.31
+   "rank": 20.74
   },
   {
    "id": "3bd4e58a80b2",
@@ -163,7 +186,7 @@
    "base": 25.9,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 18.56
+   "rank": 18.07
   },
   {
    "id": "9479fcb5b986",
@@ -194,7 +217,7 @@
    "base": 20.25,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 60,
-   "rank": 18.18
+   "rank": 17.7
   },
   {
    "id": "bb9bc367a46c",
@@ -218,7 +241,7 @@
    "base": 33.22,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 78,
-   "rank": 17.0
+   "rank": 16.55
   },
   {
    "id": "cbb265421d99",
@@ -240,7 +263,7 @@
    "base": 22.91,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 65,
-   "rank": 16.85
+   "rank": 16.4
   },
   {
    "id": "d91ce45e099e",
@@ -262,7 +285,7 @@
    "base": 25.1,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 68,
-   "rank": 15.43
+   "rank": 15.02
   },
   {
    "id": "e9fbbf11dafc",
@@ -286,7 +309,7 @@
    "base": 24.46,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 67,
-   "rank": 15.26
+   "rank": 14.85
   },
   {
    "id": "c6763105d6cc",
@@ -308,7 +331,7 @@
    "base": 18.95,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 58,
-   "rank": 15.09
+   "rank": 14.68
   },
   {
    "id": "13f844da464a",
@@ -333,7 +356,7 @@
    "base": 21.57,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 62,
-   "rank": 14.9
+   "rank": 14.5
   },
   {
    "id": "a32c0eb0d2df",
@@ -356,7 +379,7 @@
    "base": 24.75,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 68,
-   "rank": 14.73
+   "rank": 14.34
   },
   {
    "id": "0d12db5b1d06",
@@ -381,7 +404,7 @@
    "base": 22.4,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 64,
-   "rank": 14.46
+   "rank": 14.08
   },
   {
    "id": "24f99a805bee",
@@ -404,7 +427,7 @@
    "base": 29.0,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 73,
-   "rank": 14.34
+   "rank": 13.96
   },
   {
    "id": "0ef411968290",
@@ -427,7 +450,7 @@
    "base": 18.3,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 56,
-   "rank": 13.35
+   "rank": 13.0
   },
   {
    "id": "6cf6e1c0d436",
@@ -450,7 +473,7 @@
    "base": 27.8,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 72,
-   "rank": 13.23
+   "rank": 12.88
   },
   {
    "id": "dd4432353b80",
@@ -473,7 +496,7 @@
    "base": 17.3,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 54,
-   "rank": 12.86
+   "rank": 12.51
   },
   {
    "id": "2aca88742506",
@@ -498,7 +521,7 @@
    "base": 28.22,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 72,
-   "rank": 12.56
+   "rank": 12.22
   },
   {
    "id": "578671f65b5a",
@@ -521,7 +544,7 @@
    "base": 26.5,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 12.53
+   "rank": 12.2
   },
   {
    "id": "289fa14320c5",
@@ -544,7 +567,7 @@
    "base": 23.58,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 66,
-   "rank": 12.07
+   "rank": 11.75
   },
   {
    "id": "b3be6730e459",
@@ -566,7 +589,7 @@
    "base": 26.5,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 70,
-   "rank": 11.94
+   "rank": 11.62
   },
   {
    "id": "4b7216650a91",
@@ -589,7 +612,7 @@
    "base": 24.8,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 68,
-   "rank": 11.85
+   "rank": 11.54
   },
   {
    "id": "551826a7e38a",
@@ -612,7 +635,7 @@
    "base": 17.75,
    "first_seen": "2026-12-30T16:49:49.396297+00:00",
    "importance": 55,
-   "rank": 11.67
+   "rank": 11.36
   },
   {
    "id": "96a5566f96b3",
@@ -635,7 +658,7 @@
    "base": 20.25,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 60,
-   "rank": 11.47
+   "rank": 11.16
   },
   {
    "id": "888e22c09cd5",
@@ -660,7 +683,7 @@
    "base": 26.5,
    "first_seen": "2026-12-30T02:01:28.898723+00:00",
    "importance": 70,
-   "rank": 11.41
+   "rank": 11.1
   },
   {
    "id": "83ab0a8f6ac8",
@@ -689,7 +712,7 @@
    "base": 25.3,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 68,
-   "rank": 11.26
+   "rank": 10.96
   },
   {
    "id": "1bbfc2823f3d",
@@ -713,7 +736,7 @@
    "base": 20.0,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 60,
-   "rank": 11.22
+   "rank": 10.92
   },
   {
    "id": "5a1188e68a52",
@@ -736,7 +759,7 @@
    "base": 18.7,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 57,
-   "rank": 11.21
+   "rank": 10.91
   },
   {
    "id": "2a4d2412c339",
@@ -761,7 +784,7 @@
    "base": 28.12,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 72,
-   "rank": 11.16
+   "rank": 10.86
   },
   {
    "id": "227901ad5168",
@@ -783,7 +806,7 @@
    "base": 15.25,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 50,
-   "rank": 11.14
+   "rank": 10.84
   },
   {
    "id": "6fd5aac03531",
@@ -806,7 +829,7 @@
    "base": 16.5,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 53,
-   "rank": 10.89
+   "rank": 10.6
   },
   {
    "id": "eeed34b0af2f",
@@ -829,7 +852,7 @@
    "base": 20.56,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 61,
-   "rank": 10.54
+   "rank": 10.26
   },
   {
    "id": "e90223cf3329",
@@ -851,7 +874,7 @@
    "base": 19.75,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 59,
-   "rank": 10.26
+   "rank": 9.98
   },
   {
    "id": "b96e5535b0f0",
@@ -873,7 +896,7 @@
    "base": 14.5,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 48,
-   "rank": 10.23
+   "rank": 9.96
   },
   {
    "id": "4e5d4158201e",
@@ -895,7 +918,7 @@
    "base": 13.45,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 46,
-   "rank": 10.2
+   "rank": 9.93
   },
   {
    "id": "619e9ff823e2",
@@ -918,7 +941,7 @@
    "base": 31.7,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 76,
-   "rank": 10.19
+   "rank": 9.92
   },
   {
    "id": "4d19ed6451ff",
@@ -941,7 +964,7 @@
    "base": 18.18,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 56,
-   "rank": 10.18
+   "rank": 9.91
   },
   {
    "id": "61ee0af8df58",
@@ -963,7 +986,7 @@
    "base": 15.25,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 50,
-   "rank": 9.89
+   "rank": 9.63
   },
   {
    "id": "af81a42d549f",
@@ -987,7 +1010,7 @@
    "base": 23.84,
    "first_seen": "2026-12-30T03:55:17.787849+00:00",
    "importance": 66,
-   "rank": 9.81
+   "rank": 9.55
   },
   {
    "id": "f7cd3aeb255c",
@@ -1011,7 +1034,7 @@
    "base": 21.82,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 63,
-   "rank": 9.71
+   "rank": 9.45
   },
   {
    "id": "b2eefc501cb5",
@@ -1035,7 +1058,7 @@
    "base": 23.38,
    "first_seen": "2026-12-30T02:54:07.219673+00:00",
    "importance": 65,
-   "rank": 9.63
+   "rank": 9.37
   },
   {
    "id": "814ec2d7c96c",
@@ -1057,7 +1080,7 @@
    "base": 19.35,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 59,
-   "rank": 9.32
+   "rank": 9.07
   },
   {
    "id": "5ce7dc6f7c69",
@@ -1079,7 +1102,7 @@
    "base": 15.25,
    "first_seen": "2026-12-30T05:55:21.443502+00:00",
    "importance": 50,
-   "rank": 9.01
+   "rank": 8.77
   },
   {
    "id": "ccb03a7cd399",
@@ -1101,7 +1124,7 @@
    "base": 14.0,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 47,
-   "rank": 8.97
+   "rank": 8.73
   },
   {
    "id": "3d3a69434421",
@@ -1124,7 +1147,7 @@
    "base": 17.5,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 8.85
+   "rank": 8.62
   },
   {
    "id": "a0834a55f555",
@@ -1147,7 +1170,7 @@
    "base": 17.75,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 55,
-   "rank": 8.78
+   "rank": 8.54
   },
   {
    "id": "345c566b48e9",
@@ -1170,7 +1193,7 @@
    "base": 20.2,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 60,
-   "rank": 8.32
+   "rank": 8.09
   },
   {
    "id": "0d3a29dfee12",
@@ -1192,7 +1215,7 @@
    "base": 18.3,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 56,
-   "rank": 8.31
+   "rank": 8.09
   },
   {
    "id": "d3816c1344df",
@@ -1214,7 +1237,7 @@
    "base": 14.35,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 48,
-   "rank": 8.29
+   "rank": 8.07
   },
   {
    "id": "a4df89b2a33d",
@@ -1237,7 +1260,7 @@
    "base": 19.52,
    "first_seen": "2026-12-30T02:54:07.219673+00:00",
    "importance": 59,
-   "rank": 8.04
+   "rank": 7.82
   },
   {
    "id": "00e90b4e1233",
@@ -1259,7 +1282,7 @@
    "base": 13.85,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 7.92
+   "rank": 7.71
   },
   {
    "id": "a536118bf229",
@@ -1281,7 +1304,7 @@
    "base": 11.5,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 41,
-   "rank": 7.8
+   "rank": 7.59
   },
   {
    "id": "2d1317e63248",
@@ -1303,7 +1326,7 @@
    "base": 18.95,
    "first_seen": "2026-12-29T15:51:55.304573+00:00",
    "importance": 58,
-   "rank": 7.76
+   "rank": 7.55
   },
   {
    "id": "200db97a6ce3",
@@ -1326,29 +1349,7 @@
    "base": 19.15,
    "first_seen": "2026-12-29T15:51:55.304573+00:00",
    "importance": 58,
-   "rank": 7.72
-  },
-  {
-   "id": "3c8fb6be936c",
-   "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
-   "summary": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Growth"
-   ],
-   "published": "2026-12-30T05:12:39+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-30T05:55:21.443502+00:00",
-   "importance": 44,
-   "rank": 7.69
+   "rank": 7.52
   },
   {
    "id": "ea35ddd35a8c",
@@ -1370,7 +1371,29 @@
    "base": 14.0,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 47,
-   "rank": 7.69
+   "rank": 7.49
+  },
+  {
+   "id": "3c8fb6be936c",
+   "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+   "summary": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Growth"
+   ],
+   "published": "2026-12-30T05:12:39+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-30T05:55:21.443502+00:00",
+   "importance": 44,
+   "rank": 7.48
   },
   {
    "id": "a7edb03464a5",
@@ -1392,7 +1415,7 @@
    "base": 13.9,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 47,
-   "rank": 7.58
+   "rank": 7.38
   },
   {
    "id": "9efcb0ee2832",
@@ -1414,7 +1437,7 @@
    "base": 13.0,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 45,
-   "rank": 7.35
+   "rank": 7.16
   },
   {
    "id": "9d1df0b347e1",
@@ -1436,7 +1459,7 @@
    "base": 14.0,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 47,
-   "rank": 7.26
+   "rank": 7.07
   },
   {
    "id": "958b05668bd4",
@@ -1460,7 +1483,7 @@
    "base": 21.82,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 63,
-   "rank": 7.13
+   "rank": 6.94
   },
   {
    "id": "0ee912bbc463",
@@ -1483,7 +1506,7 @@
    "base": 19.5,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 59,
-   "rank": 7.05
+   "rank": 6.86
   },
   {
    "id": "398acbc534f8",
@@ -1505,7 +1528,7 @@
    "base": 16.96,
    "first_seen": "2026-12-30T04:58:18.255741+00:00",
    "importance": 54,
-   "rank": 6.98
+   "rank": 6.8
   },
   {
    "id": "4eaabe5ed47f",
@@ -1527,7 +1550,7 @@
    "base": 14.0,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 47,
-   "rank": 6.93
+   "rank": 6.75
   },
   {
    "id": "1222d72f330a",
@@ -1550,7 +1573,7 @@
    "base": 14.0,
    "first_seen": "2026-12-30T04:58:18.255741+00:00",
    "importance": 47,
-   "rank": 6.92
+   "rank": 6.74
   },
   {
    "id": "2c1251fd0621",
@@ -1574,7 +1597,7 @@
    "base": 22.97,
    "first_seen": "2026-12-29T12:57:06.237715+00:00",
    "importance": 65,
-   "rank": 6.71
+   "rank": 6.53
   },
   {
    "id": "d28907a94d29",
@@ -1597,7 +1620,7 @@
    "base": 20.28,
    "first_seen": "2026-12-30T02:54:07.219673+00:00",
    "importance": 60,
-   "rank": 6.68
+   "rank": 6.5
   },
   {
    "id": "491b68e4c8a0",
@@ -1620,7 +1643,7 @@
    "base": 17.8,
    "first_seen": "2026-12-29T12:57:06.237715+00:00",
    "importance": 55,
-   "rank": 6.5
+   "rank": 6.33
   },
   {
    "id": "0153a7c564a6",
@@ -1644,7 +1667,7 @@
    "base": 18.37,
    "first_seen": "2026-12-29T10:54:26.347216+00:00",
    "importance": 57,
-   "rank": 6.44
+   "rank": 6.27
   },
   {
    "id": "efcca6c2619b",
@@ -1672,7 +1695,7 @@
    "base": 15.09,
    "first_seen": "2026-12-30T02:01:28.898723+00:00",
    "importance": 50,
-   "rank": 6.21
+   "rank": 6.05
   },
   {
    "id": "aabc499e2102",
@@ -1694,7 +1717,7 @@
    "base": 11.0,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 39,
-   "rank": 5.97
+   "rank": 5.81
   },
   {
    "id": "a6a7a36a4ba3",
@@ -1716,7 +1739,7 @@
    "base": 9.0,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 34,
-   "rank": 5.87
+   "rank": 5.71
   },
   {
    "id": "62a4b1701a00",
@@ -1738,7 +1761,7 @@
    "base": 18.95,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 58,
-   "rank": 5.86
+   "rank": 5.7
   },
   {
    "id": "8c6c3aca9ee7",
@@ -1760,7 +1783,7 @@
    "base": 12.75,
    "first_seen": "2026-12-30T04:58:18.255741+00:00",
    "importance": 44,
-   "rank": 5.8
+   "rank": 5.64
   },
   {
    "id": "684a65d93565",
@@ -1784,7 +1807,7 @@
    "base": 26.0,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 69,
-   "rank": 5.73
+   "rank": 5.58
   },
   {
    "id": "cbc116f60ba1",
@@ -1807,7 +1830,7 @@
    "base": 20.15,
    "first_seen": "2026-12-29T10:54:26.347216+00:00",
    "importance": 60,
-   "rank": 5.64
+   "rank": 5.49
   },
   {
    "id": "3acb02b1e0da",
@@ -1831,7 +1854,7 @@
    "base": 24.32,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 67,
-   "rank": 5.64
+   "rank": 5.48
   },
   {
    "id": "dd9d80dbd935",
@@ -1855,7 +1878,7 @@
    "base": 24.32,
    "first_seen": "2026-12-30T02:54:07.219673+00:00",
    "importance": 67,
-   "rank": 5.64
+   "rank": 5.48
   },
   {
    "id": "68a45e60d16f",
@@ -1877,7 +1900,7 @@
    "base": 20.3,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 60,
-   "rank": 5.48
+   "rank": 5.33
   },
   {
    "id": "7d71a019a74e",
@@ -1899,7 +1922,7 @@
    "base": 13.0,
    "first_seen": "2026-12-30T00:59:40.480878+00:00",
    "importance": 45,
-   "rank": 5.35
+   "rank": 5.21
   },
   {
    "id": "d778dda004a2",
@@ -1922,7 +1945,7 @@
    "base": 20.28,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 60,
-   "rank": 5.15
+   "rank": 5.02
   },
   {
    "id": "8c3295dbd3c0",
@@ -1945,7 +1968,7 @@
    "base": 15.5,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 51,
-   "rank": 5.15
+   "rank": 5.01
   },
   {
    "id": "03a8dfb43b84",
@@ -1968,7 +1991,7 @@
    "base": 15.25,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 50,
-   "rank": 5.08
+   "rank": 4.95
   },
   {
    "id": "173b9fb38765",
@@ -1991,7 +2014,7 @@
    "base": 17.65,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 55,
-   "rank": 4.82
+   "rank": 4.69
   },
   {
    "id": "20ce2b5042e4",
@@ -2013,7 +2036,7 @@
    "base": 8.4,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 32,
-   "rank": 4.75
+   "rank": 4.62
   },
   {
    "id": "344037bfda9a",
@@ -2036,7 +2059,7 @@
    "base": 19.62,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 59,
-   "rank": 4.74
+   "rank": 4.62
   },
   {
    "id": "bf88e6eac77e",
@@ -2058,7 +2081,7 @@
    "base": 11.5,
    "first_seen": "2026-12-30T05:55:21.443502+00:00",
    "importance": 41,
-   "rank": 4.73
+   "rank": 4.61
   },
   {
    "id": "75e06a949b84",
@@ -2081,7 +2104,7 @@
    "base": 20.3,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 60,
-   "rank": 4.7
+   "rank": 4.58
   },
   {
    "id": "da5029d1c1f8",
@@ -2105,7 +2128,7 @@
    "base": 19.0,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 58,
-   "rank": 4.69
+   "rank": 4.56
   },
   {
    "id": "63777a4fca8f",
@@ -2127,7 +2150,7 @@
    "base": 15.5,
    "first_seen": "2026-12-30T05:55:21.443502+00:00",
    "importance": 51,
-   "rank": 4.69
+   "rank": 4.56
   },
   {
    "id": "bd61042fb34c",
@@ -2149,7 +2172,7 @@
    "base": 12.75,
    "first_seen": "2026-12-29T12:57:06.237715+00:00",
    "importance": 44,
-   "rank": 4.68
+   "rank": 4.55
   },
   {
    "id": "cb2439deffbe",
@@ -2171,7 +2194,7 @@
    "base": 14.0,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 47,
-   "rank": 4.67
+   "rank": 4.54
   },
   {
    "id": "61174a5927cb",
@@ -2193,7 +2216,7 @@
    "base": 14.0,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 47,
-   "rank": 4.67
+   "rank": 4.54
   },
   {
    "id": "8c477b96c6ca",
@@ -2215,7 +2238,7 @@
    "base": 12.05,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 42,
-   "rank": 4.65
+   "rank": 4.52
   },
   {
    "id": "b571593e9468",
@@ -2238,29 +2261,7 @@
    "base": 22.12,
    "first_seen": "2026-12-29T02:53:14.508832+00:00",
    "importance": 63,
-   "rank": 4.65
-  },
-  {
-   "id": "5cc8dc0075ed",
-   "title": "US Stocks Open Lower Amid AI Chip Tension, US Strikes on Cuba",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-   "summary": "US stocks open slightly lower on Tuesday as investors continue to grapple with the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-29T13:41:04+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-29T14:00:21.684043+00:00",
-   "importance": 41,
-   "rank": 4.43
+   "rank": 4.52
   },
   {
    "id": "754976018388",
@@ -2288,72 +2289,26 @@
    "rank": 4.41
   },
   {
-   "id": "1378430de115",
-   "title": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-   "summary": "Wall Street traders left stocks wavering as bonds fell in the countdown to the release of minutes from the Federal Reserve’s December policy meeting that could bring clues on the outlook for interest rates.",
+   "id": "5cc8dc0075ed",
+   "title": "US Stocks Open Lower Amid AI Chip Tension, US Strikes on Cuba",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+   "summary": "US stocks open slightly lower on Tuesday as investors continue to grapple with the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
-    "Central banks",
     "Stock markets"
    ],
-   "published": "2026-12-28T22:17:00+00:00",
+   "published": "2026-12-29T13:41:04+00:00",
    "sources": [
     "Bloomberg"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 17.75,
-   "first_seen": "2026-12-29T14:54:07.724112+00:00",
-   "importance": 55,
-   "rank": 4.38
-  },
-  {
-   "id": "7f9033a0fa05",
-   "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
-   "link": "https://www.msn.com/en-ca/news/other/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/ar-AA2kxi5v",
-   "summary": "Dec 29 (Reuters) - US stock index futures inched lower on Tuesday as looming curbs on chip exports to China and geopolitical uncertainty stemming from US strikes on Cuba left investors uneasy, while ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-29T03:25:15+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-29T11:48:45.572539+00:00",
-   "importance": 50,
-   "rank": 4.37
-  },
-  {
-   "id": "a682d74f0e68",
-   "title": "فائض في الإنتاج ومسارات بديلة.. هل يتغلب النفط في 2027 على المخاطر الجيوسياسية؟",
-   "link": "https://www.aljazeera.net/ebusiness/2026/12/29/%d9%81%d8%a7%d8%a6%d8%b6-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d9%88%d9%85%d8%b3%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a8%d8%af%d9%8a%d9%84%d8%a9-%d9%87%d9%84-%d9%8a%d8%aa%d8%ba%d9%84%d8%a8",
-   "summary": "تتأرجح سوق النفط في 2027 بين فائض متوقع في المعروض وتراجع نمو الطلب على وقود النقل مع تحول الصين نحو الطاقة البديلة، وبين مخاطر جيوسياسية واستمرار إغلاق مضيق هرمز، تتباين سيناريوهات الأسعار.",
-   "source": "الجزيرة نت",
-   "lang": "ar",
-   "topics": [
-    "Trade & shipping",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-29T00:00:00+00:00",
-   "sources": [
-    "الجزيرة نت"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.82,
-   "first_seen": "2026-12-29T08:57:42.925757+00:00",
-   "importance": 53,
-   "rank": 4.36
+   "base": 11.5,
+   "first_seen": "2026-12-29T14:00:21.684043+00:00",
+   "importance": 41,
+   "rank": 4.31
   },
   {
    "id": "93bf0ce38e09",
@@ -2380,6 +2335,74 @@
    "rank": 4.31
   },
   {
+   "id": "1378430de115",
+   "title": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+   "summary": "Wall Street traders left stocks wavering as bonds fell in the countdown to the release of minutes from the Federal Reserve’s December policy meeting that could bring clues on the outlook for interest rates.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Stock markets"
+   ],
+   "published": "2026-12-28T22:17:00+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.75,
+   "first_seen": "2026-12-29T14:54:07.724112+00:00",
+   "importance": 55,
+   "rank": 4.26
+  },
+  {
+   "id": "7f9033a0fa05",
+   "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+   "link": "https://www.msn.com/en-ca/news/other/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/ar-AA2kxi5v",
+   "summary": "Dec 29 (Reuters) - US stock index futures inched lower on Tuesday as looming curbs on chip exports to China and geopolitical uncertainty stemming from US strikes on Cuba left investors uneasy, while ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-29T03:25:15+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-29T11:48:45.572539+00:00",
+   "importance": 50,
+   "rank": 4.25
+  },
+  {
+   "id": "a682d74f0e68",
+   "title": "فائض في الإنتاج ومسارات بديلة.. هل يتغلب النفط في 2027 على المخاطر الجيوسياسية؟",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/29/%d9%81%d8%a7%d8%a6%d8%b6-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d9%88%d9%85%d8%b3%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a8%d8%af%d9%8a%d9%84%d8%a9-%d9%87%d9%84-%d9%8a%d8%aa%d8%ba%d9%84%d8%a8",
+   "summary": "تتأرجح سوق النفط في 2027 بين فائض متوقع في المعروض وتراجع نمو الطلب على وقود النقل مع تحول الصين نحو الطاقة البديلة، وبين مخاطر جيوسياسية واستمرار إغلاق مضيق هرمز، تتباين سيناريوهات الأسعار.",
+   "source": "الجزيرة نت",
+   "lang": "ar",
+   "topics": [
+    "Trade & shipping",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-29T00:00:00+00:00",
+   "sources": [
+    "الجزيرة نت"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 16.82,
+   "first_seen": "2026-12-29T08:57:42.925757+00:00",
+   "importance": 53,
+   "rank": 4.25
+  },
+  {
    "id": "c3febfe4ff97",
    "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
    "link": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
@@ -2399,7 +2422,7 @@
    "base": 15.25,
    "first_seen": "2026-12-29T02:53:14.508832+00:00",
    "importance": 50,
-   "rank": 4.27
+   "rank": 4.15
   },
   {
    "id": "4012eabcca61",
@@ -2422,7 +2445,7 @@
    "base": 17.41,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 55,
-   "rank": 4.18
+   "rank": 4.06
   },
   {
    "id": "65f2828fc41d",
@@ -2497,31 +2520,7 @@
    "base": 22.97,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 65,
-   "rank": 3.78
-  },
-  {
-   "id": "46625066bc94",
-   "title": "أسعار الذهب تترقب إشارات 2027.. الدولار والفيدرالي يضغطان على «الأصفر» في الأسواق العالمية",
-   "link": "https://www.almasryalyoum.com/news/details/4453037",
-   "summary": "شهدت أسعار الذهب تحركات جديدة في ختام تعاملات اليوم الأربعاء 30 ديسمبر 2026، بالتزامن مع استمرار حالة الترقب في الأسواق العالمية لمسار السياسة النقدية الأمريكية خلال ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Central banks",
-    "Energy & commodities",
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-29T21:56:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.68,
-   "first_seen": "2026-12-30T18:53:31.675607+00:00",
-   "importance": 29,
-   "rank": 3.75
+   "rank": 3.68
   },
   {
    "id": "971e668afdb7",
@@ -2570,6 +2569,30 @@
    "rank": 3.66
   },
   {
+   "id": "46625066bc94",
+   "title": "أسعار الذهب تترقب إشارات 2027.. الدولار والفيدرالي يضغطان على «الأصفر» في الأسواق العالمية",
+   "link": "https://www.almasryalyoum.com/news/details/4453037",
+   "summary": "شهدت أسعار الذهب تحركات جديدة في ختام تعاملات اليوم الأربعاء 30 ديسمبر 2026، بالتزامن مع استمرار حالة الترقب في الأسواق العالمية لمسار السياسة النقدية الأمريكية خلال ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Energy & commodities",
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-29T21:56:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.68,
+   "first_seen": "2026-12-30T18:53:31.675607+00:00",
+   "importance": 29,
+   "rank": 3.65
+  },
+  {
    "id": "aeebd7a7a6ec",
    "title": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path",
    "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
@@ -2613,95 +2636,6 @@
    "base": 19.62,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 59,
-   "rank": 3.56
-  },
-  {
-   "id": "0321c2a2e891",
-   "title": "معلومات الوزراء: توقعات المؤسسات الدولية تشير لتراجع التضخم في مصر إلى 11.1% خلال 2027",
-   "link": "https://almalnews.com/2156851/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%AA%D8%B4%D9%8A%D8%B1-%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9/",
-   "summary": "أصدر مركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء، تقريرًا جديدًا بعنوان \"ملامح الأداء في عام 2026 وآفاق عام 2027\"، استعرض من خلاله أبرز تطورات الاقتصاد العالمي.",
-   "source": "المال",
-   "lang": "ar",
-   "topics": [
-    "World growth",
-    "Inflation"
-   ],
-   "published": "2026-12-28T01:14:00+00:00",
-   "sources": [
-    "المال"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 26.05,
-   "first_seen": "2026-12-28T10:03:17.287302+00:00",
-   "importance": 69,
-   "rank": 3.5
-  },
-  {
-   "id": "9321bc3e29ee",
-   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "link": "https://www.msn.com/en-us/money/markets/chinas-stock-market-is-headed-for-its-worst-year-since-2022-here-s-what-to-expect-in-2027/ar-AA2kyR7u",
-   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-29T15:23:27+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 8.6,
-   "first_seen": "2026-12-29T23:40:26.374424+00:00",
-   "importance": 32,
-   "rank": 3.48
-  },
-  {
-   "id": "037a396486c6",
-   "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-   "summary": "US stocks continued to drift lower on Tuesday as investors grappled with the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-29T13:41:04+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-29T17:48:00.188618+00:00",
-   "importance": 34,
-   "rank": 3.47
-  },
-  {
-   "id": "2d9681c4cb31",
-   "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-   "summary": "US stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-29T13:41:04+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-29T20:48:00.973207+00:00",
-   "importance": 34,
    "rank": 3.47
   },
   {
@@ -2729,6 +2663,95 @@
    "rank": 3.46
   },
   {
+   "id": "0321c2a2e891",
+   "title": "معلومات الوزراء: توقعات المؤسسات الدولية تشير لتراجع التضخم في مصر إلى 11.1% خلال 2027",
+   "link": "https://almalnews.com/2156851/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%AA%D8%B4%D9%8A%D8%B1-%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9/",
+   "summary": "أصدر مركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء، تقريرًا جديدًا بعنوان \"ملامح الأداء في عام 2026 وآفاق عام 2027\"، استعرض من خلاله أبرز تطورات الاقتصاد العالمي.",
+   "source": "المال",
+   "lang": "ar",
+   "topics": [
+    "World growth",
+    "Inflation"
+   ],
+   "published": "2026-12-28T01:14:00+00:00",
+   "sources": [
+    "المال"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 26.05,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 69,
+   "rank": 3.41
+  },
+  {
+   "id": "9321bc3e29ee",
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "link": "https://www.msn.com/en-us/money/markets/chinas-stock-market-is-headed-for-its-worst-year-since-2022-here-s-what-to-expect-in-2027/ar-AA2kyR7u",
+   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-29T15:23:27+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 8.6,
+   "first_seen": "2026-12-29T23:40:26.374424+00:00",
+   "importance": 32,
+   "rank": 3.39
+  },
+  {
+   "id": "037a396486c6",
+   "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+   "summary": "US stocks continued to drift lower on Tuesday as investors grappled with the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-29T13:41:04+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-29T17:48:00.188618+00:00",
+   "importance": 34,
+   "rank": 3.37
+  },
+  {
+   "id": "2d9681c4cb31",
+   "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+   "summary": "US stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-29T13:41:04+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-29T20:48:00.973207+00:00",
+   "importance": 34,
+   "rank": 3.37
+  },
+  {
    "id": "f04a9f76c1fd",
    "title": "Fed wins war of independence, but brickbats keep coming",
    "link": "https://www.msn.com/en-ae/money/news/fed-wins-war-of-independence-but-brickbats-keep-coming/ar-AA2kC4Lj",
@@ -2749,7 +2772,7 @@
    "base": 13.45,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 46,
-   "rank": 3.44
+   "rank": 3.35
   },
   {
    "id": "2975af50db48",
@@ -2775,118 +2798,7 @@
    "base": 16.6,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 53,
-   "rank": 3.42
-  },
-  {
-   "id": "b07ea40b2fd6",
-   "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
-   "summary": "Cuba’s economy has been crippled by decades of US sanctions and a recent oil embargo, but one country has helped cushion the blow: China.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-29T00:42:00+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-29T08:57:42.925757+00:00",
-   "importance": 44,
-   "rank": 3.37
-  },
-  {
-   "id": "ac42553ee617",
-   "title": "Three factors shaping money markets in 2027: Deborah Cunningham",
-   "link": "https://www.zawya.com/en/insights/three-factors-shaping-money-markets-in-2027-deborah-cunningham-3298620",
-   "summary": "The futures market projects that the Federal Reserve will further increase the lower limit of the federal funds target range ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-28T20:35:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-29T06:29:17.454459+00:00",
-   "importance": 48,
-   "rank": 3.37
-  },
-  {
-   "id": "43407cee9853",
-   "title": "Food, Agricultural Products Processing Industry in West China's Chongqing Nears 400 Billion Yuan in Total Output",
-   "link": "https://finance.yahoo.com/economy/articles/food-agricultural-products-processing-industry-074300508.html",
-   "summary": "The 2026 Chongqing Conference on High‑Quality Development of the Food and Agricultural Products Processing IndustryCHONGQING, China, Dec. 29, 2026 (GLOBE NEWSWIRE) -- The 2026 Chongqing Conference on ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-28T23:43:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.0,
-   "first_seen": "2026-12-29T08:57:42.925757+00:00",
-   "importance": 45,
-   "rank": 3.34
-  },
-  {
-   "id": "d7ce2ef8bdf9",
-   "title": "ارتفاع واردات اليابان من الخام الأمريكي بأكثر من 300%",
-   "link": "https://alborsanews.com/2026/12/28/2016519",
-   "summary": "ارتفعت واردات اليابان من النفط الخام للشهر الثاني على التوالي على أساس سنوي خلال نوفمبر، مدعومة بزيادة كبيرة في الشحنات الأمريكية التي تجاوزت أربعة أمثال مستواها السابق. وأظهرت بيانات وزارة التجارة اليابانية ارتفاع واردات الخام الشهر الماضي بنسبة 5.3% على أساس سنوي إلى نحو 2.56 مليون برميل يوميًا، وجاءت الزيادة الأبرز من الولايات المتحدة، حيث […] المقال ارتفاع واردات اليابان من الخام الأمريكي بأكث",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Trade & shipping",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T09:35:02+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 19.52,
-   "first_seen": "2026-12-28T10:03:17.287302+00:00",
-   "importance": 59,
-   "rank": 3.34
-  },
-  {
-   "id": "b2e203d1a810",
-   "title": "تراجع العقود الآجلة للأسهم الأميركية وسط مخاوف الرقائق والعوائد والتوترات الجيوسياسية",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5358085-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%A2%D8%AC%D9%84%D8%A9-%D9%84%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%A6%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA",
-   "summary": "تراجعت العقود الآجلة لمؤشرات الأسهم الأميركية بشكل طفيف، الثلاثاء، في ظل استمرار قلق المستثمرين من القيود المرتقبة على صادرات الرقائق الإلكترونية إلى الصين.",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-29T04:20:00+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-30T10:22:46.547618+00:00",
-   "importance": 40,
-   "rank": 3.34
+   "rank": 3.32
   },
   {
    "id": "36b0ea1fa4b9",
@@ -2935,95 +2847,115 @@
    "rank": 3.29
   },
   {
-   "id": "3494e6021db5",
-   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-   "link": "https://www.msn.com/en-us/news/other/trump-calls-the-fed-america-s-biggest-enemy-here-s-why-and-why-he-can-t-stop-rate-hikes/ar-AA2kuXZL",
-   "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any ...",
-   "source": "MarketWatch",
-   "lang": "en",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-28T02:06:26+00:00",
-   "sources": [
-    "Khaleej Times",
-    "MarketWatch"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 23.36,
-   "first_seen": "2026-12-28T10:57:00.291558+00:00",
-   "importance": 65,
-   "rank": 3.22
-  },
-  {
-   "id": "e4811414e9cf",
-   "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
-   "summary": "Crop futures tumbled as the prospect of new restrictions on China’s ability to access artificial intelligence chips raised concerns over American exports, and as US strikes on Cuba risked retaliation from other trade partners.",
+   "id": "b07ea40b2fd6",
+   "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
+   "summary": "Cuba’s economy has been crippled by decades of US sanctions and a recent oil embargo, but one country has helped cushion the blow: China.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
-    "Trade & shipping"
+    "Energy & commodities"
    ],
-   "published": "2026-12-28T16:47:16+00:00",
+   "published": "2026-12-29T00:42:00+00:00",
    "sources": [
     "Bloomberg"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-28T17:25:36.459627+00:00",
-   "importance": 50,
-   "rank": 3.21
+   "base": 12.75,
+   "first_seen": "2026-12-29T08:57:42.925757+00:00",
+   "importance": 44,
+   "rank": 3.28
   },
   {
-   "id": "906b73c88d64",
-   "title": "أسعار الذهب العالمية تتراجع والخسائر 13% خلال الربع الأخير",
-   "link": "https://almalnews.com/2156839/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-13-%D8%AE%D9%84%D8%A7%D9%84/",
-   "summary": "شهدت أسعار الذهب العالمية انخفاضا اليوم الإثنين إذ عزز استمرار التضخم في الولايات المتحدة التوقعات بإقدام مجلس الاحتياطي الفيدرالى على مواصلة رفع أسعار الفائدة ...",
-   "source": "المال",
-   "lang": "ar",
-   "topics": [
-    "Central banks",
-    "Inflation",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T00:41:00+00:00",
-   "sources": [
-    "المال"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 24.12,
-   "first_seen": "2026-12-28T09:03:22.700521+00:00",
-   "importance": 67,
-   "rank": 3.19
-  },
-  {
-   "id": "670d199aa884",
-   "title": "Trump called the Fed the ‘most dangerous enemy of the U.S.’ — then sent investors a stark warning",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trump-called-fed-most-dangerous-043300574.html",
-   "summary": "President Donald Trump declared on Sunday, Dec. 27, that the Federal Reserve, not China or Russia, is the country's biggest and most dangerous enemy. He accused the central bank of destroying American ...",
-   "source": "Yahoo Finance",
+   "id": "ac42553ee617",
+   "title": "Three factors shaping money markets in 2027: Deborah Cunningham",
+   "link": "https://www.zawya.com/en/insights/three-factors-shaping-money-markets-in-2027-deborah-cunningham-3298620",
+   "summary": "The futures market projects that the Federal Reserve will further increase the lower limit of the federal funds target range ...",
+   "source": "Zawya (LSEG)",
    "lang": "en",
    "topics": [
     "Central banks"
    ],
-   "published": "2026-12-28T15:59:00+00:00",
+   "published": "2026-12-28T20:35:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-29T06:29:17.454459+00:00",
+   "importance": 48,
+   "rank": 3.28
+  },
+  {
+   "id": "43407cee9853",
+   "title": "Food, Agricultural Products Processing Industry in West China's Chongqing Nears 400 Billion Yuan in Total Output",
+   "link": "https://finance.yahoo.com/economy/articles/food-agricultural-products-processing-industry-074300508.html",
+   "summary": "The 2026 Chongqing Conference on High‑Quality Development of the Food and Agricultural Products Processing IndustryCHONGQING, China, Dec. 29, 2026 (GLOBE NEWSWIRE) -- The 2026 Chongqing Conference on ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T23:43:00+00:00",
    "sources": [
     "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-29T05:01:40.297490+00:00",
-   "importance": 51,
-   "rank": 3.19
+   "base": 13.0,
+   "first_seen": "2026-12-29T08:57:42.925757+00:00",
+   "importance": 45,
+   "rank": 3.25
+  },
+  {
+   "id": "d7ce2ef8bdf9",
+   "title": "ارتفاع واردات اليابان من الخام الأمريكي بأكثر من 300%",
+   "link": "https://alborsanews.com/2026/12/28/2016519",
+   "summary": "ارتفعت واردات اليابان من النفط الخام للشهر الثاني على التوالي على أساس سنوي خلال نوفمبر، مدعومة بزيادة كبيرة في الشحنات الأمريكية التي تجاوزت أربعة أمثال مستواها السابق. وأظهرت بيانات وزارة التجارة اليابانية ارتفاع واردات الخام الشهر الماضي بنسبة 5.3% على أساس سنوي إلى نحو 2.56 مليون برميل يوميًا، وجاءت الزيادة الأبرز من الولايات المتحدة، حيث […] المقال ارتفاع واردات اليابان من الخام الأمريكي بأكث",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Trade & shipping",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T09:35:02+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 19.52,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 59,
+   "rank": 3.25
+  },
+  {
+   "id": "b2e203d1a810",
+   "title": "تراجع العقود الآجلة للأسهم الأميركية وسط مخاوف الرقائق والعوائد والتوترات الجيوسياسية",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5358085-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%A2%D8%AC%D9%84%D8%A9-%D9%84%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%A6%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA",
+   "summary": "تراجعت العقود الآجلة لمؤشرات الأسهم الأميركية بشكل طفيف، الثلاثاء، في ظل استمرار قلق المستثمرين من القيود المرتقبة على صادرات الرقائق الإلكترونية إلى الصين.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-29T04:20:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.35,
+   "first_seen": "2026-12-30T10:22:46.547618+00:00",
+   "importance": 40,
+   "rank": 3.25
   },
   {
    "id": "ddee19b30024",
@@ -3047,28 +2979,6 @@
    "first_seen": "2026-12-28T05:10:58.723083+00:00",
    "importance": 70,
    "rank": 3.19
-  },
-  {
-   "id": "3ea42f28e5aa",
-   "title": "Strategists Downplay Yen Intervention Risk Despite Weakness",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
-   "summary": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-29T02:14:44+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-29T02:53:14.508832+00:00",
-   "importance": 41,
-   "rank": 3.18
   },
   {
    "id": "42c55f5ada9a",
@@ -3141,25 +3051,48 @@
    "rank": 3.18
   },
   {
-   "id": "39c853f5bea0",
-   "title": "Trump wants lower interest rates. Wall Street is debating how high they’ll go.",
-   "link": "https://www.msn.com/en-us/money/general/trump-wants-lower-interest-rates-wall-street-is-debating-how-high-they-ll-go/ar-AA2kutk2",
-   "summary": "Economists disagree over how high the Federal Reserve will need to raise rates in 2027 and whether the economy can withstand them.",
-   "source": "Barron's",
+   "id": "3494e6021db5",
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "link": "https://www.msn.com/en-us/news/other/trump-calls-the-fed-america-s-biggest-enemy-here-s-why-and-why-he-can-t-stop-rate-hikes/ar-AA2kuXZL",
+   "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any ...",
+   "source": "MarketWatch",
    "lang": "en",
    "topics": [
     "Central banks"
    ],
-   "published": "2026-12-28T13:21:00+00:00",
+   "published": "2026-12-28T02:06:26+00:00",
    "sources": [
-    "Barron's"
+    "Khaleej Times",
+    "MarketWatch"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 16.4,
-   "first_seen": "2026-12-28T22:16:36.828414+00:00",
-   "importance": 53,
+   "base": 23.36,
+   "first_seen": "2026-12-28T10:57:00.291558+00:00",
+   "importance": 65,
+   "rank": 3.13
+  },
+  {
+   "id": "e4811414e9cf",
+   "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+   "summary": "Crop futures tumbled as the prospect of new restrictions on China’s ability to access artificial intelligence chips raised concerns over American exports, and as US strikes on Cuba risked retaliation from other trade partners.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-28T16:47:16+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-28T17:25:36.459627+00:00",
+   "importance": 50,
    "rank": 3.13
   },
   {
@@ -3210,6 +3143,74 @@
    "rank": 3.11
   },
   {
+   "id": "906b73c88d64",
+   "title": "أسعار الذهب العالمية تتراجع والخسائر 13% خلال الربع الأخير",
+   "link": "https://almalnews.com/2156839/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-13-%D8%AE%D9%84%D8%A7%D9%84/",
+   "summary": "شهدت أسعار الذهب العالمية انخفاضا اليوم الإثنين إذ عزز استمرار التضخم في الولايات المتحدة التوقعات بإقدام مجلس الاحتياطي الفيدرالى على مواصلة رفع أسعار الفائدة ...",
+   "source": "المال",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Inflation",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T00:41:00+00:00",
+   "sources": [
+    "المال"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 24.12,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 67,
+   "rank": 3.1
+  },
+  {
+   "id": "670d199aa884",
+   "title": "Trump called the Fed the ‘most dangerous enemy of the U.S.’ — then sent investors a stark warning",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-called-fed-most-dangerous-043300574.html",
+   "summary": "President Donald Trump declared on Sunday, Dec. 27, that the Federal Reserve, not China or Russia, is the country's biggest and most dangerous enemy. He accused the central bank of destroying American ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-28T15:59:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.5,
+   "first_seen": "2026-12-29T05:01:40.297490+00:00",
+   "importance": 51,
+   "rank": 3.1
+  },
+  {
+   "id": "3ea42f28e5aa",
+   "title": "Strategists Downplay Yen Intervention Risk Despite Weakness",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+   "summary": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-29T02:14:44+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.5,
+   "first_seen": "2026-12-29T02:53:14.508832+00:00",
+   "importance": 41,
+   "rank": 3.1
+  },
+  {
    "id": "aa85fbb6a7c2",
    "title": "أسعار الذهب فى السعودية تستقر وسط ترقب اتجاهات الفيدرالي الأمريكي",
    "link": "https://www.youm7.com/story/2026/12/26/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D8%AA%D8%AC%D8%A7%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A/7668628",
@@ -3256,26 +3257,25 @@
    "rank": 3.06
   },
   {
-   "id": "3c10d7dc6dd0",
-   "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-   "summary": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.",
-   "source": "Bloomberg",
+   "id": "39c853f5bea0",
+   "title": "Trump wants lower interest rates. Wall Street is debating how high they’ll go.",
+   "link": "https://www.msn.com/en-us/money/general/trump-wants-lower-interest-rates-wall-street-is-debating-how-high-they-ll-go/ar-AA2kutk2",
+   "summary": "Economists disagree over how high the Federal Reserve will need to raise rates in 2027 and whether the economy can withstand them.",
+   "source": "Barron's",
    "lang": "en",
    "topics": [
-    "Trade & shipping",
-    "Stock markets"
+    "Central banks"
    ],
-   "published": "2026-12-28T09:37:00+00:00",
+   "published": "2026-12-28T13:21:00+00:00",
    "sources": [
-    "Bloomberg"
+    "Barron's"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 17.75,
-   "first_seen": "2026-12-28T18:18:35.744701+00:00",
-   "importance": 55,
+   "base": 16.4,
+   "first_seen": "2026-12-28T22:16:36.828414+00:00",
+   "importance": 53,
    "rank": 3.04
   },
   {
@@ -3302,6 +3302,29 @@
    "rank": 3.03
   },
   {
+   "id": "3c10d7dc6dd0",
+   "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+   "summary": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping",
+    "Stock markets"
+   ],
+   "published": "2026-12-28T09:37:00+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.75,
+   "first_seen": "2026-12-28T18:18:35.744701+00:00",
+   "importance": 55,
+   "rank": 2.96
+  },
+  {
    "id": "85d98cf5cd47",
    "title": "محمد الشيمي: استمرار التوتر في مضيق هرمز يرفع أسعار الطاقة ويهدد الاقتصاد العالمي",
    "link": "https://www.almasryalyoum.com/news/details/4451303",
@@ -3322,56 +3345,7 @@
    "base": 22.38,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 64,
-   "rank": 3.02
-  },
-  {
-   "id": "3b36f5a1619c",
-   "title": "نهاية عصر السلع الصينية الرخيصة.. أوروبا نحو موجة تضخم جديدة",
-   "link": "https://www.skynewsarabia.com/business/1914191-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%B9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%AE%D9%8A%D8%B5%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%85%D9%88%D8%AC%D8%A9-%D8%AA%D8%B6%D8%AE%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-   "summary": "يواجه المستهلكون الأوروبيون احتمال ارتفاع أسعار السلع المستوردة من الصين، مع عودة تكاليف الواردات من ثاني أكبر اقتصاد في العالم إلى الارتفاع، في تحول قد ينهي سنوات من الأسعار المنخفضة التي ساعدت على احتواء التضخم في أنحاء القارة.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Inflation"
-   ],
-   "published": "2026-12-28T13:13:08+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-28T14:10:07.831394+00:00",
-   "importance": 51,
-   "rank": 2.95
-  },
-  {
-   "id": "04e9f6dbbe73",
-   "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-   "link": "https://www.msn.com/en-us/money/markets/from-the-jet-fuel-crunch-to-ai-frenzy-8-charts-that-defined-the-year-in-global-markets/ar-AA2kvRnZ",
-   "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T22:00:00+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [
-    {
-     "source": "CNBC",
-     "link": "https://www.msn.com/en-us/money/general/from-the-jet-fuel-crunch-to-ai-frenzy-8-charts-that-defined-the-year-in-global-markets/ar-AA2kvRnZ"
-    }
-   ],
-   "rumor": null,
-   "base": 12.05,
-   "first_seen": "2026-12-29T06:29:17.454459+00:00",
-   "importance": 42,
-   "rank": 2.95
+   "rank": 2.94
   },
   {
    "id": "37d003cdae89",
@@ -3396,51 +3370,6 @@
    "first_seen": "2026-12-25T18:11:06.958957+00:00",
    "importance": 67,
    "rank": 2.94
-  },
-  {
-   "id": "54fb11a5c1a5",
-   "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-   "link": "https://www.msn.com/en-us/money/economy/natural-gas-prices-tumble-on-mild-weather-outlook-as-cuba-shipping-risks-raise-supply-glut-fears/ar-AA2kujwy",
-   "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut ...",
-   "source": "MarketWatch",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T12:55:00+00:00",
-   "sources": [
-    "MarketWatch"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-28T23:20:33.687365+00:00",
-   "importance": 51,
-   "rank": 2.93
-  },
-  {
-   "id": "84349a9dca11",
-   "title": "USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12%",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-surges-30-172348753.html",
-   "summary": "A single report about a policy Beijing hasn't yet decided on sent rare earth stocks racing over the holidays. One small theme fund quietly rode the wave, and its hidden concentration could surprise ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-28T09:23:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.0,
-   "first_seen": "2026-12-28T18:18:35.744701+00:00",
-   "importance": 54,
-   "rank": 2.89
   },
   {
    "id": "ff08673760ea",
@@ -3489,26 +3418,76 @@
    "rank": 2.88
   },
   {
-   "id": "63d957ffe44d",
-   "title": "فول الصويا الأمريكي يهبط 2% بسبب مخاوف التجارة مع الصين",
-   "link": "https://alborsanews.com/2026/12/28/2016566",
-   "summary": "تراجعت عقود فول الصويا والذرة والقمح الآجلة في بورصة شيكاغو خلال تعاملات الإثنين، وسط مخاوف من تجدد التوترات التجارية بين الولايات المتحدة والصين، بعدما حذر الرئيس “دونالد ترامب” من تداعيات التشريع الأمريكي الخاص بتقييد صادرات رقائق الذكاء الاصطناعي المتقدمة على المشتريات الزراعية الصينية. ومع استئناف التداولات الإثنين بعد عطلة الجمعة، انخفض عقد فول الصويا الأكثر […] المقال فول الصويا الأمريكي يهب",
-   "source": "البورصة",
+   "id": "3b36f5a1619c",
+   "title": "نهاية عصر السلع الصينية الرخيصة.. أوروبا نحو موجة تضخم جديدة",
+   "link": "https://www.skynewsarabia.com/business/1914191-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%B9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%AE%D9%8A%D8%B5%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%85%D9%88%D8%AC%D8%A9-%D8%AA%D8%B6%D8%AE%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+   "summary": "يواجه المستهلكون الأوروبيون احتمال ارتفاع أسعار السلع المستوردة من الصين، مع عودة تكاليف الواردات من ثاني أكبر اقتصاد في العالم إلى الارتفاع، في تحول قد ينهي سنوات من الأسعار المنخفضة التي ساعدت على احتواء التضخم في أنحاء القارة.",
+   "source": "سكاي نيوز عربية",
    "lang": "ar",
    "topics": [
-    "Energy & commodities"
+    "Inflation"
    ],
-   "published": "2026-12-28T12:18:09+00:00",
+   "published": "2026-12-28T13:13:08+00:00",
    "sources": [
-    "البورصة"
+    "سكاي نيوز عربية"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "base": 15.55,
+   "first_seen": "2026-12-28T14:10:07.831394+00:00",
    "importance": 51,
    "rank": 2.87
+  },
+  {
+   "id": "04e9f6dbbe73",
+   "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+   "link": "https://www.msn.com/en-us/money/markets/from-the-jet-fuel-crunch-to-ai-frenzy-8-charts-that-defined-the-year-in-global-markets/ar-AA2kvRnZ",
+   "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T22:00:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "CNBC",
+     "link": "https://www.msn.com/en-us/money/general/from-the-jet-fuel-crunch-to-ai-frenzy-8-charts-that-defined-the-year-in-global-markets/ar-AA2kvRnZ"
+    }
+   ],
+   "rumor": null,
+   "base": 12.05,
+   "first_seen": "2026-12-29T06:29:17.454459+00:00",
+   "importance": 42,
+   "rank": 2.87
+  },
+  {
+   "id": "54fb11a5c1a5",
+   "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+   "link": "https://www.msn.com/en-us/money/economy/natural-gas-prices-tumble-on-mild-weather-outlook-as-cuba-shipping-risks-raise-supply-glut-fears/ar-AA2kujwy",
+   "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut ...",
+   "source": "MarketWatch",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T12:55:00+00:00",
+   "sources": [
+    "MarketWatch"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-28T23:20:33.687365+00:00",
+   "importance": 51,
+   "rank": 2.85
   },
   {
    "id": "d7fe5a288316",
@@ -3535,6 +3514,28 @@
    "rank": 2.82
   },
   {
+   "id": "84349a9dca11",
+   "title": "USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12%",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-surges-30-172348753.html",
+   "summary": "A single report about a policy Beijing hasn't yet decided on sent rare earth stocks racing over the holidays. One small theme fund quietly rode the wave, and its hidden concentration could surprise ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T09:23:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-28T18:18:35.744701+00:00",
+   "importance": 54,
+   "rank": 2.81
+  },
+  {
    "id": "117a5832a259",
    "title": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
    "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video",
@@ -3557,50 +3558,26 @@
    "rank": 2.81
   },
   {
-   "id": "ae74d99b8280",
-   "title": "Dollar stands strong, yen stays weak after US strikes on Cuba",
-   "link": "https://www.msn.com/en-gb/news/other/dollar-stands-strong-yen-stays-weak-after-us-strikes-on-cuba/ar-AA2kvJVb",
-   "summary": "By Rocky Swift TOKYO, Dec 29 (Reuters) - The dollar held firm and the yen languished near a five-month low on Tuesday after US strikes on Cuba added to geopolitical tensions. The greenback stayed near ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-28T15:59:00+00:00",
-   "sources": [
-    "CNBC",
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.4,
-   "first_seen": "2026-12-29T05:01:40.297490+00:00",
-   "importance": 46,
-   "rank": 2.76
-  },
-  {
-   "id": "4a3296d749f8",
-   "title": "تراجع عوائد السندات الأمريكية بشكل طفيف وسط هدوء التداولات",
-   "link": "https://alborsanews.com/2026/12/28/2016595",
-   "summary": "تراجعت عوائد السندات الأمريكية بشكل طفيف خلال تعاملات اليوم الإثنين، عقب العودة من عطلة عيد الميلاد، وسط ترقب الأسواق مزادات وزارة الخزانة ومحضر الاجتماع الأخير لمجلس الاحتياطي الفيدرالي. وتشهد الأسواق الأمريكية أسبوعًا هادئًا نسبيًا على صعيد البيانات الاقتصادية، فيما من المقرر أن تنهي سوق السندات تعاملاتها مبكرًا يوم الخميس، وتواصل إغلاقها الجمعة، بمناسبة عطلة رأس […] المقال تراجع عوائد السندات ا",
+   "id": "63d957ffe44d",
+   "title": "فول الصويا الأمريكي يهبط 2% بسبب مخاوف التجارة مع الصين",
+   "link": "https://alborsanews.com/2026/12/28/2016566",
+   "summary": "تراجعت عقود فول الصويا والذرة والقمح الآجلة في بورصة شيكاغو خلال تعاملات الإثنين، وسط مخاوف من تجدد التوترات التجارية بين الولايات المتحدة والصين، بعدما حذر الرئيس “دونالد ترامب” من تداعيات التشريع الأمريكي الخاص بتقييد صادرات رقائق الذكاء الاصطناعي المتقدمة على المشتريات الزراعية الصينية. ومع استئناف التداولات الإثنين بعد عطلة الجمعة، انخفض عقد فول الصويا الأكثر […] المقال فول الصويا الأمريكي يهب",
    "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "Central banks",
-    "Bonds & currencies"
+    "Energy & commodities"
    ],
-   "published": "2026-12-28T13:26:58+00:00",
+   "published": "2026-12-28T12:18:09+00:00",
    "sources": [
     "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-28T14:10:07.831394+00:00",
-   "importance": 48,
-   "rank": 2.74
+   "base": 15.5,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 51,
+   "rank": 2.79
   },
   {
    "id": "cd0ca6871cfd",
@@ -3624,28 +3601,6 @@
    "first_seen": "2026-12-26T08:46:18.038705+00:00",
    "importance": 65,
    "rank": 2.74
-  },
-  {
-   "id": "15169fceef14",
-   "title": "تراجع أسعار النحاس في بورصة لندن تحت ضغط الدولار",
-   "link": "https://alborsanews.com/2026/12/29/2016861",
-   "summary": "تراجعت أسعار النحاس في بورصة لندن للمعادن خلال تعاملات اليوم الثلاثاء، في ظل قوة الدولار، فيما حدّ شح المعروض في الصين، أكبر مستهلك للمعدن، من تفاقم خسائر الأسعار. واستقرت علاوة سعر النحاس المستورد في ميناء يانغشان -التي تعكس مستوى الطلب الصيني على الواردات- عند 525 دولارًا للطن، وهو أعلى مستوى على الإطلاق. فيما ظل مؤشر […] المقال تراجع أسعار النحاس في بورصة لندن تحت ضغط الدولار تم كتابته في جريدة",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-29T12:01:44+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.45,
-   "first_seen": "2026-12-29T12:57:06.237715+00:00",
-   "importance": 29,
-   "rank": 2.73
   },
   {
    "id": "b52f8c19b311",
@@ -3695,16 +3650,40 @@
    "rank": 2.7
   },
   {
-   "id": "4114fa36a410",
-   "title": "أويدا يحث البنوك اليابانية على تعزيز الحماية من الهجمات السيبرانية",
-   "link": "https://alborsanews.com/2026/12/28/2016571",
-   "summary": "حث محافظ بنك اليابان “كازو أويدا” قادة البنوك في مختلف أنحاء البلاد على تكثيف جهودهم لمواجهة المخاطر السيبرانية المتزايدة، في ظل تنامي المخاوف بشأن الثغرات الأمنية داخل النظام المصرفي، وفقًا لمصادر مطلعة لوكالة “بلومبرج”. وذكرت المصادر أن “أويدا” أعرب عن قلقه من مخاطر الهجمات السيبرانية في اجتماع مع قادة البنوك عُقد في منتصف نوفمبر الماضي، […] المقال أويدا يحث البنوك اليابانية على تعزيز الحماية من",
+   "id": "ae74d99b8280",
+   "title": "Dollar stands strong, yen stays weak after US strikes on Cuba",
+   "link": "https://www.msn.com/en-gb/news/other/dollar-stands-strong-yen-stays-weak-after-us-strikes-on-cuba/ar-AA2kvJVb",
+   "summary": "By Rocky Swift TOKYO, Dec 29 (Reuters) - The dollar held firm and the yen languished near a five-month low on Tuesday after US strikes on Cuba added to geopolitical tensions. The greenback stayed near ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T15:59:00+00:00",
+   "sources": [
+    "CNBC",
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.4,
+   "first_seen": "2026-12-29T05:01:40.297490+00:00",
+   "importance": 46,
+   "rank": 2.68
+  },
+  {
+   "id": "4a3296d749f8",
+   "title": "تراجع عوائد السندات الأمريكية بشكل طفيف وسط هدوء التداولات",
+   "link": "https://alborsanews.com/2026/12/28/2016595",
+   "summary": "تراجعت عوائد السندات الأمريكية بشكل طفيف خلال تعاملات اليوم الإثنين، عقب العودة من عطلة عيد الميلاد، وسط ترقب الأسواق مزادات وزارة الخزانة ومحضر الاجتماع الأخير لمجلس الاحتياطي الفيدرالي. وتشهد الأسواق الأمريكية أسبوعًا هادئًا نسبيًا على صعيد البيانات الاقتصادية، فيما من المقرر أن تنهي سوق السندات تعاملاتها مبكرًا يوم الخميس، وتواصل إغلاقها الجمعة، بمناسبة عطلة رأس […] المقال تراجع عوائد السندات ا",
    "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "Central banks"
+    "Central banks",
+    "Bonds & currencies"
    ],
-   "published": "2026-12-28T12:38:41+00:00",
+   "published": "2026-12-28T13:26:58+00:00",
    "sources": [
     "البورصة"
    ],
@@ -3712,56 +3691,31 @@
    "also": [],
    "rumor": null,
    "base": 14.35,
-   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "first_seen": "2026-12-28T14:10:07.831394+00:00",
    "importance": 48,
-   "rank": 2.68
-  },
-  {
-   "id": "50246dfba560",
-   "title": "Dollar gains before Fed meeting minutes",
-   "link": "https://www.msn.com/en-us/news/other/dollar-gains-before-fed-meeting-minutes/ar-AA2kCQug",
-   "summary": "By Karen Brettell NEW YORK, Dec 30 (Reuters) - The US dollar reached a 22-month high against the euro on Wednesday before the Federal Reserve is due to release the minutes from its last policy meeting ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-27T22:33:00+00:00",
-   "sources": [
-    "Reuters",
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 21.5,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 62,
    "rank": 2.67
   },
   {
-   "id": "96b5dd2afabe",
-   "title": "واردات اليابان من النفط الأميركي تقفز 318 بالمئة خلال نوفمبر",
-   "link": "https://www.skynewsarabia.com/business/1914162-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%AA%D9%82%D9%81%D8%B2-318-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
-   "summary": "ارتفعت واردات اليابان من النفط الخام بنسبة 5.3 بالمئة على أساس سنوي خلال نوفمبر، لتصل إلى نحو 2.56 مليون برميل يوميا، مسجلة زيادة للشهر الثاني على التوالي، مدعومة بقفزة كبيرة في الشحنات القادمة من الولايات المتحدة.",
-   "source": "سكاي نيوز عربية",
+   "id": "15169fceef14",
+   "title": "تراجع أسعار النحاس في بورصة لندن تحت ضغط الدولار",
+   "link": "https://alborsanews.com/2026/12/29/2016861",
+   "summary": "تراجعت أسعار النحاس في بورصة لندن للمعادن خلال تعاملات اليوم الثلاثاء، في ظل قوة الدولار، فيما حدّ شح المعروض في الصين، أكبر مستهلك للمعدن، من تفاقم خسائر الأسعار. واستقرت علاوة سعر النحاس المستورد في ميناء يانغشان -التي تعكس مستوى الطلب الصيني على الواردات- عند 525 دولارًا للطن، وهو أعلى مستوى على الإطلاق. فيما ظل مؤشر […] المقال تراجع أسعار النحاس في بورصة لندن تحت ضغط الدولار تم كتابته في جريدة",
+   "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "Trade & shipping",
-    "Energy & commodities"
+    "Bonds & currencies"
    ],
-   "published": "2026-12-28T10:37:40+00:00",
+   "published": "2026-12-29T12:01:44+00:00",
    "sources": [
-    "سكاي نيوز عربية"
+    "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.03,
-   "first_seen": "2026-12-28T10:57:00.291558+00:00",
-   "importance": 49,
-   "rank": 2.65
+   "base": 7.45,
+   "first_seen": "2026-12-29T12:57:06.237715+00:00",
+   "importance": 29,
+   "rank": 2.66
   },
   {
    "id": "c4ef0ae28c8a",
@@ -3811,61 +3765,16 @@
    "rank": 2.62
   },
   {
-   "id": "10e684437501",
-   "title": "آي صاغة: الذهب في مصر أعلى من قيمته النظرية بـ3% رغم هبوط الأوقية 1.1%",
-   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/28/3100559/%D8%A2%D9%8A-%D8%B5%D8%A7%D8%BA%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D9%86-%D9%82%D9%8A%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A8%D9%803-%D8%B1%D8%BA%D9%85-%D9%87%D8%A8%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%88%D9%82%D9%8A%D8%A9-1-1-",
-   "summary": "استقرت أسعار الذهب في مصر خلال بداية تعاملات الاثنين 28 ديسمبر 2026 رغم تراجع أسعار المعدن الأصفر في الأسواق العالمية مع افتتاح التداولات تحت ضغط صعود الدولار | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities",
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-28T05:16:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.0,
-   "first_seen": "2026-12-28T22:16:36.828414+00:00",
-   "importance": 54,
-   "rank": 2.57
-  },
-  {
-   "id": "d582041fc2f0",
-   "title": "المعادن النادرة سلاح الصين.. واليابان تستعد لسيناريو تايوان",
-   "link": "https://www.skynewsarabia.com/business/1914102-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86",
-   "summary": "قد تجد اليابان نفسها مضطرة إلى تقنين إمدادات المعادن النادرة وتخصيصها للشركات والصناعات ذات الأولوية، إذا استمرت القيود الصينية على الصادرات، في سيناريو قد يتحول إلى أزمة اقتصادية وطنية، مع مخاطر أكبر في حال اندلاع أزمة حول تايوان.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-28T08:00:57+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-28T09:03:22.700521+00:00",
-   "importance": 51,
-   "rank": 2.54
-  },
-  {
-   "id": "7f226afff740",
-   "title": "ارتفاع الدولار مع تصاعد المخاطر الجيوسياسية",
-   "link": "https://alborsanews.com/2026/12/28/2016550",
-   "summary": "ارتفع الدولار أمام العملات الرئيسية مع تصاعد المخاوف المرتبطة بقيود تصدير رقائق الذكاء الاصطناعي إلى الصين والضربة العسكرية الأمريكية على كوبا، في حين يقترب الين من مستويات تثير احتمالات تدخل السلطات لدعمه. وخلال تعاملات الإثنين، صعد مؤشر الدولار، الذي يقيس أداء العملة الأمريكية أمام سلة من ست عملات رئيسية، بنسبة 0.30% عند 106.37 نقطة، بعدما […] المقال ارتفاع الدولار مع تصاعد المخاطر الجيوسياسية ت",
+   "id": "4114fa36a410",
+   "title": "أويدا يحث البنوك اليابانية على تعزيز الحماية من الهجمات السيبرانية",
+   "link": "https://alborsanews.com/2026/12/28/2016571",
+   "summary": "حث محافظ بنك اليابان “كازو أويدا” قادة البنوك في مختلف أنحاء البلاد على تكثيف جهودهم لمواجهة المخاطر السيبرانية المتزايدة، في ظل تنامي المخاوف بشأن الثغرات الأمنية داخل النظام المصرفي، وفقًا لمصادر مطلعة لوكالة “بلومبرج”. وذكرت المصادر أن “أويدا” أعرب عن قلقه من مخاطر الهجمات السيبرانية في اجتماع مع قادة البنوك عُقد في منتصف نوفمبر الماضي، […] المقال أويدا يحث البنوك اليابانية على تعزيز الحماية من",
    "source": "البورصة",
    "lang": "ar",
    "topics": [
-    "Bonds & currencies"
+    "Central banks"
    ],
-   "published": "2026-12-28T10:45:01+00:00",
+   "published": "2026-12-28T12:38:41+00:00",
    "sources": [
     "البورصة"
    ],
@@ -3873,54 +3782,56 @@
    "also": [],
    "rumor": null,
    "base": 14.35,
-   "first_seen": "2026-12-28T10:57:00.291558+00:00",
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 48,
-   "rank": 2.54
+   "rank": 2.61
   },
   {
-   "id": "947156593965",
-   "title": "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab’s Colin Martin Favors Bonds In 2027",
-   "link": "https://finance.yahoo.com/markets/options/articles/robin-brooks-sees-limited-treasury-061513118.html",
-   "summary": "Robin Brooks cited easing oil prices, restored credibility of the Fed Chair Kevin Warsh, and France’s debt crisis as factors reducing the risk of a spike in long-term U.S. Treasury yields following a ...",
-   "source": "Yahoo Finance",
+   "id": "50246dfba560",
+   "title": "Dollar gains before Fed meeting minutes",
+   "link": "https://www.msn.com/en-us/news/other/dollar-gains-before-fed-meeting-minutes/ar-AA2kCQug",
+   "summary": "By Karen Brettell NEW YORK, Dec 30 (Reuters) - The US dollar reached a 22-month high against the euro on Wednesday before the Federal Reserve is due to release the minutes from its last policy meeting ...",
+   "source": "Reuters",
    "lang": "en",
    "topics": [
     "Central banks",
-    "Energy & commodities"
+    "Bonds & currencies"
    ],
-   "published": "2026-12-27T22:15:00+00:00",
+   "published": "2026-12-27T22:33:00+00:00",
    "sources": [
+    "Reuters",
     "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 20.5,
-   "first_seen": "2026-12-28T08:00:46.246599+00:00",
-   "importance": 61,
-   "rank": 2.53
+   "base": 21.5,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 62,
+   "rank": 2.6
   },
   {
-   "id": "91d38dc7a63c",
-   "title": "Dollar pauses after rally as investors take Cuba strike in stride",
-   "link": "https://www.cnbc.com/2026/12/29/dollar-price-today-euro-federal-reserve.html",
-   "summary": "The dollar stood strong and the yen languished near five-month lows Tuesday as U.S. strikes on Cuba added to geopolitical tensions that have supported demand for safe-haven assets.",
-   "source": "CNBC",
-   "lang": "en",
+   "id": "96b5dd2afabe",
+   "title": "واردات اليابان من النفط الأميركي تقفز 318 بالمئة خلال نوفمبر",
+   "link": "https://www.skynewsarabia.com/business/1914162-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%AA%D9%82%D9%81%D8%B2-318-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
+   "summary": "ارتفعت واردات اليابان من النفط الخام بنسبة 5.3 بالمئة على أساس سنوي خلال نوفمبر، لتصل إلى نحو 2.56 مليون برميل يوميا، مسجلة زيادة للشهر الثاني على التوالي، مدعومة بقفزة كبيرة في الشحنات القادمة من الولايات المتحدة.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
    "topics": [
-    "Bonds & currencies"
+    "Trade & shipping",
+    "Energy & commodities"
    ],
-   "published": "2026-12-28T20:06:00+00:00",
+   "published": "2026-12-28T10:37:40+00:00",
    "sources": [
-    "CNBC"
+    "سكاي نيوز عربية"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-29T14:54:07.724112+00:00",
-   "importance": 39,
-   "rank": 2.53
+   "base": 15.03,
+   "first_seen": "2026-12-28T10:57:00.291558+00:00",
+   "importance": 49,
+   "rank": 2.58
   },
   {
    "id": "2777ef5ae6a6",
@@ -3968,6 +3879,118 @@
    "rank": 2.51
   },
   {
+   "id": "10e684437501",
+   "title": "آي صاغة: الذهب في مصر أعلى من قيمته النظرية بـ3% رغم هبوط الأوقية 1.1%",
+   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/28/3100559/%D8%A2%D9%8A-%D8%B5%D8%A7%D8%BA%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D9%86-%D9%82%D9%8A%D9%85%D8%AA%D9%87-%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A8%D9%803-%D8%B1%D8%BA%D9%85-%D9%87%D8%A8%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%88%D9%82%D9%8A%D8%A9-1-1-",
+   "summary": "استقرت أسعار الذهب في مصر خلال بداية تعاملات الاثنين 28 ديسمبر 2026 رغم تراجع أسعار المعدن الأصفر في الأسواق العالمية مع افتتاح التداولات تحت ضغط صعود الدولار | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities",
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T05:16:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-28T22:16:36.828414+00:00",
+   "importance": 54,
+   "rank": 2.5
+  },
+  {
+   "id": "d582041fc2f0",
+   "title": "المعادن النادرة سلاح الصين.. واليابان تستعد لسيناريو تايوان",
+   "link": "https://www.skynewsarabia.com/business/1914102-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86",
+   "summary": "قد تجد اليابان نفسها مضطرة إلى تقنين إمدادات المعادن النادرة وتخصيصها للشركات والصناعات ذات الأولوية، إذا استمرت القيود الصينية على الصادرات، في سيناريو قد يتحول إلى أزمة اقتصادية وطنية، مع مخاطر أكبر في حال اندلاع أزمة حول تايوان.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-28T08:00:57+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 51,
+   "rank": 2.47
+  },
+  {
+   "id": "7f226afff740",
+   "title": "ارتفاع الدولار مع تصاعد المخاطر الجيوسياسية",
+   "link": "https://alborsanews.com/2026/12/28/2016550",
+   "summary": "ارتفع الدولار أمام العملات الرئيسية مع تصاعد المخاوف المرتبطة بقيود تصدير رقائق الذكاء الاصطناعي إلى الصين والضربة العسكرية الأمريكية على كوبا، في حين يقترب الين من مستويات تثير احتمالات تدخل السلطات لدعمه. وخلال تعاملات الإثنين، صعد مؤشر الدولار، الذي يقيس أداء العملة الأمريكية أمام سلة من ست عملات رئيسية، بنسبة 0.30% عند 106.37 نقطة، بعدما […] المقال ارتفاع الدولار مع تصاعد المخاطر الجيوسياسية ت",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T10:45:01+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-28T10:57:00.291558+00:00",
+   "importance": 48,
+   "rank": 2.47
+  },
+  {
+   "id": "947156593965",
+   "title": "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab’s Colin Martin Favors Bonds In 2027",
+   "link": "https://finance.yahoo.com/markets/options/articles/robin-brooks-sees-limited-treasury-061513118.html",
+   "summary": "Robin Brooks cited easing oil prices, restored credibility of the Fed Chair Kevin Warsh, and France’s debt crisis as factors reducing the risk of a spike in long-term U.S. Treasury yields following a ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-27T22:15:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 20.5,
+   "first_seen": "2026-12-28T08:00:46.246599+00:00",
+   "importance": 61,
+   "rank": 2.46
+  },
+  {
+   "id": "91d38dc7a63c",
+   "title": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "link": "https://www.cnbc.com/2026/12/29/dollar-price-today-euro-federal-reserve.html",
+   "summary": "The dollar stood strong and the yen languished near five-month lows Tuesday as U.S. strikes on Cuba added to geopolitical tensions that have supported demand for safe-haven assets.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T20:06:00+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.9,
+   "first_seen": "2026-12-29T14:54:07.724112+00:00",
+   "importance": 39,
+   "rank": 2.46
+  },
+  {
    "id": "0afb1ae5a038",
    "title": "ترمب: «الاحتياطي الفيدرالي» العدو الأكبر لأمريكا.. «يعرقل النمو الاقتصادي»",
    "link": "https://www.okaz.com.sa/economy/na/2283137",
@@ -3988,29 +4011,7 @@
    "base": 20.5,
    "first_seen": "2026-12-28T17:25:36.459627+00:00",
    "importance": 61,
-   "rank": 2.48
-  },
-  {
-   "id": "8581b0e13af1",
-   "title": "بعد الضربات العسكرية.. واشنطن تحظر الطيران فوق كوبا",
-   "link": "https://www.skynewsarabia.com/world/1914169-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D9%83%D9%88%D8%A8%D8%A7",
-   "summary": "أصدرت إدارة الطيران الفيدرالية الأميركية (FAA) إشعارا للملاحين الجويين يحظر على شركات الطيران الأميركية والطيارين الأميركيين دخول المجال الجوي الكوبي، المعروف رسميا باسم منطقة معلومات الطيران في هافانا، حتى الساعة الثانية ظهرا على الأقل بتوقيت الساحل الشرقي للولايات المتحدة.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-28T11:36:31+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.45,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 46,
-   "rank": 2.44
+   "rank": 2.46
   },
   {
    "id": "eb67a3cc181b",
@@ -4033,28 +4034,6 @@
    "first_seen": "2026-12-26T13:25:20.613052+00:00",
    "importance": 60,
    "rank": 2.41
-  },
-  {
-   "id": "bb84a75dcd04",
-   "title": "BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/bank-japan-kazuo-ueda-regional-banks-cybersecurity-data-ai",
-   "summary": "Bank of Japan Governor Kazuo Ueda asked regional bank heads across the country to ramp up their responses to rising cybersecurity risks, according to people familiar with the matter.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-28T06:45:11+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-28T08:00:46.246599+00:00",
-   "importance": 50,
-   "rank": 2.4
   },
   {
    "id": "8a2882c27eb5",
@@ -4173,71 +4152,48 @@
    "rank": 2.4
   },
   {
-   "id": "f0e03a4e3b8e",
-   "title": "«معلومات الوزراء» يرصد أبرز ملامح الاقتصاد المصري والعالمي في 2026 وتوقعات المؤسسات الدولية لعام 2027",
-   "link": "https://www.almasryalyoum.com/news/details/4451337",
-   "summary": "أصدر مركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء، تقريرًا جديدًا بعنوان «ملامح الأداء فى عام 2026 وآفاق عام 2027»، استعرض من خلاله أبرز تطورات الاقتصاد العالمى ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "World growth"
-   ],
-   "published": "2026-12-28T02:00:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.0,
-   "first_seen": "2026-12-28T22:16:36.828414+00:00",
-   "importance": 54,
-   "rank": 2.34
-  },
-  {
-   "id": "0f9abe0a35c8",
-   "title": "الذهب يحوم قرب 3600 دولار.. بانتظار إشارات من الفيدرالي",
-   "link": "https://www.alkhaleej.ae/2026-12-29/اقتصاد/أسواق-عربية-وعالمية/الذهب-يحوم-قرب-3600-دولار-بانتظار-إشارات-من-الفيدرالي",
-   "summary": "حومت أسعار الذهب عند مستوات 3600 دولار للأونصة، حيث ارتفعت قليلاً اليوم الثلاثاء، بعد أن تراجعت بأكثر من واحد بالمئة في الجلسة السابقة، بينما يترقب المستثمرون محضر ‌أحدث اجتماع للسياسة النقدية لمجلس ا ...",
-   "source": "الخليج",
-   "lang": "ar",
-   "topics": [
-    "Central banks",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T08:27:00+00:00",
-   "sources": [
-    "الخليج"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.97,
-   "first_seen": "2026-12-29T02:53:14.508832+00:00",
-   "importance": 47,
-   "rank": 2.31
-  },
-  {
-   "id": "e1c86a626e82",
-   "title": "ترمب يصف «الفيدرالي» بأنه «العدو الأخطر» لأميركا وليس الصين أو روسيا",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357628-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%B5%D9%81-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%A8%D8%A3%D9%86%D9%87-%D8%A7%D9%84%D8%B9%D8%AF%D9%88-%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%B1-%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%88%D9%84%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A3%D9%88-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
-   "summary": "وصف الرئيس الأميركي دونالد ترمب، الأحد، مجلس الاحتياطي الفيدرالي بأنه «العدو الأخطر» للولايات المتحدة، مطالباً البنك المركزي الأميركي مجدداً بخفض أسعار الفائدة.",
-   "source": "الشرق الأوسط",
+   "id": "8581b0e13af1",
+   "title": "بعد الضربات العسكرية.. واشنطن تحظر الطيران فوق كوبا",
+   "link": "https://www.skynewsarabia.com/world/1914169-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D9%83%D9%88%D8%A8%D8%A7",
+   "summary": "أصدرت إدارة الطيران الفيدرالية الأميركية (FAA) إشعارا للملاحين الجويين يحظر على شركات الطيران الأميركية والطيارين الأميركيين دخول المجال الجوي الكوبي، المعروف رسميا باسم منطقة معلومات الطيران في هافانا، حتى الساعة الثانية ظهرا على الأقل بتوقيت الساحل الشرقي للولايات المتحدة.",
+   "source": "سكاي نيوز عربية",
    "lang": "ar",
    "topics": [
     "Central banks"
    ],
-   "published": "2026-12-28T00:15:00+00:00",
+   "published": "2026-12-28T11:36:31+00:00",
    "sources": [
-    "الشرق الأوسط"
+    "سكاي نيوز عربية"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 17.65,
-   "first_seen": "2026-12-28T09:03:22.700521+00:00",
-   "importance": 55,
-   "rank": 2.31
+   "base": 13.45,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 46,
+   "rank": 2.37
+  },
+  {
+   "id": "bb84a75dcd04",
+   "title": "BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/bank-japan-kazuo-ueda-regional-banks-cybersecurity-data-ai",
+   "summary": "Bank of Japan Governor Kazuo Ueda asked regional bank heads across the country to ramp up their responses to rising cybersecurity risks, according to people familiar with the matter.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-28T06:45:11+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-28T08:00:46.246599+00:00",
+   "importance": 50,
+   "rank": 2.34
   },
   {
    "id": "7cb4fada13a9",
@@ -4261,29 +4217,6 @@
    "first_seen": "2026-12-24T20:43:51.513927+00:00",
    "importance": 58,
    "rank": 2.31
-  },
-  {
-   "id": "8fd4699271b4",
-   "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front.",
-   "link": "https://finance.yahoo.com/economy/policy/articles/forget-trumpflation-fed-chair-kevin-092602935.html",
-   "summary": "A two-decade price downtrend has suddenly reversed course, and it’s terrible news for Wall Street and the Federal Reserve.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Central banks",
-    "Inflation"
-   ],
-   "published": "2026-12-28T01:25:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.0,
-   "first_seen": "2026-12-28T10:03:17.287302+00:00",
-   "importance": 54,
-   "rank": 2.3
   },
   {
    "id": "191c6e39e432",
@@ -4355,25 +4288,25 @@
    "rank": 2.28
   },
   {
-   "id": "8b0a3c866d82",
-   "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
-   "summary": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled that he will allow proposed curbs on Chinese access to chips to become law. - Coinbase (COIN) is falling amid other crypto stocks dip after hackers attacked Coinbase. The stock dropped",
-   "source": "Bloomberg",
-   "lang": "en",
+   "id": "f0e03a4e3b8e",
+   "title": "«معلومات الوزراء» يرصد أبرز ملامح الاقتصاد المصري والعالمي في 2026 وتوقعات المؤسسات الدولية لعام 2027",
+   "link": "https://www.almasryalyoum.com/news/details/4451337",
+   "summary": "أصدر مركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء، تقريرًا جديدًا بعنوان «ملامح الأداء فى عام 2026 وآفاق عام 2027»، استعرض من خلاله أبرز تطورات الاقتصاد العالمى ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
    "topics": [
-    "Stock markets"
+    "World growth"
    ],
-   "published": "2026-12-28T14:28:30+00:00",
+   "published": "2026-12-28T02:00:00+00:00",
    "sources": [
-    "Bloomberg"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-28T15:23:21.459290+00:00",
-   "importance": 41,
+   "base": 17.0,
+   "first_seen": "2026-12-28T22:16:36.828414+00:00",
+   "importance": 54,
    "rank": 2.27
   },
   {
@@ -4401,48 +4334,72 @@
    "rank": 2.27
   },
   {
-   "id": "5b5954938d99",
-   "title": "مليارديرات العالم يعيدون رسم خريطة استثماراتهم في 2027",
-   "link": "https://alborsanews.com/2026/12/28/2016586",
-   "summary": "أظهر استطلاعٌ حديثٌ، أن أسهم الأسواق المتقدمة تتصدر أولويات المستثمرين من أصحاب الثروات الضخمة؛ إذ يعتزم 54% من المشاركين في الاستطلاع، البالغ عددهم 111 مليارديرًا، زيادة استثماراتهم في هذه الأسهم خلال الأشهر الاثني عشر المقبلة. وجاءت أسهم الأسواق الناشئة في المرتبة التالية بالاستطلاع الذي أجرته مجموعة “يو بي إس” المصرفية السويسرية، تحت عنوان “طموحات المليارديرات […] المقال مليارديرات العالم يعيدو",
-   "source": "البورصة",
+   "id": "0f9abe0a35c8",
+   "title": "الذهب يحوم قرب 3600 دولار.. بانتظار إشارات من الفيدرالي",
+   "link": "https://www.alkhaleej.ae/2026-12-29/اقتصاد/أسواق-عربية-وعالمية/الذهب-يحوم-قرب-3600-دولار-بانتظار-إشارات-من-الفيدرالي",
+   "summary": "حومت أسعار الذهب عند مستوات 3600 دولار للأونصة، حيث ارتفعت قليلاً اليوم الثلاثاء، بعد أن تراجعت بأكثر من واحد بالمئة في الجلسة السابقة، بينما يترقب المستثمرون محضر ‌أحدث اجتماع للسياسة النقدية لمجلس ا ...",
+   "source": "الخليج",
    "lang": "ar",
    "topics": [
-    "Stock markets"
+    "Central banks",
+    "Energy & commodities"
    ],
-   "published": "2026-12-28T12:49:17+00:00",
+   "published": "2026-12-28T08:27:00+00:00",
    "sources": [
-    "البورصة"
+    "الخليج"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 12.05,
-   "first_seen": "2026-12-28T12:59:44.685551+00:00",
-   "importance": 42,
-   "rank": 2.26
+   "base": 13.97,
+   "first_seen": "2026-12-29T02:53:14.508832+00:00",
+   "importance": 47,
+   "rank": 2.25
   },
   {
-   "id": "554de5d5588b",
-   "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
-   "summary": "The yen slid to its weakest level since July on Monday, as US airstrikes against Cuba sparked a rush into the dollar.",
-   "source": "Bloomberg",
-   "lang": "en",
+   "id": "e1c86a626e82",
+   "title": "ترمب يصف «الفيدرالي» بأنه «العدو الأخطر» لأميركا وليس الصين أو روسيا",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357628-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%B5%D9%81-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%A8%D8%A3%D9%86%D9%87-%D8%A7%D9%84%D8%B9%D8%AF%D9%88-%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%B1-%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%88%D9%84%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A3%D9%88-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+   "summary": "وصف الرئيس الأميركي دونالد ترمب، الأحد، مجلس الاحتياطي الفيدرالي بأنه «العدو الأخطر» للولايات المتحدة، مطالباً البنك المركزي الأميركي مجدداً بخفض أسعار الفائدة.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
    "topics": [
-    "Bonds & currencies"
+    "Central banks"
    ],
-   "published": "2026-12-28T07:02:37+00:00",
+   "published": "2026-12-28T00:15:00+00:00",
    "sources": [
-    "Bloomberg"
+    "الشرق الأوسط"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.0,
-   "first_seen": "2026-12-28T17:25:36.459627+00:00",
-   "importance": 47,
-   "rank": 2.22
+   "base": 17.65,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 55,
+   "rank": 2.24
+  },
+  {
+   "id": "8fd4699271b4",
+   "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front.",
+   "link": "https://finance.yahoo.com/economy/policy/articles/forget-trumpflation-fed-chair-kevin-092602935.html",
+   "summary": "A two-decade price downtrend has suddenly reversed course, and it’s terrible news for Wall Street and the Federal Reserve.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Central banks",
+    "Inflation"
+   ],
+   "published": "2026-12-28T01:25:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 54,
+   "rank": 2.24
   },
   {
    "id": "68eff95c7b96",
@@ -4489,6 +4446,50 @@
    "rank": 2.22
   },
   {
+   "id": "8b0a3c866d82",
+   "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
+   "summary": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled that he will allow proposed curbs on Chinese access to chips to become law. - Coinbase (COIN) is falling amid other crypto stocks dip after hackers attacked Coinbase. The stock dropped",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T14:28:30+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.5,
+   "first_seen": "2026-12-28T15:23:21.459290+00:00",
+   "importance": 41,
+   "rank": 2.2
+  },
+  {
+   "id": "5b5954938d99",
+   "title": "مليارديرات العالم يعيدون رسم خريطة استثماراتهم في 2027",
+   "link": "https://alborsanews.com/2026/12/28/2016586",
+   "summary": "أظهر استطلاعٌ حديثٌ، أن أسهم الأسواق المتقدمة تتصدر أولويات المستثمرين من أصحاب الثروات الضخمة؛ إذ يعتزم 54% من المشاركين في الاستطلاع، البالغ عددهم 111 مليارديرًا، زيادة استثماراتهم في هذه الأسهم خلال الأشهر الاثني عشر المقبلة. وجاءت أسهم الأسواق الناشئة في المرتبة التالية بالاستطلاع الذي أجرته مجموعة “يو بي إس” المصرفية السويسرية، تحت عنوان “طموحات المليارديرات […] المقال مليارديرات العالم يعيدو",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T12:49:17+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.05,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 42,
+   "rank": 2.2
+  },
+  {
    "id": "2e1f3b537340",
    "title": "سويسرا تتجه للسحب من احتياطيات الديزل لمواجهة اضطرابات الإمدادات",
    "link": "https://alborsanews.com/2026/12/27/2016344",
@@ -4510,6 +4511,28 @@
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 57,
    "rank": 2.2
+  },
+  {
+   "id": "554de5d5588b",
+   "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+   "summary": "The yen slid to its weakest level since July on Monday, as US airstrikes against Cuba sparked a rush into the dollar.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T07:02:37+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.0,
+   "first_seen": "2026-12-28T17:25:36.459627+00:00",
+   "importance": 47,
+   "rank": 2.17
   },
   {
    "id": "65a50ef7847a",
@@ -4534,51 +4557,6 @@
    "first_seen": "2026-12-24T11:23:50.789190+00:00",
    "importance": 56,
    "rank": 2.17
-  },
-  {
-   "id": "723c0f8b09fd",
-   "title": "«الرقائق» والحرب العالمية الثالثة",
-   "link": "https://www.alkhaleej.ae/2026-12-29/رأي/افتتاحية-الخليج/الرقائق-والحرب-العالمية-الثالثة",
-   "summary": "تتصاعد أزمة الرقائق بين الصين والولايات المتحدة، بحيث باتت تنذر بعودة الحرب الاقتصادية والتجارية بين البلدين بما يتجاوز تداعيات زيادة الرسوم الجمركية التي فرضت على الصين، وقد تطيح كل ما حققه الرئيس دو ...",
-   "source": "الخليج",
-   "lang": "ar",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-28T02:24:00+00:00",
-   "sources": [
-    "الخليج"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-28T21:15:18.659884+00:00",
-   "importance": 51,
-   "rank": 2.16
-  },
-  {
-   "id": "a1d938f96ef6",
-   "title": "قيود الرقائق تهبط بأسهم هونغ كونغ وتضغط على اليوان",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357670-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%AA%D9%87%D8%A8%D8%B7-%D8%A8%D8%A3%D8%B3%D9%87%D9%85-%D9%87%D9%88%D9%86%D8%BA-%D9%83%D9%88%D9%86%D8%BA-%D9%88%D8%AA%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%8A%D9%88%D8%A7%D9%86",
-   "summary": "سجّلت أسهم هونغ كونغ، الاثنين، أكبر خسارة يومية في شهر، بقيادة شركات الرقائق والذكاء الاصطناعي، فيما أغلقت الأسهم الصينية على انخفاض طفيف ...",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Bonds & currencies",
-    "Stock markets"
-   ],
-   "published": "2026-12-28T02:15:00+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.55,
-   "first_seen": "2026-12-28T10:57:00.291558+00:00",
-   "importance": 51,
-   "rank": 2.15
   },
   {
    "id": "734e5f4c5d72",
@@ -4672,28 +4650,6 @@
    "rank": 2.13
   },
   {
-   "id": "2d62a9981d63",
-   "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
-   "summary": "European natural gas prices gained as the weather in parts of the region is set to turn colder in the coming days.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T08:38:28+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-28T09:03:22.700521+00:00",
-   "importance": 44,
-   "rank": 2.12
-  },
-  {
    "id": "9ed0cdca2127",
    "title": "«الفيدرالي» في 2027... عام التحولات النقدية تحت قيادة وارش",
    "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357033-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%81%D9%8A-2027-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%A7%D8%B1%D8%B4",
@@ -4762,6 +4718,73 @@
    "rank": 2.12
   },
   {
+   "id": "723c0f8b09fd",
+   "title": "«الرقائق» والحرب العالمية الثالثة",
+   "link": "https://www.alkhaleej.ae/2026-12-29/رأي/افتتاحية-الخليج/الرقائق-والحرب-العالمية-الثالثة",
+   "summary": "تتصاعد أزمة الرقائق بين الصين والولايات المتحدة، بحيث باتت تنذر بعودة الحرب الاقتصادية والتجارية بين البلدين بما يتجاوز تداعيات زيادة الرسوم الجمركية التي فرضت على الصين، وقد تطيح كل ما حققه الرئيس دو ...",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-28T02:24:00+00:00",
+   "sources": [
+    "الخليج"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-28T21:15:18.659884+00:00",
+   "importance": 51,
+   "rank": 2.1
+  },
+  {
+   "id": "a1d938f96ef6",
+   "title": "قيود الرقائق تهبط بأسهم هونغ كونغ وتضغط على اليوان",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357670-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%AA%D9%87%D8%A8%D8%B7-%D8%A8%D8%A3%D8%B3%D9%87%D9%85-%D9%87%D9%88%D9%86%D8%BA-%D9%83%D9%88%D9%86%D8%BA-%D9%88%D8%AA%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%8A%D9%88%D8%A7%D9%86",
+   "summary": "سجّلت أسهم هونغ كونغ، الاثنين، أكبر خسارة يومية في شهر، بقيادة شركات الرقائق والذكاء الاصطناعي، فيما أغلقت الأسهم الصينية على انخفاض طفيف ...",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Bonds & currencies",
+    "Stock markets"
+   ],
+   "published": "2026-12-28T02:15:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.55,
+   "first_seen": "2026-12-28T10:57:00.291558+00:00",
+   "importance": 51,
+   "rank": 2.09
+  },
+  {
+   "id": "2d62a9981d63",
+   "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
+   "summary": "European natural gas prices gained as the weather in parts of the region is set to turn colder in the coming days.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T08:38:28+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 44,
+   "rank": 2.07
+  },
+  {
    "id": "936278701075",
    "title": "الصين تخطط لزيادة الإنفاق المالى خلال 2027 لدعم الاقتصاد",
    "link": "https://www.youm7.com/story/2026/12/25/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%89-%D8%AE%D9%84%D8%A7%D9%84-2027-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/7668480",
@@ -4827,28 +4850,6 @@
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 54,
    "rank": 2.06
-  },
-  {
-   "id": "c8b2ef64c736",
-   "title": "US Strikes on Cuba Lift Dollar, Sink Emerging-Market Assets",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
-   "summary": "Emerging-market assets fell after the US launched a strike on Cuba and President Donald Trump signaled he will let a bill restricting China’s access to AI chips become law, reviving trade tensions.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-28T10:54:15+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-28T14:10:07.831394+00:00",
-   "importance": 41,
-   "rank": 2.04
   },
   {
    "id": "4c0b02d71854",
@@ -4964,6 +4965,28 @@
    "rank": 2.0
   },
   {
+   "id": "c8b2ef64c736",
+   "title": "US Strikes on Cuba Lift Dollar, Sink Emerging-Market Assets",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
+   "summary": "Emerging-market assets fell after the US launched a strike on Cuba and President Donald Trump signaled he will let a bill restricting China’s access to AI chips become law, reviving trade tensions.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T10:54:15+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.5,
+   "first_seen": "2026-12-28T14:10:07.831394+00:00",
+   "importance": 41,
+   "rank": 1.99
+  },
+  {
    "id": "97c5c79c76b6",
    "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
    "link": "https://www.msn.com/en-us/money/general/risk-sensitive-currencies-slide-on-chip-worries-yen-on-intervention-watch/ar-AA2ks7IJ",
@@ -4984,74 +5007,7 @@
    "base": 16.5,
    "first_seen": "2026-12-28T06:30:05.559739+00:00",
    "importance": 53,
-   "rank": 1.99
-  },
-  {
-   "id": "49f76dc0544c",
-   "title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-   "summary": "Gold fell at the start of a holiday-shortened week, tracking a retreat in equities prompted by concerns over a potential new round of trade hostilities between the US and China.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities",
-    "Stock markets"
-   ],
-   "published": "2026-12-28T00:06:55+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-28T05:10:58.723083+00:00",
-   "importance": 50,
    "rank": 1.98
-  },
-  {
-   "id": "519a62c714b5",
-   "title": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/takaichi-s-record-budget-allays-bond-fears-while-risks-remain",
-   "summary": "When Sanae Takaichi emerged last year as Japan’s next leader, investors greeted her ascent with sharp swings in the yen and government bonds as concerns swirled over her fiscal stance.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-23T23:36:15+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.5,
-   "first_seen": "2026-12-24T11:23:50.789190+00:00",
-   "importance": 53,
-   "rank": 1.98
-  },
-  {
-   "id": "8bf09434826e",
-   "title": "US Stocks Fall as Chip Companies Slump With China Curbs in Focus",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-   "summary": "US stocks slipped on Monday on worries about escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to the concerns.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-28T09:37:00+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-28T15:23:21.459290+00:00",
-   "importance": 41,
-   "rank": 1.97
   },
   {
    "id": "0fcd41e48daf",
@@ -5099,16 +5055,39 @@
    "rank": 1.96
   },
   {
-   "id": "a5ecc99b42bc",
-   "title": "IRFC Gets Third Yen Loan This Year With $100 Million DBS Deal",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/irfc-gets-third-yen-loan-this-year-with-100-million-dbs-deal",
-   "summary": "State-run Indian Railway Finance Corp. has secured a yen-denominated loan equivalent to about $100 million from DBS Bank Ltd., according to people familiar with the matter.",
+   "id": "49f76dc0544c",
+   "title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+   "summary": "Gold fell at the start of a holiday-shortened week, tracking a retreat in equities prompted by concerns over a potential new round of trade hostilities between the US and China.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
-    "Bonds & currencies"
+    "Energy & commodities",
+    "Stock markets"
    ],
-   "published": "2026-12-28T09:07:17+00:00",
+   "published": "2026-12-28T00:06:55+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-28T05:10:58.723083+00:00",
+   "importance": 50,
+   "rank": 1.93
+  },
+  {
+   "id": "8bf09434826e",
+   "title": "US Stocks Fall as Chip Companies Slump With China Curbs in Focus",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+   "summary": "US stocks slipped on Monday on worries about escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to the concerns.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T09:37:00+00:00",
    "sources": [
     "Bloomberg"
    ],
@@ -5116,31 +5095,9 @@
    "also": [],
    "rumor": null,
    "base": 11.5,
-   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "first_seen": "2026-12-28T15:23:21.459290+00:00",
    "importance": 41,
-   "rank": 1.94
-  },
-  {
-   "id": "aa04b1ea2eb7",
-   "title": "Treasury yields are slightly lower as traders return from holidays",
-   "link": "https://www.msn.com/en-us/money/markets/treasury-yields-are-slightly-lower-as-traders-return-from-holidays/ar-AA2ksCzq",
-   "summary": "Treasury yields were slightly lower on Monday on another holiday-shortened week that will see the release of the Fed's December meeting minutes.",
-   "source": "CNBC",
-   "lang": "en",
-   "topics": [
-    "Central banks"
-   ],
-   "published": "2026-12-28T01:26:12+00:00",
-   "sources": [
-    "CNBC"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-28T10:03:17.287302+00:00",
-   "importance": 48,
-   "rank": 1.94
+   "rank": 1.92
   },
   {
    "id": "9f44d96d469c",
@@ -5188,71 +5145,48 @@
    "rank": 1.92
   },
   {
-   "id": "713905dca2b0",
-   "title": "China puts brakes on infrastructure spending splurge",
-   "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
-   "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
-   "source": "Financial Times",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-28T05:00:02+00:00",
-   "sources": [
-    "Financial Times"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-28T08:00:46.246599+00:00",
-   "importance": 44,
-   "rank": 1.91
-  },
-  {
-   "id": "2dcd2b6e2172",
-   "title": "Stocks Retreat on China Chip Curbs and Cuba Airstrike",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-retreat-china-chip-curbs-150227812.html",
-   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.62% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.05%. March E-mini S&P ...",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-28T07:02:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.96,
-   "first_seen": "2026-12-28T21:15:18.659884+00:00",
-   "importance": 42,
-   "rank": 1.9
-  },
-  {
-   "id": "125c2b771448",
-   "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-   "summary": "Asian stocks were poised for a subdued start to the holiday-shortened week as investors remained wary of the fallout from the US move to impose tighter restrictions on chip exports to China. Bitcoin climbed toward $50,000.",
+   "id": "a5ecc99b42bc",
+   "title": "IRFC Gets Third Yen Loan This Year With $100 Million DBS Deal",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/irfc-gets-third-yen-loan-this-year-with-100-million-dbs-deal",
+   "summary": "State-run Indian Railway Finance Corp. has secured a yen-denominated loan equivalent to about $100 million from DBS Bank Ltd., according to people familiar with the matter.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
-    "Trade & shipping",
-    "Stock markets"
+    "Bonds & currencies"
    ],
-   "published": "2026-12-27T22:04:48+00:00",
+   "published": "2026-12-28T09:07:17+00:00",
    "sources": [
     "Bloomberg"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.25,
-   "first_seen": "2026-12-27T23:07:50.628150+00:00",
-   "importance": 50,
-   "rank": 1.87
+   "base": 11.5,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 41,
+   "rank": 1.89
+  },
+  {
+   "id": "aa04b1ea2eb7",
+   "title": "Treasury yields are slightly lower as traders return from holidays",
+   "link": "https://www.msn.com/en-us/money/markets/treasury-yields-are-slightly-lower-as-traders-return-from-holidays/ar-AA2ksCzq",
+   "summary": "Treasury yields were slightly lower on Monday on another holiday-shortened week that will see the release of the Fed's December meeting minutes.",
+   "source": "CNBC",
+   "lang": "en",
+   "topics": [
+    "Central banks"
+   ],
+   "published": "2026-12-28T01:26:12+00:00",
+   "sources": [
+    "CNBC"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 48,
+   "rank": 1.89
   },
   {
    "id": "29ff59915490",
@@ -5277,6 +5211,28 @@
    "first_seen": "2026-12-26T01:06:39.597898+00:00",
    "importance": 51,
    "rank": 1.87
+  },
+  {
+   "id": "713905dca2b0",
+   "title": "China puts brakes on infrastructure spending splurge",
+   "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+   "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
+   "source": "Financial Times",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-28T05:00:02+00:00",
+   "sources": [
+    "Financial Times"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-28T08:00:46.246599+00:00",
+   "importance": 44,
+   "rank": 1.86
   },
   {
    "id": "6d3796e181b8",
@@ -5347,47 +5303,48 @@
    "rank": 1.86
   },
   {
-   "id": "5f39aaa7d857",
-   "title": "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
-   "summary": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency, as thin year-end liquidity exacerbated moves in the foreign-exchange market and investors stayed on alert for official intervention.",
+   "id": "2dcd2b6e2172",
+   "title": "Stocks Retreat on China Chip Curbs and Cuba Airstrike",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-retreat-china-chip-curbs-150227812.html",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.62% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.05%. March E-mini S&P ...",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T07:02:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.96,
+   "first_seen": "2026-12-28T21:15:18.659884+00:00",
+   "importance": 42,
+   "rank": 1.85
+  },
+  {
+   "id": "125c2b771448",
+   "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+   "summary": "Asian stocks were poised for a subdued start to the holiday-shortened week as investors remained wary of the fallout from the US move to impose tighter restrictions on chip exports to China. Bitcoin climbed toward $50,000.",
    "source": "Bloomberg",
    "lang": "en",
    "topics": [
-    "Bonds & currencies"
+    "Trade & shipping",
+    "Stock markets"
    ],
-   "published": "2026-12-28T07:02:37+00:00",
+   "published": "2026-12-27T22:04:48+00:00",
    "sources": [
     "Bloomberg"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-28T08:00:46.246599+00:00",
-   "importance": 41,
-   "rank": 1.83
-  },
-  {
-   "id": "5c0eb651ec79",
-   "title": "البنك المركزي الصيني يشدد الرقابة على تداولات السندات",
-   "link": "https://alborsanews.com/2026/12/28/2016515",
-   "summary": "شدد بنك الشعب الصيني رقابته على سوق السندات الحكومية، محذرًا من التداولات غير المنطقية لكبار المستثمرين، بعدما دفعت موجة شراء مكثفة عوائد السندات لأجل 10 سنوات إلى أدنى مستوياتها على الإطلاق. وقال البنك في بيان صدر الجمعة عقب اجتماع لجنة السياسة النقدية للربع الرابع، إنه سيراقب ويقيّم عمليات سوق السندات من منظور “السياسة الاحترازية الكلية”، […] المقال البنك المركزي الصيني يشدد الرقابة على تداولات ",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-28T08:51:53+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.9,
-   "first_seen": "2026-12-28T09:03:22.700521+00:00",
-   "importance": 39,
+   "base": 15.25,
+   "first_seen": "2026-12-27T23:07:50.628150+00:00",
+   "importance": 50,
    "rank": 1.83
   },
   {
@@ -5615,6 +5572,50 @@
    "rank": 1.8
   },
   {
+   "id": "5f39aaa7d857",
+   "title": "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+   "summary": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency, as thin year-end liquidity exacerbated moves in the foreign-exchange market and investors stayed on alert for official intervention.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T07:02:37+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.5,
+   "first_seen": "2026-12-28T08:00:46.246599+00:00",
+   "importance": 41,
+   "rank": 1.78
+  },
+  {
+   "id": "5c0eb651ec79",
+   "title": "البنك المركزي الصيني يشدد الرقابة على تداولات السندات",
+   "link": "https://alborsanews.com/2026/12/28/2016515",
+   "summary": "شدد بنك الشعب الصيني رقابته على سوق السندات الحكومية، محذرًا من التداولات غير المنطقية لكبار المستثمرين، بعدما دفعت موجة شراء مكثفة عوائد السندات لأجل 10 سنوات إلى أدنى مستوياتها على الإطلاق. وقال البنك في بيان صدر الجمعة عقب اجتماع لجنة السياسة النقدية للربع الرابع، إنه سيراقب ويقيّم عمليات سوق السندات من منظور “السياسة الاحترازية الكلية”، […] المقال البنك المركزي الصيني يشدد الرقابة على تداولات ",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-28T08:51:53+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.9,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 39,
+   "rank": 1.78
+  },
+  {
    "id": "74e2af1ff42b",
    "title": "«زي النهارده».. تأسيس صندوق النقد الدولي 27 ديسمبر 1945",
    "link": "https://www.almasryalyoum.com/news/details/4449477",
@@ -5703,29 +5704,6 @@
    "rank": 1.74
   },
   {
-   "id": "ca268122462f",
-   "title": "Stocks falter on chip worries; yen hits five-month low",
-   "link": "https://www.msn.com/en-ca/money/top-stocks/stocks-falter-on-chip-worries-yen-hits-five-month-low/ar-AA2kshw8",
-   "summary": "By Ankur Banerjee SINGAPORE, Dec 28 (Reuters) - Global stocks slid on Monday, with sentiment over the AI trade staying fragile in the final week of the year after US President Donald Trump said he ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Bonds & currencies",
-    "Stock markets"
-   ],
-   "published": "2026-12-27T22:21:22+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.0,
-   "first_seen": "2026-12-28T06:30:05.559739+00:00",
-   "importance": 47,
-   "rank": 1.73
-  },
-  {
    "id": "0836b1f9c46e",
    "title": "Japan to keep regular bond issuance unchanged, boost retail JGB sales",
    "link": "https://www.zawya.com/en/capital-markets/china-and-asia-pacific/japan-to-keep-regular-bond-issuance-unchanged-boost-retail-jgb-sales-3229341",
@@ -5769,28 +5747,6 @@
    "first_seen": "2026-12-25T07:07:33.987689+00:00",
    "importance": 48,
    "rank": 1.72
-  },
-  {
-   "id": "a07ce7ebf7b0",
-   "title": "Russia to redirect LNG supplies away from Europe as EU ban looms",
-   "link": "https://www.msn.com/en-gb/news/other/russia-to-redirect-lng-supplies-away-from-europe-as-eu-ban-looms/ar-AA2ksCsu",
-   "summary": "MOSCOW, Dec 28 (Reuters) - Russia will reroute its liquefied natural gas away from Europe as the European Union begins enforcing its embargo on Russian gas imports from January 1, Deputy Prime ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T01:13:10+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.75,
-   "first_seen": "2026-12-28T10:57:00.291558+00:00",
-   "importance": 44,
-   "rank": 1.71
   },
   {
    "id": "3ca6c5896e54",
@@ -5837,27 +5793,27 @@
    "rank": 1.7
   },
   {
-   "id": "938199cbc109",
-   "title": "سعر الذهب اليوم الأربعاء 30-12-2026.. المعدن الأصفر يسجل أكبر خسارة سنوية منذ 13 عامًا",
-   "link": "https://www.almasryalyoum.com/news/details/4452456",
-   "summary": "شهدت أسعار الذهب اليوم الأربعاء 30-12-2026 استقرارًا، بعد أن سجلت أدنى مستوياتها في أكثر من شهر، وسط ترقب المستثمرين صدور محضر الاجتماع الأخير لمجلس الاحتياطي الفيدرالي ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
+   "id": "ca268122462f",
+   "title": "Stocks falter on chip worries; yen hits five-month low",
+   "link": "https://www.msn.com/en-ca/money/top-stocks/stocks-falter-on-chip-worries-yen-hits-five-month-low/ar-AA2kshw8",
+   "summary": "By Ankur Banerjee SINGAPORE, Dec 28 (Reuters) - Global stocks slid on Monday, with sentiment over the AI trade staying fragile in the final week of the year after US President Donald Trump said he ...",
+   "source": "Reuters",
+   "lang": "en",
    "topics": [
-    "Central banks",
-    "Energy & commodities"
+    "Bonds & currencies",
+    "Stock markets"
    ],
-   "published": "2026-12-29T08:47:00+00:00",
+   "published": "2026-12-27T22:21:22+00:00",
    "sources": [
-    "المصري اليوم"
+    "Reuters"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 5.05,
-   "first_seen": "2026-12-30T04:58:18.255741+00:00",
-   "importance": 21,
-   "rank": 1.69
+   "base": 14.0,
+   "first_seen": "2026-12-28T06:30:05.559739+00:00",
+   "importance": 47,
+   "rank": 1.68
   },
   {
    "id": "3c0cdf6b32dd",
@@ -5882,6 +5838,51 @@
    "rank": 1.68
   },
   {
+   "id": "a07ce7ebf7b0",
+   "title": "Russia to redirect LNG supplies away from Europe as EU ban looms",
+   "link": "https://www.msn.com/en-gb/news/other/russia-to-redirect-lng-supplies-away-from-europe-as-eu-ban-looms/ar-AA2ksCsu",
+   "summary": "MOSCOW, Dec 28 (Reuters) - Russia will reroute its liquefied natural gas away from Europe as the European Union begins enforcing its embargo on Russian gas imports from January 1, Deputy Prime ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-28T01:13:10+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.75,
+   "first_seen": "2026-12-28T10:57:00.291558+00:00",
+   "importance": 44,
+   "rank": 1.67
+  },
+  {
+   "id": "938199cbc109",
+   "title": "سعر الذهب اليوم الأربعاء 30-12-2026.. المعدن الأصفر يسجل أكبر خسارة سنوية منذ 13 عامًا",
+   "link": "https://www.almasryalyoum.com/news/details/4452456",
+   "summary": "شهدت أسعار الذهب اليوم الأربعاء 30-12-2026 استقرارًا، بعد أن سجلت أدنى مستوياتها في أكثر من شهر، وسط ترقب المستثمرين صدور محضر الاجتماع الأخير لمجلس الاحتياطي الفيدرالي ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Central banks",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-29T08:47:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.05,
+   "first_seen": "2026-12-30T04:58:18.255741+00:00",
+   "importance": 21,
+   "rank": 1.64
+  },
+  {
    "id": "3877f4ad652e",
    "title": "ارتفاع المؤشرات اليابانية بأكثر من 1%",
    "link": "https://alborsanews.com/2026/12/29/2016750",
@@ -5901,7 +5902,7 @@
    "base": 5.15,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 21,
-   "rank": 1.67
+   "rank": 1.63
   },
   {
    "id": "91ec3fcf4851",
@@ -5924,28 +5925,6 @@
    "first_seen": "2026-12-28T06:30:05.559739+00:00",
    "importance": 46,
    "rank": 1.62
-  },
-  {
-   "id": "7345e1d4ca1e",
-   "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
-   "link": "https://www.msn.com/en-us/news/other/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/ar-AA2krmEy",
-   "summary": "By Ankur Banerjee SINGAPORE, Dec 28 (Reuters) - Global stocks made a tentative start to the final week of the year on Monday as investor sentiment remained fragile after US President Donald Trump said ...",
-   "source": "Reuters",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-28T02:42:00+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 41,
-   "rank": 1.61
   },
   {
    "id": "7a0a3901db4d",
@@ -6014,6 +5993,28 @@
    "rank": 1.61
   },
   {
+   "id": "7345e1d4ca1e",
+   "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+   "link": "https://www.msn.com/en-us/news/other/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/ar-AA2krmEy",
+   "summary": "By Ankur Banerjee SINGAPORE, Dec 28 (Reuters) - Global stocks made a tentative start to the final week of the year on Monday as investor sentiment remained fragile after US President Donald Trump said ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T02:42:00+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.5,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 41,
+   "rank": 1.57
+  },
+  {
    "id": "e6542a91d47b",
    "title": "Trump’s tariff report card: It’s ugly",
    "link": "https://www.washingtonpost.com/opinions/interactive/2026/12/28/trump-tariffs-have-not-lowered-prices-or-revived-manufacturing/",
@@ -6033,7 +6034,7 @@
    "base": 11.35,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 40,
-   "rank": 1.6
+   "rank": 1.56
   },
   {
    "id": "c36d855c29c4",
@@ -6055,7 +6056,7 @@
    "base": 11.35,
    "first_seen": "2026-12-29T05:01:40.297490+00:00",
    "importance": 40,
-   "rank": 1.6
+   "rank": 1.56
   },
   {
    "id": "a7913342f250",
@@ -6077,28 +6078,6 @@
    "base": 9.0,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 34,
-   "rank": 1.6
-  },
-  {
-   "id": "d2146c4dc78a",
-   "title": "Ranked: How Fast Every Economy is Expected to Grow in 2027",
-   "link": "https://finance.yahoo.com/economy/articles/ranked-fast-every-economy-expected-110302611.html",
-   "summary": "Iraq leads the IMF's 2027 GDP growth forecast at 19.0% as Gulf exporters rebound, while the U.S. tops the G7 at 2.3% and only three economies shrink.",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "topics": [
-    "Growth"
-   ],
-   "published": "2026-12-28T03:03:00+00:00",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-28T16:27:32.355313+00:00",
-   "importance": 39,
    "rank": 1.56
   },
   {
@@ -6278,6 +6257,28 @@
    "rank": 1.53
   },
   {
+   "id": "d2146c4dc78a",
+   "title": "Ranked: How Fast Every Economy is Expected to Grow in 2027",
+   "link": "https://finance.yahoo.com/economy/articles/ranked-fast-every-economy-expected-110302611.html",
+   "summary": "Iraq leads the IMF's 2027 GDP growth forecast at 19.0% as Gulf exporters rebound, while the U.S. tops the G7 at 2.3% and only three economies shrink.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Growth"
+   ],
+   "published": "2026-12-28T03:03:00+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.0,
+   "first_seen": "2026-12-28T16:27:32.355313+00:00",
+   "importance": 39,
+   "rank": 1.52
+  },
+  {
    "id": "e36273129949",
    "title": "Three themes we think will make headlines in 2027",
    "link": "https://enterpriseam.com/egypt/2026/12/28/three-themes-we-think-will-make-headlines-in-2027/",
@@ -6298,50 +6299,6 @@
    "first_seen": "2026-12-29T00:22:51.960999+00:00",
    "importance": 43,
    "rank": 1.49
-  },
-  {
-   "id": "834ea71d4d56",
-   "title": "سعر الذهب اليوم الثلاثاء 29 ديسمبر 2026 في مصر والعالم.. المعدن الأصفر يترقب تداعيات الضربة ...",
-   "link": "https://www.almasryalyoum.com/news/details/4451708",
-   "summary": "شهدت أسعار الذهب اليوم الثلاثاء 29 ديسمبر 2026 تحركات في الأسواق العالمية، وسط متابعة المستثمرين للتطورات الجيوسياسية، وعلى رأسها التصعيد العسكري بين الولايات المتحدة ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T14:21:00+00:00",
-   "sources": [
-    "المصري اليوم"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.55,
-   "first_seen": "2026-12-29T10:54:26.347216+00:00",
-   "importance": 29,
-   "rank": 1.48
-  },
-  {
-   "id": "6e9737376ad8",
-   "title": "استقرار عوائد سندات منطقة اليورو قرب أعلى مستوياتها منذ مطلع ديسمبر",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357707-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D9%88%D8%A7%D8%A6%D8%AF-%D8%B3%D9%86%D8%AF%D8%A7%D8%AA-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88-%D9%82%D8%B1%D8%A8-%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%D9%86%D8%B0-%D9%85%D8%B7%D9%84%D8%B9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
-   "summary": "استقرت عوائد السندات الحكومية في منطقة اليورو إلى حد كبير، الاثنين، عند أعلى مستوياتها منذ مطلع ديسمبر (كانون الأول) ...",
-   "source": "الشرق الأوسط",
-   "lang": "ar",
-   "topics": [
-    "Bonds & currencies"
-   ],
-   "published": "2026-12-28T03:32:00+00:00",
-   "sources": [
-    "الشرق الأوسط"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 37,
-   "rank": 1.48
   },
   {
    "id": "5c9127f0eb17",
@@ -6366,49 +6323,48 @@
    "rank": 1.45
   },
   {
-   "id": "0cb82ca649ab",
-   "title": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fell-nearly-4-last-112108848.html",
-   "summary": "Bitcoin fell nearly 4% when America helped rescue the yen in July. Japan's currency is now close to that level again.",
-   "source": "Yahoo Finance",
-   "lang": "en",
+   "id": "834ea71d4d56",
+   "title": "سعر الذهب اليوم الثلاثاء 29 ديسمبر 2026 في مصر والعالم.. المعدن الأصفر يترقب تداعيات الضربة ...",
+   "link": "https://www.almasryalyoum.com/news/details/4451708",
+   "summary": "شهدت أسعار الذهب اليوم الثلاثاء 29 ديسمبر 2026 تحركات في الأسواق العالمية، وسط متابعة المستثمرين للتطورات الجيوسياسية، وعلى رأسها التصعيد العسكري بين الولايات المتحدة ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
    "topics": [
-    "Bonds & currencies"
+    "Energy & commodities"
    ],
-   "published": "2026-12-28T03:21:00+00:00",
+   "published": "2026-12-28T14:21:00+00:00",
    "sources": [
-    "Yahoo Finance"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.0,
-   "first_seen": "2026-12-28T12:59:44.685551+00:00",
-   "importance": 37,
-   "rank": 1.43
+   "base": 7.55,
+   "first_seen": "2026-12-29T10:54:26.347216+00:00",
+   "importance": 29,
+   "rank": 1.44
   },
   {
-   "id": "91963b4f7a34",
-   "title": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
-   "link": "https://www.msn.com/en-us/news/other/dollar-strengthens-amid-fragile-sentiment-yen-on-intervention-watch/ar-AA2ksUhk",
-   "summary": "By Sophie Kiderlin LONDON, Dec 28 (Reuters) - The dollar rose and risk-sensitive currencies slumped on Monday as worries over chip export restrictions and a US military strike against Cuba weighed on ...",
-   "source": "Reuters",
-   "lang": "en",
+   "id": "6e9737376ad8",
+   "title": "استقرار عوائد سندات منطقة اليورو قرب أعلى مستوياتها منذ مطلع ديسمبر",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357707-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D9%88%D8%A7%D8%A6%D8%AF-%D8%B3%D9%86%D8%AF%D8%A7%D8%AA-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88-%D9%82%D8%B1%D8%A8-%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%D9%86%D8%B0-%D9%85%D8%B7%D9%84%D8%B9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
+   "summary": "استقرت عوائد السندات الحكومية في منطقة اليورو إلى حد كبير، الاثنين، عند أعلى مستوياتها منذ مطلع ديسمبر (كانون الأول) ...",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
    "topics": [
     "Bonds & currencies"
    ],
-   "published": "2026-12-27T21:55:00+00:00",
+   "published": "2026-12-28T03:32:00+00:00",
    "sources": [
-    "CNBC",
-    "Reuters"
+    "الشرق الأوسط"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.5,
-   "first_seen": "2026-12-28T12:59:44.685551+00:00",
-   "importance": 41,
-   "rank": 1.4
+   "base": 10.3,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 37,
+   "rank": 1.44
   },
   {
    "id": "20825b97b29d",
@@ -6455,26 +6411,49 @@
    "rank": 1.4
   },
   {
-   "id": "a84ae3b92e79",
-   "title": "ارتفاع أسهم أوروبا بعد امتناع كوبا عن الرد على الضربات الأمريكية",
-   "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A3%D8%B3%D9%87%D9%85-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%85%D8%AA%D9%86%D8%A7%D8%B9-%D9%83%D9%88%D8%A8%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/ar-AA2kxgpI",
-   "summary": "29 ديسمبر كانون الأول (رويترز) - ارتفعت الأسهم الأوروبية قليلا اليوم الثلاثاء مع شعور المستثمرين بالارتياح لعدم حدوث رد انتقامي على الضربة العسكرية الأمريكية التي استهدفت كوبا، مما عزز الآمال في عدم ت ...",
-   "source": "Reuters",
-   "lang": "ar",
+   "id": "0cb82ca649ab",
+   "title": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fell-nearly-4-last-112108848.html",
+   "summary": "Bitcoin fell nearly 4% when America helped rescue the yen in July. Japan's currency is now close to that level again.",
+   "source": "Yahoo Finance",
+   "lang": "en",
    "topics": [
-    "Stock markets"
+    "Bonds & currencies"
    ],
-   "published": "2026-12-29T00:44:24+00:00",
+   "published": "2026-12-28T03:21:00+00:00",
    "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.0,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 37,
+   "rank": 1.39
+  },
+  {
+   "id": "91963b4f7a34",
+   "title": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
+   "link": "https://www.msn.com/en-us/news/other/dollar-strengthens-amid-fragile-sentiment-yen-on-intervention-watch/ar-AA2ksUhk",
+   "summary": "By Sophie Kiderlin LONDON, Dec 28 (Reuters) - The dollar rose and risk-sensitive currencies slumped on Monday as worries over chip export restrictions and a US military strike against Cuba weighed on ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Bonds & currencies"
+   ],
+   "published": "2026-12-27T21:55:00+00:00",
+   "sources": [
+    "CNBC",
     "Reuters"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 5.25,
-   "first_seen": "2026-12-29T08:57:42.925757+00:00",
-   "importance": 21,
-   "rank": 1.39
+   "base": 11.5,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 41,
+   "rank": 1.38
   },
   {
    "id": "78e2404cda80",
@@ -6610,25 +6589,25 @@
    "rank": 1.36
   },
   {
-   "id": "24000bc310e1",
-   "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning",
-   "link": "https://www.msn.com/en-us/money/economy/rare-earth-stocks-jump-on-china-s-threat-of-an-export-ban-history-has-a-2027-warning/ar-AA2ktOMI",
-   "summary": "Rare earth stocks jumped again on China's threats, but history says those rallies rarely last.",
-   "source": "Yahoo Finance",
-   "lang": "en",
+   "id": "a84ae3b92e79",
+   "title": "ارتفاع أسهم أوروبا بعد امتناع كوبا عن الرد على الضربات الأمريكية",
+   "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A3%D8%B3%D9%87%D9%85-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%85%D8%AA%D9%86%D8%A7%D8%B9-%D9%83%D9%88%D8%A8%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/ar-AA2kxgpI",
+   "summary": "29 ديسمبر كانون الأول (رويترز) - ارتفعت الأسهم الأوروبية قليلا اليوم الثلاثاء مع شعور المستثمرين بالارتياح لعدم حدوث رد انتقامي على الضربة العسكرية الأمريكية التي استهدفت كوبا، مما عزز الآمال في عدم ت ...",
+   "source": "Reuters",
+   "lang": "ar",
    "topics": [
     "Stock markets"
    ],
-   "published": "2026-12-28T09:08:11+00:00",
+   "published": "2026-12-29T00:44:24+00:00",
    "sources": [
-    "Yahoo Finance"
+    "Reuters"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 8.0,
-   "first_seen": "2026-12-28T22:16:36.828414+00:00",
-   "importance": 30,
+   "base": 5.25,
+   "first_seen": "2026-12-29T08:57:42.925757+00:00",
+   "importance": 21,
    "rank": 1.35
   },
   {
@@ -6808,6 +6787,28 @@
    "rank": 1.32
   },
   {
+   "id": "24000bc310e1",
+   "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning",
+   "link": "https://www.msn.com/en-us/money/economy/rare-earth-stocks-jump-on-china-s-threat-of-an-export-ban-history-has-a-2027-warning/ar-AA2ktOMI",
+   "summary": "Rare earth stocks jumped again on China's threats, but history says those rallies rarely last.",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T09:08:11+00:00",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 8.0,
+   "first_seen": "2026-12-28T22:16:36.828414+00:00",
+   "importance": 30,
+   "rank": 1.31
+  },
+  {
    "id": "4d3a3c1d6fa0",
    "title": "هجوم سيبراني مدعوم بالذكاء الاصطناعي يخترق أكثر من 50 شركة دفع صينية",
    "link": "https://alborsanews.com/2026/12/27/2016311",
@@ -6853,6 +6854,28 @@
    "rank": 1.31
   },
   {
+   "id": "ce7ddc8059dd",
+   "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+   "link": "https://www.msn.com/en-us/news/other/china-s-economy-is-entering-2027-burdened-by-consumers-who-won-t-spend/ar-AA2krJ0R",
+   "summary": "The world’s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "topics": [
+    "Trade & shipping"
+   ],
+   "published": "2026-12-27T18:04:35+00:00",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.65,
+   "first_seen": "2026-12-28T02:53:40.793550+00:00",
+   "importance": 38,
+   "rank": 1.28
+  },
+  {
    "id": "f45d457423f1",
    "title": "خسائر تتجاوز 20%.. لماذا يتخلى المستثمرون عن أسهم الصين؟",
    "link": "https://www.msn.com/ar-ae/money/economy/%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-20-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AA%D8%AE%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AB%D9%85%D8%B1%D9%88%D9%86-%D8%B9%D9%86-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B5%D9%8A%D9%86/ar-AA2kwi0b",
@@ -6877,7 +6900,7 @@
    "base": 5.05,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 21,
-   "rank": 1.3
+   "rank": 1.26
   },
   {
    "id": "afcc9e919212",
@@ -6899,29 +6922,7 @@
    "base": 8.4,
    "first_seen": "2026-12-28T15:23:21.459290+00:00",
    "importance": 32,
-   "rank": 1.3
-  },
-  {
-   "id": "ce7ddc8059dd",
-   "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-   "link": "https://www.msn.com/en-us/news/other/china-s-economy-is-entering-2027-burdened-by-consumers-who-won-t-spend/ar-AA2krJ0R",
-   "summary": "The world’s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "topics": [
-    "Trade & shipping"
-   ],
-   "published": "2026-12-27T18:04:35+00:00",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.65,
-   "first_seen": "2026-12-28T02:53:40.793550+00:00",
-   "importance": 38,
-   "rank": 1.28
+   "rank": 1.26
   },
   {
    "id": "1ea1fd68dae4",
@@ -6965,29 +6966,7 @@
    "base": 9.0,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 34,
-   "rank": 1.23
-  },
-  {
-   "id": "1d2080e106db",
-   "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
-   "summary": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
-   "source": "Bloomberg",
-   "lang": "en",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-28T01:30:00+00:00",
-   "sources": [
-    "Bloomberg"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-28T01:49:46.506220+00:00",
-   "importance": 34,
-   "rank": 1.22
+   "rank": 1.2
   },
   {
    "id": "3cbe0540fa1f",
@@ -7010,6 +6989,28 @@
    "first_seen": "2026-12-25T13:31:56.713380+00:00",
    "importance": 37,
    "rank": 1.2
+  },
+  {
+   "id": "1d2080e106db",
+   "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+   "summary": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+   "source": "Bloomberg",
+   "lang": "en",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T01:30:00+00:00",
+   "sources": [
+    "Bloomberg"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-28T01:49:46.506220+00:00",
+   "importance": 34,
+   "rank": 1.19
   },
   {
    "id": "f7eabf4be029",
@@ -7141,7 +7142,7 @@
    "base": 8.0,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 30,
-   "rank": 1.06
+   "rank": 1.03
   },
   {
    "id": "279cae3c7b7b",
@@ -7210,28 +7211,6 @@
    "rank": 0.93
   },
   {
-   "id": "0841f03b86dd",
-   "title": "أسهم أوروبا تستهل الأسبوع الأخير من العام على ارتفاع",
-   "link": "https://www.msn.com/ar-ae/money/news/%D8%A3%D8%B3%D9%87%D9%85-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9/ar-AA2kulG0",
-   "summary": "28 ديسمبر كانون الأول (رويترز) - استهلت الأسهم الأوروبية الأسبوع الأخير من العام اليوم الاثنين بأداء أكثر تماسكا، إذ ساعدت أسهم الطاقة والقطاعات منخفضة المخاطر السوق على تجاوز تأثير تجدد حالة عدم اليق ...",
-   "source": "Reuters",
-   "lang": "ar",
-   "topics": [
-    "Stock markets"
-   ],
-   "published": "2026-12-28T10:15:30+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 5.25,
-   "first_seen": "2026-12-29T15:51:55.304573+00:00",
-   "importance": 21,
-   "rank": 0.92
-  },
-  {
    "id": "cec552d51c1a",
    "title": "عيار 21 بكام النهارده؟.. سعر الذهب اليوم الأحد 27-12-2026 في الصاغة",
    "link": "https://www.almasryalyoum.com/news/details/4449589",
@@ -7298,6 +7277,28 @@
    "rank": 0.9
   },
   {
+   "id": "0841f03b86dd",
+   "title": "أسهم أوروبا تستهل الأسبوع الأخير من العام على ارتفاع",
+   "link": "https://www.msn.com/ar-ae/money/news/%D8%A3%D8%B3%D9%87%D9%85-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9/ar-AA2kulG0",
+   "summary": "28 ديسمبر كانون الأول (رويترز) - استهلت الأسهم الأوروبية الأسبوع الأخير من العام اليوم الاثنين بأداء أكثر تماسكا، إذ ساعدت أسهم الطاقة والقطاعات منخفضة المخاطر السوق على تجاوز تأثير تجدد حالة عدم اليق ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Stock markets"
+   ],
+   "published": "2026-12-28T10:15:30+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 5.25,
+   "first_seen": "2026-12-29T15:51:55.304573+00:00",
+   "importance": 21,
+   "rank": 0.89
+  },
+  {
    "id": "01c31bd7bacb",
    "title": "بورصة هونج كونج تسجل أكبر خسائرها منذ شهر",
    "link": "https://alborsanews.com/2026/12/28/2016532",
@@ -7317,7 +7318,7 @@
    "base": 5.15,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 21,
-   "rank": 0.88
+   "rank": 0.86
   },
   {
    "id": "17998daab90b",

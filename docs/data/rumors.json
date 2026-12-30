@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:43:45.599959+00:00",
+ "updated": "2026-12-30T23:40:04.308941+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 82,
+ "count": 81,
  "stories": [
   {
    "id": "dd30440c7e7a",
@@ -114,7 +114,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 69,
-   "rank": 24.38
+   "rank": 23.73
   },
   {
    "id": "ee089a257dc3",
@@ -134,18 +134,24 @@
     "الخليج"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "الخليج",
+     "link": "https://www.alkhaleej.ae/2026-12-30/منوعات/محطات/أزمة-التطبيقات-البنكية-للمصريين-بالخارج-طرح-شرائح-esim-فما-خطوات-الحصول-عليها"
+    }
+   ],
    "rumor": "Insider leak",
    "base": 25.89,
-   "plausibility": 70,
+   "plausibility": 78,
    "why": [
     "Insider leak: base 55",
-    "Most trusted outlet reporting it (البورصة): +15"
+    "Most trusted outlet reporting it (البورصة): +15",
+    "Reported by 2 independent outlets: +8"
    ],
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 18.79
+   "rank": 18.29
   },
   {
    "id": "dc3fb9e372c7",
@@ -174,7 +180,7 @@
    "social": false,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 64,
-   "rank": 17.64
+   "rank": 17.16
   },
   {
    "id": "38a9d0222883",
@@ -208,7 +214,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 15.64
+   "rank": 15.22
   },
   {
    "id": "b3be6730e459",
@@ -236,7 +242,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 77,
-   "rank": 14.4
+   "rank": 14.01
   },
   {
    "id": "40557567dcc1",
@@ -265,7 +271,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 12.94
+   "rank": 12.59
   },
   {
    "id": "a96d313224a9",
@@ -295,7 +301,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 12.83
+   "rank": 12.49
   },
   {
    "id": "396074d01ded",
@@ -323,7 +329,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 12.48
+   "rank": 12.14
   },
   {
    "id": "e51c0358e52f",
@@ -351,7 +357,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 12.23
+   "rank": 11.9
   },
   {
    "id": "73821734faa2",
@@ -381,7 +387,47 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 11.6
+   "rank": 11.29
+  },
+  {
+   "id": "30de598016d6",
+   "title": "سعر الدولار اليوم الخميس في البنك الأهلي المصري وبنك مصر",
+   "link": "https://www.elbalad.news/7238126",
+   "summary": "سجّل سعر الدولار اليوم الخميس في البنك الاهلي المصري وبنك مصر عقب تراجعه أمس الاربعاء 53.53 جنيه للشراء و53.43 جنيه للبيع. خالف سعر صرف الدولار التوقعات أمام الجنيه المصري، حيث يشهد سعر الصرف تراجع ...",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector"
+   ],
+   "published": "2026-12-30T08:54:00+00:00",
+   "sources": [
+    "المصري اليوم",
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4452894"
+    },
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4452898"
+    }
+   ],
+   "rumor": "Analyst forecast",
+   "base": 16.91,
+   "plausibility": 63,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (صدى البلد): +5",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-30T23:40:04.308941+00:00",
+   "importance": 54,
+   "rank": 11.04
   },
   {
    "id": "1b73b6b4eb07",
@@ -410,7 +456,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 10.71
+   "rank": 10.42
   },
   {
    "id": "0d3a29dfee12",
@@ -439,7 +485,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 10.31
+   "rank": 10.03
   },
   {
    "id": "96b1705e6d18",
@@ -469,7 +515,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 57,
-   "rank": 9.72
+   "rank": 9.46
   },
   {
    "id": "707399affdd7",
@@ -496,7 +542,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 9.4
+   "rank": 9.15
   },
   {
    "id": "1c2eef58e13c",
@@ -525,7 +571,7 @@
    "social": false,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 56,
-   "rank": 8.66
+   "rank": 8.43
   },
   {
    "id": "3a6a97b23949",
@@ -554,7 +600,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 8.63
+   "rank": 8.4
   },
   {
    "id": "f80d9786b833",
@@ -582,7 +628,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 39,
-   "rank": 8.6
+   "rank": 8.37
   },
   {
    "id": "d4addfae42bd",
@@ -610,7 +656,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 8.34
+   "rank": 8.12
   },
   {
    "id": "decbb7279bf5",
@@ -638,7 +684,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 8.13
+   "rank": 7.91
   },
   {
    "id": "98b50d91dd66",
@@ -668,7 +714,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 7.85
+   "rank": 7.64
   },
   {
    "id": "4497921d904d",
@@ -697,7 +743,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 51,
-   "rank": 7.7
+   "rank": 7.49
   },
   {
    "id": "53db0f249de8",
@@ -725,7 +771,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 7.65
+   "rank": 7.45
   },
   {
    "id": "f8fc383e0534",
@@ -755,7 +801,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 73,
-   "rank": 7.49
+   "rank": 7.29
   },
   {
    "id": "44907ba12793",
@@ -783,7 +829,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 7.32
+   "rank": 7.12
   },
   {
    "id": "bd1d60af6784",
@@ -811,7 +857,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 7.28
+   "rank": 7.08
   },
   {
    "id": "c715bcf914ac",
@@ -841,7 +887,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 48,
-   "rank": 7.2
+   "rank": 7.01
   },
   {
    "id": "2d3848a0a4f0",
@@ -870,7 +916,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 6.82
+   "rank": 6.63
   },
   {
    "id": "9f32df5abe08",
@@ -898,7 +944,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 6.8
+   "rank": 6.62
   },
   {
    "id": "6b85d08470b5",
@@ -926,7 +972,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 6.8
+   "rank": 6.62
   },
   {
    "id": "9725b62cce33",
@@ -955,7 +1001,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 6.53
+   "rank": 6.36
   },
   {
    "id": "f449cc3cda35",
@@ -983,7 +1029,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 6.37
+   "rank": 6.2
   },
   {
    "id": "5e2a0e0c4758",
@@ -1012,7 +1058,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 6.18
+   "rank": 6.01
   },
   {
    "id": "96014d7f96e4",
@@ -1040,7 +1086,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 6.15
+   "rank": 5.99
   },
   {
    "id": "749f0c710a34",
@@ -1070,7 +1116,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 6.01
+   "rank": 5.85
   },
   {
    "id": "96f8ebf52987",
@@ -1099,7 +1145,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 70,
-   "rank": 5.71
+   "rank": 5.56
   },
   {
    "id": "55947fb90624",
@@ -1127,7 +1173,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 5.65
+   "rank": 5.5
   },
   {
    "id": "5b212090d027",
@@ -1156,7 +1202,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 37,
-   "rank": 5.6
+   "rank": 5.45
   },
   {
    "id": "33379b2daa73",
@@ -1185,7 +1231,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 5.51
+   "rank": 5.36
   },
   {
    "id": "0d0c2ac81b6b",
@@ -1213,7 +1259,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 5.46
+   "rank": 5.32
   },
   {
    "id": "0d1260c3edc9",
@@ -1243,7 +1289,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 5.43
+   "rank": 5.29
   },
   {
    "id": "1b9aad97738f",
@@ -1275,7 +1321,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 82,
-   "rank": 5.27
+   "rank": 5.13
   },
   {
    "id": "be410157cba6",
@@ -1305,7 +1351,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 4.82
+   "rank": 4.7
   },
   {
    "id": "1c2776586959",
@@ -1333,7 +1379,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 4.81
+   "rank": 4.68
   },
   {
    "id": "d2f0e4455ff5",
@@ -1361,7 +1407,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 4.65
+   "rank": 4.52
   },
   {
    "id": "73b645a3a504",
@@ -1389,7 +1435,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 40,
-   "rank": 4.61
+   "rank": 4.49
   },
   {
    "id": "5b5954938d99",
@@ -1420,7 +1466,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 4.54
+   "rank": 4.42
   },
   {
    "id": "3c88ba8c7f75",
@@ -1449,7 +1495,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 71,
-   "rank": 4.45
+   "rank": 4.33
   },
   {
    "id": "ca3cbf3c7f66",
@@ -1479,7 +1525,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 4.43
+   "rank": 4.32
   },
   {
    "id": "44b3996e45e1",
@@ -1511,7 +1557,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 4.43
+   "rank": 4.31
   },
   {
    "id": "b791f8134f4c",
@@ -1539,7 +1585,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 4.36
+   "rank": 4.24
   },
   {
    "id": "a0ebe92b3004",
@@ -1571,7 +1617,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 4.34
+   "rank": 4.23
   },
   {
    "id": "4c8213ff892f",
@@ -1599,7 +1645,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 3.99
+   "rank": 3.88
   },
   {
    "id": "b19c52ee149d",
@@ -1627,7 +1673,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 3.97
+   "rank": 3.86
   },
   {
    "id": "a23de00f5fa4",
@@ -1656,7 +1702,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 3.97
+   "rank": 3.86
   },
   {
    "id": "0fe93f324048",
@@ -1691,7 +1737,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 3.95
+   "rank": 3.84
   },
   {
    "id": "cb6f6078fa4d",
@@ -1720,7 +1766,7 @@
    "social": false,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 49,
-   "rank": 3.69
+   "rank": 3.59
   },
   {
    "id": "c999a8f31bb8",
@@ -1750,7 +1796,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 55,
-   "rank": 3.68
+   "rank": 3.58
   },
   {
    "id": "31e00fe177b3",
@@ -1777,7 +1823,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 65,
-   "rank": 3.55
+   "rank": 3.45
   },
   {
    "id": "0f43b6326f74",
@@ -1806,7 +1852,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 3.52
+   "rank": 3.43
   },
   {
    "id": "0321c2a2e891",
@@ -1835,7 +1881,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 69,
-   "rank": 3.48
+   "rank": 3.39
   },
   {
    "id": "4c291d34da2f",
@@ -1863,7 +1909,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 44,
-   "rank": 3.39
+   "rank": 3.3
   },
   {
    "id": "a8d74abd0cbd",
@@ -1893,7 +1939,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 3.27
+   "rank": 3.18
   },
   {
    "id": "3b91febba686",
@@ -1922,7 +1968,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 3.17
+   "rank": 3.08
   },
   {
    "id": "2602ce9737e9",
@@ -1951,7 +1997,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 63,
-   "rank": 3.1
+   "rank": 3.02
   },
   {
    "id": "43e472b60f04",
@@ -1980,7 +2026,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 2.84
+   "rank": 2.76
   },
   {
    "id": "931a6320d4bf",
@@ -2009,7 +2055,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 46,
-   "rank": 2.76
+   "rank": 2.68
   },
   {
    "id": "a7065f44818a",
@@ -2039,7 +2085,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 2.37
+   "rank": 2.3
   },
   {
    "id": "b2f5e99449a0",
@@ -2066,7 +2112,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 54,
-   "rank": 2.32
+   "rank": 2.26
   },
   {
    "id": "95ce6ec8e8a6",
@@ -2096,7 +2142,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 53,
-   "rank": 2.32
+   "rank": 2.25
   },
   {
    "id": "70ccc05725d9",
@@ -2125,7 +2171,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 2.26
+   "rank": 2.2
   },
   {
    "id": "4114fa36a410",
@@ -2153,7 +2199,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 2.25
+   "rank": 2.19
   },
   {
    "id": "61b34d2d6f90",
@@ -2183,7 +2229,7 @@
    "social": false,
    "first_seen": "2026-12-29T02:53:14.508832+00:00",
    "importance": 49,
-   "rank": 2.09
+   "rank": 2.04
   },
   {
    "id": "310179f891f3",
@@ -2210,7 +2256,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 34,
-   "rank": 2.08
+   "rank": 2.02
   },
   {
    "id": "64bd300d53af",
@@ -2238,7 +2284,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 2.07
+   "rank": 2.02
   },
   {
    "id": "ab36b9542089",
@@ -2266,7 +2312,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 2.06
+   "rank": 2.01
   },
   {
    "id": "b29ff6f25bc3",
@@ -2294,7 +2340,7 @@
    "social": false,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 37,
-   "rank": 2.06
+   "rank": 2.0
   },
   {
    "id": "0ee57497d8ad",
@@ -2322,7 +2368,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 30,
-   "rank": 2.04
+   "rank": 1.98
   },
   {
    "id": "f0e03a4e3b8e",
@@ -2350,7 +2396,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 44,
-   "rank": 1.76
+   "rank": 1.71
   },
   {
    "id": "1de07f4bc92d",
@@ -2378,63 +2424,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 34,
-   "rank": 1.49
-  },
-  {
-   "id": "190109628bd5",
-   "title": "بعد ضغوط أمريكية.. البنوك الباكستانية تقيد خدماتها للعملاء الإيرانيين وتجمد بطاقاتهم المصرفية",
-   "link": "https://www.elbalad.news/7235359",
-   "summary": "أفادت مصادر لقناة \"العربية-الحدث\" بأن باكستان اتخذت إجراءات جديدة لتقييد التعاملات الاقتصادية والتجارية مع إيران، شملت فرض البنوك الباكستانية قيودًا على الخدمات المصرفية المقدمة للعملاء الإيرانيين وتع ...",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-27T22:45:00+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Insider leak",
-   "base": 9.95,
-   "plausibility": 40,
-   "why": [
-    "Insider leak: base 55",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T19:27:35.549050+00:00",
-   "importance": 36,
-   "rank": 1.24
-  },
-  {
-   "id": "8d49e5e827a9",
-   "title": "الاتحاد يوفر حافلات مجانية لنقل جماهيره إلى القاهرة لمساندة الفريق أمام الأهلي",
-   "link": "https://www.elbalad.news/7234444",
-   "summary": "حرص مجلس إدارة نادي الاتحاد السكندري على تقديم الدعم لجماهير زعيم الثغر، من خلال توفير حافلات مجانية لنقل المشجعين من مدينة الإسكندرية إلى القاهرة، لمساندة الفريق الأول لكرة القدم خلال مواجهته المرتقب صدى البلد : المصدر الاتحاد يوفر حافلات مجانية لنقل جماهيره إلى القاهرة لمساندة الفريق أمام الأهلي",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Fiscal & budget"
-   ],
-   "published": "2026-12-27T23:25:41+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 9.1,
-   "plausibility": 35,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T00:07:31.512390+00:00",
-   "importance": 34,
-   "rank": 1.16
+   "rank": 1.45
   },
   {
    "id": "487097d2c1e2",
@@ -2462,7 +2452,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 0.98
+   "rank": 0.95
   }
  ]
 }

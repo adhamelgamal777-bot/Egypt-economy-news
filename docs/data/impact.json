@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:52:26.805285+00:00",
+ "updated": "2026-12-30T16:49:49.396297+00:00",
  "net": 0,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 78,
+   "stories": 75,
    "evidence": [
     {
      "title": "ارتفاع عائد السندات الحكومية الكندية لأجل 10 سنوات",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 125,
+   "stories": 123,
    "evidence": [
     {
      "title": "الإسترليني يتراجع مع صعود الدولار وسط ترقب محضر «الفيدرالي»",
@@ -72,19 +72,19 @@
      "signal": "neutral"
     },
     {
-     "title": "Gold Climbs as Dollar Consolidates Ahead of Fed Meeting Minutes",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-     "source": "Bloomberg",
+     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+     "link": "https://www.msn.com/en-us/money/markets/treasury-yields-edge-higher-ahead-of-fed-minutes-as-traders-weigh-a-january-hike/ar-AA2kAmEi",
+     "source": "CNBC",
      "lang": "en",
-     "published": "2026-12-29T23:32:32+00:00",
+     "published": "2026-12-29T21:10:00+00:00",
      "signal": "neutral"
     },
     {
-     "title": "US futures point higher ahead of the release of Fed minutes; Treasury yields advance",
-     "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-pullback-major-051001747.html",
-     "source": "Yahoo Finance",
+     "title": "World stocks, dollar steady ahead of Fed minutes",
+     "link": "https://www.msn.com/en-gb/money/economy/world-stocks-dollar-steady-ahead-of-fed-minutes/ar-AA2kC6tu",
+     "source": "Reuters",
      "lang": "en",
-     "published": "2026-12-29T21:10:00+00:00",
+     "published": "2026-12-29T17:33:11+00:00",
      "signal": "neutral"
     }
    ]
@@ -123,11 +123,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target",
-     "link": "https://finance.yahoo.com/economy/policy/articles/morgan-stanley-forecasts-three-federal-142400527.html",
-     "source": "Yahoo Finance",
+     "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+     "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-30T06:24:00+00:00",
+     "published": "2026-12-30T12:48:36+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 148,
+   "stories": 146,
    "evidence": [
     {
      "title": "US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’",
@@ -201,19 +201,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T12:48:36+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
      "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-30T07:35:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "أوروبا تتجاوز مخاوف نقص وقود الطائرات مع ارتفاع المخزونات",
-     "link": "https://alborsanews.com/2026/12/30/2017130",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-30T14:50:16+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 52,
+   "stories": 46,
    "evidence": [
     {
      "title": "المطورون العرب تتصدر الأسهم النشطة بالبورصة المصرية بتداولات 266 مليون جنيه",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 26,
+   "stories": 25,
    "evidence": [
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:46:40.772899+00:00",
+ "updated": "2026-12-30T18:53:31.675607+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 80,
+ "count": 81,
  "stories": [
   {
    "id": "38a9d0222883",
@@ -119,7 +119,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 18.04
+   "rank": 17.47
   },
   {
    "id": "b3be6730e459",
@@ -147,7 +147,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 75,
-   "rank": 15.85
+   "rank": 15.35
   },
   {
    "id": "40557567dcc1",
@@ -176,7 +176,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 14.92
+   "rank": 14.45
   },
   {
    "id": "a96d313224a9",
@@ -206,7 +206,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 14.8
+   "rank": 14.33
   },
   {
    "id": "e51c0358e52f",
@@ -234,7 +234,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 14.11
+   "rank": 13.66
   },
   {
    "id": "73821734faa2",
@@ -264,7 +264,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 13.38
+   "rank": 12.96
   },
   {
    "id": "1b73b6b4eb07",
@@ -293,7 +293,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 12.36
+   "rank": 11.96
   },
   {
    "id": "0d3a29dfee12",
@@ -322,7 +322,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 11.89
+   "rank": 11.52
   },
   {
    "id": "707399affdd7",
@@ -349,7 +349,36 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 10.85
+   "rank": 10.5
+  },
+  {
+   "id": "1c2eef58e13c",
+   "title": "الدولار يقترب من أعلى مستوياته في 22 شهراً.. وهذا سعره أمام الجنيه",
+   "link": "https://www.elbalad.news/7237801",
+   "summary": "ارتفاع الدولار الأمريكي مقتربا من أعلى مستوياته في 22 شهراً، وهو ما يزيد تكلفة شراء المعدن النفيس بالنسبة لحائزي العملات الأخرى، ويحد من الطلب العالمي عليه. وفي مصر، لم يتأثر سعر صرف الدولار مقابل ...",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-29T21:06:00+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 18.16,
+   "plausibility": 1,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (صدى البلد): +-15",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-30T17:46:40.772899+00:00",
+   "importance": 56,
+   "rank": 9.68
   },
   {
    "id": "3a6a97b23949",
@@ -378,7 +407,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 9.95
+   "rank": 9.64
   },
   {
    "id": "d4addfae42bd",
@@ -406,36 +435,35 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 9.62
+   "rank": 9.32
   },
   {
-   "id": "1c2eef58e13c",
-   "title": "الدولار يقترب من أعلى مستوياته في 22 شهراً.. وهذا سعره أمام الجنيه",
-   "link": "https://www.elbalad.news/7237801",
-   "summary": "ارتفاع الدولار الأمريكي مقتربا من أعلى مستوياته في 22 شهراً، وهو ما يزيد تكلفة شراء المعدن النفيس بالنسبة لحائزي العملات الأخرى، ويحد من الطلب العالمي عليه. وفي مصر، لم يتأثر سعر صرف الدولار مقابل ...",
+   "id": "decbb7279bf5",
+   "title": "الغردقة تستقطب حجوزات الأوروبيين في موسم الأعياد.. حضور قوي على خريطة السياحة الشتوية",
+   "link": "https://www.elbalad.news/7237889",
+   "summary": "تتجه أنظار السائحين الأوروبيين إلى مدينة الغردقة مع اقتراب احتفالات نهاية العام، بعدما سجلت المدينة حضورًا بين أكثر المقاصد السياحية المصرية صدى البلد : المصدر الغردقة تستقطب حجوزات الأوروبيين في موسم الأعياد.. حضور قوي على خريطة السياحة الشتوية",
    "source": "صدى البلد",
    "lang": "ar",
    "topics": [
-    "Currency (EGP)"
+    "External sector"
    ],
-   "published": "2026-12-29T21:06:00+00:00",
+   "published": "2026-12-30T18:49:38+00:00",
    "sources": [
     "صدى البلد"
    ],
    "verified": true,
    "also": [],
-   "rumor": "Denied by officials",
-   "base": 16.7,
-   "plausibility": 1,
+   "rumor": "Under consideration",
+   "base": 9.1,
+   "plausibility": 30,
    "why": [
-    "Denied by officials: base 10",
-    "Most trusted outlet reporting it (صدى البلد): +-15",
-    "Officially denied: capped at 15"
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
    ],
    "social": false,
-   "first_seen": "2026-12-30T17:46:40.772899+00:00",
-   "importance": 53,
-   "rank": 9.19
+   "first_seen": "2026-12-30T18:53:31.675607+00:00",
+   "importance": 34,
+   "rank": 9.08
   },
   {
    "id": "98b50d91dd66",
@@ -465,7 +493,36 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 9.06
+   "rank": 8.77
+  },
+  {
+   "id": "4497921d904d",
+   "title": "هل يتراجع الدولار في 2027؟.. خبراء يكشفون السيناريوهات ومستقبل أسعار الفائدة",
+   "link": "https://www.cairo24.com/2556803",
+   "summary": "تتجه أنظار الأسواق إلى الاجتماع الأول للجنة السياسة النقدية بالبنك المركزي المصري خلال عام 2027، والمقرر عقده في 28 يناير المقبل، وسط ترقب لمسار أسعار الفائدة ومستقبل سعر صرف الدولار أمام الجنيه ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-29T22:17:00+00:00",
+   "sources": [
+    "القاهرة 24"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 15.6,
+   "plausibility": 30,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (القاهرة 24): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-30T18:53:31.675607+00:00",
+   "importance": 51,
+   "rank": 8.6
   },
   {
    "id": "53db0f249de8",
@@ -493,7 +550,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 8.83
+   "rank": 8.55
   },
   {
    "id": "f8fc383e0534",
@@ -523,7 +580,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 73,
-   "rank": 8.65
+   "rank": 8.37
   },
   {
    "id": "44907ba12793",
@@ -551,7 +608,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 8.45
+   "rank": 8.18
   },
   {
    "id": "bd1d60af6784",
@@ -579,7 +636,37 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 8.4
+   "rank": 8.13
+  },
+  {
+   "id": "c715bcf914ac",
+   "title": "خبير اقتصادي: تحويلات المصريين بالخارج من أهم مصادر النقد الأجنبي وضرورة توجيهها للاستثمار",
+   "link": "https://www.almasryalyoum.com/news/details/4453067",
+   "summary": "قال الدكتور شريف سليمان، الخبير الاقتصادي، إن تحويلات المصريين العاملين بالخارج تمثل أحد أهم موارد النقد الأجنبي في مصر، مشيرًا إلى أن الزيادة المطردة في هذه التحويلات ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Investment & FDI",
+    "External sector"
+   ],
+   "published": "2026-12-29T22:30:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Insider leak",
+   "base": 14.5,
+   "plausibility": 60,
+   "why": [
+    "Insider leak: base 55",
+    "Most trusted outlet reporting it (المصري اليوم): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-30T18:53:31.675607+00:00",
+   "importance": 48,
+   "rank": 8.05
   },
   {
    "id": "2d3848a0a4f0",
@@ -608,7 +695,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 7.86
+   "rank": 7.61
   },
   {
    "id": "9f32df5abe08",
@@ -636,7 +723,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 7.85
+   "rank": 7.6
   },
   {
    "id": "6b85d08470b5",
@@ -664,7 +751,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 7.85
+   "rank": 7.6
   },
   {
    "id": "9725b62cce33",
@@ -693,7 +780,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 7.54
+   "rank": 7.3
   },
   {
    "id": "f449cc3cda35",
@@ -721,7 +808,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 7.35
+   "rank": 7.12
   },
   {
    "id": "5e2a0e0c4758",
@@ -750,7 +837,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 7.13
+   "rank": 6.9
   },
   {
    "id": "96014d7f96e4",
@@ -778,7 +865,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 7.1
+   "rank": 6.87
   },
   {
    "id": "749f0c710a34",
@@ -808,7 +895,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 6.94
+   "rank": 6.72
   },
   {
    "id": "96f8ebf52987",
@@ -837,7 +924,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 70,
-   "rank": 6.59
+   "rank": 6.38
   },
   {
    "id": "55947fb90624",
@@ -865,7 +952,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 6.52
+   "rank": 6.32
   },
   {
    "id": "33379b2daa73",
@@ -894,7 +981,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 6.35
+   "rank": 6.15
   },
   {
    "id": "0d0c2ac81b6b",
@@ -922,7 +1009,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 6.3
+   "rank": 6.1
   },
   {
    "id": "0d1260c3edc9",
@@ -952,7 +1039,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 6.27
+   "rank": 6.07
   },
   {
    "id": "1b9aad97738f",
@@ -984,7 +1071,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 82,
-   "rank": 6.08
+   "rank": 5.89
   },
   {
    "id": "be410157cba6",
@@ -1014,7 +1101,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 5.57
+   "rank": 5.39
   },
   {
    "id": "1c2776586959",
@@ -1042,7 +1129,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 5.54
+   "rank": 5.37
   },
   {
    "id": "d2f0e4455ff5",
@@ -1070,7 +1157,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 5.36
+   "rank": 5.19
   },
   {
    "id": "5b5954938d99",
@@ -1101,7 +1188,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 5.23
+   "rank": 5.07
   },
   {
    "id": "3c88ba8c7f75",
@@ -1130,7 +1217,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 71,
-   "rank": 5.13
+   "rank": 4.97
   },
   {
    "id": "ca3cbf3c7f66",
@@ -1160,7 +1247,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 5.12
+   "rank": 4.95
   },
   {
    "id": "44b3996e45e1",
@@ -1192,7 +1279,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 5.11
+   "rank": 4.95
   },
   {
    "id": "b791f8134f4c",
@@ -1220,7 +1307,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 5.03
+   "rank": 4.87
   },
   {
    "id": "a0ebe92b3004",
@@ -1252,38 +1339,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 5.01
-  },
-  {
-   "id": "65f2828fc41d",
-   "title": "الذهب يتراجع بأكثر من 1% تحت ضغط الدولار وتوقعات رفع الفائدة الأمريكية",
-   "link": "https://www.masrawy.com/news/news_economy/details/2026/12/28/3100525/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1-%D8%AA%D8%AD%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
-   "summary": "تعرف على أسباب تراجع أسعار الذهب عالمي ا بأكثر من 1 مع ارتفاع الدولار وتزايد توقعات رفع الفائدة الأمريكية وترقب محضر اجتماع الاحتياطي الفيدرالي | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Currency (EGP)",
-    "Reserves & debt",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-27T18:11:00+00:00",
-   "sources": [
-    "Reuters",
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 37.34,
-   "plausibility": 50,
-   "why": [
-    "Analyst forecast: base 50"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T12:59:44.685551+00:00",
-   "importance": 82,
-   "rank": 4.72
+   "rank": 4.85
   },
   {
    "id": "4c8213ff892f",
@@ -1311,7 +1367,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 4.6
+   "rank": 4.45
   },
   {
    "id": "b19c52ee149d",
@@ -1339,7 +1395,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 4.58
+   "rank": 4.44
   },
   {
    "id": "a23de00f5fa4",
@@ -1368,7 +1424,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 4.58
+   "rank": 4.43
   },
   {
    "id": "0fe93f324048",
@@ -1403,7 +1459,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 4.55
+   "rank": 4.41
   },
   {
    "id": "cb6f6078fa4d",
@@ -1432,7 +1488,7 @@
    "social": false,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 49,
-   "rank": 4.26
+   "rank": 4.12
   },
   {
    "id": "c999a8f31bb8",
@@ -1462,7 +1518,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 55,
-   "rank": 4.25
+   "rank": 4.11
   },
   {
    "id": "31e00fe177b3",
@@ -1489,7 +1545,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 65,
-   "rank": 4.09
+   "rank": 3.96
   },
   {
    "id": "0f43b6326f74",
@@ -1518,7 +1574,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 4.06
+   "rank": 3.93
   },
   {
    "id": "0321c2a2e891",
@@ -1547,7 +1603,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 69,
-   "rank": 4.02
+   "rank": 3.89
   },
   {
    "id": "4c291d34da2f",
@@ -1575,7 +1631,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 44,
-   "rank": 3.91
+   "rank": 3.78
   },
   {
    "id": "a8d74abd0cbd",
@@ -1605,7 +1661,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 66,
-   "rank": 3.77
+   "rank": 3.65
   },
   {
    "id": "3b91febba686",
@@ -1634,7 +1690,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 3.66
+   "rank": 3.54
   },
   {
    "id": "2602ce9737e9",
@@ -1663,7 +1719,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 63,
-   "rank": 3.58
+   "rank": 3.46
   },
   {
    "id": "218daede779a",
@@ -1693,7 +1749,7 @@
    "social": false,
    "first_seen": "2026-12-27T21:36:46.406595+00:00",
    "importance": 68,
-   "rank": 3.44
+   "rank": 3.34
   },
   {
    "id": "43e472b60f04",
@@ -1722,7 +1778,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 3.28
+   "rank": 3.17
   },
   {
    "id": "931a6320d4bf",
@@ -1751,7 +1807,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 46,
-   "rank": 3.18
+   "rank": 3.08
   },
   {
    "id": "4d6dbc1c7cc2",
@@ -1791,7 +1847,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 64,
-   "rank": 3.08
+   "rank": 2.98
   },
   {
    "id": "734e5f4c5d72",
@@ -1822,7 +1878,7 @@
    "social": false,
    "first_seen": "2026-12-28T15:23:21.459290+00:00",
    "importance": 65,
-   "rank": 2.98
+   "rank": 2.89
   },
   {
    "id": "a7065f44818a",
@@ -1852,7 +1908,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 56,
-   "rank": 2.73
+   "rank": 2.64
   },
   {
    "id": "b2f5e99449a0",
@@ -1879,7 +1935,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 54,
-   "rank": 2.68
+   "rank": 2.59
   },
   {
    "id": "95ce6ec8e8a6",
@@ -1909,7 +1965,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 53,
-   "rank": 2.67
+   "rank": 2.59
   },
   {
    "id": "70ccc05725d9",
@@ -1938,7 +1994,7 @@
    "social": false,
    "first_seen": "2026-12-28T11:51:41.669626+00:00",
    "importance": 52,
-   "rank": 2.6
+   "rank": 2.52
   },
   {
    "id": "4114fa36a410",
@@ -1966,7 +2022,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 2.6
+   "rank": 2.52
   },
   {
    "id": "13c68332a907",
@@ -1995,7 +2051,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 56,
-   "rank": 2.57
+   "rank": 2.49
   },
   {
    "id": "61b34d2d6f90",
@@ -2025,7 +2081,7 @@
    "social": false,
    "first_seen": "2026-12-29T02:53:14.508832+00:00",
    "importance": 49,
-   "rank": 2.41
+   "rank": 2.34
   },
   {
    "id": "310179f891f3",
@@ -2052,7 +2108,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 34,
-   "rank": 2.4
+   "rank": 2.32
   },
   {
    "id": "64bd300d53af",
@@ -2080,7 +2136,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:03:17.287302+00:00",
    "importance": 51,
-   "rank": 2.39
+   "rank": 2.32
   },
   {
    "id": "ab36b9542089",
@@ -2108,7 +2164,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 2.38
+   "rank": 2.3
   },
   {
    "id": "b29ff6f25bc3",
@@ -2136,7 +2192,7 @@
    "social": false,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 37,
-   "rank": 2.37
+   "rank": 2.3
   },
   {
    "id": "0ee57497d8ad",
@@ -2164,7 +2220,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 30,
-   "rank": 2.35
+   "rank": 2.27
   },
   {
    "id": "f0e03a4e3b8e",
@@ -2192,36 +2248,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 44,
-   "rank": 2.03
-  },
-  {
-   "id": "20dd42817e49",
-   "title": "مدبولي يلتقي ولي عهد البحرين اليوم لدفع الاستثمارات المشتركة بين القاهرة والمنامة.. ونواب: تساهم في زيادة مصادر العملة الأجنبية",
-   "link": "https://www.elbalad.news/7233923",
-   "summary": "أشاد عدد من النواب بلقاء مدبولي ولي عهد البحرين اليوم لدفع الاستثمارات المشتركة بين القاهرة والمنامة ، وأكدوا أن إقامة المشروعات صدى البلد : المصدر مدبولي يلتقي ولي عهد البحرين اليوم لدفع الاستثمارات المشتركة بين القاهرة والمنامة.. ونواب: تساهم في زيادة مصادر العملة الأجنبية",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Investment & FDI"
-   ],
-   "published": "2026-12-27T18:02:00+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Insider leak",
-   "base": 14.2,
-   "plausibility": 40,
-   "why": [
-    "Insider leak: base 55",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-27T18:09:10.342864+00:00",
-   "importance": 48,
-   "rank": 1.79
+   "rank": 1.96
   },
   {
    "id": "70a524b0f063",
@@ -2249,7 +2276,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 45,
-   "rank": 1.77
+   "rank": 1.71
   },
   {
    "id": "1de07f4bc92d",
@@ -2277,7 +2304,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 34,
-   "rank": 1.72
+   "rank": 1.66
   },
   {
    "id": "05688e1ce7a0",
@@ -2306,7 +2333,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 41,
-   "rank": 1.56
+   "rank": 1.51
   },
   {
    "id": "190109628bd5",
@@ -2334,7 +2361,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 36,
-   "rank": 1.44
+   "rank": 1.39
   },
   {
    "id": "8d49e5e827a9",
@@ -2362,7 +2389,7 @@
    "social": false,
    "first_seen": "2026-12-28T00:07:31.512390+00:00",
    "importance": 34,
-   "rank": 1.34
+   "rank": 1.3
   },
   {
    "id": "487097d2c1e2",
@@ -2390,7 +2417,7 @@
    "social": false,
    "first_seen": "2026-12-28T01:49:46.506220+00:00",
    "importance": 28,
-   "rank": 1.13
+   "rank": 1.1
   },
   {
    "id": "dbdff96c35cf",
@@ -2418,7 +2445,7 @@
    "social": false,
    "first_seen": "2026-12-27T20:06:31.610954+00:00",
    "importance": 26,
-   "rank": 0.88
+   "rank": 0.85
   }
  ]
 }

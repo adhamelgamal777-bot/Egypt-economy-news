@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:24:16.217111+00:00",
+ "updated": "2026-12-30T10:22:46.547618+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 122,
+   "stories": 123,
    "evidence": [
     {
      "title": "ارتفاع أسعار الذهب مع ترقب محضر اجتماع الفيدرالي",
@@ -61,6 +61,14 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-30T08:51:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "انخفاض أسهم كوريا الجنوبية لكنها تحقق مكاسب سنوية بنحو 23%",
+     "link": "https://alborsanews.com/2026/12/30/2017026",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-30T09:45:26+00:00",
      "signal": "neutral"
     },
     {
@@ -77,14 +85,6 @@
      "source": "CNBC",
      "lang": "en",
      "published": "2026-12-29T23:49:43+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T17:33:11+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 136,
+   "stories": 139,
    "evidence": [
     {
      "title": "ارتفاع أسعار الذهب مع ترقب محضر اجتماع الفيدرالي",
@@ -209,11 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "النفط يعاود الارتفاع مع تجدد المخاوف من اضطراب الإمدادات",
-     "link": "https://alborsanews.com/2026/12/29/2016919",
-     "source": "البورصة",
+     "title": "الإمارات العالمية للألمنيوم تستعيد طاقة الإنتاج قبل الموعد",
+     "link": "https://www.skynewsarabia.com/business/1914614-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%84%D9%85%D9%86%D9%8A%D9%88%D9%85-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF",
+     "source": "سكاي نيوز عربية",
      "lang": "ar",
-     "published": "2026-12-29T15:38:36+00:00",
+     "published": "2026-12-30T09:54:13+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 57,
+   "stories": 54,
    "evidence": [
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",

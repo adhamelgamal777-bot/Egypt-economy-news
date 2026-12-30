@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:55:33.174603+00:00",
+ "updated": "2026-12-30T15:52:26.805285+00:00",
  "net": 0,
  "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 76,
+   "stories": 78,
    "evidence": [
     {
      "title": "ارتفاع عائد السندات الحكومية الكندية لأجل 10 سنوات",
@@ -29,20 +29,20 @@
      "signal": "neutral"
     },
     {
+     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+     "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-30T07:35:00+00:00",
+     "signal": "bad"
+    },
+    {
      "title": "Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target",
      "link": "https://finance.yahoo.com/economy/policy/articles/morgan-stanley-forecasts-three-federal-142400527.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-30T06:24:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Expecting three interest rate hikes in 2027: Former CEA chair Bernstein",
-     "link": "https://www.msn.com/en-us/money/economy/expecting-three-interest-rate-hikes-in-2027-former-cea-chair-bernstein/vi-AA2kCL9b",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-30T05:53:33+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 127,
+   "stories": 125,
    "evidence": [
     {
      "title": "الإسترليني يتراجع مع صعود الدولار وسط ترقب محضر «الفيدرالي»",
@@ -80,11 +80,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-     "link": "https://www.msn.com/en-us/money/markets/treasury-yields-edge-higher-ahead-of-fed-minutes-as-traders-weigh-a-january-hike/ar-AA2kAmEi",
-     "source": "CNBC",
+     "title": "US futures point higher ahead of the release of Fed minutes; Treasury yields advance",
+     "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-pullback-major-051001747.html",
+     "source": "Yahoo Finance",
      "lang": "en",
-     "published": "2026-12-29T23:49:43+00:00",
+     "published": "2026-12-29T21:10:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 75,
-   "stories": 25,
+   "strength": 76,
+   "stories": 26,
    "evidence": [
     {
      "title": "ارتفاع عائد السندات الحكومية الكندية لأجل 10 سنوات",
@@ -115,19 +115,19 @@
      "signal": "neutral"
     },
     {
+     "title": "US Stocks Slip With Tech Down on Mounting AI-Related Jitters",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T12:48:36+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target",
      "link": "https://finance.yahoo.com/economy/policy/articles/morgan-stanley-forecasts-three-federal-142400527.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-30T06:24:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T20:47:51+00:00",
      "signal": "neutral"
     }
    ]
@@ -138,9 +138,17 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 56,
-   "stories": 14,
+   "strength": 58,
+   "stories": 15,
    "evidence": [
+    {
+     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+     "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-30T07:35:00+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
      "link": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
@@ -164,14 +172,6 @@
      "lang": "en",
      "published": "2026-12-30T06:27:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "ثروات كوبا النفطية مقابل رفع العقوبات.. ماذا يريد ترامب من هافانا؟",
-     "link": "https://www.msn.com/ar-sa/money/news/%D8%AB%D8%B1%D9%88%D8%A7%D8%AA-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D9%86%D9%81%D8%B7%D9%8A%D8%A9-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D9%8A%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7/ar-AA2kucMr",
-     "source": "CNBC عربية",
-     "lang": "ar",
-     "published": "2026-12-28T06:21:11+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 144,
+   "stories": 148,
    "evidence": [
     {
      "title": "US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’",
@@ -193,27 +193,27 @@
      "signal": "neutral"
     },
     {
+     "title": "US Stocks Slip With Tech Down on Mounting AI-Related Jitters",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T12:48:36+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+     "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-30T07:35:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "أوروبا تتجاوز مخاوف نقص وقود الطائرات مع ارتفاع المخزونات",
      "link": "https://alborsanews.com/2026/12/30/2017130",
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-30T14:50:16+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/rupee-eyes-worst-run-in-25-years-as-refiners-resume-dollar-buys",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T08:20:07+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "هل تستطيع إيران الاستغناء عن النفط في ميزانيتها في 2027؟",
-     "link": "https://www.aljazeera.net/ebusiness/2026/12/30/%d9%87%d9%84-%d8%aa%d8%b3%d8%aa%d8%b7%d9%8a%d8%b9-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ba%d9%86%d8%a7%d8%a1-%d8%b9%d9%86-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%81%d9%8a",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-30T06:42:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 54,
+   "stories": 52,
    "evidence": [
     {
      "title": "المطورون العرب تتصدر الأسهم النشطة بالبورصة المصرية بتداولات 266 مليون جنيه",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 25,
+   "stories": 26,
    "evidence": [
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",
@@ -287,20 +287,20 @@
      "signal": "neutral"
     },
     {
+     "title": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion",
+     "link": "https://www.msn.com/en-ae/money/news/dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billion/ar-AA2kCurX",
+     "source": "Khaleej Times",
+     "lang": "en",
+     "published": "2026-12-30T07:09:13+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "UAE Sees Hydrocarbon GDP Rise 19% on Higher Output Next Year",
      "link": "https://www.bloomberg.com/news/articles/2026-12-29/uae-sees-hydrocarbon-gdp-rise-19-on-higher-oil-output-next-year",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-29T05:15:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Qatar records growth across key financial indicators in November",
-     "link": "https://www.zawya.com/en/economy/qatar-records-growth-across-key-financial-indicators-in-november-3340291",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-29T16:33:00+00:00",
-     "signal": "good"
     }
    ]
   }

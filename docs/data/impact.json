@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T12:17:06.392574+00:00",
- "net": -16,
- "overall": "Overall, outside news is putting pressure on Egypt's economy.",
+ "updated": "2026-12-30T13:37:33.889841+00:00",
+ "net": 0,
+ "overall": "Overall, outside news is balanced for Egypt's economy.",
  "channels": [
   {
    "channel": "US interest rates → hot money and the pound",
@@ -10,14 +10,22 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 72,
+   "stories": 74,
    "evidence": [
     {
+     "title": "الإسترليني يتراجع مع صعود الدولار وسط ترقب محضر «الفيدرالي»",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5358488-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A",
+     "source": "الشرق الأوسط",
+     "lang": "ar",
+     "published": "2026-12-30T04:46:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Sterling slips as dollar firms ahead of Fed minutes",
-     "link": "https://www.msn.com/en-gb/money/economy/sterling-slips-as-dollar-firms-ahead-of-fed-minutes/ar-AA2kBNS0",
+     "link": "https://www.msn.com/en-gb/money/economy/sterling-slips-as-dollar-firms-ahead-of-fed-minutes/ar-AA2kBNR3",
      "source": "Reuters",
      "lang": "en",
-     "published": "2026-12-30T03:30:45+00:00",
+     "published": "2026-12-30T03:27:40+00:00",
      "signal": "neutral"
     },
     {
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-29T20:47:51+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-     "link": "https://www.msn.com/en-us/money/markets/treasury-yields-edge-higher-ahead-of-fed-minutes-as-traders-weigh-a-january-hike/ar-AA2kAmEi",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-29T23:49:43+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -53,14 +53,22 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 125,
+   "stories": 127,
    "evidence": [
     {
+     "title": "الإسترليني يتراجع مع صعود الدولار وسط ترقب محضر «الفيدرالي»",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5358488-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A",
+     "source": "الشرق الأوسط",
+     "lang": "ar",
+     "published": "2026-12-30T04:46:00+00:00",
+     "signal": "bad"
+    },
+    {
      "title": "Sterling slips as dollar firms ahead of Fed minutes",
-     "link": "https://www.msn.com/en-gb/money/economy/sterling-slips-as-dollar-firms-ahead-of-fed-minutes/ar-AA2kBNS0",
+     "link": "https://www.msn.com/en-gb/money/economy/sterling-slips-as-dollar-firms-ahead-of-fed-minutes/ar-AA2kBNR3",
      "source": "Reuters",
      "lang": "en",
-     "published": "2026-12-30T03:30:45+00:00",
+     "published": "2026-12-30T03:27:40+00:00",
      "signal": "neutral"
     },
     {
@@ -78,14 +86,6 @@
      "lang": "en",
      "published": "2026-12-29T23:32:32+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-     "link": "https://www.msn.com/en-us/money/markets/treasury-yields-edge-higher-ahead-of-fed-minutes-as-traders-weigh-a-january-hike/ar-AA2kAmEi",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-29T23:49:43+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -95,9 +95,17 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 69,
-   "stories": 21,
+   "strength": 70,
+   "stories": 22,
    "evidence": [
+    {
+     "title": "US Futures Steady After Two Days of Losses Spurred ‘Death Cross’",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T12:48:36+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
      "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
@@ -120,14 +128,6 @@
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-30T03:02:55+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-29T19:49:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -179,11 +179,19 @@
    "channel": "Oil prices → Egypt's import bill and fuel subsidies",
    "region": "both",
    "why": "Egypt is a net importer of fuel and gas. Higher oil raises its import bill, fuel subsidy costs and inflation. On the other side, high oil makes Gulf states richer, which supports Gulf investment in Egypt and remittances from Egyptians working there.",
-   "direction": "negative",
-   "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
    "strength": 100,
-   "stories": 138,
+   "stories": 142,
    "evidence": [
+    {
+     "title": "US Futures Steady After Two Days of Losses Spurred ‘Death Cross’",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T12:48:36+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/rupee-eyes-worst-run-in-25-years-as-refiners-resume-dollar-buys",
@@ -201,19 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "الإمارات العالمية للألمنيوم تستعيد طاقة الإنتاج قبل الموعد",
-     "link": "https://www.skynewsarabia.com/business/1914614-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%84%D9%85%D9%86%D9%8A%D9%88%D9%85-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF",
-     "source": "سكاي نيوز عربية",
+     "title": "تراجع أسعار النفط الروسي لأقل من 50 دولاراً للبرميل",
+     "link": "https://www.alarabiya.net/aswaq/oil-and-gas/2026/12/30/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D9%84%D8%A7%D9%82%D9%84-%D9%85%D9%86-50-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7-%D9%84%D9%84%D8%A8%D8%B1%D9%85%D9%8A%D9%84",
+     "source": "العربية",
      "lang": "ar",
-     "published": "2026-12-30T09:54:13+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "مخزونات أمريكا تضغط على النفط وخام برنت يهبط دون 89 دولاراً",
-     "link": "https://amwalalghad.com/2026/12/30/%d9%85%d8%ae%d8%b2%d9%88%d9%86%d8%a7%d8%aa-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d8%aa%d8%b6%d8%ba%d8%b7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%88%d8%ae%d8%a7%d9%85-%d8%a8%d8%b1%d9%86/",
-     "source": "Amwal Al Ghad",
-     "lang": "ar",
-     "published": "2026-12-30T10:22:26+00:00",
+     "published": "2026-12-29T21:03:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 51,
+   "stories": 52,
    "evidence": [
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",
@@ -252,12 +252,12 @@
      "signal": "neutral"
     },
     {
-     "title": "“حماية المنافسة” يوافق على طلبات استحواذ جديدة",
-     "link": "https://alborsanews.com/2026/12/29/2016847",
-     "source": "البورصة",
+     "title": "سعر الدرهم الإماراتي مقابل الجنيه في نهاية اليوم الأربعاء",
+     "link": "https://amwalalghad.com/2026/12/30/%d8%b3%d8%b9%d8%b1-%d8%a7%d9%84%d8%af%d8%b1%d9%87%d9%85-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa%d9%8a-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d8%a7%d9%84%d8%ac%d9%86%d9%8a%d9%87-%d9%81%d9%8a-50/",
+     "source": "Amwal Al Ghad",
      "lang": "ar",
-     "published": "2026-12-29T11:22:52+00:00",
-     "signal": "good"
+     "published": "2026-12-30T05:26:00+00:00",
+     "signal": "neutral"
     }
    ]
   },

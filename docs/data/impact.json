@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T07:10:41.446212+00:00",
- "net": -27,
+ "updated": "2026-12-31T08:30:16.538580+00:00",
+ "net": -28,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -12,6 +12,14 @@
    "strength": 100,
    "stories": 95,
    "evidence": [
+    {
+     "title": "الذهب في مصر.. تحولات قوية خلال 2026",
+     "link": "https://alborsanews.com/2026/12/31/2017231",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-31T07:55:39+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
      "link": "https://alborsanews.com/2026/12/31/2017211",
@@ -35,14 +43,6 @@
      "lang": "en",
      "published": "2026-12-30T22:16:28+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T22:16:28+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -53,8 +53,24 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 113,
+   "stories": 112,
    "evidence": [
+    {
+     "title": "الذهب في مصر.. تحولات قوية خلال 2026",
+     "link": "https://alborsanews.com/2026/12/31/2017231",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-31T07:55:39+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-31T07:50:16+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
      "link": "https://alborsanews.com/2026/12/31/2017211",
@@ -70,22 +86,6 @@
      "lang": "en",
      "published": "2026-12-30T18:47:55+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T16:51:28+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "حصاد الأسواق العالمية في 2026.. النفط والدولار يصعدان والذهب وبيتكوين يتكبدان خسائر حادة",
-     "link": "https://www.aljazeera.net/ebusiness/2026/12/30/%d8%ad%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d9%81%d9%8a-2026-%d8%a7%d9%84%d9%86%d9%81%d8%b7",
-     "source": "الجزيرة نت",
-     "lang": "ar",
-     "published": "2026-12-30T09:55:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -98,6 +98,14 @@
    "strength": 85,
    "stories": 32,
    "evidence": [
+    {
+     "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-31T07:50:16+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
      "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
@@ -121,14 +129,6 @@
      "lang": "en",
      "published": "2026-12-30T11:00:07+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-     "link": "https://www.msn.com/en-us/news/other/fed-officials-backed-more-aggressive-rate-hikes-in-2027-after-inflation-fight-stalled/ar-AA2kD1aj",
-     "source": "MarketWatch",
-     "lang": "en",
-     "published": "2026-12-30T11:42:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 77,
-   "stories": 14,
+   "strength": 87,
+   "stories": 17,
    "evidence": [
     {
      "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
@@ -150,28 +150,28 @@
      "signal": "neutral"
     },
     {
+     "title": "Oil Jolt Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T22:16:28+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Copper surges after Trump imposes new tariff",
+     "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "published": "2026-12-30T19:07:45+00:00",
+     "signal": "bad"
+    },
+    {
      "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-31T02:57:44+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
-     "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-30T07:35:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-     "link": "https://www.msn.com/en-us/money/companies/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1/ar-AA2kEuHq",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-30T19:07:45+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -182,8 +182,16 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 144,
+   "stories": 141,
    "evidence": [
+    {
+     "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-31T07:50:16+00:00",
+     "signal": "bad"
+    },
     {
      "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-30T22:16:28+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T22:16:28+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 40,
+   "stories": 39,
    "evidence": [
     {
      "title": "سعر الدرهم الإماراتي مقابل الجنيه المصري اليوم الخميس",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 22,
+   "stories": 21,
    "evidence": [
     {
      "title": "Dubai’s economy sustains growth, strengthens performance, with real GDP reaching $65.12bln in Q3 2026",

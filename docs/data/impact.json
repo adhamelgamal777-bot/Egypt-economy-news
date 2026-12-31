@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:58:18.867307+00:00",
+ "updated": "2026-12-31T01:59:49.834469+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 94,
+   "stories": 92,
    "evidence": [
     {
      "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
@@ -29,7 +29,7 @@
      "signal": "bad"
     },
     {
-     "title": "Asian Stocks Dip in Thin Trading, Dollar Steadies: Markets Wrap",
+     "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg",
      "lang": "en",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 117,
+   "stories": 114,
    "evidence": [
     {
      "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
@@ -61,14 +61,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-30T22:17:24+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Asian Stocks Dip in Thin Trading, Dollar Steadies: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T22:16:28+00:00",
      "signal": "neutral"
     },
     {
@@ -86,6 +78,14 @@
      "lang": "ar",
      "published": "2026-12-30T09:55:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "الإسترليني يتراجع مع صعود الدولار وسط ترقب محضر «الفيدرالي»",
+     "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5358488-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A",
+     "source": "الشرق الأوسط",
+     "lang": "ar",
+     "published": "2026-12-30T04:46:00+00:00",
+     "signal": "bad"
     }
    ]
   },
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 87,
-   "stories": 34,
+   "strength": 86,
+   "stories": 33,
    "evidence": [
     {
      "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
@@ -182,8 +182,16 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 151,
+   "stories": 147,
    "evidence": [
+    {
+     "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T22:16:28+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "النفط يتراجع بأكثر من 2.5% فى الختام مع ارتفاع المخزونات الأمريكية",
      "link": "https://alborsanews.com/2026/12/31/2017212",
@@ -206,14 +214,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-30T12:48:36+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T16:05:06+00:00",
      "signal": "neutral"
     }
    ]
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 21,
+   "stories": 20,
    "evidence": [
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:54:57.113162+00:00",
+ "updated": "2026-12-31T15:51:10.301901+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 101,
+   "stories": 103,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 113,
+   "stories": 112,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -123,7 +123,7 @@
      "signal": "neutral"
     },
     {
-     "title": "US Stocks Slip as Surging Copper, Oil Reignite Inflation Fears",
+     "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
      "source": "Bloomberg",
      "lang": "en",
@@ -139,10 +139,10 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 25,
+   "stories": 26,
    "evidence": [
     {
-     "title": "US Stocks Slip as Surging Copper, Oil Reignite Inflation Fears",
+     "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
      "source": "Bloomberg",
      "lang": "en",
@@ -166,12 +166,12 @@
      "signal": "neutral"
     },
     {
-     "title": "تركيا تبقي وجهة منظومة \"إس 400\" غامضة.. وتوجه طلبا لواشنطن",
-     "link": "https://www.skynewsarabia.com/world/1914851-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%A8%D9%82%D9%8A-%D9%88%D8%AC%D9%87%D8%A9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D8%BA%D8%A7%D9%85%D8%B6%D8%A9-%D9%88%D8%AA%D9%88%D8%AC%D9%87-%D8%B7%D9%84%D8%A8%D8%A7-%D9%84%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-31T10:02:06+00:00",
-     "signal": "neutral"
+     "title": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
+     "link": "https://www.msn.com/en-ca/money/economy/oil-and-copper-jump-as-trump-imposes-tariffs-and-iran-speculation-grows/ar-AA2kGPHd",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-31T06:07:14+00:00",
+     "signal": "bad"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 153,
+   "stories": 155,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -209,7 +209,7 @@
      "signal": "neutral"
     },
     {
-     "title": "Oil Surge Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+     "title": "Oil Surge Dents Stocks and Bonds Into Year-End: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg",
      "lang": "en",
@@ -225,8 +225,16 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 43,
+   "stories": 45,
    "evidence": [
+    {
+     "title": "بورصات الخليج تختتم 2026 بتصدر مسقط ودبي للمكاسب",
+     "link": "https://www.skynewsarabia.com/business/1914926-%D8%A8%D9%88%D8%B1%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-2026-%D8%A8%D8%AA%D8%B5%D8%AF%D8%B1-%D9%85%D8%B3%D9%82%D8%B7-%D9%88%D8%AF%D8%A8%D9%8A-%D9%84%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2026-12-31T15:34:28+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "«عامر جروب» توافق على إبرام عقود معاوضة بين الشركات التابعة والأطراف المرتبطة",
      "link": "https://alborsanews.com/2026/12/31/2017283",
@@ -249,14 +257,6 @@
      "source": "Egypt Independent",
      "lang": "en",
      "published": "2026-12-31T10:38:47+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Foreign minister meets Saudi Human Rights Commission chief",
-     "link": "https://www.egyptindependent.com/foreign-minister-meets-saudi-human-rights-commission-chief/",
-     "source": "Egypt Independent",
-     "lang": "en",
-     "published": "2026-12-31T10:31:49+00:00",
      "signal": "neutral"
     }
    ]

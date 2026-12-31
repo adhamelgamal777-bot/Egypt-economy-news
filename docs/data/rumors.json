@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:38:45.673138+00:00",
+ "updated": "2026-12-31T14:54:57.113162+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 77,
+ "count": 82,
  "stories": [
   {
    "id": "b8397bd9fb6c",
@@ -118,7 +118,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 70,
-   "rank": 25.55
+   "rank": 24.63
   },
   {
    "id": "20885223efdb",
@@ -147,7 +147,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 69,
-   "rank": 18.65
+   "rank": 17.98
   },
   {
    "id": "1956234f863c",
@@ -176,7 +176,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 62,
-   "rank": 17.73
+   "rank": 17.09
   },
   {
    "id": "dd30440c7e7a",
@@ -205,7 +205,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 69,
-   "rank": 15.85
+   "rank": 15.28
   },
   {
    "id": "b689fa0817c3",
@@ -234,7 +234,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 50,
-   "rank": 14.87
+   "rank": 14.34
   },
   {
    "id": "40fb8e9cbf9b",
@@ -253,7 +253,7 @@
    "verified": true,
    "also": [],
    "rumor": "Denied by officials",
-   "base": 13.4,
+   "base": 14.86,
    "plausibility": 15,
    "why": [
     "Denied by officials: base 10",
@@ -262,8 +262,68 @@
    ],
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
+   "importance": 49,
+   "rank": 13.69
+  },
+  {
+   "id": "27ef8df7c314",
+   "title": "\"النقد العربي\" يتوقع نمو الاقتصادات العربية بـ 5.6% في 2027",
+   "link": "https://www.skynewsarabia.com/business/1914914-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8-5-6-2027",
+   "summary": "أصدر صندوق النقد العربي، الإصدار التاسع من تقرير الاستقرار المالي في الدول العربية لعام 2026، الذي أُعدّ بالتعاون مع فريق عمل الاستقرار المالي في الدول العربية، المنبثق عن مجلس محافظي المصارف المركزية ومؤسسات النقد العربية.",
+   "source": "سكاي نيوز عربية",
+   "lang": "ar",
+   "topics": [
+    "IMF & financing"
+   ],
+   "published": "2026-12-31T14:30:55+00:00",
+   "sources": [
+    "سكاي نيوز عربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 13.45,
+   "plausibility": 65,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (سكاي نيوز عربية): +5",
+    "Named bank, rating agency or institution behind it: +10"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 46,
-   "rank": 12.81
+   "rank": 13.3
+  },
+  {
+   "id": "28be21ad6d30",
+   "title": "مصر تحتل المركز الثالث عالميًا ضمن أسرع الوجهات السياحية نموًا بـ2026",
+   "link": "https://alborsanews.com/2026/12/31/2017320",
+   "summary": "نشر المركز الإعلامي لمجلس الوزراء فيديو عبر منصاته الرسمية على مواقع التواصل الاجتماعي، استعرض من خلاله أبرز المؤشرات التي تعكس النمو المتواصل الذي يشهده قطاع السياحة المصري، وتعزز مكانة مصر على خريطة السياحة العالمية، في ضوء ما تحققه من معدلات متزايدة في أعداد السائحين الوافدين، وما تحظى به من جاذبية لدى السائحين من مختلف أنحاء […] المقال مصر تحتل المركز الثالث عالميًا ضمن أسرع الوجهات السياحية ن",
+   "source": "البورصة",
+   "lang": "ar",
+   "topics": [
+    "External sector",
+    "Markets",
+    "Growth & data"
+   ],
+   "published": "2026-12-31T14:08:24+00:00",
+   "sources": [
+    "البورصة"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 12.25,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (البورصة): +15",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T14:54:57.113162+00:00",
+   "importance": 43,
+   "rank": 11.98
   },
   {
    "id": "ee089a257dc3",
@@ -300,7 +360,63 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 12.21
+   "rank": 11.77
+  },
+  {
+   "id": "287db23ddfbe",
+   "title": "خسارة كبيرة لسعر الذهب في مصر خلال 2026.. هل الوقت مناسب للشراء؟",
+   "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/31/%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%84%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-2026-%D9%87%D9%84-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D9%84%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-",
+   "summary": "سجلت أسعار الذهب في مصر خلال عام 2026 تقلبات حادة، عكست التحولات المتسارعة في الأسواق العالمية وتغير توقعات السياسة النقدية الأميركية، إلى ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Energy & commodities"
+   ],
+   "published": "2026-12-30T20:46:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 19.62,
+   "plausibility": 55,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (العربية): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T14:54:57.113162+00:00",
+   "importance": 59,
+   "rank": 11.62
+  },
+  {
+   "id": "dd023d4ba613",
+   "title": "ما أسباب تراجع الدولار مقابل الجنيه في ختام تعاملات آخر يومين من 2026؟",
+   "link": "https://www.masrawy.com/news/news-banking/details/2026/12/31/3101986/%D9%85%D8%A7-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%AE%D8%AA%D8%A7%D9%85-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D8%AE%D8%B1-%D9%8A%D9%88%D9%85%D9%8A%D9%86-%D9%85%D9%86-2026-",
+   "summary": "تعرف على أسباب تراجع الدولار أمام الجنيه بنحو 36 قرش ا خلال آخر يومين من عام 2026 ورؤية الخبراء لتحركات سعر الصرف وتوقعاتهم للفترة المقبلة | مصراوي ...",
+   "source": "مصراوي",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)"
+   ],
+   "published": "2026-12-31T04:32:00+00:00",
+   "sources": [
+    "مصراوي"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 15.0,
+   "plausibility": 50,
+   "why": [
+    "Analyst forecast: base 50"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T13:38:45.673138+00:00",
+   "importance": 49,
+   "rank": 11.11
   },
   {
    "id": "dc3fb9e372c7",
@@ -329,7 +445,7 @@
    "social": false,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 64,
-   "rank": 11.46
+   "rank": 11.05
   },
   {
    "id": "70f1ff4646ad",
@@ -357,7 +473,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 43,
-   "rank": 11.39
+   "rank": 10.98
   },
   {
    "id": "c5ac297eb437",
@@ -386,34 +502,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 65,
-   "rank": 11.08
-  },
-  {
-   "id": "dd023d4ba613",
-   "title": "ما أسباب تراجع الدولار مقابل الجنيه في ختام تعاملات آخر يومين من 2026؟",
-   "link": "https://www.masrawy.com/news/news-banking/details/2026/12/31/3101986/%D9%85%D8%A7-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%AE%D8%AA%D8%A7%D9%85-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D8%AE%D8%B1-%D9%8A%D9%88%D9%85%D9%8A%D9%86-%D9%85%D9%86-2026-",
-   "summary": "تعرف على أسباب تراجع الدولار أمام الجنيه بنحو 36 قرش ا خلال آخر يومين من عام 2026 ورؤية الخبراء لتحركات سعر الصرف وتوقعاتهم للفترة المقبلة | مصراوي ...",
-   "source": "مصراوي",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)"
-   ],
-   "published": "2026-12-31T04:32:00+00:00",
-   "sources": [
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 13.96,
-   "plausibility": 50,
-   "why": [
-    "Analyst forecast: base 50"
-   ],
-   "social": false,
-   "first_seen": "2026-12-31T13:38:45.673138+00:00",
-   "importance": 47,
-   "rank": 10.73
+   "rank": 10.68
   },
   {
    "id": "38a9d0222883",
@@ -447,7 +536,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 10.16
+   "rank": 9.8
   },
   {
    "id": "9ac96bbc9c4b",
@@ -475,7 +564,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 37,
-   "rank": 9.9
+   "rank": 9.54
   },
   {
    "id": "43708b23718d",
@@ -506,7 +595,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 57,
-   "rank": 9.43
+   "rank": 9.09
   },
   {
    "id": "b3be6730e459",
@@ -534,7 +623,105 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 77,
-   "rank": 9.36
+   "rank": 9.02
+  },
+  {
+   "id": "9d05a67d366f",
+   "title": "2026 عام الإحتياطي النقدي.. كيف نجح البنك المركزي في تعزيز موارد النقد الأجنبي",
+   "link": "https://www.elbalad.news/7238754",
+   "summary": "على مدار عام كامل نجح البنك المركزي المصري في تحسين مستويات مصادر النقد الأجنبي في مصر لدعم الاقتصاد القومي وتدبير احتياجات البلاد والعباد من السلع الاستراتيجية و الغذائية وغير الغذائية ومواد الخام لا ...",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Reserves & debt"
+   ],
+   "published": "2026-12-30T17:57:00+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Insider leak",
+   "base": 16.46,
+   "plausibility": 40,
+   "why": [
+    "Insider leak: base 55",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T14:54:57.113162+00:00",
+   "importance": 53,
+   "rank": 8.98
+  },
+  {
+   "id": "e3c70504f5c7",
+   "title": "حصري \"كرم بيلد\" المصرية تفوز بتحويل بيت \"بديعة مصابني\" إلى فندق",
+   "link": "https://www.alarabiya.net/aswaq/exclusive/2026/12/31/كرم-بيلد-المصرية-تفوز-بتحويل-بيت-بديعة-مصابني-الى-فندق",
+   "summary": "تعتزم شركة \"كرم بيلد\" المصرية، التابعة لمجموعة \"كرم القابضة\"، استثمار 30 مليون جنيه (نحو 600 ألف دولار) لتطوير بيت \"بديعة مصابني\" في القاهرة التاريخية ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Investment & FDI"
+   ],
+   "published": "2026-12-30T21:24:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 14.5,
+   "plausibility": 50,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (العربية): +5"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T14:54:57.113162+00:00",
+   "importance": 48,
+   "rank": 8.74
+  },
+  {
+   "id": "30de598016d6",
+   "title": "سعر الدولار اليوم الخميس في البنك الأهلي المصري وبنك مصر",
+   "link": "https://www.elbalad.news/7238126",
+   "summary": "سجّل سعر الدولار اليوم الخميس في البنك الاهلي المصري وبنك مصر عقب تراجعه أمس الاربعاء 53.53 جنيه للشراء و53.43 جنيه للبيع. خالف سعر صرف الدولار التوقعات أمام الجنيه المصري، حيث يشهد سعر الصرف تراجع ...",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Banking sector"
+   ],
+   "published": "2026-12-30T08:51:00+00:00",
+   "sources": [
+    "البورصة",
+    "المصري اليوم",
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4452894"
+    },
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4452898"
+    }
+   ],
+   "rumor": "Analyst forecast",
+   "base": 19.41,
+   "plausibility": 63,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (صدى البلد): +5",
+    "Reported by 2 independent outlets: +8"
+   ],
+   "social": false,
+   "first_seen": "2026-12-30T23:40:04.308941+00:00",
+   "importance": 59,
+   "rank": 8.15
   },
   {
    "id": "40557567dcc1",
@@ -563,7 +750,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 8.41
+   "rank": 8.11
   },
   {
    "id": "a96d313224a9",
@@ -593,7 +780,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 8.34
+   "rank": 8.04
   },
   {
    "id": "396074d01ded",
@@ -621,38 +808,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 8.11
-  },
-  {
-   "id": "30de598016d6",
-   "title": "سعر الدولار اليوم الخميس في البنك الأهلي المصري وبنك مصر",
-   "link": "https://www.elbalad.news/7238126",
-   "summary": "سجّل سعر الدولار اليوم الخميس في البنك الاهلي المصري وبنك مصر عقب تراجعه أمس الاربعاء 53.53 جنيه للشراء و53.43 جنيه للبيع. خالف سعر صرف الدولار التوقعات أمام الجنيه المصري، حيث يشهد سعر الصرف تراجع ...",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Currency (EGP)",
-    "Banking sector"
-   ],
-   "published": "2026-12-30T08:51:00+00:00",
-   "sources": [
-    "البورصة",
-    "المصري اليوم",
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 18.37,
-   "plausibility": 35,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-30T23:40:04.308941+00:00",
-   "importance": 57,
-   "rank": 8.0
+   "rank": 7.82
   },
   {
    "id": "e51c0358e52f",
@@ -680,7 +836,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 7.95
+   "rank": 7.66
   },
   {
    "id": "cf9d82f94510",
@@ -707,7 +863,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 45,
-   "rank": 7.71
+   "rank": 7.43
   },
   {
    "id": "73821734faa2",
@@ -737,7 +893,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 7.54
+   "rank": 7.27
   },
   {
    "id": "96b1705e6d18",
@@ -767,7 +923,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 61,
-   "rank": 7.18
+   "rank": 6.92
   },
   {
    "id": "1b73b6b4eb07",
@@ -796,7 +952,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 6.96
+   "rank": 6.71
   },
   {
    "id": "0d3a29dfee12",
@@ -825,7 +981,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 6.7
+   "rank": 6.46
   },
   {
    "id": "7ffb701d72e8",
@@ -853,7 +1009,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 29,
-   "rank": 6.69
+   "rank": 6.45
   },
   {
    "id": "73bd198361a4",
@@ -882,7 +1038,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 43,
-   "rank": 6.64
+   "rank": 6.4
   },
   {
    "id": "73d91e4fb789",
@@ -911,7 +1067,7 @@
    "social": false,
    "first_seen": "2026-12-31T00:58:18.867307+00:00",
    "importance": 34,
-   "rank": 6.27
+   "rank": 6.04
   },
   {
    "id": "707399affdd7",
@@ -938,14 +1094,14 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 6.11
+   "rank": 5.89
   },
   {
    "id": "3761cd4f698e",
-   "title": "سعر الذهب الآن وعيار 21 اليوم ببداية تعاملات الخميس 31 ديسمبر 2026",
-   "link": "https://www.almasryalyoum.com/news/details/4453257",
-   "summary": "سجلت أسعار الذهب والسبائك في مصر في مستهل تعاملات اليوم الخميس 31 ديسمبر 2026 استقرارًا عند آخر تحرك، فيما سجل سعر المعدن الأصفر عالميًا تراجعًا عقب موجة هبوط، وسط ...",
-   "source": "المصري اليوم",
+   "title": "تراجع سعر الذهب اليوم الخميس 31 ديسمبر 2026 في مصر.. المعدن النفيس يودع 2026 بخسائر 17.4% عالميًا",
+   "link": "https://www.cairo24.com/2557141",
+   "summary": "تراجع سعر الذهب اليوم الخميس 31 ديسمبر 2026، بنحو 25 جنيهًا مع بداية التعاملات الصباحية ليسجل جرام الذهب عيار 21 نحو 5575 جنيهًا، بالتزامن مع استمرار الضغوط على المعدن الأصفر عالميًا، وسط توقعات ...",
+   "source": "القاهرة 24",
    "lang": "ar",
    "topics": [
     "Energy & commodities"
@@ -956,12 +1112,7 @@
     "المصري اليوم"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "القاهرة 24",
-     "link": "https://www.cairo24.com/2557141"
-    }
-   ],
+   "also": [],
    "rumor": "Denied by officials",
    "base": 11.35,
    "plausibility": 1,
@@ -973,7 +1124,7 @@
    "social": false,
    "first_seen": "2026-12-31T10:26:12.111680+00:00",
    "importance": 40,
-   "rank": 5.7
+   "rank": 5.49
   },
   {
    "id": "1c2eef58e13c",
@@ -1002,7 +1153,7 @@
    "social": false,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 56,
-   "rank": 5.63
+   "rank": 5.43
   },
   {
    "id": "3a6a97b23949",
@@ -1031,7 +1182,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 5.61
+   "rank": 5.41
   },
   {
    "id": "f80d9786b833",
@@ -1059,7 +1210,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 39,
-   "rank": 5.59
+   "rank": 5.39
   },
   {
    "id": "c715bcf914ac",
@@ -1089,7 +1240,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 54,
-   "rank": 5.49
+   "rank": 5.29
   },
   {
    "id": "d4addfae42bd",
@@ -1117,7 +1268,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 5.42
+   "rank": 5.23
   },
   {
    "id": "decbb7279bf5",
@@ -1145,7 +1296,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 5.28
+   "rank": 5.09
   },
   {
    "id": "98b50d91dd66",
@@ -1175,7 +1326,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 5.1
+   "rank": 4.92
   },
   {
    "id": "4497921d904d",
@@ -1204,7 +1355,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 51,
-   "rank": 5.0
+   "rank": 4.82
   },
   {
    "id": "53db0f249de8",
@@ -1232,7 +1383,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 4.97
+   "rank": 4.8
   },
   {
    "id": "f8fc383e0534",
@@ -1262,7 +1413,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 73,
-   "rank": 4.87
+   "rank": 4.7
   },
   {
    "id": "44907ba12793",
@@ -1290,7 +1441,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 4.76
+   "rank": 4.59
   },
   {
    "id": "bd1d60af6784",
@@ -1318,7 +1469,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 4.73
+   "rank": 4.56
   },
   {
    "id": "2d3848a0a4f0",
@@ -1347,7 +1498,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 4.43
+   "rank": 4.27
   },
   {
    "id": "9f32df5abe08",
@@ -1375,7 +1526,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 4.42
+   "rank": 4.26
   },
   {
    "id": "6b85d08470b5",
@@ -1403,7 +1554,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 4.42
+   "rank": 4.26
   },
   {
    "id": "9725b62cce33",
@@ -1432,7 +1583,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 4.25
+   "rank": 4.09
   },
   {
    "id": "f449cc3cda35",
@@ -1460,7 +1611,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 4.14
+   "rank": 3.99
   },
   {
    "id": "5e2a0e0c4758",
@@ -1489,7 +1640,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 4.02
+   "rank": 3.87
   },
   {
    "id": "96014d7f96e4",
@@ -1517,7 +1668,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 4.0
+   "rank": 3.86
   },
   {
    "id": "749f0c710a34",
@@ -1547,7 +1698,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 3.91
+   "rank": 3.77
   },
   {
    "id": "96f8ebf52987",
@@ -1576,7 +1727,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 70,
-   "rank": 3.71
+   "rank": 3.58
   },
   {
    "id": "55947fb90624",
@@ -1604,7 +1755,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 3.68
+   "rank": 3.54
   },
   {
    "id": "5b212090d027",
@@ -1633,7 +1784,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 37,
-   "rank": 3.64
+   "rank": 3.51
   },
   {
    "id": "33379b2daa73",
@@ -1662,7 +1813,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 3.58
+   "rank": 3.45
   },
   {
    "id": "0d0c2ac81b6b",
@@ -1690,7 +1841,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 3.55
+   "rank": 3.42
   },
   {
    "id": "0d1260c3edc9",
@@ -1720,7 +1871,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 3.53
+   "rank": 3.4
   },
   {
    "id": "5587071d40ba",
@@ -1749,7 +1900,7 @@
    "social": false,
    "first_seen": "2026-12-31T01:59:49.834469+00:00",
    "importance": 20,
-   "rank": 3.46
+   "rank": 3.34
   },
   {
    "id": "be410157cba6",
@@ -1779,7 +1930,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 3.14
+   "rank": 3.02
   },
   {
    "id": "1c2776586959",
@@ -1807,7 +1958,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 3.12
+   "rank": 3.01
   },
   {
    "id": "d2f0e4455ff5",
@@ -1835,7 +1986,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 3.02
+   "rank": 2.91
   },
   {
    "id": "73b645a3a504",
@@ -1863,7 +2014,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 40,
-   "rank": 3.0
+   "rank": 2.89
   },
   {
    "id": "b791f8134f4c",
@@ -1891,7 +2042,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 2.83
+   "rank": 2.73
   },
   {
    "id": "4c8213ff892f",
@@ -1919,7 +2070,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 2.59
+   "rank": 2.5
   },
   {
    "id": "b19c52ee149d",
@@ -1947,7 +2098,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 2.58
+   "rank": 2.49
   },
   {
    "id": "a23de00f5fa4",
@@ -1976,7 +2127,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 2.58
+   "rank": 2.49
   },
   {
    "id": "0fe93f324048",
@@ -2011,7 +2162,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 2.57
+   "rank": 2.47
   },
   {
    "id": "cb6f6078fa4d",
@@ -2040,7 +2191,7 @@
    "social": false,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 49,
-   "rank": 2.4
+   "rank": 2.31
   },
   {
    "id": "c999a8f31bb8",
@@ -2070,7 +2221,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 55,
-   "rank": 2.39
+   "rank": 2.31
   },
   {
    "id": "0f43b6326f74",
@@ -2099,7 +2250,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 2.29
+   "rank": 2.21
   },
   {
    "id": "4c291d34da2f",
@@ -2127,7 +2278,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 44,
-   "rank": 2.2
+   "rank": 2.12
   },
   {
    "id": "3b91febba686",
@@ -2156,7 +2307,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 2.06
+   "rank": 1.99
   },
   {
    "id": "43e472b60f04",
@@ -2185,7 +2336,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 1.85
+   "rank": 1.78
   },
   {
    "id": "931a6320d4bf",
@@ -2214,7 +2365,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 46,
-   "rank": 1.79
+   "rank": 1.73
   },
   {
    "id": "310179f891f3",
@@ -2241,7 +2392,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 34,
-   "rank": 1.35
+   "rank": 1.3
   },
   {
    "id": "ab36b9542089",
@@ -2269,7 +2420,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 1.34
+   "rank": 1.29
   },
   {
    "id": "b29ff6f25bc3",
@@ -2297,7 +2448,7 @@
    "social": false,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 37,
-   "rank": 1.34
+   "rank": 1.29
   },
   {
    "id": "0ee57497d8ad",
@@ -2325,7 +2476,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 30,
-   "rank": 1.32
+   "rank": 1.28
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T04:57:51.901057+00:00",
- "net": -27,
+ "updated": "2026-12-31T05:55:58.102384+00:00",
+ "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 94,
+   "stories": 95,
    "evidence": [
     {
      "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
@@ -116,8 +116,8 @@
     },
     {
      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-     "link": "https://www.msn.com/en-us/money/economy/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/ar-AA2kDaci",
-     "source": "Reuters",
+     "link": "https://www.zawya.com/en/economy/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern-3380790",
+     "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-30T11:00:07+00:00",
      "signal": "neutral"
@@ -136,10 +136,10 @@
    "channel": "US trade policy and tariffs → Egypt's exports",
    "region": "us",
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
-   "direction": "negative",
-   "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 78,
-   "stories": 15,
+   "direction": "mixed",
+   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
+   "strength": 56,
+   "stories": 14,
    "evidence": [
     {
      "title": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
@@ -147,14 +147,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-30T22:16:28+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
-     "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
-     "source": "CNBC",
-     "lang": "en",
-     "published": "2026-12-30T07:35:00+00:00",
      "signal": "neutral"
     },
     {
@@ -166,12 +158,20 @@
      "signal": "neutral"
     },
     {
-     "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-     "link": "https://www.msn.com/en-us/money/companies/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1/ar-AA2kEuHq",
-     "source": "Reuters",
+     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+     "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+     "source": "CNBC",
+     "lang": "en",
+     "published": "2026-12-30T07:35:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "US to Impose 15% Tariff on Refined Copper Imports",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+     "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-30T19:07:45+00:00",
-     "signal": "bad"
+     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 149,
+   "stories": 147,
    "evidence": [
     {
      "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
@@ -201,7 +201,7 @@
      "signal": "bad"
     },
     {
-     "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+     "title": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg",
      "lang": "en",
@@ -209,11 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "النفط يتراجع بأكثر من 2.5% فى الختام مع ارتفاع المخزونات الأمريكية",
-     "link": "https://alborsanews.com/2026/12/31/2017212",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-30T22:10:24+00:00",
+     "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T22:16:28+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 37,
+   "stories": 38,
    "evidence": [
     {
      "title": "المطورون العرب تتصدر الأسهم النشطة بالبورصة المصرية بتداولات 266 مليون جنيه",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 21,
+   "stories": 20,
    "evidence": [
     {
      "title": "Dubai’s economy sustains growth, strengthens performance, with real GDP reaching $65.12bln in Q3 2026",

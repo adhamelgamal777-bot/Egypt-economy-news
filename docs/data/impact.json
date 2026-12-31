@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T05:55:58.102384+00:00",
- "net": -16,
+ "updated": "2026-12-31T07:10:41.446212+00:00",
+ "net": -27,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 116,
+   "stories": 113,
    "evidence": [
     {
      "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
@@ -136,13 +136,13 @@
    "channel": "US trade policy and tariffs → Egypt's exports",
    "region": "us",
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
-   "direction": "mixed",
-   "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 56,
+   "direction": "negative",
+   "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
+   "strength": 77,
    "stories": 14,
    "evidence": [
     {
-     "title": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
+     "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg",
      "lang": "en",
@@ -166,12 +166,12 @@
      "signal": "neutral"
     },
     {
-     "title": "US to Impose 15% Tariff on Refined Copper Imports",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
-     "source": "Bloomberg",
+     "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+     "link": "https://www.msn.com/en-us/money/companies/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1/ar-AA2kEuHq",
+     "source": "Reuters",
      "lang": "en",
      "published": "2026-12-30T19:07:45+00:00",
-     "signal": "neutral"
+     "signal": "bad"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 147,
+   "stories": 144,
    "evidence": [
     {
      "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
@@ -201,12 +201,12 @@
      "signal": "bad"
     },
     {
-     "title": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
+     "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-30T22:16:28+00:00",
-     "signal": "neutral"
+     "signal": "bad"
     },
     {
      "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
@@ -225,8 +225,24 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 38,
+   "stories": 40,
    "evidence": [
+    {
+     "title": "سعر الدرهم الإماراتي مقابل الجنيه المصري اليوم الخميس",
+     "link": "https://amwalalghad.com/2026/12/31/%d8%b3%d8%b9%d8%b1-%d8%a7%d9%84%d8%af%d8%b1%d9%87%d9%85-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa%d9%8a-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d8%a7%d9%84%d8%ac%d9%86%d9%8a%d9%87-%d8%a7%d9%84%d9%85-3/",
+     "source": "Amwal Al Ghad",
+     "lang": "ar",
+     "published": "2026-12-31T06:25:05+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "سعر الدولار في مصر اليوم الخميس 31/12/2026",
+     "link": "https://alborsanews.com/2026/12/31/2017220",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-31T06:52:24+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "المطورون العرب تتصدر الأسهم النشطة بالبورصة المصرية بتداولات 266 مليون جنيه",
      "link": "https://amwalalghad.com/2026/12/30/%d8%a7%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%88%d9%86-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8-%d8%aa%d8%aa%d8%b5%d8%af%d8%b1-%d8%a7%d9%84%d8%a3%d8%b3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d8%b4%d8%b7%d8%a9-%d8%a8%d8%a7/",
@@ -242,22 +258,6 @@
      "lang": "ar",
      "published": "2026-12-30T08:58:25+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "2027.. تعافٍ اقتصادى تحت ضغوط خارجية",
-     "link": "https://alborsanews.com/2026/12/29/2016868",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-29T21:43:12+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Middle East banks restrict mobile app access abroad: What to know",
-     "link": "https://www.al-monitor.com/originals/2026/12/middle-east-banks-restrict-mobile-app-access-abroad-what-know",
-     "source": "Al-Monitor",
-     "lang": "en",
-     "published": "2026-12-30T10:50:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 20,
+   "stories": 22,
    "evidence": [
     {
      "title": "Dubai’s economy sustains growth, strengthens performance, with real GDP reaching $65.12bln in Q3 2026",
@@ -277,6 +277,14 @@
      "lang": "en",
      "published": "2026-12-30T20:24:00+00:00",
      "signal": "good"
+    },
+    {
+     "title": "ارتفاع الناتج المحلي الإجمالي الحقيقي لدولة قطر بـ 7.2 بالمئة في الربع الثالث من عام 2026",
+     "link": "https://qna.org.qa/ar-QA/News-Area/News/2026-12/31/ارتفاع-الناتج-المحلي-الاجمالي-الحقيقي-لدولة-قطر-بـ-72-بالمية-في-الربع-الثالث-من-عام-2026",
+     "source": "Qatar News Agency",
+     "lang": "ar",
+     "published": "2026-12-30T16:00:00+00:00",
+     "signal": "neutral"
     },
     {
      "title": "Dubai's economy returns to growth in third quarter as finance and construction expand",
@@ -292,14 +300,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-30T08:58:25+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "2027.. تعافٍ اقتصادى تحت ضغوط خارجية",
-     "link": "https://alborsanews.com/2026/12/29/2016868",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-29T21:43:12+00:00",
      "signal": "neutral"
     }
    ]

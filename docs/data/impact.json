@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:54:23.169661+00:00",
+ "updated": "2026-12-31T04:57:51.901057+00:00",
  "net": -27,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -138,11 +138,11 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
-   "strength": 76,
-   "stories": 14,
+   "strength": 78,
+   "stories": 15,
    "evidence": [
     {
-     "title": "Oil Gains on Iran Report, Copper Jumps on Tariff: Markets Wrap",
+     "title": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg",
      "lang": "en",
@@ -158,20 +158,20 @@
      "signal": "neutral"
     },
     {
+     "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-31T02:57:44+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Trump imposes 15% tariff on refined copper imports from January 1",
      "link": "https://www.msn.com/en-us/money/companies/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1/ar-AA2kEuHq",
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-30T19:07:45+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T14:19:10+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -268,8 +268,24 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 19,
+   "stories": 21,
    "evidence": [
+    {
+     "title": "Dubai’s economy sustains growth, strengthens performance, with real GDP reaching $65.12bln in Q3 2026",
+     "link": "https://www.zawya.com/en/economy/dubais-economy-sustains-growth-strengthens-performance-with-real-gdp-reaching-65.12bln-in-q3-2026-3369457",
+     "source": "Zawya (LSEG)",
+     "lang": "en",
+     "published": "2026-12-30T20:24:00+00:00",
+     "signal": "good"
+    },
+    {
+     "title": "Dubai's economy returns to growth in third quarter as finance and construction expand",
+     "link": "https://www.msn.com/en-ae/money/news/dubais-economy-returns-to-growth-in-third-quarter-as-finance-and-construction-expand/ar-AA2kERdJ",
+     "source": "The National",
+     "lang": "en",
+     "published": "2026-12-30T19:52:34+00:00",
+     "signal": "good"
+    },
     {
      "title": "17 يناير.. نهاية حق توزيع الأسهم المجانية لـ”النعيم العقارية”",
      "link": "https://alborsanews.com/2026/12/30/2017014",
@@ -284,22 +300,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-29T21:43:12+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "عيد الإمارات الـ 55.. احتفال بالمنجز ومسيرة للقبائل وختامها بـ «حصن الاتحاد»",
-     "link": "https://www.alkhaleej.ae/2026-12-31/الإمارات/أخبار-الدار/عيد-الإمارات-ال-55-احتفال-بالمنجز-ومسيرة-للقبائل-وختامها-ب-حصن-الاتحاد",
-     "source": "الخليج",
-     "lang": "ar",
-     "published": "2026-12-30T03:37:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion",
-     "link": "https://www.msn.com/en-ae/money/news/dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billion/ar-AA2kCurX",
-     "source": "Khaleej Times",
-     "lang": "en",
-     "published": "2026-12-30T07:09:13+00:00",
      "signal": "neutral"
     }
    ]

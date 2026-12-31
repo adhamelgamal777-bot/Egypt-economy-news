@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:59:49.834469+00:00",
+ "updated": "2026-12-31T02:54:18.602759+00:00",
  "net": -16,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 92,
+   "stories": 93,
    "evidence": [
     {
      "title": "انخفاض الذهب والفضة للجلسة الثالثة على التوالى عند التسوية",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 86,
-   "stories": 33,
+   "strength": 85,
+   "stories": 32,
    "evidence": [
     {
      "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
@@ -138,8 +138,8 @@
    "why": "Egypt exports to the US (QIZ textiles, agriculture) and is hit by any global trade slowdown. Some tariff shifts can also redirect orders to Egypt from countries facing higher US duties.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 58,
-   "stories": 15,
+   "strength": 56,
+   "stories": 14,
    "evidence": [
     {
      "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
@@ -182,10 +182,18 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 147,
+   "stories": 150,
    "evidence": [
     {
      "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-30T22:16:28+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg",
      "lang": "en",
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-30T16:05:06+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T12:48:36+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 39,
+   "stories": 38,
    "evidence": [
     {
      "title": "المطورون العرب تتصدر الأسهم النشطة بالبورصة المصرية بتداولات 266 مليون جنيه",

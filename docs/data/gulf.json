@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T01:59:49.834469+00:00",
+ "updated": "2026-12-31T02:54:18.602759+00:00",
  "title": "Gulf economy",
- "count": 213,
+ "count": 214,
  "stories": [
   {
    "id": "cf219f1b1a89",
@@ -23,7 +23,7 @@
    "base": 22.75,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 64,
-   "rank": 17.09
+   "rank": 16.64
   },
   {
    "id": "2bbd917d2344",
@@ -47,7 +47,7 @@
    "base": 22.4,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 64,
-   "rank": 15.97
+   "rank": 15.56
   },
   {
    "id": "7a4c8f82e8dc",
@@ -71,7 +71,7 @@
    "base": 21.82,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 63,
-   "rank": 13.35
+   "rank": 13.0
   },
   {
    "id": "297d4b9f1174",
@@ -93,7 +93,7 @@
    "base": 17.75,
    "first_seen": "2026-12-30T16:49:49.396297+00:00",
    "importance": 55,
-   "rank": 13.33
+   "rank": 12.99
   },
   {
    "id": "065a7098d14b",
@@ -110,12 +110,39 @@
     "Reuters"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "Reuters",
+     "link": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/"
+    }
+   ],
    "rumor": null,
    "base": 17.75,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 55,
-   "rank": 12.41
+   "rank": 12.09
+  },
+  {
+   "id": "b7a0ffddf86c",
+   "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+   "link": "https://www.msn.com/en-us/news/other/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/ar-AA2kEp9h",
+   "summary": "Dec 31 (Reuters) - Oil prices rose more than 2% on Thursday following fresh Houthi strikes on Riyadh, prompting Saudi Arabian authorities to issue an alert warning of potential danger in the capital ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Oil & OPEC+"
+   ],
+   "published": "2026-12-30T17:53:02+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.25,
+   "first_seen": "2026-12-31T02:54:18.602759+00:00",
+   "importance": 50,
+   "rank": 11.75
   },
   {
    "id": "a96d313224a9",
@@ -138,7 +165,7 @@
    "base": 25.85,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 69,
-   "rank": 11.42
+   "rank": 11.13
   },
   {
    "id": "4e16a65a1014",
@@ -161,7 +188,7 @@
    "base": 17.12,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 54,
-   "rank": 11.05
+   "rank": 10.76
   },
   {
    "id": "17849176b234",
@@ -183,7 +210,7 @@
    "base": 12.05,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 42,
-   "rank": 10.54
+   "rank": 10.26
   },
   {
    "id": "7d795c7dacc5",
@@ -205,7 +232,7 @@
    "base": 12.05,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 42,
-   "rank": 10.32
+   "rank": 10.05
   },
   {
    "id": "a682e2dc776a",
@@ -228,7 +255,7 @@
    "base": 19.0,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 58,
-   "rank": 8.92
+   "rank": 8.69
   },
   {
    "id": "98d696bf031b",
@@ -251,7 +278,7 @@
    "base": 16.6,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 53,
-   "rank": 8.7
+   "rank": 8.47
   },
   {
    "id": "0cdc386c0a86",
@@ -273,7 +300,7 @@
    "base": 13.45,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 46,
-   "rank": 8.45
+   "rank": 8.23
   },
   {
    "id": "324679715ee0",
@@ -296,7 +323,7 @@
    "base": 17.59,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 55,
-   "rank": 8.34
+   "rank": 8.13
   },
   {
    "id": "7fcb4290b69a",
@@ -319,7 +346,7 @@
    "base": 14.92,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 8.22
+   "rank": 8.01
   },
   {
    "id": "2d8b7ad4c342",
@@ -342,7 +369,7 @@
    "base": 24.74,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 68,
-   "rank": 8.11
+   "rank": 7.9
   },
   {
    "id": "5467b74cc11b",
@@ -364,7 +391,7 @@
    "base": 13.45,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 46,
-   "rank": 7.8
+   "rank": 7.6
   },
   {
    "id": "b55e07993d5a",
@@ -387,7 +414,7 @@
    "base": 18.37,
    "first_seen": "2026-12-30T05:55:21.443502+00:00",
    "importance": 57,
-   "rank": 7.79
+   "rank": 7.59
   },
   {
    "id": "ffb09a760f91",
@@ -409,7 +436,7 @@
    "base": 23.55,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 66,
-   "rank": 7.35
+   "rank": 7.16
   },
   {
    "id": "ed092359d3a1",
@@ -431,7 +458,7 @@
    "base": 13.45,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 46,
-   "rank": 7.11
+   "rank": 6.93
   },
   {
    "id": "f59bb26bea04",
@@ -456,7 +483,7 @@
    "base": 25.88,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 69,
-   "rank": 7.11
+   "rank": 6.92
   },
   {
    "id": "99790efc24f3",
@@ -481,7 +508,7 @@
    "base": 31.54,
    "first_seen": "2026-12-29T10:54:26.347216+00:00",
    "importance": 76,
-   "rank": 6.93
+   "rank": 6.76
   },
   {
    "id": "d50c6511aa8a",
@@ -504,14 +531,14 @@
    "base": 17.59,
    "first_seen": "2026-12-30T02:54:07.219673+00:00",
    "importance": 55,
-   "rank": 6.59
+   "rank": 6.42
   },
   {
    "id": "efcca6c2619b",
-   "title": "China could rescue oil again in 2027. OPEC+ may not want it to",
-   "link": "https://www.reuters.com/commentary/reuters-open-interest/china-could-rescue-oil-again-2027-opec-may-not-want-it-2026-12-30/",
-   "summary": "China saved the crude oil market in 2026 by cutting imports at the height of the Iran-conflict supply disruption. Will the world's biggest importer save it again in 2027 by soaking up a predicted glut ...",
-   "source": "Reuters",
+   "title": "China could rescue oil again in 2027. OPEC+ may not want it to: Russell",
+   "link": "https://www.zawya.com/en/insights/oil-gas/china-could-rescue-oil-again-in-2027.-opec-may-not-want-it-to-russell-3340018",
+   "summary": "LAUNCESTON, Australia - China saved the crude oil market in 2026 by cutting imports at the height of the Iran-conflict supply disruption. Will the world's biggest importer save it again in 2027 by ...",
+   "source": "Zawya (LSEG)",
    "lang": "en",
    "topics": [
     "Oil & OPEC+"
@@ -522,17 +549,12 @@
     "Zawya (LSEG)"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "Zawya (LSEG)",
-     "link": "https://www.zawya.com/en/insights/oil-gas/china-could-rescue-oil-again-in-2027.-opec-may-not-want-it-to-russell-3340018"
-    }
-   ],
+   "also": [],
    "rumor": null,
    "base": 17.59,
    "first_seen": "2026-12-30T02:01:28.898723+00:00",
    "importance": 55,
-   "rank": 6.59
+   "rank": 6.42
   },
   {
    "id": "14fba63383b4",
@@ -554,7 +576,7 @@
    "base": 17.75,
    "first_seen": "2026-12-30T00:59:40.480878+00:00",
    "importance": 55,
-   "rank": 6.58
+   "rank": 6.41
   },
   {
    "id": "ef690f7af8ec",
@@ -576,7 +598,7 @@
    "base": 13.45,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 46,
-   "rank": 6.54
+   "rank": 6.37
   },
   {
    "id": "ee4572ad9de3",
@@ -599,7 +621,7 @@
    "base": 19.52,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 59,
-   "rank": 6.36
+   "rank": 6.2
   },
   {
    "id": "896faad7c128",
@@ -621,7 +643,7 @@
    "base": 14.0,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 47,
-   "rank": 6.36
+   "rank": 6.19
   },
   {
    "id": "233200406aae",
@@ -647,7 +669,7 @@
    "base": 15.47,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 50,
-   "rank": 6.31
+   "rank": 6.15
   },
   {
    "id": "71e267c4c028",
@@ -670,7 +692,7 @@
    "base": 18.37,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 57,
-   "rank": 6.31
+   "rank": 6.15
   },
   {
    "id": "d2302539d762",
@@ -692,7 +714,7 @@
    "base": 19.21,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 58,
-   "rank": 6.01
+   "rank": 5.86
   },
   {
    "id": "6ec572ae4e88",
@@ -720,7 +742,7 @@
    "base": 15.79,
    "first_seen": "2026-12-30T04:58:18.255741+00:00",
    "importance": 51,
-   "rank": 5.92
+   "rank": 5.76
   },
   {
    "id": "a92986b97b6b",
@@ -742,7 +764,7 @@
    "base": 15.5,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 51,
-   "rank": 5.9
+   "rank": 5.75
   },
   {
    "id": "767e60c8ee71",
@@ -767,7 +789,7 @@
    "base": 24.24,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 67,
-   "rank": 5.89
+   "rank": 5.74
   },
   {
    "id": "cda4da9daa5b",
@@ -789,7 +811,7 @@
    "base": 12.4,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 43,
-   "rank": 5.82
+   "rank": 5.67
   },
   {
    "id": "ff52651780b5",
@@ -811,7 +833,7 @@
    "base": 14.35,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 48,
-   "rank": 5.81
+   "rank": 5.66
   },
   {
    "id": "695ab79f9d75",
@@ -833,7 +855,7 @@
    "base": 14.35,
    "first_seen": "2026-12-30T23:40:04.308941+00:00",
    "importance": 48,
-   "rank": 5.81
+   "rank": 5.66
   },
   {
    "id": "3ea9ea7400fa",
@@ -855,7 +877,7 @@
    "base": 9.25,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 34,
-   "rank": 5.76
+   "rank": 5.61
   },
   {
    "id": "82a84a20fb42",
@@ -877,7 +899,7 @@
    "base": 10.25,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 37,
-   "rank": 5.59
+   "rank": 5.45
   },
   {
    "id": "e132a2bf82ac",
@@ -899,7 +921,7 @@
    "base": 11.35,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 40,
-   "rank": 5.56
+   "rank": 5.42
   },
   {
    "id": "4190b4c6e228",
@@ -921,7 +943,7 @@
    "base": 14.8,
    "first_seen": "2026-12-30T03:55:17.787849+00:00",
    "importance": 49,
-   "rank": 5.54
+   "rank": 5.4
   },
   {
    "id": "345c566b48e9",
@@ -943,7 +965,7 @@
    "base": 14.8,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 49,
-   "rank": 5.54
+   "rank": 5.4
   },
   {
    "id": "ce9f71c34e05",
@@ -966,7 +988,7 @@
    "base": 19.62,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 59,
-   "rank": 5.41
+   "rank": 5.27
   },
   {
    "id": "0814ba488f12",
@@ -988,7 +1010,7 @@
    "base": 10.9,
    "first_seen": "2026-12-30T08:30:15.250616+00:00",
    "importance": 39,
-   "rank": 5.2
+   "rank": 5.06
   },
   {
    "id": "3c88ba8c7f75",
@@ -1013,7 +1035,7 @@
    "base": 35.2,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 80,
-   "rank": 5.18
+   "rank": 5.05
   },
   {
    "id": "bd54296421a3",
@@ -1040,7 +1062,7 @@
    "base": 9.25,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 34,
-   "rank": 5.13
+   "rank": 4.99
   },
   {
    "id": "0f43b6326f74",
@@ -1065,7 +1087,7 @@
    "base": 26.05,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 69,
-   "rank": 4.87
+   "rank": 4.75
   },
   {
    "id": "458165134c3a",
@@ -1087,7 +1109,7 @@
    "base": 10.65,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 38,
-   "rank": 4.81
+   "rank": 4.69
   },
   {
    "id": "847a583762bd",
@@ -1109,7 +1131,7 @@
    "base": 12.4,
    "first_seen": "2026-12-30T05:55:21.443502+00:00",
    "importance": 43,
-   "rank": 4.65
+   "rank": 4.52
   },
   {
    "id": "54fa3c32b8f4",
@@ -1132,7 +1154,7 @@
    "base": 14.92,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 49,
-   "rank": 4.55
+   "rank": 4.43
   },
   {
    "id": "9c5b69ef5bda",
@@ -1155,7 +1177,7 @@
    "base": 14.92,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 49,
-   "rank": 4.53
+   "rank": 4.42
   },
   {
    "id": "fedc1f5ce734",
@@ -1177,7 +1199,7 @@
    "base": 6.3,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 25,
-   "rank": 4.5
+   "rank": 4.38
   },
   {
    "id": "9de2b3c38548",
@@ -1199,7 +1221,7 @@
    "base": 15.25,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 50,
-   "rank": 4.38
+   "rank": 4.27
   },
   {
    "id": "a83df4f47d4d",
@@ -1221,7 +1243,7 @@
    "base": 10.6,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 38,
-   "rank": 4.34
+   "rank": 4.22
   },
   {
    "id": "7ada4c502e4e",
@@ -1246,7 +1268,7 @@
    "base": 22.6,
    "first_seen": "2026-12-29T05:01:40.297490+00:00",
    "importance": 64,
-   "rank": 4.23
+   "rank": 4.12
   },
   {
    "id": "4bdb84a9bafe",
@@ -1268,7 +1290,7 @@
    "base": 17.8,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 55,
-   "rank": 4.12
+   "rank": 4.02
   },
   {
    "id": "6bfbe8e1d881",
@@ -1290,7 +1312,7 @@
    "base": 19.0,
    "first_seen": "2026-12-29T15:51:55.304573+00:00",
    "importance": 58,
-   "rank": 4.04
+   "rank": 3.94
   },
   {
    "id": "fa77b5b60586",
@@ -1312,72 +1334,6 @@
    "base": 12.0,
    "first_seen": "2026-12-30T02:01:28.898723+00:00",
    "importance": 42,
-   "rank": 3.86
-  },
-  {
-   "id": "ae987b12fa2e",
-   "title": "EDB lists its first tradable bond issuance on ADX",
-   "link": "https://www.zawya.com/en/press-release/companies-news/edb-lists-its-first-tradable-bond-issuance-on-adx-3346847",
-   "summary": "The bond will be settled through Abu Dhabi Depository (AD CSD), leveraging the UAE’s local capital market infrastructure. It is also the first use of the ADX’s Tabadul platform, which enables ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Banking & markets"
-   ],
-   "published": "2026-12-29T17:42:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-30T10:22:46.547618+00:00",
-   "importance": 36,
-   "rank": 3.84
-  },
-  {
-   "id": "a546c2dfe33b",
-   "title": "QIIB raises QR 400mln via sukuk issuance",
-   "link": "https://www.zawya.com/en/economy/qiib-raises-qr-400mln-via-sukuk-issuance-3299157",
-   "summary": "Qatar International Islamic Bank (QIIB) has raised QR 400 million ($109.9 million) through a sukuk issuance under its existing $2 billion sukuk programme. Create a free ZAWYA account to access ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Banking & markets"
-   ],
-   "published": "2026-12-28T20:41:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.8,
-   "first_seen": "2026-12-29T06:29:17.454459+00:00",
-   "importance": 55,
-   "rank": 3.82
-  },
-  {
-   "id": "7445ef5fdc55",
-   "title": "Mideast Stocks: Gulf bourses gain as investors shrug off shipping risks in the region",
-   "link": "https://www.zawya.com/en/capital-markets/mideast-stocks-gulf-bourses-gain-as-investors-shrug-off-shipping-risks-in-the-region-3344049",
-   "summary": "Most major Gulf stock markets pushed higher in early trade on Wednesday as investors looked past the latest Houthi strikes on Saudi Arabia and shrugged off risks to shipping in the region. Saudi ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Banking & markets"
-   ],
-   "published": "2026-12-29T17:03:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.75,
-   "first_seen": "2026-12-30T10:22:46.547618+00:00",
-   "importance": 36,
    "rank": 3.76
   },
   {
@@ -1404,6 +1360,72 @@
    "rank": 3.75
   },
   {
+   "id": "ae987b12fa2e",
+   "title": "EDB lists its first tradable bond issuance on ADX",
+   "link": "https://www.zawya.com/en/press-release/companies-news/edb-lists-its-first-tradable-bond-issuance-on-adx-3346847",
+   "summary": "The bond will be settled through Abu Dhabi Depository (AD CSD), leveraging the UAE’s local capital market infrastructure. It is also the first use of the ADX’s Tabadul platform, which enables ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Banking & markets"
+   ],
+   "published": "2026-12-29T17:42:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-30T10:22:46.547618+00:00",
+   "importance": 36,
+   "rank": 3.74
+  },
+  {
+   "id": "a546c2dfe33b",
+   "title": "QIIB raises QR 400mln via sukuk issuance",
+   "link": "https://www.zawya.com/en/economy/qiib-raises-qr-400mln-via-sukuk-issuance-3299157",
+   "summary": "Qatar International Islamic Bank (QIIB) has raised QR 400 million ($109.9 million) through a sukuk issuance under its existing $2 billion sukuk programme. Create a free ZAWYA account to access ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Banking & markets"
+   ],
+   "published": "2026-12-28T20:41:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.8,
+   "first_seen": "2026-12-29T06:29:17.454459+00:00",
+   "importance": 55,
+   "rank": 3.72
+  },
+  {
+   "id": "7445ef5fdc55",
+   "title": "Mideast Stocks: Gulf bourses gain as investors shrug off shipping risks in the region",
+   "link": "https://www.zawya.com/en/capital-markets/mideast-stocks-gulf-bourses-gain-as-investors-shrug-off-shipping-risks-in-the-region-3344049",
+   "summary": "Most major Gulf stock markets pushed higher in early trade on Wednesday as investors looked past the latest Houthi strikes on Saudi Arabia and shrugged off risks to shipping in the region. Saudi ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Banking & markets"
+   ],
+   "published": "2026-12-29T17:03:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.75,
+   "first_seen": "2026-12-30T10:22:46.547618+00:00",
+   "importance": 36,
+   "rank": 3.67
+  },
+  {
    "id": "814e66ad635d",
    "title": "Dubai launches 5-minute online visa applications for property investors",
    "link": "https://www.khaleejtimes.com/business/dubai-launches-5-minute-online-visa-applications-for-property-investors",
@@ -1423,7 +1445,7 @@
    "base": 11.35,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 40,
-   "rank": 3.71
+   "rank": 3.61
   },
   {
    "id": "a1e7422a4851",
@@ -1445,7 +1467,7 @@
    "base": 18.7,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 57,
-   "rank": 3.68
+   "rank": 3.58
   },
   {
    "id": "c5779777130a",
@@ -1469,7 +1491,7 @@
    "base": 20.67,
    "first_seen": "2026-12-28T14:10:07.831394+00:00",
    "importance": 61,
-   "rank": 3.67
+   "rank": 3.58
   },
   {
    "id": "121c232e18fe",
@@ -1491,7 +1513,7 @@
    "base": 6.5,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 26,
-   "rank": 3.66
+   "rank": 3.57
   },
   {
    "id": "15fea8b12b08",
@@ -1518,7 +1540,7 @@
    "base": 17.75,
    "first_seen": "2026-12-29T02:53:14.508832+00:00",
    "importance": 55,
-   "rank": 3.56
+   "rank": 3.47
   },
   {
    "id": "4df4c0aade12",
@@ -1540,7 +1562,7 @@
    "base": 12.05,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 42,
-   "rank": 3.54
+   "rank": 3.45
   },
   {
    "id": "752072a1d795",
@@ -1562,7 +1584,7 @@
    "base": 12.05,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 42,
-   "rank": 3.53
+   "rank": 3.44
   },
   {
    "id": "b13486a3725a",
@@ -1584,7 +1606,7 @@
    "base": 10.25,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 37,
-   "rank": 3.53
+   "rank": 3.43
   },
   {
    "id": "9bb8335e7fd5",
@@ -1613,30 +1635,7 @@
    "base": 16.84,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 53,
-   "rank": 3.45
-  },
-  {
-   "id": "542be172f748",
-   "title": "19 % نمواً متوقعاً بالناتج الهيدروكربوني للإمارات 2027",
-   "link": "https://www.albayan.ae/economy/business/uae-economy/1575034",
-   "summary": "تتوقع الإمارات أن ينمو ناتجها المحلي الإجمالي الهيدروكربوني بنحو الخُمس خلال العام المقبل، مدعوماً بزيادة إنتاج النفط ا ...",
-   "source": "البيان",
-   "lang": "ar",
-   "topics": [
-    "Oil & OPEC+",
-    "Growth & budgets"
-   ],
-   "published": "2026-12-28T19:09:00+00:00",
-   "sources": [
-    "البيان"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 16.6,
-   "first_seen": "2026-12-29T18:54:36.923793+00:00",
-   "importance": 53,
-   "rank": 3.41
+   "rank": 3.36
   },
   {
    "id": "98c2e9a311cf",
@@ -1661,30 +1660,30 @@
    "base": 27.95,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 72,
-   "rank": 3.4
+   "rank": 3.35
   },
   {
-   "id": "8a56b13e27e1",
-   "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-   "link": "https://www.msn.com/en-us/news/other/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns/ar-AA2kwHg9",
-   "summary": "By Stephanie Kelly LONDON, Dec 29 (Reuters) - Oil prices rose around 1% on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused ...",
-   "source": "Reuters",
-   "lang": "en",
+   "id": "542be172f748",
+   "title": "19 % نمواً متوقعاً بالناتج الهيدروكربوني للإمارات 2027",
+   "link": "https://www.albayan.ae/economy/business/uae-economy/1575034",
+   "summary": "تتوقع الإمارات أن ينمو ناتجها المحلي الإجمالي الهيدروكربوني بنحو الخُمس خلال العام المقبل، مدعوماً بزيادة إنتاج النفط ا ...",
+   "source": "البيان",
+   "lang": "ar",
    "topics": [
-    "Oil & OPEC+"
+    "Oil & OPEC+",
+    "Growth & budgets"
    ],
-   "published": "2026-12-28T15:59:00+00:00",
+   "published": "2026-12-28T19:09:00+00:00",
    "sources": [
-    "CNBC",
-    "Reuters"
+    "البيان"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 17.59,
-   "first_seen": "2026-12-29T05:01:40.297490+00:00",
-   "importance": 55,
-   "rank": 3.29
+   "base": 16.6,
+   "first_seen": "2026-12-29T18:54:36.923793+00:00",
+   "importance": 53,
+   "rank": 3.32
   },
   {
    "id": "341ee46aacbc",
@@ -1710,6 +1709,29 @@
    "rank": 3.29
   },
   {
+   "id": "8a56b13e27e1",
+   "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+   "link": "https://www.msn.com/en-us/news/other/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns/ar-AA2kwHg9",
+   "summary": "By Stephanie Kelly LONDON, Dec 29 (Reuters) - Oil prices rose around 1% on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused ...",
+   "source": "Reuters",
+   "lang": "en",
+   "topics": [
+    "Oil & OPEC+"
+   ],
+   "published": "2026-12-28T15:59:00+00:00",
+   "sources": [
+    "CNBC",
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.59,
+   "first_seen": "2026-12-29T05:01:40.297490+00:00",
+   "importance": 55,
+   "rank": 3.21
+  },
+  {
    "id": "520b7d2ec6e2",
    "title": "القابضة لكهرباء مصر تنفذ استثمارات بقيمة 213.6 مليون جنيه خلال 2025/2026",
    "link": "https://alborsanews.com/2026/12/27/2016436",
@@ -1733,6 +1755,29 @@
    "rank": 3.19
   },
   {
+   "id": "08534ac74283",
+   "title": "Saudi Arabia signs five agreements to finance Egyptian SMMEs",
+   "link": "https://www.msn.com/en-ae/money/government-support-and-welfare/saudi-arabia-signs-five-agreements-to-finance-egyptian-smmes/ar-AA2kquwJ",
+   "summary": "CAIRO — Faisal Al-Qahtani, Deputy CEO of the Saudi Fund for Development (SFD), and Dr. Samar Al-Ahdal, Deputy Minister of Egypt’s Foreign Affairs for International Cooperation have signed five ...",
+   "source": "Saudi Gazette",
+   "lang": "en",
+   "topics": [
+    "Gulf investment in Egypt",
+    "Sovereign funds & deals"
+   ],
+   "published": "2026-12-26T22:27:00+00:00",
+   "sources": [
+    "Saudi Gazette"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 25.0,
+   "first_seen": "2026-12-27T17:35:53.990895+00:00",
+   "importance": 68,
+   "rank": 3.0
+  },
+  {
    "id": "67191db03f51",
    "title": "InvestGB receives preliminary approval to establish a sharia-compliant sukuk fund",
    "link": "https://www.zawya.com/en/press-release/companies-news/investgb-receives-preliminary-approval-to-establish-a-sharia-compliant-sukuk-fund-3309461",
@@ -1753,7 +1798,7 @@
    "base": 14.92,
    "first_seen": "2026-12-29T12:57:06.237715+00:00",
    "importance": 49,
-   "rank": 3.07
+   "rank": 2.99
   },
   {
    "id": "1251e139bbad",
@@ -1775,7 +1820,7 @@
    "base": 14.5,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 3.06
+   "rank": 2.99
   },
   {
    "id": "f8e650fe2291",
@@ -1803,30 +1848,7 @@
    "base": 23.21,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 65,
-   "rank": 3.05
-  },
-  {
-   "id": "08534ac74283",
-   "title": "Saudi Arabia signs five agreements to finance Egyptian SMMEs",
-   "link": "https://www.msn.com/en-ae/money/government-support-and-welfare/saudi-arabia-signs-five-agreements-to-finance-egyptian-smmes/ar-AA2kquwJ",
-   "summary": "CAIRO — Faisal Al-Qahtani, Deputy CEO of the Saudi Fund for Development (SFD), and Dr. Samar Al-Ahdal, Deputy Minister of Egypt’s Foreign Affairs for International Cooperation have signed five ...",
-   "source": "Saudi Gazette",
-   "lang": "en",
-   "topics": [
-    "Gulf investment in Egypt",
-    "Sovereign funds & deals"
-   ],
-   "published": "2026-12-26T22:27:00+00:00",
-   "sources": [
-    "Saudi Gazette"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 25.0,
-   "first_seen": "2026-12-27T17:35:53.990895+00:00",
-   "importance": 68,
-   "rank": 3.0
+   "rank": 2.97
   },
   {
    "id": "b581ab1ae139",
@@ -1848,52 +1870,7 @@
    "base": 9.25,
    "first_seen": "2026-12-29T10:54:26.347216+00:00",
    "importance": 34,
-   "rank": 2.92
-  },
-  {
-   "id": "b29d98027c43",
-   "title": "Mideast Stocks: Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks",
-   "link": "https://www.zawya.com/en/capital-markets/mideast-stocks-most-gulf-bourses-rise-despite-u.s.-iran-tensions-shipping-attacks-3317299",
-   "summary": "Most Gulf stock markets closed higher on Tuesday, despite the US-Iran standoff, renewed attacks on key shipping routes and fresh clashes between Saudi Arabia and Houthis. Iran on Monday ruled out ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Banking & markets"
-   ],
-   "published": "2026-12-28T22:41:00+00:00",
-   "sources": [
-    "Reuters",
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.59,
-   "first_seen": "2026-12-29T15:51:55.304573+00:00",
-   "importance": 44,
-   "rank": 2.86
-  },
-  {
-   "id": "7f33819f5cc2",
-   "title": "BlackRock makes the case for Gulf sovereign funds to back local managers",
-   "link": "https://www.zawya.com/en/press-release/companies-news/blackrock-makes-the-case-for-gulf-sovereign-funds-to-back-local-managers-3299285",
-   "summary": "In the UAE, access to financing remains a significant challenge for many small and medium-sized enterprises (SMEs) ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Sovereign funds & deals"
-   ],
-   "published": "2026-12-28T23:47:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.05,
-   "first_seen": "2026-12-29T07:53:56.788689+00:00",
-   "importance": 42,
-   "rank": 2.83
+   "rank": 2.84
   },
   {
    "id": "3c0687b45831",
@@ -1920,48 +1897,49 @@
    "rank": 2.8
   },
   {
-   "id": "7c07806f36d7",
-   "title": "شعاع كابيتال تقاضي مسؤولين تنفيذيين سابقين في جزر كايمان + قواعد أوضح للجان تسوية منازعات ...",
-   "link": "https://enterpriseam.com/uae-ar/2026/12/29/%d8%b4%d8%b9%d8%a7%d8%b9-%d9%83%d8%a7%d8%a8%d9%8a%d8%aa%d8%a7%d9%84-%d8%aa%d9%82%d8%a7%d8%b6%d9%8a-%d9%85%d8%b3%d8%a4%d9%88%d9%84%d9%8a%d9%86-%d8%aa%d9%86%d9%81%d9%8a%d8%b0%d9%8a%d9%8a%d9%86-%d8%b3/",
-   "summary": "في عدد اليوم: يرفض بعض ملاك السفن التوجه إلى ميناء الفجيرة، في الوقت الذي تستعد فيه أدنوك لإرسال المزيد من النفط إليه. ونستعرض تأثير ذلك على مسار الإمارات البديل لتفادي مضيق هرمز، و3 سيناريوهات محتملة ...",
-   "source": "Enterprise",
-   "lang": "ar",
-   "topics": [
-    "Oil & OPEC+"
-   ],
-   "published": "2026-12-28T15:59:00+00:00",
-   "sources": [
-    "Enterprise"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.8,
-   "first_seen": "2026-12-29T05:01:40.297490+00:00",
-   "importance": 49,
-   "rank": 2.77
-  },
-  {
-   "id": "85e44b96fc33",
-   "title": "Asian refiners push Gulf producers for the right to cancel cargoes without penalty in 2027 crude contracts",
-   "link": "https://enterpriseam.com/infrastructure/2026/12/29/asian-refiners-push-gulf-producers-for-the-right-to-cancel-cargoes-without-penalty-in-2027-crude-contracts/",
-   "summary": "Asian refiners want more room to walk away from Gulf crude in 2027: Some Asian refiners are pushing Middle Eastern producers for better protections in next year’s term-supply contracts, with talks ...",
-   "source": "Enterprise",
+   "id": "b29d98027c43",
+   "title": "Mideast Stocks: Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks",
+   "link": "https://www.zawya.com/en/capital-markets/mideast-stocks-most-gulf-bourses-rise-despite-u.s.-iran-tensions-shipping-attacks-3317299",
+   "summary": "Most Gulf stock markets closed higher on Tuesday, despite the US-Iran standoff, renewed attacks on key shipping routes and fresh clashes between Saudi Arabia and Houthis. Iran on Monday ruled out ...",
+   "source": "Zawya (LSEG)",
    "lang": "en",
    "topics": [
-    "Oil & OPEC+"
+    "Banking & markets"
    ],
-   "published": "2026-12-28T15:59:00+00:00",
+   "published": "2026-12-28T22:41:00+00:00",
    "sources": [
-    "Enterprise"
+    "Reuters",
+    "Zawya (LSEG)"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.8,
-   "first_seen": "2026-12-29T06:29:17.454459+00:00",
-   "importance": 49,
-   "rank": 2.77
+   "base": 12.59,
+   "first_seen": "2026-12-29T15:51:55.304573+00:00",
+   "importance": 44,
+   "rank": 2.79
+  },
+  {
+   "id": "7f33819f5cc2",
+   "title": "BlackRock makes the case for Gulf sovereign funds to back local managers",
+   "link": "https://www.zawya.com/en/press-release/companies-news/blackrock-makes-the-case-for-gulf-sovereign-funds-to-back-local-managers-3299285",
+   "summary": "In the UAE, access to financing remains a significant challenge for many small and medium-sized enterprises (SMEs) ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
+   "topics": [
+    "Sovereign funds & deals"
+   ],
+   "published": "2026-12-28T23:47:00+00:00",
+   "sources": [
+    "Zawya (LSEG)"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 12.05,
+   "first_seen": "2026-12-29T07:53:56.788689+00:00",
+   "importance": 42,
+   "rank": 2.75
   },
   {
    "id": "fa045668f897",
@@ -2009,48 +1987,48 @@
    "rank": 2.72
   },
   {
-   "id": "99c24a127597",
-   "title": "السيسي لملك البحرين: مصر تعتبر الأمن القومي العربي وحدة واحدة لا تتجزأ",
-   "link": "https://www.almasryalyoum.com/",
-   "summary": "اقرأ أهم أخبار اليوم من المصري اليوم والاخبار العاجلة وأخبار مجلس الوزراء وأخبار السياسة والاقتصاد والفن وأخبار الرياضة والتوك شو وغيرها المزيد ...",
-   "source": "المصري اليوم",
+   "id": "7c07806f36d7",
+   "title": "شعاع كابيتال تقاضي مسؤولين تنفيذيين سابقين في جزر كايمان + قواعد أوضح للجان تسوية منازعات ...",
+   "link": "https://enterpriseam.com/uae-ar/2026/12/29/%d8%b4%d8%b9%d8%a7%d8%b9-%d9%83%d8%a7%d8%a8%d9%8a%d8%aa%d8%a7%d9%84-%d8%aa%d9%82%d8%a7%d8%b6%d9%8a-%d9%85%d8%b3%d8%a4%d9%88%d9%84%d9%8a%d9%86-%d8%aa%d9%86%d9%81%d9%8a%d8%b0%d9%8a%d9%8a%d9%86-%d8%b3/",
+   "summary": "في عدد اليوم: يرفض بعض ملاك السفن التوجه إلى ميناء الفجيرة، في الوقت الذي تستعد فيه أدنوك لإرسال المزيد من النفط إليه. ونستعرض تأثير ذلك على مسار الإمارات البديل لتفادي مضيق هرمز، و3 سيناريوهات محتملة ...",
+   "source": "Enterprise",
    "lang": "ar",
    "topics": [
-    "Gulf investment in Egypt"
+    "Oil & OPEC+"
    ],
    "published": "2026-12-28T15:59:00+00:00",
    "sources": [
-    "المصري اليوم"
+    "Enterprise"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 14.5,
-   "first_seen": "2026-12-29T15:51:55.304573+00:00",
-   "importance": 48,
-   "rank": 2.71
+   "base": 14.8,
+   "first_seen": "2026-12-29T05:01:40.297490+00:00",
+   "importance": 49,
+   "rank": 2.7
   },
   {
-   "id": "fbda45039feb",
-   "title": "Egypt, Bahrain agree to expand strategic partnership, boost trade, investment cooperation",
-   "link": "https://www.egyptindependent.com/egypt-bahrain-agree-to-expand-strategic-partnership-boost-trade-investment-cooperation/",
-   "summary": "Egypt and Bahrain have underscored the importance of strengthening their strategic partnership and integration, while expanding trade and investment cooperation, particularly in the sectors of industry, food security and logistics. A joint statement issued on the occasion of Prime Minister Mostafa Madbouly’s official visit to Bahrain said the visit, which runs from December 27 to … The post Egypt,",
-   "source": "Egypt Independent",
+   "id": "85e44b96fc33",
+   "title": "Asian refiners push Gulf producers for the right to cancel cargoes without penalty in 2027 crude contracts",
+   "link": "https://enterpriseam.com/infrastructure/2026/12/29/asian-refiners-push-gulf-producers-for-the-right-to-cancel-cargoes-without-penalty-in-2027-crude-contracts/",
+   "summary": "Asian refiners want more room to walk away from Gulf crude in 2027: Some Asian refiners are pushing Middle Eastern producers for better protections in next year’s term-supply contracts, with talks ...",
+   "source": "Enterprise",
    "lang": "en",
    "topics": [
-    "Gulf investment in Egypt"
+    "Oil & OPEC+"
    ],
-   "published": "2026-12-28T10:26:23+00:00",
+   "published": "2026-12-28T15:59:00+00:00",
    "sources": [
-    "Egypt Independent"
+    "Enterprise"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 17.0,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 54,
-   "rank": 2.71
+   "base": 14.8,
+   "first_seen": "2026-12-29T06:29:17.454459+00:00",
+   "importance": 49,
+   "rank": 2.7
   },
   {
    "id": "8d819e09a6d0",
@@ -2075,6 +2053,50 @@
    "first_seen": "2026-12-26T09:39:55.528400+00:00",
    "importance": 64,
    "rank": 2.69
+  },
+  {
+   "id": "99c24a127597",
+   "title": "السيسي لملك البحرين: مصر تعتبر الأمن القومي العربي وحدة واحدة لا تتجزأ",
+   "link": "https://www.almasryalyoum.com/",
+   "summary": "اقرأ أهم أخبار اليوم من المصري اليوم والاخبار العاجلة وأخبار مجلس الوزراء وأخبار السياسة والاقتصاد والفن وأخبار الرياضة والتوك شو وغيرها المزيد ...",
+   "source": "المصري اليوم",
+   "lang": "ar",
+   "topics": [
+    "Gulf investment in Egypt"
+   ],
+   "published": "2026-12-28T15:59:00+00:00",
+   "sources": [
+    "المصري اليوم"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.5,
+   "first_seen": "2026-12-29T15:51:55.304573+00:00",
+   "importance": 48,
+   "rank": 2.64
+  },
+  {
+   "id": "fbda45039feb",
+   "title": "Egypt, Bahrain agree to expand strategic partnership, boost trade, investment cooperation",
+   "link": "https://www.egyptindependent.com/egypt-bahrain-agree-to-expand-strategic-partnership-boost-trade-investment-cooperation/",
+   "summary": "Egypt and Bahrain have underscored the importance of strengthening their strategic partnership and integration, while expanding trade and investment cooperation, particularly in the sectors of industry, food security and logistics. A joint statement issued on the occasion of Prime Minister Mostafa Madbouly’s official visit to Bahrain said the visit, which runs from December 27 to … The post Egypt,",
+   "source": "Egypt Independent",
+   "lang": "en",
+   "topics": [
+    "Gulf investment in Egypt"
+   ],
+   "published": "2026-12-28T10:26:23+00:00",
+   "sources": [
+    "Egypt Independent"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.0,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 54,
+   "rank": 2.64
   },
   {
    "id": "7356ccda1c2a",
@@ -2122,28 +2144,6 @@
    "first_seen": "2026-12-27T13:48:22.849980+00:00",
    "importance": 61,
    "rank": 2.49
-  },
-  {
-   "id": "74ef3845f39c",
-   "title": "GCC SWFs continue to drive global diversification strategy amidst regional tensions",
-   "link": "https://www.zawya.com/en/business/gcc-swfs-continue-to-drive-global-diversification-strategy-amidst-regional-tensions-3299150",
-   "summary": "According to LSEG Deals Intelligence data, outbound deal making by GCC wealth funds was close to $22.72trln by mid-September, spread across 62 ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Sovereign funds & deals"
-   ],
-   "published": "2026-12-28T18:44:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 12.05,
-   "first_seen": "2026-12-29T09:54:38.535247+00:00",
-   "importance": 42,
-   "rank": 2.44
   },
   {
    "id": "eb51200beb47",
@@ -2214,26 +2214,26 @@
    "rank": 2.4
   },
   {
-   "id": "51a949443df6",
-   "title": "وزير الاستثمار: تيسير الإجراءات الجمركية وتعزيز التجارة البينية لدفع التبادل التجاري بين مصر والبحرين",
-   "link": "https://amwalalghad.com/2026/12/28/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1-%d8%aa%d9%8a%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%85%d8%b1/",
-   "summary": "استعرض الدكتور محمد فريد، وزير الاستثمار والتجارة الخارجية، حزمة الإجراءات والسياسات التي تعمل الوزارة على تنفيذها خلال الفترة المقبلة لتيسير حركة التجارة البينية بين مصر ومملكة البحرين، من خلال تذليل… ظهرت المقالة وزير الاستثمار: تيسير الإجراءات الجمركية وتعزيز التجارة البينية لدفع التبادل التجاري بين مصر والبحرين أولاً على أموال الغد .",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
+   "id": "74ef3845f39c",
+   "title": "GCC SWFs continue to drive global diversification strategy amidst regional tensions",
+   "link": "https://www.zawya.com/en/business/gcc-swfs-continue-to-drive-global-diversification-strategy-amidst-regional-tensions-3299150",
+   "summary": "According to LSEG Deals Intelligence data, outbound deal making by GCC wealth funds was close to $22.72trln by mid-September, spread across 62 ...",
+   "source": "Zawya (LSEG)",
+   "lang": "en",
    "topics": [
-    "Gulf investment in Egypt"
+    "Sovereign funds & deals"
    ],
-   "published": "2026-12-28T08:44:33+00:00",
+   "published": "2026-12-28T18:44:00+00:00",
    "sources": [
-    "Amwal Al Ghad"
+    "Zawya (LSEG)"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 15.5,
-   "first_seen": "2026-12-28T09:03:22.700521+00:00",
-   "importance": 51,
-   "rank": 2.35
+   "base": 12.05,
+   "first_seen": "2026-12-29T09:54:38.535247+00:00",
+   "importance": 42,
+   "rank": 2.38
   },
   {
    "id": "b0bac3b609fe",
@@ -2279,6 +2279,28 @@
    "first_seen": "2026-12-24T12:19:40.529922+00:00",
    "importance": 58,
    "rank": 2.3
+  },
+  {
+   "id": "51a949443df6",
+   "title": "وزير الاستثمار: تيسير الإجراءات الجمركية وتعزيز التجارة البينية لدفع التبادل التجاري بين مصر والبحرين",
+   "link": "https://amwalalghad.com/2026/12/28/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1-%d8%aa%d9%8a%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%85%d8%b1/",
+   "summary": "استعرض الدكتور محمد فريد، وزير الاستثمار والتجارة الخارجية، حزمة الإجراءات والسياسات التي تعمل الوزارة على تنفيذها خلال الفترة المقبلة لتيسير حركة التجارة البينية بين مصر ومملكة البحرين، من خلال تذليل… ظهرت المقالة وزير الاستثمار: تيسير الإجراءات الجمركية وتعزيز التجارة البينية لدفع التبادل التجاري بين مصر والبحرين أولاً على أموال الغد .",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "Gulf investment in Egypt"
+   ],
+   "published": "2026-12-28T08:44:33+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 15.5,
+   "first_seen": "2026-12-28T09:03:22.700521+00:00",
+   "importance": 51,
+   "rank": 2.29
   },
   {
    "id": "33b8fe552f87",
@@ -2390,50 +2412,6 @@
    "rank": 2.23
   },
   {
-   "id": "d782af7d40e6",
-   "title": "المملكة القابضة السعودية تبيع حصصا في شركات أجنبية بملياري دولار",
-   "link": "https://www.msn.com/ar-ae/money/other/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D8%B6%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%A8%D9%8A%D8%B9-%D8%AD%D8%B5%D8%B5%D8%A7-%D9%81%D9%8A-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D9%8A-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/ar-AA2kwAmP",
-   "summary": "دبي 29 ديسمبر كانون الأول (رويترز) - أعلنت شركة المملكة القابضة السعودية اليوم الثلاثاء أنها باعت أسهما قيمتها 2.07 مليار دولار في 12 شركة دولية، منها سيتي جروب وميتا بلاتفورمز وأوبر، في الوقت الذي تد ...",
-   "source": "Reuters",
-   "lang": "ar",
-   "topics": [
-    "Sovereign funds & deals"
-   ],
-   "published": "2026-12-29T01:23:41+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 9.0,
-   "first_seen": "2026-12-29T09:54:38.535247+00:00",
-   "importance": 34,
-   "rank": 2.21
-  },
-  {
-   "id": "b36fc4d05994",
-   "title": "\"أسمو\" لـ \"الاقتصادية\": ندرس التوسع خليجيا.. واستثماراتنا القائمة 1.1 مليار دولار",
-   "link": "https://www.aleqt.com/%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D9%88%D8%AD%D9%88%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%B3%D9%85%D9%88-%D9%84%D9%80-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%86%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%A8%D8%B9%D8%AF-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%A7-11-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-3000173",
-   "summary": "تدرس شركة \"أسمو\" التابعة لشركة أرامكو السعودية ودي إتش إل (DHL)، تقديم خدماتها في دول الخليج ومنطقة الشرق الأوسط وشمال إفريقيا، بعد بلوغ قيمة ...",
-   "source": "الاقتصادية",
-   "lang": "ar",
-   "topics": [
-    "Oil & OPEC+"
-   ],
-   "published": "2026-12-28T01:45:00+00:00",
-   "sources": [
-    "الاقتصادية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 17.8,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 55,
-   "rank": 2.21
-  },
-  {
    "id": "968ff7dd7e0c",
    "title": "سوق النفط في 2027.. \"أوبك\" تستبعد تخمة الخام وتوقعات باستمرار شح المشتقات النفطية",
    "link": "https://asharqbusiness.com/power/160882/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%81%D8%B7-2027-%D8%A3%D9%88%D8%A8%D9%83-%D8%AA%D8%B4%D9%83%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B6-%D9%88%D8%B4%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA/",
@@ -2523,6 +2501,50 @@
    "rank": 2.16
   },
   {
+   "id": "d782af7d40e6",
+   "title": "المملكة القابضة السعودية تبيع حصصا في شركات أجنبية بملياري دولار",
+   "link": "https://www.msn.com/ar-ae/money/other/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D8%B6%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%A8%D9%8A%D8%B9-%D8%AD%D8%B5%D8%B5%D8%A7-%D9%81%D9%8A-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D9%8A-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/ar-AA2kwAmP",
+   "summary": "دبي 29 ديسمبر كانون الأول (رويترز) - أعلنت شركة المملكة القابضة السعودية اليوم الثلاثاء أنها باعت أسهما قيمتها 2.07 مليار دولار في 12 شركة دولية، منها سيتي جروب وميتا بلاتفورمز وأوبر، في الوقت الذي تد ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Sovereign funds & deals"
+   ],
+   "published": "2026-12-29T01:23:41+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.0,
+   "first_seen": "2026-12-29T09:54:38.535247+00:00",
+   "importance": 34,
+   "rank": 2.15
+  },
+  {
+   "id": "b36fc4d05994",
+   "title": "\"أسمو\" لـ \"الاقتصادية\": ندرس التوسع خليجيا.. واستثماراتنا القائمة 1.1 مليار دولار",
+   "link": "https://www.aleqt.com/%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D9%88%D8%AD%D9%88%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%B3%D9%85%D9%88-%D9%84%D9%80-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%86%D8%AF%D8%B1%D8%B3-%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%A8%D8%B9%D8%AF-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%A7-11-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-3000173",
+   "summary": "تدرس شركة \"أسمو\" التابعة لشركة أرامكو السعودية ودي إتش إل (DHL)، تقديم خدماتها في دول الخليج ومنطقة الشرق الأوسط وشمال إفريقيا، بعد بلوغ قيمة ...",
+   "source": "الاقتصادية",
+   "lang": "ar",
+   "topics": [
+    "Oil & OPEC+"
+   ],
+   "published": "2026-12-28T01:45:00+00:00",
+   "sources": [
+    "الاقتصادية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 17.8,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 55,
+   "rank": 2.15
+  },
+  {
    "id": "42a88499265e",
    "title": "Egypt, Bahrain seek to double bilateral trade, expand investment partnerships",
    "link": "https://dailynewsegypt.com/2026/12/27/egypt-bahrain-seek-to-double-bilateral-trade-expand-investment-partnerships/",
@@ -2595,50 +2617,6 @@
    "rank": 2.13
   },
   {
-   "id": "cd5eed2a1d08",
-   "title": "صندوق الاستثمارات العامة يعيد رسم مستقبل جدة.. من إرث «البلد» إلى اقتصاد المستقبل",
-   "link": "https://www.okaz.com.sa/economy/na/2283283",
-   "summary": "تمضي جدة نحو تحول تنموي واسع تقوده استثمارات صندوق الاستثمارات العامة، عبر منظومة من المشاريع الإستراتيجية التي تعيد تشكيل المشهد العمراني والاقتصادي والسياحي لعروس البحر الأحمر، مستندة إلى إرثها التا ...",
-   "source": "عكاظ",
-   "lang": "ar",
-   "topics": [
-    "Sovereign funds & deals"
-   ],
-   "published": "2026-12-28T17:00:00+00:00",
-   "sources": [
-    "عكاظ"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.0,
-   "first_seen": "2026-12-29T12:57:06.237715+00:00",
-   "importance": 39,
-   "rank": 2.12
-  },
-  {
-   "id": "b29ff6f25bc3",
-   "title": "Gulf importers head into 2027 with freight rates falling and port volumes rebounding, but Hormuz still carries a premium",
-   "link": "https://enterpriseam.com/infrastructure/2026/12/29/gulf-importers-head-into-2027-with-freight-rates-falling-and-port-volumes-rebounding-but-hormuz-still-carries-a-premium/",
-   "summary": "Global container fleet growth is set to outpace demand just as shipping lines shorten their voyages through Suez. Xeneta expects global spot freight rates to average 30% below 3Q 2026 levels next year ...",
-   "source": "Enterprise",
-   "lang": "en",
-   "topics": [
-    "Growth & budgets"
-   ],
-   "published": "2026-12-28T15:59:00+00:00",
-   "sources": [
-    "Enterprise"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.2,
-   "first_seen": "2026-12-29T06:29:17.454459+00:00",
-   "importance": 40,
-   "rank": 2.1
-  },
-  {
    "id": "71da966a9036",
    "title": "Gulf Egypt plans 31,780-sqm Heliopolis development, completes Hilton hotel renovation",
    "link": "https://dailynewsegypt.com/2026/12/27/gulf-egypt-plans-31780-sqm-heliopolis-development-completes-hilton-hotel-renovation/",
@@ -2682,6 +2660,28 @@
    "first_seen": "2026-12-24T21:41:06.236844+00:00",
    "importance": 55,
    "rank": 2.09
+  },
+  {
+   "id": "cd5eed2a1d08",
+   "title": "صندوق الاستثمارات العامة يعيد رسم مستقبل جدة.. من إرث «البلد» إلى اقتصاد المستقبل",
+   "link": "https://www.okaz.com.sa/economy/na/2283283",
+   "summary": "تمضي جدة نحو تحول تنموي واسع تقوده استثمارات صندوق الاستثمارات العامة، عبر منظومة من المشاريع الإستراتيجية التي تعيد تشكيل المشهد العمراني والاقتصادي والسياحي لعروس البحر الأحمر، مستندة إلى إرثها التا ...",
+   "source": "عكاظ",
+   "lang": "ar",
+   "topics": [
+    "Sovereign funds & deals"
+   ],
+   "published": "2026-12-28T17:00:00+00:00",
+   "sources": [
+    "عكاظ"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.0,
+   "first_seen": "2026-12-29T12:57:06.237715+00:00",
+   "importance": 39,
+   "rank": 2.07
   },
   {
    "id": "ddee19b30024",
@@ -2729,6 +2729,28 @@
    "rank": 2.06
   },
   {
+   "id": "b29ff6f25bc3",
+   "title": "Gulf importers head into 2027 with freight rates falling and port volumes rebounding, but Hormuz still carries a premium",
+   "link": "https://enterpriseam.com/infrastructure/2026/12/29/gulf-importers-head-into-2027-with-freight-rates-falling-and-port-volumes-rebounding-but-hormuz-still-carries-a-premium/",
+   "summary": "Global container fleet growth is set to outpace demand just as shipping lines shorten their voyages through Suez. Xeneta expects global spot freight rates to average 30% below 3Q 2026 levels next year ...",
+   "source": "Enterprise",
+   "lang": "en",
+   "topics": [
+    "Growth & budgets"
+   ],
+   "published": "2026-12-28T15:59:00+00:00",
+   "sources": [
+    "Enterprise"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 11.2,
+   "first_seen": "2026-12-29T06:29:17.454459+00:00",
+   "importance": 40,
+   "rank": 2.04
+  },
+  {
    "id": "24024821a3d7",
    "title": "خفض استهلاك الوقود بمحطات “القابضة” إلى 153.48 جرام لكل كيلو وات/ ساعة",
    "link": "https://alborsanews.com/2026/12/27/2016416",
@@ -2771,28 +2793,6 @@
    "first_seen": "2026-12-24T16:51:29.721342+00:00",
    "importance": 53,
    "rank": 1.99
-  },
-  {
-   "id": "96bc56efe392",
-   "title": "«مجلس المستثمرين بالخارج» يوسع قاعدة الشركات الإماراتية",
-   "link": "https://www.alkhaleej.ae/2026-12-29/اقتصاد/أسواق-الإمارات/مجلس-المستثمرين-بالخارج-يوسع-قاعدة-الشركات-الإماراتية",
-   "summary": "أعلن مجلس الإمارات للمستثمرين بالخارج، انضمام شركتي «تايجر القابضة» و«فيوتشر بايب إندستريز» إلى عضويته، في خطوة تعكس تنامي مشاركة الشركات الوطنية في منظومة الاستثمارات الإماراتية بالخارج، وتعزز قاعدة ...",
-   "source": "الخليج",
-   "lang": "ar",
-   "topics": [
-    "Sovereign funds & deals"
-   ],
-   "published": "2026-12-28T13:31:00+00:00",
-   "sources": [
-    "الخليج"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 11.35,
-   "first_seen": "2026-12-29T08:57:42.925757+00:00",
-   "importance": 40,
-   "rank": 1.98
   },
   {
    "id": "e787dec0c396",
@@ -2840,70 +2840,26 @@
    "rank": 1.98
   },
   {
-   "id": "08e6a7ea8d80",
-   "title": "البورصات الخليجية تتباين.. الكويت وأبوظبي يتصدران المكاسب",
-   "link": "https://www.alkhaleej.ae/2026-12-29/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A8%D8%A7%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8",
-   "summary": "سجلت أسواق المال الخليجية أداء متبايناً في ختام تداولات، الثلاثاء، وتصدر سوق الكويت للأوراق المالية قائمة المكاسب بنسبة 0.62%، ليغلق مؤشره عند 9,038.03 نقطة، تلاه سوق أبوظبي مرتفعاً 0.30% إلى مستوى 10 ...",
+   "id": "96bc56efe392",
+   "title": "«مجلس المستثمرين بالخارج» يوسع قاعدة الشركات الإماراتية",
+   "link": "https://www.alkhaleej.ae/2026-12-29/اقتصاد/أسواق-الإمارات/مجلس-المستثمرين-بالخارج-يوسع-قاعدة-الشركات-الإماراتية",
+   "summary": "أعلن مجلس الإمارات للمستثمرين بالخارج، انضمام شركتي «تايجر القابضة» و«فيوتشر بايب إندستريز» إلى عضويته، في خطوة تعكس تنامي مشاركة الشركات الوطنية في منظومة الاستثمارات الإماراتية بالخارج، وتعزز قاعدة ...",
    "source": "الخليج",
    "lang": "ar",
    "topics": [
-    "Banking & markets"
+    "Sovereign funds & deals"
    ],
-   "published": "2026-12-28T18:56:00+00:00",
+   "published": "2026-12-28T13:31:00+00:00",
    "sources": [
     "الخليج"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 9.25,
-   "first_seen": "2026-12-29T14:00:21.684043+00:00",
-   "importance": 34,
-   "rank": 1.89
-  },
-  {
-   "id": "e3a142158e39",
-   "title": "«لمار» تستهدف نمو صادراتها 40% مع خطتها للتوسع الإنتاجي خلال 2027",
-   "link": "https://amwalalghad.com/2026/12/28/%d9%84%d9%85%d8%a7%d8%b1-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%86%d9%85%d9%88-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa%d9%87%d8%a7-40-%d9%85%d8%b9-%d8%ae%d8%b7%d8%aa%d9%87%d8%a7-%d9%84/",
-   "summary": "تستهدف شركة الإسكندرية الزراعية “لمار” تحقيق نمو في صادراتها يتراوح بين 30 و40% خلال عام 2027، بالتزامن مع التوسع في أسواق الخليج والولايات المتحدة الأمريكية، ودراسة فرص دخول أسواق ...",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
-   "topics": [
-    "Oil & OPEC+"
-   ],
-   "published": "2026-12-28T03:41:00+00:00",
-   "sources": [
-    "Amwal Al Ghad"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 14.35,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 48,
-   "rank": 1.88
-  },
-  {
-   "id": "d92f8d484ed7",
-   "title": "Saudi banks face structural funding squeeze as war adds to the cost",
-   "link": "https://enterpriseam.com/ksa/2026/12/29/saudi-banks-face-structural-funding-squeeze-as-war-adds-to-the-cost/",
-   "summary": "Saudi banks were among the region’s busiest USD borrowers before the war, issuing USD 28.3 bn of USD debt by mid-September 2025. That pace of issuance fell sharply in 2026 as markets became less ...",
-   "source": "Enterprise",
-   "lang": "en",
-   "topics": [
-    "Banking & markets"
-   ],
-   "published": "2026-12-28T15:59:00+00:00",
-   "sources": [
-    "Enterprise"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.0,
-   "first_seen": "2026-12-29T05:01:40.297490+00:00",
-   "importance": 37,
-   "rank": 1.87
+   "base": 11.35,
+   "first_seen": "2026-12-29T08:57:42.925757+00:00",
+   "importance": 40,
+   "rank": 1.93
   },
   {
    "id": "56f929f95976",
@@ -3064,6 +3020,50 @@
    "rank": 1.85
   },
   {
+   "id": "08e6a7ea8d80",
+   "title": "البورصات الخليجية تتباين.. الكويت وأبوظبي يتصدران المكاسب",
+   "link": "https://www.alkhaleej.ae/2026-12-29/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A8%D8%A7%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8",
+   "summary": "سجلت أسواق المال الخليجية أداء متبايناً في ختام تداولات، الثلاثاء، وتصدر سوق الكويت للأوراق المالية قائمة المكاسب بنسبة 0.62%، ليغلق مؤشره عند 9,038.03 نقطة، تلاه سوق أبوظبي مرتفعاً 0.30% إلى مستوى 10 ...",
+   "source": "الخليج",
+   "lang": "ar",
+   "topics": [
+    "Banking & markets"
+   ],
+   "published": "2026-12-28T18:56:00+00:00",
+   "sources": [
+    "الخليج"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 9.25,
+   "first_seen": "2026-12-29T14:00:21.684043+00:00",
+   "importance": 34,
+   "rank": 1.84
+  },
+  {
+   "id": "e3a142158e39",
+   "title": "«لمار» تستهدف نمو صادراتها 40% مع خطتها للتوسع الإنتاجي خلال 2027",
+   "link": "https://amwalalghad.com/2026/12/28/%d9%84%d9%85%d8%a7%d8%b1-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%86%d9%85%d9%88-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa%d9%87%d8%a7-40-%d9%85%d8%b9-%d8%ae%d8%b7%d8%aa%d9%87%d8%a7-%d9%84/",
+   "summary": "تستهدف شركة الإسكندرية الزراعية “لمار” تحقيق نمو في صادراتها يتراوح بين 30 و40% خلال عام 2027، بالتزامن مع التوسع في أسواق الخليج والولايات المتحدة الأمريكية، ودراسة فرص دخول أسواق ...",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "Oil & OPEC+"
+   ],
+   "published": "2026-12-28T03:41:00+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 14.35,
+   "first_seen": "2026-12-28T11:51:41.669626+00:00",
+   "importance": 48,
+   "rank": 1.83
+  },
+  {
    "id": "979b4c6a3592",
    "title": "Latest Oil Market News and Analysis for Dec. 28",
    "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
@@ -3086,24 +3086,24 @@
    "rank": 1.83
   },
   {
-   "id": "cff272cdc58d",
-   "title": "UAE set to pace Gulf recovery as investors look to 2027",
-   "link": "https://gulfnews.com/business/markets/uae-set-to-pace-gulf-recovery-as-investors-look-to-2027-1.500799109",
-   "summary": "UAE leads Gulf recovery as investors eye 2027 growth, driven by fiscal buffers, trade links, and selective sector gains in banking, telecoms, and utilities.",
-   "source": "Gulf News",
+   "id": "d92f8d484ed7",
+   "title": "Saudi banks face structural funding squeeze as war adds to the cost",
+   "link": "https://enterpriseam.com/ksa/2026/12/29/saudi-banks-face-structural-funding-squeeze-as-war-adds-to-the-cost/",
+   "summary": "Saudi banks were among the region’s busiest USD borrowers before the war, issuing USD 28.3 bn of USD debt by mid-September 2025. That pace of issuance fell sharply in 2026 as markets became less ...",
+   "source": "Enterprise",
    "lang": "en",
    "topics": [
-    "Growth & budgets"
+    "Banking & markets"
    ],
-   "published": "2026-12-28T14:00:00+00:00",
+   "published": "2026-12-28T15:59:00+00:00",
    "sources": [
-    "Gulf News"
+    "Enterprise"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.3,
-   "first_seen": "2026-12-29T08:57:42.925757+00:00",
+   "base": 10.0,
+   "first_seen": "2026-12-29T05:01:40.297490+00:00",
    "importance": 37,
    "rank": 1.82
   },
@@ -3240,6 +3240,28 @@
    "rank": 1.8
   },
   {
+   "id": "cff272cdc58d",
+   "title": "UAE set to pace Gulf recovery as investors look to 2027",
+   "link": "https://gulfnews.com/business/markets/uae-set-to-pace-gulf-recovery-as-investors-look-to-2027-1.500799109",
+   "summary": "UAE leads Gulf recovery as investors eye 2027 growth, driven by fiscal buffers, trade links, and selective sector gains in banking, telecoms, and utilities.",
+   "source": "Gulf News",
+   "lang": "en",
+   "topics": [
+    "Growth & budgets"
+   ],
+   "published": "2026-12-28T14:00:00+00:00",
+   "sources": [
+    "Gulf News"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-29T08:57:42.925757+00:00",
+   "importance": 37,
+   "rank": 1.77
+  },
+  {
    "id": "10589b5305d8",
    "title": "القابضة للكهرباء تنفذ أعمال باستثمارات تتجاوز 213 مليون دولار",
    "link": "https://amwalalghad.com/2026/12/27/%d8%a7%d9%84%d9%82%d8%a7%d8%a8%d8%b6%d8%a9-%d9%84%d9%84%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d8%aa%d9%86%d9%81%d8%b0-%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a8%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1/",
@@ -3260,28 +3282,6 @@
    "first_seen": "2026-12-27T18:09:10.342864+00:00",
    "importance": 48,
    "rank": 1.75
-  },
-  {
-   "id": "7ed26f189ff5",
-   "title": "تأثير محدود للضربة الأميركية في كوبا على أسواق النفط.. وتوقعات بفائض معروض خلال 2027",
-   "link": "https://www.alarabiya.net/aswaq/videos/power-lunch/2026/12/28/تاثير-محدود-للضربة-الاميركية-في-كوبا-على-اسواق-النفط-وتوقعات-بفائض-معروض-خلال-2027",
-   "summary": "قال الدكتور فهد بن جمعة، عضو لجنة الاقتصاد والطاقة سابقاً في مجلس الشورى السعودي، إن تأثير الهجوم الأميركي على كوبا في أسواق النفط محدود للغاية وغير مباشر، ...",
-   "source": "العربية",
-   "lang": "ar",
-   "topics": [
-    "Oil & OPEC+"
-   ],
-   "published": "2026-12-28T03:16:00+00:00",
-   "sources": [
-    "العربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.45,
-   "first_seen": "2026-12-28T12:59:44.685551+00:00",
-   "importance": 46,
-   "rank": 1.74
   },
   {
    "id": "e73cc47e1926",
@@ -3417,6 +3417,28 @@
    "rank": 1.72
   },
   {
+   "id": "7ed26f189ff5",
+   "title": "تأثير محدود للضربة الأميركية في كوبا على أسواق النفط.. وتوقعات بفائض معروض خلال 2027",
+   "link": "https://www.alarabiya.net/aswaq/videos/power-lunch/2026/12/28/تاثير-محدود-للضربة-الاميركية-في-كوبا-على-اسواق-النفط-وتوقعات-بفائض-معروض-خلال-2027",
+   "summary": "قال الدكتور فهد بن جمعة، عضو لجنة الاقتصاد والطاقة سابقاً في مجلس الشورى السعودي، إن تأثير الهجوم الأميركي على كوبا في أسواق النفط محدود للغاية وغير مباشر، ...",
+   "source": "العربية",
+   "lang": "ar",
+   "topics": [
+    "Oil & OPEC+"
+   ],
+   "published": "2026-12-28T03:16:00+00:00",
+   "sources": [
+    "العربية"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.45,
+   "first_seen": "2026-12-28T12:59:44.685551+00:00",
+   "importance": 46,
+   "rank": 1.7
+  },
+  {
    "id": "d25b9145586a",
    "title": "70 % من مقيمي الإمارات يحوّلون أموالاً إلى الخارج",
    "link": "https://www.alkhaleej.ae/2026-12-28/اقتصاد/أسواق-الإمارات/70-من-مقيمي-الإمارات-يحولون-أموالا-إلى-الخارج",
@@ -3510,28 +3532,6 @@
    "rank": 1.65
   },
   {
-   "id": "449307d28e23",
-   "title": "32 اقتصاداً تقود النمو العالمي.. والإمارات تراهن على أسواق المليارات",
-   "link": "https://www.albayan.ae/economy/business/uae-economy/1574825",
-   "summary": "بينما يتجه العالم إلى الاعتماد على عدد أقل من الاقتصادات لصناعة نموه، تراهن الإمارات على عدد أكبر من الاقتصادات لصناعة ن ...",
-   "source": "البيان",
-   "lang": "ar",
-   "topics": [
-    "Growth & budgets"
-   ],
-   "published": "2026-12-28T00:43:00+00:00",
-   "sources": [
-    "البيان"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 13.45,
-   "first_seen": "2026-12-28T17:25:36.459627+00:00",
-   "importance": 46,
-   "rank": 1.62
-  },
-  {
    "id": "85e23b94e209",
    "title": "كسوف القرن 2027.. هكذا يستعد العالم العربي لأطول دقائق الظلام",
    "link": "https://www.aljazeera.net/science/2026/12/27/%d9%83%d8%b3%d9%88%d9%81-%d8%a7%d9%84%d9%82%d8%b1%d9%86-2027-%d9%87%d9%83%d8%b0%d8%a7-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a",
@@ -3574,6 +3574,28 @@
    "first_seen": "2026-12-27T15:37:16.255090+00:00",
    "importance": 46,
    "rank": 1.62
+  },
+  {
+   "id": "449307d28e23",
+   "title": "32 اقتصاداً تقود النمو العالمي.. والإمارات تراهن على أسواق المليارات",
+   "link": "https://www.albayan.ae/economy/business/uae-economy/1574825",
+   "summary": "بينما يتجه العالم إلى الاعتماد على عدد أقل من الاقتصادات لصناعة نموه، تراهن الإمارات على عدد أكبر من الاقتصادات لصناعة ن ...",
+   "source": "البيان",
+   "lang": "ar",
+   "topics": [
+    "Growth & budgets"
+   ],
+   "published": "2026-12-28T00:43:00+00:00",
+   "sources": [
+    "البيان"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 13.45,
+   "first_seen": "2026-12-28T17:25:36.459627+00:00",
+   "importance": 46,
+   "rank": 1.61
   },
   {
    "id": "0ddd7577bc21",
@@ -3688,28 +3710,6 @@
    "rank": 1.56
   },
   {
-   "id": "8ed05192bc29",
-   "title": "النفط يرتفع مع تزايد المخاوف بشأن الإمدادات",
-   "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D9%85%D8%B9-%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA/ar-AA2kvcib",
-   "summary": "29 ديسمبر كانون الأول (رويترز) - ارتفعت أسعار النفط بشكل طفيف في التعاملات الآسيوية المبكرة اليوم الثلاثاء إذ أبقت الهجمات على السفن في مضيق هرمز المستثمرين في حالة ترقب لمخاطر الإمدادات من الخليج، بع ...",
-   "source": "Reuters",
-   "lang": "ar",
-   "topics": [
-    "Oil & OPEC+"
-   ],
-   "published": "2026-12-28T18:08:31+00:00",
-   "sources": [
-    "Reuters"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.75,
-   "first_seen": "2026-12-29T14:00:21.684043+00:00",
-   "importance": 30,
-   "rank": 1.54
-  },
-  {
    "id": "08b90ca1ce4e",
    "title": "UAE markets subdued as US interest rate expectations weigh",
    "link": "https://www.reuters.com/world/middle-east/uae-markets-subdued-us-interest-rate-expectations-weigh-2026-12-25/",
@@ -3755,6 +3755,28 @@
    "rank": 1.51
   },
   {
+   "id": "8ed05192bc29",
+   "title": "النفط يرتفع مع تزايد المخاوف بشأن الإمدادات",
+   "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D9%85%D8%B9-%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA/ar-AA2kvcib",
+   "summary": "29 ديسمبر كانون الأول (رويترز) - ارتفعت أسعار النفط بشكل طفيف في التعاملات الآسيوية المبكرة اليوم الثلاثاء إذ أبقت الهجمات على السفن في مضيق هرمز المستثمرين في حالة ترقب لمخاطر الإمدادات من الخليج، بع ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Oil & OPEC+"
+   ],
+   "published": "2026-12-28T18:08:31+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 7.75,
+   "first_seen": "2026-12-29T14:00:21.684043+00:00",
+   "importance": 30,
+   "rank": 1.5
+  },
+  {
    "id": "68eff95c7b96",
    "title": "بنك قطر الوطني: الاقتصاد العالمي يصمد خلال 2026 رغم صدمة الطاقة",
    "link": "https://qna.org.qa/ar-QA/News-Area/News/2026-12/26/بنك-قطر-الوطني-الاقتصاد-العالمي-يصمد-خلال-2026-رغم-صدمة-الطاقة",
@@ -3775,28 +3797,6 @@
    "first_seen": "2026-12-27T00:59:37.610190+00:00",
    "importance": 43,
    "rank": 1.5
-  },
-  {
-   "id": "afcc9e919212",
-   "title": "وزير خارجية الكويت يبحث مع أمين عام \"أوبك\" تطورات أسواق النفط العالمية",
-   "link": "https://www.mubasher.info/news/21595375/%D9%88%D8%B2%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%A7%D9%85-%D8%A3%D9%88%D8%A8%D9%83-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
-   "summary": "استقبل وزير الخارجية الكويتي جراح جابر الأحمد الصباح الأمين العام لمنظمة أوبك هيثم الغيص لبحث مستجدات أسواق النفط العالمية وجهود تعزيز استقرارها. وارتفع ...",
-   "source": "مباشر",
-   "lang": "ar",
-   "topics": [
-    "Oil & OPEC+"
-   ],
-   "published": "2026-12-28T06:00:00+00:00",
-   "sources": [
-    "مباشر"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 10.6,
-   "first_seen": "2026-12-28T15:23:21.459290+00:00",
-   "importance": 38,
-   "rank": 1.49
   },
   {
    "id": "eaa40e84a758",
@@ -3865,26 +3865,25 @@
    "rank": 1.49
   },
   {
-   "id": "1a1cb532c118",
-   "title": "كيف تحركت أسعار الدينار الكويتي في البنوك المصرية اليوم 28-12-2026؟",
-   "link": "https://almalnews.com/2156870/%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/",
-   "summary": "تباينت أسعار الدينار الكويتي أمام الجنيه المصري في البنوك العاملة بالسوق المحلية خلال تعاملات اليوم الاثنين 28-12-2026، حيث تراجع السعران معاً في 7 بنوك مدرجة بالقائمة، مقابل صعودهما في 5 بنوك، بينما ...",
-   "source": "المال",
+   "id": "afcc9e919212",
+   "title": "وزير خارجية الكويت يبحث مع أمين عام \"أوبك\" تطورات أسواق النفط العالمية",
+   "link": "https://www.mubasher.info/news/21595375/%D9%88%D8%B2%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%A7%D9%85-%D8%A3%D9%88%D8%A8%D9%83-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
+   "summary": "استقبل وزير الخارجية الكويتي جراح جابر الأحمد الصباح الأمين العام لمنظمة أوبك هيثم الغيص لبحث مستجدات أسواق النفط العالمية وجهود تعزيز استقرارها. وارتفع ...",
+   "source": "مباشر",
    "lang": "ar",
    "topics": [
-    "Gulf investment in Egypt",
-    "Banking & markets"
+    "Oil & OPEC+"
    ],
-   "published": "2026-12-28T02:30:00+00:00",
+   "published": "2026-12-28T06:00:00+00:00",
    "sources": [
-    "المال"
+    "مباشر"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 11.47,
-   "first_seen": "2026-12-28T14:10:07.831394+00:00",
-   "importance": 41,
+   "base": 10.6,
+   "first_seen": "2026-12-28T15:23:21.459290+00:00",
+   "importance": 38,
    "rank": 1.45
   },
   {
@@ -3976,25 +3975,26 @@
    "rank": 1.44
   },
   {
-   "id": "31a2bc5c2da1",
-   "title": "«الشؤون الاقتصادية»: السعودية تواصل مسيرة «رؤية 2030» رغم الظروف الاستثنائية",
-   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357736-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B1%D8%A4%D9%8A%D8%A9-2030-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%B8%D8%B1%D9%88%D9%81-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9",
-   "summary": "عقد مجلس الشؤون الاقتصادية والتنمية اجتماعاً عبر الاتصال المرئي. وفي بداية الاجتماع، استعرض المجلس التقرير الشهري المقدم من وزارة الاقتصاد والتخطيط.",
-   "source": "الشرق الأوسط",
+   "id": "1a1cb532c118",
+   "title": "كيف تحركت أسعار الدينار الكويتي في البنوك المصرية اليوم 28-12-2026؟",
+   "link": "https://almalnews.com/2156870/%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/",
+   "summary": "تباينت أسعار الدينار الكويتي أمام الجنيه المصري في البنوك العاملة بالسوق المحلية خلال تعاملات اليوم الاثنين 28-12-2026، حيث تراجع السعران معاً في 7 بنوك مدرجة بالقائمة، مقابل صعودهما في 5 بنوك، بينما ...",
+   "source": "المال",
    "lang": "ar",
    "topics": [
-    "Growth & budgets"
+    "Gulf investment in Egypt",
+    "Banking & markets"
    ],
-   "published": "2026-12-28T05:19:00+00:00",
+   "published": "2026-12-28T02:30:00+00:00",
    "sources": [
-    "الشرق الأوسط"
+    "المال"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.3,
+   "base": 11.47,
    "first_seen": "2026-12-28T14:10:07.831394+00:00",
-   "importance": 37,
+   "importance": 41,
    "rank": 1.42
   },
   {
@@ -4040,6 +4040,28 @@
    "first_seen": "2026-12-27T12:52:11.976934+00:00",
    "importance": 41,
    "rank": 1.4
+  },
+  {
+   "id": "31a2bc5c2da1",
+   "title": "«الشؤون الاقتصادية»: السعودية تواصل مسيرة «رؤية 2030» رغم الظروف الاستثنائية",
+   "link": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5357736-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B1%D8%A4%D9%8A%D8%A9-2030-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%B8%D8%B1%D9%88%D9%81-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9",
+   "summary": "عقد مجلس الشؤون الاقتصادية والتنمية اجتماعاً عبر الاتصال المرئي. وفي بداية الاجتماع، استعرض المجلس التقرير الشهري المقدم من وزارة الاقتصاد والتخطيط.",
+   "source": "الشرق الأوسط",
+   "lang": "ar",
+   "topics": [
+    "Growth & budgets"
+   ],
+   "published": "2026-12-28T05:19:00+00:00",
+   "sources": [
+    "الشرق الأوسط"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.3,
+   "first_seen": "2026-12-28T14:10:07.831394+00:00",
+   "importance": 37,
+   "rank": 1.38
   },
   {
    "id": "60ead2350a14",
@@ -4131,29 +4153,6 @@
    "rank": 1.36
   },
   {
-   "id": "cfd977323948",
-   "title": "سعر اليورو في مصر اليوم الاثنين 28/12/2026.. ختام التعاملات",
-   "link": "https://alborsanews.com/2026/12/28/2016594",
-   "summary": "سجل سعر اليورو أمام الجنيه المصري اليوم الاثنين 28/12/2026، تباينًا في ختام التعاملات بالبنوك العاملة بالسوق المحلية. سعر اليورو في مصر اليوم سُجّل أعلى سعر لبيع العملة الأوروبية اليوم الاثنين، عند 57.88 جنيهًا في مصرف أبوظبي الإسلامي، يليه 57.85 جنيهًا في بنك التعمير والإسكان، وجاء ثالث أعلى سعر في البنك التجاري الدولي مسجلًا 57.84 جنيهًا. […] المقال سعر اليورو في مصر اليوم الاثنين 28/12/2026.. خ",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Gulf investment in Egypt",
-    "Banking & markets"
-   ],
-   "published": "2026-12-28T13:16:58+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": null,
-   "base": 7.65,
-   "first_seen": "2026-12-28T15:23:21.459290+00:00",
-   "importance": 29,
-   "rank": 1.32
-  },
-  {
    "id": "443224bd7245",
    "title": "Saudi Arabia’s Alrashed chosen chair of IMF Evaluation Committee",
    "link": "https://www.msn.com/en-ae/money/economy/saudi-arabia-s-alrashed-chosen-chair-of-imf-evaluation-committee/ar-AA2kpTCA",
@@ -4220,25 +4219,26 @@
    "rank": 1.31
   },
   {
-   "id": "d2146c4dc78a",
-   "title": "Ranked: How Fast Every Economy is Expected to Grow in 2027",
-   "link": "https://finance.yahoo.com/economy/articles/ranked-fast-every-economy-expected-110302611.html",
-   "summary": "Iraq leads the IMF's 2027 GDP growth forecast at 19.0% as Gulf exporters rebound, while the U.S. tops the G7 at 2.3% and only three economies shrink.",
-   "source": "Yahoo Finance",
-   "lang": "en",
+   "id": "cfd977323948",
+   "title": "سعر اليورو في مصر اليوم الاثنين 28/12/2026.. ختام التعاملات",
+   "link": "https://alborsanews.com/2026/12/28/2016594",
+   "summary": "سجل سعر اليورو أمام الجنيه المصري اليوم الاثنين 28/12/2026، تباينًا في ختام التعاملات بالبنوك العاملة بالسوق المحلية. سعر اليورو في مصر اليوم سُجّل أعلى سعر لبيع العملة الأوروبية اليوم الاثنين، عند 57.88 جنيهًا في مصرف أبوظبي الإسلامي، يليه 57.85 جنيهًا في بنك التعمير والإسكان، وجاء ثالث أعلى سعر في البنك التجاري الدولي مسجلًا 57.84 جنيهًا. […] المقال سعر اليورو في مصر اليوم الاثنين 28/12/2026.. خ",
+   "source": "البورصة",
+   "lang": "ar",
    "topics": [
-    "Growth & budgets"
+    "Gulf investment in Egypt",
+    "Banking & markets"
    ],
-   "published": "2026-12-28T03:03:00+00:00",
+   "published": "2026-12-28T13:16:58+00:00",
    "sources": [
-    "Yahoo Finance"
+    "البورصة"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.0,
-   "first_seen": "2026-12-28T16:27:32.355313+00:00",
-   "importance": 37,
+   "base": 7.65,
+   "first_seen": "2026-12-28T15:23:21.459290+00:00",
+   "importance": 29,
    "rank": 1.29
   },
   {
@@ -4264,24 +4264,24 @@
    "rank": 1.28
   },
   {
-   "id": "3d823f08e66c",
-   "title": "وثيقة: الكويت تطرح شحنة نفتا للتحميل في يناير",
-   "link": "https://www.msn.com/ar-ae/money/news/%D9%88%D8%AB%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%B7%D8%B1%D8%AD-%D8%B4%D8%AD%D9%86%D8%A9-%D9%86%D9%81%D8%AA%D8%A7-%D9%84%D9%84%D8%AA%D8%AD%D9%85%D9%8A%D9%84-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1/ar-AA2ksjfc",
-   "summary": "نيودلهي 28 ديسمبر كانون الأول (رويترز) - أظهرت وثيقة اطلعت عليها رويترز أن مؤسسة البترول الكويتية طرحت عطاء لبيع 50 ألف طن من النفتا كاملة النطاق على أساس التسليم على ظهر السفينة. ومن المقرر تحميل الش ...",
-   "source": "Reuters",
-   "lang": "ar",
+   "id": "d2146c4dc78a",
+   "title": "Ranked: How Fast Every Economy is Expected to Grow in 2027",
+   "link": "https://finance.yahoo.com/economy/articles/ranked-fast-every-economy-expected-110302611.html",
+   "summary": "Iraq leads the IMF's 2027 GDP growth forecast at 19.0% as Gulf exporters rebound, while the U.S. tops the G7 at 2.3% and only three economies shrink.",
+   "source": "Yahoo Finance",
+   "lang": "en",
    "topics": [
-    "Banking & markets"
+    "Growth & budgets"
    ],
-   "published": "2026-12-28T01:25:09+00:00",
+   "published": "2026-12-28T03:03:00+00:00",
    "sources": [
-    "Reuters"
+    "Yahoo Finance"
    ],
    "verified": true,
    "also": [],
    "rumor": null,
-   "base": 10.25,
-   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "base": 10.0,
+   "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 37,
    "rank": 1.26
   },
@@ -4329,6 +4329,28 @@
    "first_seen": "2026-12-27T11:43:23.675495+00:00",
    "importance": 37,
    "rank": 1.24
+  },
+  {
+   "id": "3d823f08e66c",
+   "title": "وثيقة: الكويت تطرح شحنة نفتا للتحميل في يناير",
+   "link": "https://www.msn.com/ar-ae/money/news/%D9%88%D8%AB%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%B7%D8%B1%D8%AD-%D8%B4%D8%AD%D9%86%D8%A9-%D9%86%D9%81%D8%AA%D8%A7-%D9%84%D9%84%D8%AA%D8%AD%D9%85%D9%8A%D9%84-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1/ar-AA2ksjfc",
+   "summary": "نيودلهي 28 ديسمبر كانون الأول (رويترز) - أظهرت وثيقة اطلعت عليها رويترز أن مؤسسة البترول الكويتية طرحت عطاء لبيع 50 ألف طن من النفتا كاملة النطاق على أساس التسليم على ظهر السفينة. ومن المقرر تحميل الش ...",
+   "source": "Reuters",
+   "lang": "ar",
+   "topics": [
+    "Banking & markets"
+   ],
+   "published": "2026-12-28T01:25:09+00:00",
+   "sources": [
+    "Reuters"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": null,
+   "base": 10.25,
+   "first_seen": "2026-12-28T10:03:17.287302+00:00",
+   "importance": 37,
+   "rank": 1.23
   },
   {
    "id": "5c77146d2bf2",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:30:16.538580+00:00",
+ "updated": "2026-12-31T09:26:12.132159+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 69,
+ "count": 71,
  "stories": [
   {
    "id": "20885223efdb",
@@ -115,7 +115,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 69,
-   "rank": 25.48
+   "rank": 24.8
   },
   {
    "id": "1956234f863c",
@@ -144,7 +144,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 62,
-   "rank": 20.57
+   "rank": 20.02
   },
   {
    "id": "dd30440c7e7a",
@@ -173,7 +173,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 69,
-   "rank": 18.39
+   "rank": 17.9
   },
   {
    "id": "ee089a257dc3",
@@ -210,7 +210,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 14.17
+   "rank": 13.79
   },
   {
    "id": "dc3fb9e372c7",
@@ -239,7 +239,36 @@
    "social": false,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 64,
-   "rank": 13.3
+   "rank": 12.95
+  },
+  {
+   "id": "c5ac297eb437",
+   "title": "الفيدرالي الأمريكي يتجه لمزيد من رفع أسعار الفائدة في 2027",
+   "link": "https://www.cairo24.com/2557046",
+   "summary": "كشف محضر اجتماع مجلس الاحتياطي الفيدرالي (البنك المركزي الأمريكي) الذي انعقد في 8 و9 من ديسمبر أن أغلبية واضحة من مسؤولي المجلس أشاروا إلى ضرورة إجراء المزيد من رفع أسعار الفائدة في عام 2027، وذلك في ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Monetary policy",
+    "Reserves & debt"
+   ],
+   "published": "2026-12-30T11:46:00+00:00",
+   "sources": [
+    "القاهرة 24"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 23.4,
+   "plausibility": 25,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (القاهرة 24): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T09:26:12.132159+00:00",
+   "importance": 65,
+   "rank": 12.51
   },
   {
    "id": "38a9d0222883",
@@ -273,7 +302,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 11.79
+   "rank": 11.48
   },
   {
    "id": "b3be6730e459",
@@ -301,7 +330,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 77,
-   "rank": 10.86
+   "rank": 10.57
   },
   {
    "id": "40557567dcc1",
@@ -330,7 +359,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 9.75
+   "rank": 9.49
   },
   {
    "id": "a96d313224a9",
@@ -360,7 +389,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 9.67
+   "rank": 9.42
   },
   {
    "id": "396074d01ded",
@@ -388,7 +417,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 9.41
+   "rank": 9.16
   },
   {
    "id": "30de598016d6",
@@ -445,7 +474,7 @@
    "social": false,
    "first_seen": "2026-12-30T23:40:04.308941+00:00",
    "importance": 57,
-   "rank": 9.28
+   "rank": 9.03
   },
   {
    "id": "e51c0358e52f",
@@ -473,7 +502,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 9.22
+   "rank": 8.98
   },
   {
    "id": "73821734faa2",
@@ -503,7 +532,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 8.75
+   "rank": 8.51
   },
   {
    "id": "1b73b6b4eb07",
@@ -532,7 +561,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 8.08
+   "rank": 7.86
   },
   {
    "id": "0d3a29dfee12",
@@ -561,7 +590,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 7.77
+   "rank": 7.57
   },
   {
    "id": "96b1705e6d18",
@@ -591,7 +620,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 57,
-   "rank": 7.33
+   "rank": 7.14
   },
   {
    "id": "73d91e4fb789",
@@ -620,7 +649,7 @@
    "social": false,
    "first_seen": "2026-12-31T00:58:18.867307+00:00",
    "importance": 34,
-   "rank": 7.27
+   "rank": 7.08
   },
   {
    "id": "707399affdd7",
@@ -647,7 +676,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 7.09
+   "rank": 6.9
   },
   {
    "id": "1c2eef58e13c",
@@ -676,7 +705,7 @@
    "social": false,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 56,
-   "rank": 6.53
+   "rank": 6.36
   },
   {
    "id": "3a6a97b23949",
@@ -705,7 +734,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 6.51
+   "rank": 6.33
   },
   {
    "id": "f80d9786b833",
@@ -733,7 +762,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 39,
-   "rank": 6.48
+   "rank": 6.31
   },
   {
    "id": "d4addfae42bd",
@@ -761,7 +790,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 6.29
+   "rank": 6.12
   },
   {
    "id": "decbb7279bf5",
@@ -789,7 +818,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 6.13
+   "rank": 5.97
   },
   {
    "id": "98b50d91dd66",
@@ -819,7 +848,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 5.92
+   "rank": 5.76
   },
   {
    "id": "4497921d904d",
@@ -848,7 +877,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 51,
-   "rank": 5.81
+   "rank": 5.65
   },
   {
    "id": "53db0f249de8",
@@ -876,7 +905,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 5.77
+   "rank": 5.62
   },
   {
    "id": "f8fc383e0534",
@@ -906,7 +935,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 73,
-   "rank": 5.65
+   "rank": 5.5
   },
   {
    "id": "44907ba12793",
@@ -934,7 +963,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 5.52
+   "rank": 5.37
   },
   {
    "id": "bd1d60af6784",
@@ -962,7 +991,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 5.49
+   "rank": 5.34
   },
   {
    "id": "c715bcf914ac",
@@ -992,7 +1021,35 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 48,
-   "rank": 5.43
+   "rank": 5.29
+  },
+  {
+   "id": "7ffb701d72e8",
+   "title": "«صناعة الذهب»: 2026 يشهد أعنف التحركات السعرية.. وعيار 21 يخسر 27% من ذروة مارس",
+   "link": "https://amwalalghad.com/2026/12/31/%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b0%d9%87%d8%a8-2026-%d9%8a%d8%b4%d9%87%d8%af-%d8%a3%d8%b9%d9%86%d9%81-%d8%a7%d9%84%d8%aa%d8%ad%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3/",
+   "summary": "سجلت أسعار الذهب في السوق المصرية تراجعًا بنسبة 4.8% خلال عام 2026، بعدما فقد جرام الذهب عيار 21، الأكثر تداولًا، نحو 280 جنيهًا من قيمته، ليتجه إلى إنهاء العام عند… ظهرت المقالة «صناعة الذهب»: 2026 يشهد أعنف التحركات السعرية.. وعيار 21 يخسر 27% من ذروة مارس أولاً على أموال الغد .",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2026-12-31T08:59:42+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 5.15,
+   "plausibility": 60,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (Amwal Al Ghad): +15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T09:26:12.132159+00:00",
+   "importance": 21,
+   "rank": 5.08
   },
   {
    "id": "2d3848a0a4f0",
@@ -1021,7 +1078,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 5.14
+   "rank": 5.0
   },
   {
    "id": "9f32df5abe08",
@@ -1049,7 +1106,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 5.13
+   "rank": 4.99
   },
   {
    "id": "6b85d08470b5",
@@ -1077,7 +1134,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 5.13
+   "rank": 4.99
   },
   {
    "id": "9725b62cce33",
@@ -1106,7 +1163,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 4.93
+   "rank": 4.79
   },
   {
    "id": "f449cc3cda35",
@@ -1134,7 +1191,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 4.8
+   "rank": 4.68
   },
   {
    "id": "5e2a0e0c4758",
@@ -1163,7 +1220,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 4.66
+   "rank": 4.53
   },
   {
    "id": "96014d7f96e4",
@@ -1191,7 +1248,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 4.64
+   "rank": 4.52
   },
   {
    "id": "749f0c710a34",
@@ -1221,7 +1278,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 4.53
+   "rank": 4.41
   },
   {
    "id": "96f8ebf52987",
@@ -1250,7 +1307,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 70,
-   "rank": 4.3
+   "rank": 4.19
   },
   {
    "id": "55947fb90624",
@@ -1278,7 +1335,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 4.26
+   "rank": 4.15
   },
   {
    "id": "5b212090d027",
@@ -1307,7 +1364,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 37,
-   "rank": 4.22
+   "rank": 4.11
   },
   {
    "id": "33379b2daa73",
@@ -1336,7 +1393,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 4.15
+   "rank": 4.04
   },
   {
    "id": "0d0c2ac81b6b",
@@ -1364,7 +1421,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 4.12
+   "rank": 4.01
   },
   {
    "id": "0d1260c3edc9",
@@ -1394,7 +1451,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 4.1
+   "rank": 3.99
   },
   {
    "id": "5587071d40ba",
@@ -1423,7 +1480,7 @@
    "social": false,
    "first_seen": "2026-12-31T01:59:49.834469+00:00",
    "importance": 20,
-   "rank": 4.02
+   "rank": 3.91
   },
   {
    "id": "be410157cba6",
@@ -1453,7 +1510,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 3.64
+   "rank": 3.54
   },
   {
    "id": "1c2776586959",
@@ -1481,7 +1538,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 3.62
+   "rank": 3.53
   },
   {
    "id": "d2f0e4455ff5",
@@ -1509,7 +1566,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 3.5
+   "rank": 3.41
   },
   {
    "id": "73b645a3a504",
@@ -1537,7 +1594,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 40,
-   "rank": 3.48
+   "rank": 3.38
   },
   {
    "id": "5b5954938d99",
@@ -1568,7 +1625,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 3.42
+   "rank": 3.33
   },
   {
    "id": "ca3cbf3c7f66",
@@ -1598,7 +1655,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 3.34
+   "rank": 3.25
   },
   {
    "id": "44b3996e45e1",
@@ -1630,7 +1687,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 3.34
+   "rank": 3.25
   },
   {
    "id": "b791f8134f4c",
@@ -1658,7 +1715,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 3.29
+   "rank": 3.2
   },
   {
    "id": "4c8213ff892f",
@@ -1686,7 +1743,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 3.01
+   "rank": 2.93
   },
   {
    "id": "b19c52ee149d",
@@ -1714,7 +1771,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 2.99
+   "rank": 2.91
   },
   {
    "id": "a23de00f5fa4",
@@ -1743,7 +1800,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 2.99
+   "rank": 2.91
   },
   {
    "id": "0fe93f324048",
@@ -1778,7 +1835,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 2.98
+   "rank": 2.9
   },
   {
    "id": "cb6f6078fa4d",
@@ -1807,7 +1864,7 @@
    "social": false,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 49,
-   "rank": 2.78
+   "rank": 2.71
   },
   {
    "id": "c999a8f31bb8",
@@ -1837,7 +1894,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 55,
-   "rank": 2.77
+   "rank": 2.7
   },
   {
    "id": "0f43b6326f74",
@@ -1866,7 +1923,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 2.65
+   "rank": 2.58
   },
   {
    "id": "4c291d34da2f",
@@ -1894,7 +1951,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 44,
-   "rank": 2.55
+   "rank": 2.49
   },
   {
    "id": "3b91febba686",
@@ -1923,7 +1980,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 2.39
+   "rank": 2.33
   },
   {
    "id": "43e472b60f04",
@@ -1952,7 +2009,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 2.14
+   "rank": 2.09
   },
   {
    "id": "931a6320d4bf",
@@ -1981,7 +2038,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 46,
-   "rank": 2.08
+   "rank": 2.02
   },
   {
    "id": "4114fa36a410",
@@ -2009,7 +2066,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 1.7
+   "rank": 1.65
   },
   {
    "id": "310179f891f3",
@@ -2036,7 +2093,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 34,
-   "rank": 1.57
+   "rank": 1.53
   },
   {
    "id": "ab36b9542089",
@@ -2064,7 +2121,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 1.55
+   "rank": 1.51
   },
   {
    "id": "b29ff6f25bc3",
@@ -2092,7 +2149,7 @@
    "social": false,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 37,
-   "rank": 1.55
+   "rank": 1.51
   },
   {
    "id": "0ee57497d8ad",
@@ -2120,7 +2177,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 30,
-   "rank": 1.53
+   "rank": 1.49
   }
  ]
 }

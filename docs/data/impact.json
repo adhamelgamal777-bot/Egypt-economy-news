@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:51:28.039201+00:00",
+ "updated": "2026-12-31T17:48:16.002393+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 109,
+   "stories": 110,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 91,
-   "stories": 37,
+   "strength": 92,
+   "stories": 38,
    "evidence": [
     {
      "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
@@ -139,7 +139,7 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 26,
+   "stories": 28,
    "evidence": [
     {
      "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
@@ -147,6 +147,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-31T12:44:18+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak",
+     "link": "https://finance.yahoo.com/economy/policy/articles/us-weekly-treasury-wrap-iran-171900603.html",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "published": "2026-12-31T09:19:00+00:00",
      "signal": "neutral"
     },
     {
@@ -158,20 +166,12 @@
      "signal": "neutral"
     },
     {
-     "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+     "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
      "source": "Bloomberg",
      "lang": "en",
-     "published": "2026-12-30T22:16:28+00:00",
+     "published": "2026-12-31T17:22:01+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
-     "link": "https://www.msn.com/en-ca/money/economy/oil-and-copper-jump-as-trump-imposes-tariffs-and-iran-speculation-grows/ar-AA2kGPHd",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-31T06:07:14+00:00",
-     "signal": "bad"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 149,
+   "stories": 152,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -190,6 +190,14 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2026-12-31T14:43:00+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-31T16:24:24+00:00",
      "signal": "neutral"
     },
     {
@@ -207,14 +215,6 @@
      "lang": "en",
      "published": "2026-12-31T00:51:40+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Stocks and Bonds Extend Losses as Oil Prices Surge: Markets Wrap",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-30T22:16:28+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 44,
+   "stories": 42,
    "evidence": [
     {
      "title": "بورصات الخليج تختتم 2026 بتصدر مسقط ودبي للمكاسب",

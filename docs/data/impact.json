@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:48:16.002393+00:00",
+ "updated": "2026-12-31T18:49:54.029081+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 100,
+   "stories": 99,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 110,
+   "stories": 112,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 92,
-   "stories": 38,
+   "strength": 95,
+   "stories": 40,
    "evidence": [
     {
      "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
@@ -123,11 +123,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-31T12:44:18+00:00",
+     "title": "الأسهم الأمريكية تعمق خسائرها فى آخر جلسات 2026",
+     "link": "https://alborsanews.com/2026/12/31/2017355",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-31T18:38:20+00:00",
      "signal": "neutral"
     }
    ]
@@ -139,7 +139,7 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 28,
+   "stories": 30,
    "evidence": [
     {
      "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
@@ -150,27 +150,27 @@
      "signal": "neutral"
     },
     {
+     "title": "Stocks See Worst Final Trading Day Since 1996 on Inflation Fears",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2026-12-31T12:44:18+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+     "link": "https://www.msn.com/en-us/money/economy/oil-and-copper-jump-as-trump-imposes-tariffs-us-stocks-pull-back/ar-AA2kGEKs",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2026-12-31T06:07:14+00:00",
+     "signal": "bad"
+    },
+    {
      "title": "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak",
      "link": "https://finance.yahoo.com/economy/policy/articles/us-weekly-treasury-wrap-iran-171900603.html",
      "source": "Yahoo Finance",
      "lang": "en",
      "published": "2026-12-31T09:19:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-31T08:37:14+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-31T17:22:01+00:00",
      "signal": "neutral"
     }
    ]
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 152,
+   "stories": 154,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 42,
+   "stories": 41,
    "evidence": [
     {
      "title": "بورصات الخليج تختتم 2026 بتصدر مسقط ودبي للمكاسب",

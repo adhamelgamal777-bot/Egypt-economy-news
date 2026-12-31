@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:54:18.602759+00:00",
+ "updated": "2026-12-31T03:54:23.169661+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 75,
+ "count": 71,
  "stories": [
   {
    "id": "dd30440c7e7a",
@@ -114,7 +114,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 69,
-   "rank": 21.61
+   "rank": 21.0
   },
   {
    "id": "ee089a257dc3",
@@ -134,24 +134,18 @@
     "الخليج"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "الخليج",
-     "link": "https://www.alkhaleej.ae/2026-12-30/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%B7%D8%B1%D8%AD-%D8%B4%D8%B1%D8%A7%D8%A6%D8%AD-esim-%D9%81%D9%85%D8%A7-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%8A%D9%87%D8%A7"
-    }
-   ],
+   "also": [],
    "rumor": "Insider leak",
    "base": 25.89,
-   "plausibility": 78,
+   "plausibility": 70,
    "why": [
     "Insider leak: base 55",
-    "Most trusted outlet reporting it (البورصة): +15",
-    "Reported by 2 independent outlets: +8"
+    "Most trusted outlet reporting it (البورصة): +15"
    ],
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 16.66
+   "rank": 16.18
   },
   {
    "id": "dc3fb9e372c7",
@@ -180,7 +174,7 @@
    "social": false,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 64,
-   "rank": 15.63
+   "rank": 15.19
   },
   {
    "id": "38a9d0222883",
@@ -214,7 +208,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 13.86
+   "rank": 13.46
   },
   {
    "id": "b3be6730e459",
@@ -242,7 +236,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 77,
-   "rank": 12.76
+   "rank": 12.4
   },
   {
    "id": "40557567dcc1",
@@ -271,7 +265,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 11.47
+   "rank": 11.14
   },
   {
    "id": "a96d313224a9",
@@ -301,7 +295,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 11.37
+   "rank": 11.05
   },
   {
    "id": "396074d01ded",
@@ -329,7 +323,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 11.06
+   "rank": 10.75
   },
   {
    "id": "e51c0358e52f",
@@ -357,7 +351,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 10.84
+   "rank": 10.53
   },
   {
    "id": "73821734faa2",
@@ -387,7 +381,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 10.28
+   "rank": 9.99
   },
   {
    "id": "30de598016d6",
@@ -427,7 +421,7 @@
    "social": false,
    "first_seen": "2026-12-30T23:40:04.308941+00:00",
    "importance": 54,
-   "rank": 10.05
+   "rank": 9.77
   },
   {
    "id": "1b73b6b4eb07",
@@ -456,7 +450,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 9.49
+   "rank": 9.22
   },
   {
    "id": "0d3a29dfee12",
@@ -485,7 +479,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 9.14
+   "rank": 8.88
   },
   {
    "id": "96b1705e6d18",
@@ -515,7 +509,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 57,
-   "rank": 8.62
+   "rank": 8.37
   },
   {
    "id": "73d91e4fb789",
@@ -544,7 +538,7 @@
    "social": false,
    "first_seen": "2026-12-31T00:58:18.867307+00:00",
    "importance": 34,
-   "rank": 8.55
+   "rank": 8.3
   },
   {
    "id": "707399affdd7",
@@ -571,7 +565,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 8.33
+   "rank": 8.1
   },
   {
    "id": "1c2eef58e13c",
@@ -600,7 +594,7 @@
    "social": false,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 56,
-   "rank": 7.68
+   "rank": 7.46
   },
   {
    "id": "3a6a97b23949",
@@ -629,7 +623,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 7.65
+   "rank": 7.43
   },
   {
    "id": "f80d9786b833",
@@ -657,7 +651,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 39,
-   "rank": 7.62
+   "rank": 7.4
   },
   {
    "id": "d4addfae42bd",
@@ -685,7 +679,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 7.39
+   "rank": 7.18
   },
   {
    "id": "decbb7279bf5",
@@ -713,7 +707,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 7.21
+   "rank": 7.0
   },
   {
    "id": "98b50d91dd66",
@@ -743,7 +737,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 6.96
+   "rank": 6.76
   },
   {
    "id": "4497921d904d",
@@ -772,7 +766,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 51,
-   "rank": 6.83
+   "rank": 6.63
   },
   {
    "id": "53db0f249de8",
@@ -800,7 +794,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 6.78
+   "rank": 6.59
   },
   {
    "id": "f8fc383e0534",
@@ -830,7 +824,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 73,
-   "rank": 6.64
+   "rank": 6.45
   },
   {
    "id": "44907ba12793",
@@ -858,7 +852,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 6.49
+   "rank": 6.3
   },
   {
    "id": "bd1d60af6784",
@@ -886,7 +880,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 6.45
+   "rank": 6.27
   },
   {
    "id": "c715bcf914ac",
@@ -916,7 +910,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 48,
-   "rank": 6.38
+   "rank": 6.2
   },
   {
    "id": "2d3848a0a4f0",
@@ -945,7 +939,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 6.04
+   "rank": 5.87
   },
   {
    "id": "9f32df5abe08",
@@ -973,7 +967,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 6.03
+   "rank": 5.86
   },
   {
    "id": "6b85d08470b5",
@@ -1001,7 +995,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 6.03
+   "rank": 5.86
   },
   {
    "id": "9725b62cce33",
@@ -1030,7 +1024,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 5.79
+   "rank": 5.62
   },
   {
    "id": "f449cc3cda35",
@@ -1058,7 +1052,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 5.65
+   "rank": 5.49
   },
   {
    "id": "5e2a0e0c4758",
@@ -1087,7 +1081,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 5.48
+   "rank": 5.32
   },
   {
    "id": "96014d7f96e4",
@@ -1115,7 +1109,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 5.45
+   "rank": 5.3
   },
   {
    "id": "749f0c710a34",
@@ -1145,7 +1139,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 5.33
+   "rank": 5.18
   },
   {
    "id": "96f8ebf52987",
@@ -1174,7 +1168,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 70,
-   "rank": 5.06
+   "rank": 4.92
   },
   {
    "id": "55947fb90624",
@@ -1202,7 +1196,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 5.01
+   "rank": 4.87
   },
   {
    "id": "5b212090d027",
@@ -1231,7 +1225,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 37,
-   "rank": 4.96
+   "rank": 4.82
   },
   {
    "id": "33379b2daa73",
@@ -1260,7 +1254,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 4.88
+   "rank": 4.74
   },
   {
    "id": "0d0c2ac81b6b",
@@ -1288,7 +1282,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 4.84
+   "rank": 4.7
   },
   {
    "id": "0d1260c3edc9",
@@ -1318,7 +1312,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 4.82
+   "rank": 4.68
   },
   {
    "id": "5587071d40ba",
@@ -1347,39 +1341,7 @@
    "social": false,
    "first_seen": "2026-12-31T01:59:49.834469+00:00",
    "importance": 20,
-   "rank": 4.72
-  },
-  {
-   "id": "1b9aad97738f",
-   "title": "«فيتش» تتوقع خفض أسعار الفائدة في مصر 500 نقطة أساس خلال 2027",
-   "link": "https://www.almasryalyoum.com/news/details/4451468",
-   "summary": "تباينت توقعات المؤسسات الدولية والخبراء المصرفيين بشأن مسار أسعار الفائدة فى مصر خلال عام 2027، بين ترجيحات باستئناف دورة التيسير النقدى وخفض أسعار العائد بنحو 5 نقاط مئوية ...",
-   "source": "المصري اليوم",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Credit rating",
-    "Banking sector"
-   ],
-   "published": "2026-12-28T02:56:00+00:00",
-   "sources": [
-    "المصري اليوم",
-    "مصراوي"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 37.34,
-   "plausibility": 65,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (المصري اليوم): +5",
-    "Named bank, rating agency or institution behind it: +10"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 82,
-   "rank": 4.67
+   "rank": 4.59
   },
   {
    "id": "be410157cba6",
@@ -1409,7 +1371,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 4.28
+   "rank": 4.15
   },
   {
    "id": "1c2776586959",
@@ -1437,7 +1399,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 4.26
+   "rank": 4.14
   },
   {
    "id": "d2f0e4455ff5",
@@ -1465,7 +1427,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 4.12
+   "rank": 4.0
   },
   {
    "id": "73b645a3a504",
@@ -1493,7 +1455,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 40,
-   "rank": 4.09
+   "rank": 3.97
   },
   {
    "id": "5b5954938d99",
@@ -1524,7 +1486,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 4.02
+   "rank": 3.91
   },
   {
    "id": "3c88ba8c7f75",
@@ -1553,7 +1515,7 @@
    "social": false,
    "first_seen": "2026-12-28T22:16:36.828414+00:00",
    "importance": 71,
-   "rank": 3.94
+   "rank": 3.83
   },
   {
    "id": "ca3cbf3c7f66",
@@ -1583,7 +1545,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 68,
-   "rank": 3.93
+   "rank": 3.82
   },
   {
    "id": "44b3996e45e1",
@@ -1615,7 +1577,7 @@
    "social": false,
    "first_seen": "2026-12-28T10:57:00.291558+00:00",
    "importance": 69,
-   "rank": 3.93
+   "rank": 3.82
   },
   {
    "id": "b791f8134f4c",
@@ -1643,7 +1605,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 3.87
+   "rank": 3.76
   },
   {
    "id": "a0ebe92b3004",
@@ -1675,7 +1637,7 @@
    "social": false,
    "first_seen": "2026-12-28T09:03:22.700521+00:00",
    "importance": 70,
-   "rank": 3.85
+   "rank": 3.74
   },
   {
    "id": "4c8213ff892f",
@@ -1703,7 +1665,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 3.53
+   "rank": 3.43
   },
   {
    "id": "b19c52ee149d",
@@ -1731,7 +1693,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 3.52
+   "rank": 3.42
   },
   {
    "id": "a23de00f5fa4",
@@ -1760,7 +1722,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 3.52
+   "rank": 3.42
   },
   {
    "id": "0fe93f324048",
@@ -1795,7 +1757,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 3.5
+   "rank": 3.4
   },
   {
    "id": "cb6f6078fa4d",
@@ -1824,7 +1786,7 @@
    "social": false,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 49,
-   "rank": 3.27
+   "rank": 3.18
   },
   {
    "id": "c999a8f31bb8",
@@ -1854,7 +1816,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 55,
-   "rank": 3.26
+   "rank": 3.17
   },
   {
    "id": "31e00fe177b3",
@@ -1881,7 +1843,7 @@
    "social": false,
    "first_seen": "2026-12-28T18:18:35.744701+00:00",
    "importance": 65,
-   "rank": 3.14
+   "rank": 3.05
   },
   {
    "id": "0f43b6326f74",
@@ -1910,7 +1872,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 3.12
+   "rank": 3.03
   },
   {
    "id": "4c291d34da2f",
@@ -1938,7 +1900,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 44,
-   "rank": 3.0
+   "rank": 2.92
   },
   {
    "id": "3b91febba686",
@@ -1967,36 +1929,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 2.81
-  },
-  {
-   "id": "2602ce9737e9",
-   "title": "فيتش تتوقع ارتفاع السياح الوافدين إلى مصر إلى 21.3 مليونًا خلال 2027",
-   "link": "https://amwalalghad.com/2026/12/28/%d9%81%d9%8a%d8%aa%d8%b4-%d8%aa%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%ad-%d8%a7%d9%84%d9%88%d8%a7%d9%81%d8%af%d9%8a%d9%86-%d8%a5%d9%84%d9%89/",
-   "summary": "توقعت وكالة فيتش ارتفاع أعداد السائحين الوافدين إلى مصر بنسبة 6.3% خلال عام 2026، لتصل إلى 20.2 مليون سائح، مقابل 19 مليون سائح خلال 2025 ...",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
-   "topics": [
-    "Credit rating"
-   ],
-   "published": "2026-12-28T03:26:00+00:00",
-   "sources": [
-    "Amwal Al Ghad"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 21.65,
-   "plausibility": 75,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (Amwal Al Ghad): +15",
-    "Named bank, rating agency or institution behind it: +10"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 63,
-   "rank": 2.75
+   "rank": 2.73
   },
   {
    "id": "43e472b60f04",
@@ -2025,7 +1958,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 2.52
+   "rank": 2.45
   },
   {
    "id": "931a6320d4bf",
@@ -2054,36 +1987,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 46,
-   "rank": 2.44
-  },
-  {
-   "id": "70ccc05725d9",
-   "title": "مصر تقترب من تحقيق رقم قياسي.. توقعات بارتفاع أعداد السائحين لـ 23.8 مليون سائح",
-   "link": "https://www.elaosboa.com/3069385/",
-   "summary": "توقعت وكالة «فيتش» استمرار ارتفاع أعداد السائحين الوافدين إلى مصر نحو 6.3% وذلك خلال عام 2026، لتصل إلى 20.2 مليون سائح مقابل 19 مليون ...",
-   "source": "الأسبوع",
-   "lang": "ar",
-   "topics": [
-    "Credit rating"
-   ],
-   "published": "2026-12-28T02:55:00+00:00",
-   "sources": [
-    "الأسبوع"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 16.0,
-   "plausibility": 40,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (الأسبوع): +-20",
-    "Named bank, rating agency or institution behind it: +10"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T11:51:41.669626+00:00",
-   "importance": 52,
-   "rank": 2.0
+   "rank": 2.37
   },
   {
    "id": "4114fa36a410",
@@ -2111,37 +2015,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 2.0
-  },
-  {
-   "id": "61b34d2d6f90",
-   "title": "الاقتصاد المصري في 2027 بين فرص التعافي ومخاطر الركود التضخمي، الصناعة والصادرات كلمة السر",
-   "link": "https://www.vetogate.com/5800916",
-   "summary": "يستعرض التقرير تباين التوقعات بشأن مسار الاقتصاد المصري خلال عام 2027 بين سيناريوهات التفاؤل بانحسار التوترات ومخاطر الركود التضخمي، وسط تركيز مجتمع الأعمال على توطين الصناعة وزيادة الصادرات لمواجهة ا ...",
-   "source": "فيتو",
-   "lang": "ar",
-   "topics": [
-    "Inflation",
-    "External sector",
-    "Growth & data"
-   ],
-   "published": "2026-12-28T02:59:00+00:00",
-   "sources": [
-    "فيتو"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 14.8,
-   "plausibility": 30,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (فيتو): +-20"
-   ],
-   "social": false,
-   "first_seen": "2026-12-29T02:53:14.508832+00:00",
-   "importance": 49,
-   "rank": 1.85
+   "rank": 1.94
   },
   {
    "id": "310179f891f3",
@@ -2168,7 +2042,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 34,
-   "rank": 1.84
+   "rank": 1.79
   },
   {
    "id": "ab36b9542089",
@@ -2196,7 +2070,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 1.83
+   "rank": 1.77
   },
   {
    "id": "b29ff6f25bc3",
@@ -2224,7 +2098,7 @@
    "social": false,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 37,
-   "rank": 1.82
+   "rank": 1.77
   },
   {
    "id": "0ee57497d8ad",
@@ -2252,7 +2126,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 30,
-   "rank": 1.8
+   "rank": 1.75
   },
   {
    "id": "1de07f4bc92d",
@@ -2280,7 +2154,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 34,
-   "rank": 1.32
+   "rank": 1.28
   }
  ]
 }

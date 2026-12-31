@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:22:57.738386+00:00",
+ "updated": "2026-12-31T12:20:19.748911+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 72,
+ "count": 75,
  "stories": [
   {
    "id": "20885223efdb",
@@ -114,7 +114,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 69,
-   "rank": 19.91
+   "rank": 19.37
   },
   {
    "id": "1956234f863c",
@@ -143,7 +143,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 62,
-   "rank": 18.93
+   "rank": 18.41
   },
   {
    "id": "dd30440c7e7a",
@@ -172,7 +172,65 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 69,
-   "rank": 16.92
+   "rank": 16.46
+  },
+  {
+   "id": "b689fa0817c3",
+   "title": "البنك المركزي النيجيري يتوقع تسارع النمو وتباطؤ التضخم في 2027",
+   "link": "https://www.elbalad.news/7238644",
+   "summary": "توقع البنك المركزي النيجيري في تقريره للتوقعات الاقتصادية الكلية لعام 2027 تسارع نمو الاقتصاد المحلي إلى 5.13% مقارنة بنحو 4.63% مقدرة في عام 2026، مدعوماً بالتوسع في أنشطة التكرير المحلية وارتفاع إنت صدى البلد : المصدر البنك المركزي النيجيري يتوقع تسارع النمو وتباطؤ التضخم في 2027",
+   "source": "صدى البلد",
+   "lang": "ar",
+   "topics": [
+    "Inflation",
+    "Growth & data"
+   ],
+   "published": "2026-12-31T12:17:08+00:00",
+   "sources": [
+    "صدى البلد"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Analyst forecast",
+   "base": 15.47,
+   "plausibility": 35,
+   "why": [
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (صدى البلد): +-15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T12:20:19.748911+00:00",
+   "importance": 50,
+   "rank": 15.45
+  },
+  {
+   "id": "40fb8e9cbf9b",
+   "title": "مصر الثالثة عالمياً بين أسرع الوجهات السياحية نمواً خلال 2026",
+   "link": "https://amwalalghad.com/2026/12/31/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab%d8%a9-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d9%8a%d9%86-%d8%a3%d8%b3%d8%b1%d8%b9-%d8%a7%d9%84%d9%88%d8%ac%d9%87%d8%a7%d8%aa-%d8%a7/",
+   "summary": "كشف المركز الإعلامي لمجلس الوزراء عن تحقيق قطاع السياحة المصري معدلات نمو متواصلة خلال عام 2026، معززًا مكانة مصر على خريطة السياحة العالمية، في ظل الزيادة الملحوظة في أعداد السائحين… ظهرت المقالة مصر الثالثة عالمياً بين أسرع الوجهات السياحية نمواً خلال 2026 أولاً على أموال الغد .",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-31T12:05:06+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 13.4,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (Amwal Al Ghad): +15",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T12:20:19.748911+00:00",
+   "importance": 46,
+   "rank": 13.3
   },
   {
    "id": "ee089a257dc3",
@@ -209,7 +267,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 13.04
+   "rank": 12.68
   },
   {
    "id": "dc3fb9e372c7",
@@ -238,7 +296,7 @@
    "social": false,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 64,
-   "rank": 12.24
+   "rank": 11.9
   },
   {
    "id": "70f1ff4646ad",
@@ -266,7 +324,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 43,
-   "rank": 12.16
+   "rank": 11.83
   },
   {
    "id": "c5ac297eb437",
@@ -295,7 +353,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 65,
-   "rank": 11.83
+   "rank": 11.51
   },
   {
    "id": "38a9d0222883",
@@ -329,7 +387,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 10.85
+   "rank": 10.55
   },
   {
    "id": "43708b23718d",
@@ -360,7 +418,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 57,
-   "rank": 10.07
+   "rank": 9.79
   },
   {
    "id": "b3be6730e459",
@@ -388,7 +446,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 77,
-   "rank": 9.99
+   "rank": 9.72
   },
   {
    "id": "40557567dcc1",
@@ -417,7 +475,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 8.98
+   "rank": 8.73
   },
   {
    "id": "a96d313224a9",
@@ -447,7 +505,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 8.9
+   "rank": 8.66
   },
   {
    "id": "396074d01ded",
@@ -475,7 +533,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 8.66
+   "rank": 8.42
   },
   {
    "id": "30de598016d6",
@@ -499,6 +557,10 @@
     {
      "source": "المصري اليوم",
      "link": "https://www.almasryalyoum.com/news/details/4452894"
+    },
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4452898"
     }
    ],
    "rumor": "Analyst forecast",
@@ -512,7 +574,7 @@
    "social": false,
    "first_seen": "2026-12-30T23:40:04.308941+00:00",
    "importance": 57,
-   "rank": 8.54
+   "rank": 8.3
   },
   {
    "id": "e51c0358e52f",
@@ -540,7 +602,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 8.48
+   "rank": 8.25
   },
   {
    "id": "73821734faa2",
@@ -570,7 +632,37 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 8.05
+   "rank": 7.83
+  },
+  {
+   "id": "96b1705e6d18",
+   "title": "آخر عطاء في 2026.. البنك المركزي يطرح أذون خزانة بقيمة 150 مليار جنيه غدا",
+   "link": "https://www.cairo24.com/2556944",
+   "summary": "يعتزم البنك المركزي المصري، نيابة عن وزارة المالية، طرح أذون خزانة بالجنيه المصري بقيمة إجمالية تبلغ 150 مليار جنيه، وذلك من خلال عطاءين بآجال 182 و364 يومًا ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Currency (EGP)",
+    "Investment & FDI",
+    "Fiscal & budget"
+   ],
+   "published": "2026-12-30T00:39:00+00:00",
+   "sources": [
+    "القاهرة 24"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Under consideration",
+   "base": 20.9,
+   "plausibility": 25,
+   "why": [
+    "Under consideration: base 45",
+    "Most trusted outlet reporting it (القاهرة 24): +-20"
+   ],
+   "social": false,
+   "first_seen": "2026-12-30T21:43:04.603242+00:00",
+   "importance": 61,
+   "rank": 7.46
   },
   {
    "id": "1b73b6b4eb07",
@@ -599,7 +691,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 7.43
+   "rank": 7.23
   },
   {
    "id": "0d3a29dfee12",
@@ -628,7 +720,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 7.15
+   "rank": 6.96
   },
   {
    "id": "7ffb701d72e8",
@@ -656,37 +748,36 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 29,
-   "rank": 7.14
+   "rank": 6.95
   },
   {
-   "id": "96b1705e6d18",
-   "title": "آخر عطاء في 2026.. البنك المركزي يطرح أذون خزانة بقيمة 150 مليار جنيه غدا",
-   "link": "https://www.cairo24.com/2556944",
-   "summary": "يعتزم البنك المركزي المصري، نيابة عن وزارة المالية، طرح أذون خزانة بالجنيه المصري بقيمة إجمالية تبلغ 150 مليار جنيه، وذلك من خلال عطاءين بآجال 182 و364 يومًا ...",
-   "source": "القاهرة 24",
+   "id": "73bd198361a4",
+   "title": "شعبة الذهب: المعدن النفيس تراجع 27% من أعلى مستوياته في يناير2026",
+   "link": "https://www.almasryalyoum.com/news/details/4453612",
+   "summary": "أصدرت شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، تقريرها السنوي حول أداء سوق الذهب في مصر خلال عام 2026، والذي شهد تحولات سعرية كبيرة بين ...",
+   "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
-    "Currency (EGP)",
-    "Investment & FDI",
-    "Fiscal & budget"
+    "Energy & commodities"
    ],
-   "published": "2026-12-30T00:39:00+00:00",
+   "published": "2026-12-30T16:00:00+00:00",
    "sources": [
-    "القاهرة 24"
+    "المصري اليوم"
    ],
    "verified": true,
    "also": [],
-   "rumor": "Under consideration",
-   "base": 18.4,
-   "plausibility": 25,
+   "rumor": "Denied by officials",
+   "base": 12.4,
+   "plausibility": 15,
    "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (القاهرة 24): +-20"
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (المصري اليوم): +5",
+    "Officially denied: capped at 15"
    ],
    "social": false,
-   "first_seen": "2026-12-30T21:43:04.603242+00:00",
-   "importance": 57,
-   "rank": 6.75
+   "first_seen": "2026-12-31T12:20:19.748911+00:00",
+   "importance": 43,
+   "rank": 6.89
   },
   {
    "id": "73d91e4fb789",
@@ -715,7 +806,7 @@
    "social": false,
    "first_seen": "2026-12-31T00:58:18.867307+00:00",
    "importance": 34,
-   "rank": 6.69
+   "rank": 6.51
   },
   {
    "id": "707399affdd7",
@@ -742,26 +833,32 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 6.52
+   "rank": 6.35
   },
   {
    "id": "3761cd4f698e",
-   "title": "تراجع سعر الذهب اليوم الخميس 31 ديسمبر 2026 في مصر.. المعدن النفيس يودع 2026 بخسائر 17.4% عالميًا",
-   "link": "https://www.cairo24.com/2557141",
-   "summary": "تراجع سعر الذهب اليوم الخميس 31 ديسمبر 2026، بنحو 25 جنيهًا مع بداية التعاملات الصباحية ليسجل جرام الذهب عيار 21 نحو 5575 جنيهًا، بالتزامن مع استمرار الضغوط على المعدن الأصفر عالميًا، وسط توقعات ...",
-   "source": "القاهرة 24",
+   "title": "سعر الذهب الآن وعيار 21 اليوم ببداية تعاملات الخميس 31 ديسمبر 2026",
+   "link": "https://www.almasryalyoum.com/news/details/4453257",
+   "summary": "سجلت أسعار الذهب والسبائك في مصر في مستهل تعاملات اليوم الخميس 31 ديسمبر 2026 استقرارًا عند آخر تحرك، فيما سجل سعر المعدن الأصفر عالميًا تراجعًا عقب موجة هبوط، وسط ...",
+   "source": "المصري اليوم",
    "lang": "ar",
    "topics": [
     "Energy & commodities"
    ],
    "published": "2026-12-30T13:47:00+00:00",
    "sources": [
-    "القاهرة 24"
+    "القاهرة 24",
+    "المصري اليوم"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "القاهرة 24",
+     "link": "https://www.cairo24.com/2557141"
+    }
+   ],
    "rumor": "Denied by officials",
-   "base": 11.26,
+   "base": 11.35,
    "plausibility": 1,
    "why": [
     "Denied by officials: base 10",
@@ -771,7 +868,7 @@
    "social": false,
    "first_seen": "2026-12-31T10:26:12.111680+00:00",
    "importance": 40,
-   "rank": 6.03
+   "rank": 5.92
   },
   {
    "id": "1c2eef58e13c",
@@ -800,7 +897,7 @@
    "social": false,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 56,
-   "rank": 6.01
+   "rank": 5.85
   },
   {
    "id": "3a6a97b23949",
@@ -829,7 +926,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 5.99
+   "rank": 5.82
   },
   {
    "id": "f80d9786b833",
@@ -857,7 +954,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 39,
-   "rank": 5.97
+   "rank": 5.8
   },
   {
    "id": "c715bcf914ac",
@@ -887,7 +984,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 54,
-   "rank": 5.86
+   "rank": 5.7
   },
   {
    "id": "d4addfae42bd",
@@ -915,7 +1012,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 5.79
+   "rank": 5.63
   },
   {
    "id": "decbb7279bf5",
@@ -943,7 +1040,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 5.64
+   "rank": 5.49
   },
   {
    "id": "98b50d91dd66",
@@ -973,7 +1070,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 5.45
+   "rank": 5.3
   },
   {
    "id": "4497921d904d",
@@ -1002,7 +1099,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 51,
-   "rank": 5.34
+   "rank": 5.2
   },
   {
    "id": "53db0f249de8",
@@ -1030,7 +1127,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 5.31
+   "rank": 5.17
   },
   {
    "id": "f8fc383e0534",
@@ -1060,7 +1157,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 73,
-   "rank": 5.2
+   "rank": 5.06
   },
   {
    "id": "44907ba12793",
@@ -1088,7 +1185,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 5.08
+   "rank": 4.94
   },
   {
    "id": "bd1d60af6784",
@@ -1116,7 +1213,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 5.05
+   "rank": 4.91
   },
   {
    "id": "2d3848a0a4f0",
@@ -1145,7 +1242,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 4.73
+   "rank": 4.6
   },
   {
    "id": "9f32df5abe08",
@@ -1173,7 +1270,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 4.72
+   "rank": 4.59
   },
   {
    "id": "6b85d08470b5",
@@ -1201,7 +1298,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 4.72
+   "rank": 4.59
   },
   {
    "id": "9725b62cce33",
@@ -1230,7 +1327,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 4.53
+   "rank": 4.41
   },
   {
    "id": "f449cc3cda35",
@@ -1258,7 +1355,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 4.42
+   "rank": 4.3
   },
   {
    "id": "5e2a0e0c4758",
@@ -1287,7 +1384,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 4.29
+   "rank": 4.17
   },
   {
    "id": "96014d7f96e4",
@@ -1315,7 +1412,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 4.27
+   "rank": 4.15
   },
   {
    "id": "749f0c710a34",
@@ -1345,7 +1442,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 4.17
+   "rank": 4.06
   },
   {
    "id": "96f8ebf52987",
@@ -1374,7 +1471,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 70,
-   "rank": 3.96
+   "rank": 3.85
   },
   {
    "id": "55947fb90624",
@@ -1402,7 +1499,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 3.92
+   "rank": 3.82
   },
   {
    "id": "5b212090d027",
@@ -1431,7 +1528,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 37,
-   "rank": 3.88
+   "rank": 3.78
   },
   {
    "id": "33379b2daa73",
@@ -1460,7 +1557,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 3.82
+   "rank": 3.72
   },
   {
    "id": "0d0c2ac81b6b",
@@ -1488,7 +1585,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 3.79
+   "rank": 3.69
   },
   {
    "id": "0d1260c3edc9",
@@ -1518,7 +1615,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 3.77
+   "rank": 3.67
   },
   {
    "id": "5587071d40ba",
@@ -1547,7 +1644,7 @@
    "social": false,
    "first_seen": "2026-12-31T01:59:49.834469+00:00",
    "importance": 20,
-   "rank": 3.7
+   "rank": 3.6
   },
   {
    "id": "be410157cba6",
@@ -1577,7 +1674,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 3.35
+   "rank": 3.26
   },
   {
    "id": "1c2776586959",
@@ -1605,7 +1702,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 3.33
+   "rank": 3.24
   },
   {
    "id": "d2f0e4455ff5",
@@ -1633,7 +1730,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 3.22
+   "rank": 3.14
   },
   {
    "id": "73b645a3a504",
@@ -1661,7 +1758,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 40,
-   "rank": 3.2
+   "rank": 3.11
   },
   {
    "id": "5b5954938d99",
@@ -1692,7 +1789,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 67,
-   "rank": 3.15
+   "rank": 3.06
   },
   {
    "id": "b791f8134f4c",
@@ -1720,7 +1817,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 3.03
+   "rank": 2.94
   },
   {
    "id": "4c8213ff892f",
@@ -1748,7 +1845,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 2.77
+   "rank": 2.69
   },
   {
    "id": "b19c52ee149d",
@@ -1776,7 +1873,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 2.76
+   "rank": 2.68
   },
   {
    "id": "a23de00f5fa4",
@@ -1805,7 +1902,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 2.75
+   "rank": 2.68
   },
   {
    "id": "0fe93f324048",
@@ -1840,7 +1937,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 2.74
+   "rank": 2.66
   },
   {
    "id": "cb6f6078fa4d",
@@ -1869,7 +1966,7 @@
    "social": false,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 49,
-   "rank": 2.56
+   "rank": 2.49
   },
   {
    "id": "c999a8f31bb8",
@@ -1899,7 +1996,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 55,
-   "rank": 2.55
+   "rank": 2.48
   },
   {
    "id": "0f43b6326f74",
@@ -1928,7 +2025,7 @@
    "social": false,
    "first_seen": "2026-12-28T16:27:32.355313+00:00",
    "importance": 54,
-   "rank": 2.44
+   "rank": 2.38
   },
   {
    "id": "4c291d34da2f",
@@ -1956,7 +2053,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 44,
-   "rank": 2.35
+   "rank": 2.29
   },
   {
    "id": "3b91febba686",
@@ -1985,7 +2082,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 2.2
+   "rank": 2.14
   },
   {
    "id": "43e472b60f04",
@@ -2014,7 +2111,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 1.97
+   "rank": 1.92
   },
   {
    "id": "931a6320d4bf",
@@ -2043,7 +2140,7 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 46,
-   "rank": 1.91
+   "rank": 1.86
   },
   {
    "id": "4114fa36a410",
@@ -2071,7 +2168,7 @@
    "social": false,
    "first_seen": "2026-12-28T12:59:44.685551+00:00",
    "importance": 42,
-   "rank": 1.56
+   "rank": 1.52
   },
   {
    "id": "310179f891f3",
@@ -2098,7 +2195,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 34,
-   "rank": 1.44
+   "rank": 1.4
   },
   {
    "id": "ab36b9542089",
@@ -2126,7 +2223,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 1.43
+   "rank": 1.39
   },
   {
    "id": "b29ff6f25bc3",
@@ -2154,7 +2251,7 @@
    "social": false,
    "first_seen": "2026-12-29T06:29:17.454459+00:00",
    "importance": 37,
-   "rank": 1.43
+   "rank": 1.39
   },
   {
    "id": "0ee57497d8ad",
@@ -2182,7 +2279,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 30,
-   "rank": 1.41
+   "rank": 1.37
   }
  ]
 }

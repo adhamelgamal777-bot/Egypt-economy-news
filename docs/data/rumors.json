@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:51:10.301901+00:00",
+ "updated": "2026-12-31T16:51:28.039201+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 82,
+ "count": 78,
  "stories": [
   {
    "id": "b8397bd9fb6c",
@@ -118,7 +118,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 70,
-   "rank": 23.97
+   "rank": 23.28
   },
   {
    "id": "1956234f863c",
@@ -147,7 +147,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 62,
-   "rank": 16.64
+   "rank": 16.16
   },
   {
    "id": "dd30440c7e7a",
@@ -176,7 +176,36 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 69,
-   "rank": 14.87
+   "rank": 14.45
+  },
+  {
+   "id": "40fb8e9cbf9b",
+   "title": "مصر الثالثة عالمياً بين أسرع الوجهات السياحية نمواً خلال 2026",
+   "link": "https://amwalalghad.com/2026/12/31/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab%d8%a9-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d9%8a%d9%86-%d8%a3%d8%b3%d8%b1%d8%b9-%d8%a7%d9%84%d9%88%d8%ac%d9%87%d8%a7%d8%aa-%d8%a7/",
+   "summary": "كشف المركز الإعلامي لمجلس الوزراء عن تحقيق قطاع السياحة المصري معدلات نمو متواصلة خلال عام 2026، معززًا مكانة مصر على خريطة السياحة العالمية، في ظل الزيادة الملحوظة في أعداد السائحين… ظهرت المقالة مصر الثالثة عالمياً بين أسرع الوجهات السياحية نمواً خلال 2026 أولاً على أموال الغد .",
+   "source": "Amwal Al Ghad",
+   "lang": "ar",
+   "topics": [
+    "External sector"
+   ],
+   "published": "2026-12-31T12:05:06+00:00",
+   "sources": [
+    "Amwal Al Ghad"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 15.9,
+   "plausibility": 15,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (Amwal Al Ghad): +15",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2026-12-31T12:20:19.748911+00:00",
+   "importance": 51,
+   "rank": 13.85
   },
   {
    "id": "b689fa0817c3",
@@ -205,36 +234,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 50,
-   "rank": 13.96
-  },
-  {
-   "id": "40fb8e9cbf9b",
-   "title": "مصر الثالثة عالمياً بين أسرع الوجهات السياحية نمواً خلال 2026",
-   "link": "https://amwalalghad.com/2026/12/31/%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab%d8%a9-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d9%8a%d9%86-%d8%a3%d8%b3%d8%b1%d8%b9-%d8%a7%d9%84%d9%88%d8%ac%d9%87%d8%a7%d8%aa-%d8%a7/",
-   "summary": "كشف المركز الإعلامي لمجلس الوزراء عن تحقيق قطاع السياحة المصري معدلات نمو متواصلة خلال عام 2026، معززًا مكانة مصر على خريطة السياحة العالمية، في ظل الزيادة الملحوظة في أعداد السائحين… ظهرت المقالة مصر الثالثة عالمياً بين أسرع الوجهات السياحية نمواً خلال 2026 أولاً على أموال الغد .",
-   "source": "Amwal Al Ghad",
-   "lang": "ar",
-   "topics": [
-    "External sector"
-   ],
-   "published": "2026-12-31T12:05:06+00:00",
-   "sources": [
-    "Amwal Al Ghad"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Denied by officials",
-   "base": 14.86,
-   "plausibility": 15,
-   "why": [
-    "Denied by officials: base 10",
-    "Most trusted outlet reporting it (Amwal Al Ghad): +15",
-    "Officially denied: capped at 15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-31T12:20:19.748911+00:00",
-   "importance": 49,
-   "rank": 13.33
+   "rank": 13.56
   },
   {
    "id": "28be21ad6d30",
@@ -265,7 +265,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 43,
-   "rank": 11.66
+   "rank": 11.33
   },
   {
    "id": "20885223efdb",
@@ -286,28 +286,17 @@
     "مصراوي"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "المال",
-     "link": "https://almalnews.com/2157636/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AE%D8%B3%D8%B1-245-%D8%AC%D9%86%D9%8A%D9%87%D9%8B%D8%A7-%D8%AE%D9%84%D8%A7%D9%84/"
-    },
-    {
-     "source": "اليوم السابع",
-     "link": "https://www.youm7.com/story/2026/12/30/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D9%81%D9%82%D8%AF-60-%D8%AC%D9%86%D9%8A%D9%87%D8%A7/7669321"
-    }
-   ],
+   "also": [],
    "rumor": "Analyst forecast",
    "base": 26.05,
-   "plausibility": 81,
+   "plausibility": 50,
    "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (مصراوي): +15",
-    "Reported by 3 independent outlets: +16"
+    "Analyst forecast: base 50"
    ],
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 69,
-   "rank": 11.65
+   "rank": 11.32
   },
   {
    "id": "ee089a257dc3",
@@ -344,7 +333,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 11.46
+   "rank": 11.13
   },
   {
    "id": "287db23ddfbe",
@@ -373,7 +362,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 59,
-   "rank": 11.31
+   "rank": 10.98
   },
   {
    "id": "dd023d4ba613",
@@ -400,7 +389,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 49,
-   "rank": 10.82
+   "rank": 10.51
   },
   {
    "id": "dc3fb9e372c7",
@@ -429,7 +418,7 @@
    "social": false,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 64,
-   "rank": 10.76
+   "rank": 10.45
   },
   {
    "id": "70f1ff4646ad",
@@ -457,7 +446,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 43,
-   "rank": 10.69
+   "rank": 10.39
   },
   {
    "id": "c5ac297eb437",
@@ -486,7 +475,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 65,
-   "rank": 10.4
+   "rank": 10.1
   },
   {
    "id": "38a9d0222883",
@@ -520,7 +509,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 9.54
+   "rank": 9.26
   },
   {
    "id": "9ac96bbc9c4b",
@@ -548,7 +537,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 37,
-   "rank": 9.29
+   "rank": 9.02
   },
   {
    "id": "43708b23718d",
@@ -565,21 +554,28 @@
    ],
    "published": "2026-12-30T14:30:00+00:00",
    "sources": [
+    "المصري اليوم",
     "صدى البلد"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4453816"
+    }
+   ],
    "rumor": "Insider leak",
    "base": 18.4,
-   "plausibility": 40,
+   "plausibility": 68,
    "why": [
     "Insider leak: base 55",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
+    "Most trusted outlet reporting it (صدى البلد): +5",
+    "Reported by 2 independent outlets: +8"
    ],
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 57,
-   "rank": 8.85
+   "rank": 8.59
   },
   {
    "id": "b3be6730e459",
@@ -607,7 +603,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 77,
-   "rank": 8.78
+   "rank": 8.53
   },
   {
    "id": "9d05a67d366f",
@@ -636,14 +632,14 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 53,
-   "rank": 8.74
+   "rank": 8.49
   },
   {
    "id": "27ef8df7c314",
-   "title": "صندوق النقد العربي يتوقع تسارع نمو الاقتصادات العربية إلى 5.6% في 2027",
-   "link": "https://www.alkhaleej.ae/2026-12-31/اقتصاد/أسواق-عربية-وعالمية/صندوق-النقد-العربي-يتوقع-تسارع-نمو-الاقتصادات-العربية-إلى-56-في-2027",
-   "summary": "أصدر صندوق النقد العربي، الإصدار التاسع من تقرير الاستقرار المالي في الدول العربية لعام 2026، الذي أُعدّ بالتعاون مع فريق عمل الاستقرار المالي في الدول العربية، المنبثق عن مجلس محافظي المصارف المركزية ...",
-   "source": "الخليج",
+   "title": "\"النقد العربي\" يتوقع نمو الاقتصادات العربية بـ 5.6% في 2027",
+   "link": "https://www.skynewsarabia.com/business/1914914-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8-5-6-2027",
+   "summary": "أصدر صندوق النقد العربي، الإصدار التاسع من تقرير الاستقرار المالي في الدول العربية لعام 2026، الذي أُعدّ بالتعاون مع فريق عمل الاستقرار المالي في الدول العربية، المنبثق عن مجلس محافظي المصارف المركزية ومؤسسات النقد العربية.",
+   "source": "سكاي نيوز عربية",
    "lang": "ar",
    "topics": [
     "IMF & financing"
@@ -654,25 +650,19 @@
     "سكاي نيوز عربية"
    ],
    "verified": true,
-   "also": [
-    {
-     "source": "سكاي نيوز عربية",
-     "link": "https://www.skynewsarabia.com/business/1914914-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8-5-6-2027"
-    }
-   ],
+   "also": [],
    "rumor": "Analyst forecast",
    "base": 15.79,
-   "plausibility": 73,
+   "plausibility": 65,
    "why": [
     "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (الخليج): +5",
-    "Reported by 2 independent outlets: +8",
+    "Most trusted outlet reporting it (سكاي نيوز عربية): +5",
     "Named bank, rating agency or institution behind it: +10"
    ],
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 51,
-   "rank": 8.65
+   "rank": 8.41
   },
   {
    "id": "e3c70504f5c7",
@@ -700,7 +690,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 48,
-   "rank": 8.51
+   "rank": 8.27
   },
   {
    "id": "30de598016d6",
@@ -731,7 +721,7 @@
    "social": false,
    "first_seen": "2026-12-30T23:40:04.308941+00:00",
    "importance": 59,
-   "rank": 7.93
+   "rank": 7.7
   },
   {
    "id": "40557567dcc1",
@@ -760,7 +750,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 7.89
+   "rank": 7.66
   },
   {
    "id": "a96d313224a9",
@@ -790,7 +780,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 7.82
+   "rank": 7.6
   },
   {
    "id": "396074d01ded",
@@ -818,7 +808,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 7.61
+   "rank": 7.39
   },
   {
    "id": "73bd198361a4",
@@ -847,7 +837,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 49,
-   "rank": 7.48
+   "rank": 7.27
   },
   {
    "id": "e51c0358e52f",
@@ -875,7 +865,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 7.46
+   "rank": 7.24
   },
   {
    "id": "cf9d82f94510",
@@ -902,7 +892,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 45,
-   "rank": 7.23
+   "rank": 7.03
   },
   {
    "id": "73821734faa2",
@@ -932,7 +922,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 7.07
+   "rank": 6.87
   },
   {
    "id": "96b1705e6d18",
@@ -962,7 +952,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 61,
-   "rank": 6.74
+   "rank": 6.54
   },
   {
    "id": "1b73b6b4eb07",
@@ -991,7 +981,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 6.53
+   "rank": 6.34
   },
   {
    "id": "0d3a29dfee12",
@@ -1020,7 +1010,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 6.29
+   "rank": 6.11
   },
   {
    "id": "7ffb701d72e8",
@@ -1048,7 +1038,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 29,
-   "rank": 6.28
+   "rank": 6.1
   },
   {
    "id": "73d91e4fb789",
@@ -1077,7 +1067,7 @@
    "social": false,
    "first_seen": "2026-12-31T00:58:18.867307+00:00",
    "importance": 34,
-   "rank": 5.88
+   "rank": 5.71
   },
   {
    "id": "707399affdd7",
@@ -1104,7 +1094,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 5.73
+   "rank": 5.57
   },
   {
    "id": "3761cd4f698e",
@@ -1134,7 +1124,7 @@
    "social": false,
    "first_seen": "2026-12-31T10:26:12.111680+00:00",
    "importance": 40,
-   "rank": 5.35
+   "rank": 5.19
   },
   {
    "id": "1c2eef58e13c",
@@ -1163,7 +1153,7 @@
    "social": false,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 56,
-   "rank": 5.28
+   "rank": 5.13
   },
   {
    "id": "3a6a97b23949",
@@ -1192,7 +1182,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 5.26
+   "rank": 5.11
   },
   {
    "id": "f80d9786b833",
@@ -1220,7 +1210,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 39,
-   "rank": 5.24
+   "rank": 5.09
   },
   {
    "id": "c715bcf914ac",
@@ -1250,7 +1240,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 54,
-   "rank": 5.15
+   "rank": 5.0
   },
   {
    "id": "d4addfae42bd",
@@ -1278,7 +1268,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 5.09
+   "rank": 4.94
   },
   {
    "id": "decbb7279bf5",
@@ -1306,7 +1296,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 4.96
+   "rank": 4.82
   },
   {
    "id": "98b50d91dd66",
@@ -1336,7 +1326,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 4.79
+   "rank": 4.65
   },
   {
    "id": "4497921d904d",
@@ -1365,7 +1355,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 51,
-   "rank": 4.7
+   "rank": 4.56
   },
   {
    "id": "53db0f249de8",
@@ -1393,7 +1383,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 4.67
+   "rank": 4.53
   },
   {
    "id": "f8fc383e0534",
@@ -1423,7 +1413,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 73,
-   "rank": 4.57
+   "rank": 4.44
   },
   {
    "id": "44907ba12793",
@@ -1451,7 +1441,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 4.46
+   "rank": 4.34
   },
   {
    "id": "bd1d60af6784",
@@ -1479,7 +1469,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 4.44
+   "rank": 4.31
   },
   {
    "id": "2d3848a0a4f0",
@@ -1508,7 +1498,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 4.16
+   "rank": 4.04
   },
   {
    "id": "9f32df5abe08",
@@ -1536,7 +1526,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 4.15
+   "rank": 4.03
   },
   {
    "id": "6b85d08470b5",
@@ -1564,7 +1554,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 4.15
+   "rank": 4.03
   },
   {
    "id": "9725b62cce33",
@@ -1593,7 +1583,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 3.98
+   "rank": 3.87
   },
   {
    "id": "f449cc3cda35",
@@ -1621,7 +1611,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 3.89
+   "rank": 3.77
   },
   {
    "id": "5e2a0e0c4758",
@@ -1650,7 +1640,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 3.77
+   "rank": 3.66
   },
   {
    "id": "96014d7f96e4",
@@ -1678,7 +1668,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 3.75
+   "rank": 3.64
   },
   {
    "id": "749f0c710a34",
@@ -1708,7 +1698,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 3.67
+   "rank": 3.56
   },
   {
    "id": "96f8ebf52987",
@@ -1737,7 +1727,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 70,
-   "rank": 3.48
+   "rank": 3.38
   },
   {
    "id": "55947fb90624",
@@ -1765,7 +1755,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 3.45
+   "rank": 3.35
   },
   {
    "id": "5b212090d027",
@@ -1794,7 +1784,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 37,
-   "rank": 3.41
+   "rank": 3.31
   },
   {
    "id": "33379b2daa73",
@@ -1823,7 +1813,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 3.36
+   "rank": 3.26
   },
   {
    "id": "0d0c2ac81b6b",
@@ -1851,7 +1841,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 3.33
+   "rank": 3.24
   },
   {
    "id": "0d1260c3edc9",
@@ -1881,7 +1871,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 3.31
+   "rank": 3.22
   },
   {
    "id": "5587071d40ba",
@@ -1910,7 +1900,7 @@
    "social": false,
    "first_seen": "2026-12-31T01:59:49.834469+00:00",
    "importance": 20,
-   "rank": 3.25
+   "rank": 3.16
   },
   {
    "id": "be410157cba6",
@@ -1940,7 +1930,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 2.94
+   "rank": 2.86
   },
   {
    "id": "1c2776586959",
@@ -1968,7 +1958,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 2.93
+   "rank": 2.85
   },
   {
    "id": "d2f0e4455ff5",
@@ -1996,7 +1986,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 2.83
+   "rank": 2.75
   },
   {
    "id": "73b645a3a504",
@@ -2024,7 +2014,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 40,
-   "rank": 2.81
+   "rank": 2.73
   },
   {
    "id": "b791f8134f4c",
@@ -2052,7 +2042,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 2.66
+   "rank": 2.58
   },
   {
    "id": "4c8213ff892f",
@@ -2080,7 +2070,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 2.43
+   "rank": 2.36
   },
   {
    "id": "b19c52ee149d",
@@ -2108,7 +2098,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 2.42
+   "rank": 2.35
   },
   {
    "id": "a23de00f5fa4",
@@ -2137,7 +2127,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 2.42
+   "rank": 2.35
   },
   {
    "id": "0fe93f324048",
@@ -2172,7 +2162,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 2.41
+   "rank": 2.34
   },
   {
    "id": "cb6f6078fa4d",
@@ -2201,66 +2191,7 @@
    "social": false,
    "first_seen": "2026-12-29T18:54:36.923793+00:00",
    "importance": 49,
-   "rank": 2.25
-  },
-  {
-   "id": "c999a8f31bb8",
-   "title": "Goldman Sachs, Fitch Solutions expect Egypt's inflation to ease in 2027: IDSC",
-   "link": "https://www.zawya.com/en/economy/goldman-sachs-fitch-solutions-expect-egypts-inflation-to-ease-in-2027-idsc-3298797",
-   "summary": "The forecasts align with Egypt’s National Economic Transformation Program for 2027-2030, which targets reducing inflation to between 5% and 7% by ...",
-   "source": "Zawya (LSEG)",
-   "lang": "en",
-   "topics": [
-    "Inflation",
-    "Credit rating"
-   ],
-   "published": "2026-12-28T16:09:00+00:00",
-   "sources": [
-    "Zawya (LSEG)"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 17.8,
-   "plausibility": 75,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (Zawya (LSEG)): +15",
-    "Named bank, rating agency or institution behind it: +10"
-   ],
-   "social": false,
-   "first_seen": "2026-12-29T09:54:38.535247+00:00",
-   "importance": 55,
-   "rank": 2.24
-  },
-  {
-   "id": "0f43b6326f74",
-   "title": "المركزي يتوقع نمو اقتصاد الإمارات 9.4% في 2027",
-   "link": "https://www.skynewsarabia.com/business/1914244-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-9-4-2027",
-   "summary": "توقع مصرف الإمارات العربية المتحدة المركزي نمو الناتج المحلي الإجمالي الحقيقي للدولة 9.4% في عام 2027، مقارنة بنمو متوقع يبلغ 1.3% في عام 2026، مدعوماً بارتفاع إنتاج النفط وتسارع نمو الأنشطة غير النفطية.",
-   "source": "سكاي نيوز عربية",
-   "lang": "ar",
-   "topics": [
-    "Banking sector",
-    "Growth & data"
-   ],
-   "published": "2026-12-28T15:57:18+00:00",
-   "sources": [
-    "سكاي نيوز عربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 17.12,
-   "plausibility": 55,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (سكاي نيوز عربية): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-28T16:27:32.355313+00:00",
-   "importance": 54,
-   "rank": 2.15
+   "rank": 2.19
   },
   {
    "id": "4c291d34da2f",
@@ -2288,7 +2219,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 44,
-   "rank": 2.06
+   "rank": 2.01
   },
   {
    "id": "3b91febba686",
@@ -2317,7 +2248,7 @@
    "social": false,
    "first_seen": "2026-12-28T20:15:41.991808+00:00",
    "importance": 47,
-   "rank": 1.93
+   "rank": 1.88
   },
   {
    "id": "43e472b60f04",
@@ -2346,35 +2277,6 @@
    "social": false,
    "first_seen": "2026-12-29T07:53:56.788689+00:00",
    "importance": 40,
-   "rank": 1.73
-  },
-  {
-   "id": "931a6320d4bf",
-   "title": "أسعار الذهب في مصر الآن وعيار 21 يسجل 5610 جنيهات",
-   "link": "https://www.cairo24.com/2555825",
-   "summary": "تواصل أسعار الذهب في الأسواق المحلية الترقب في ظل متغيرات اقتصادية عالمية مستمرة وهدوء نسبي في الوقت الحالي بسبب اجازات أعياد رأس السنة وتوقعات بمزيد من الأثار السلبية لمعدلات التضخم والتى ترجح ارتفاع ...",
-   "source": "القاهرة 24",
-   "lang": "ar",
-   "topics": [
-    "Inflation",
-    "Energy & commodities"
-   ],
-   "published": "2026-12-28T15:59:00+00:00",
-   "sources": [
-    "القاهرة 24"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 13.4,
-   "plausibility": 30,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (القاهرة 24): +-20"
-   ],
-   "social": false,
-   "first_seen": "2026-12-29T07:53:56.788689+00:00",
-   "importance": 46,
    "rank": 1.68
   },
   {
@@ -2402,7 +2304,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 34,
-   "rank": 1.27
+   "rank": 1.23
   },
   {
    "id": "ab36b9542089",
@@ -2430,35 +2332,7 @@
    "social": false,
    "first_seen": "2026-12-28T19:27:35.549050+00:00",
    "importance": 34,
-   "rank": 1.26
-  },
-  {
-   "id": "b29ff6f25bc3",
-   "title": "Gulf importers head into 2027 with freight rates falling and port volumes rebounding, but Hormuz still carries a premium",
-   "link": "https://enterpriseam.com/infrastructure/2026/12/29/gulf-importers-head-into-2027-with-freight-rates-falling-and-port-volumes-rebounding-but-hormuz-still-carries-a-premium/",
-   "summary": "Global container fleet growth is set to outpace demand just as shipping lines shorten their voyages through Suez. Xeneta expects global spot freight rates to average 30% below 3Q 2026 levels next year ...",
-   "source": "Enterprise",
-   "lang": "en",
-   "topics": [
-    "Growth & data"
-   ],
-   "published": "2026-12-28T15:59:00+00:00",
-   "sources": [
-    "Enterprise"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 10.0,
-   "plausibility": 70,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (Enterprise): +20"
-   ],
-   "social": false,
-   "first_seen": "2026-12-29T06:29:17.454459+00:00",
-   "importance": 37,
-   "rank": 1.25
+   "rank": 1.22
   },
   {
    "id": "0ee57497d8ad",
@@ -2486,7 +2360,7 @@
    "social": false,
    "first_seen": "2026-12-29T23:40:26.374424+00:00",
    "importance": 30,
-   "rank": 1.24
+   "rank": 1.21
   }
  ]
 }

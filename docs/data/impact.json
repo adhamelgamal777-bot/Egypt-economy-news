@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:44:47.564665+00:00",
+ "updated": "2027-01-01T12:55:15.392873+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 84,
+   "stories": 81,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -139,8 +139,24 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 38,
+   "stories": 40,
    "evidence": [
+    {
+     "title": "ترامب يرفع الرسوم على السيارات الكندية إلى 35 بالمئة",
+     "link": "https://www.msn.com/ar-ae/news/featured/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-35-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9/ar-AA2kJn0A",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2027-01-01T04:15:51+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+     "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "published": "2027-01-01T11:00:09+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "US raises tariff on Canadian autos, intensifying trade war",
      "link": "https://www.msn.com/en-ca/news/other/us-raises-tariff-on-canadian-autos-intensifying-trade-war/ar-AA2kIUsQ",
@@ -156,22 +172,6 @@
      "lang": "en",
      "published": "2026-12-31T13:46:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-31T12:44:18+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Stocks See Worst Final Trading Day Since 1996 on Inflation Fears",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-31T12:44:18+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 139,
+   "stories": 137,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -201,19 +201,19 @@
      "signal": "neutral"
     },
     {
+     "title": "النفط أكبر الرابحين فى 2026 والمعادن تتكبد خسائر حادة",
+     "link": "https://alborsanews.com/2027/01/01/2017393",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2026-12-30T23:14:34+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "UAE-Sierra Leone Comprehensive Economic Partnership Agreement enters into force",
      "link": "https://www.zawya.com/en/press-release/government-news/uae-sierra-leone-comprehensive-economic-partnership-agreement-enters-into-force-3431692",
      "source": "Zawya (LSEG)",
      "lang": "en",
      "published": "2026-12-31T16:10:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-31T16:24:24+00:00",
      "signal": "neutral"
     }
    ]
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 33,
+   "stories": 34,
    "evidence": [
     {
      "title": "UAE-Sierra Leone trade deal comes into force as bilateral trade nears $153m",
@@ -244,19 +244,19 @@
      "signal": "neutral"
     },
     {
+     "title": "«مبادلة» تتربع على عرش الاستثمار السيادي العالمي",
+     "link": "https://www.albayan.ae/economy/1575526",
+     "source": "البيان",
+     "lang": "ar",
+     "published": "2026-12-31T19:47:00+00:00",
+     "signal": "good"
+    },
+    {
      "title": "بورصات الخليج تختتم 2026 بتصدر مسقط ودبي للمكاسب",
      "link": "https://www.skynewsarabia.com/business/1914926-%D8%A8%D9%88%D8%B1%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-2026-%D8%A8%D8%AA%D8%B5%D8%AF%D8%B1-%D9%85%D8%B3%D9%82%D8%B7-%D9%88%D8%AF%D8%A8%D9%8A-%D9%84%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8",
      "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-31T07:34:28+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "السعودية ومصر تبحثان التنسيق إزاء التطورات الإقليمية",
-     "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5358942-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D9%85%D8%B5%D8%B1-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D8%A5%D8%B2%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
-     "source": "الشرق الأوسط",
-     "lang": "ar",
-     "published": "2026-12-31T07:41:00+00:00",
      "signal": "neutral"
     }
    ]
@@ -288,7 +288,7 @@
     },
     {
      "title": "UAE stocks set for strong 2027 as Dubai market ends year up 15%",
-     "link": "https://www.msn.com/en-ae/money/news/uae-stocks-set-for-strong-2027-as-dubai-market-ends-year-up-15/ar-AA2kIbZ0",
+     "link": "https://www.msn.com/en-ae/news/other/uae-stocks-set-for-strong-2027-as-dubai-market-ends-year-up-15/ar-AA2kIbZ0",
      "source": "Khaleej Times",
      "lang": "en",
      "published": "2026-12-31T16:00:00+00:00",

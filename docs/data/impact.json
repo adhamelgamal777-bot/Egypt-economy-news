@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:38:35.771567+00:00",
+ "updated": "2027-01-01T01:05:50.752921+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 93,
+   "stories": 92,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 108,
+   "stories": 105,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 95,
-   "stories": 40,
+   "strength": 94,
+   "stories": 39,
    "evidence": [
     {
      "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
@@ -139,8 +139,16 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 34,
+   "stories": 36,
    "evidence": [
+    {
+     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+     "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "published": "2026-12-31T14:19:00+00:00",
+     "signal": "bad"
+    },
     {
      "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
@@ -158,20 +166,12 @@
      "signal": "neutral"
     },
     {
-     "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
-     "link": "https://www.msn.com/en-us/money/economy/oil-and-copper-jump-as-trump-imposes-tariffs-us-stocks-pull-back/ar-AA2kGEKs",
+     "title": "أمريكا تزيد الرسوم الجمركية على السيارات الكندية وتشعل الحرب التجارية من جديد",
+     "link": "https://www.msn.com/ar-ae/money/news/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AA%D8%B2%D9%8A%D8%AF-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A%D8%A9-%D9%88%D8%AA%D8%B4%D8%B9%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF/ar-AA2kI6I9",
      "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-31T06:07:14+00:00",
+     "lang": "ar",
+     "published": "2026-12-31T16:51:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak",
-     "link": "https://finance.yahoo.com/economy/policy/articles/us-weekly-treasury-wrap-iran-171900603.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2026-12-31T09:19:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 149,
+   "stories": 145,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 17,
+   "stories": 15,
    "evidence": [
     {
      "title": "مليارات المبيعات وملايين الزوار تعزز مكانة أسواق الإمارات",

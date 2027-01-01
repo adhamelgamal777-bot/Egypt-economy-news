@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:38:35.771567+00:00",
+ "updated": "2027-01-01T01:05:50.752921+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 74,
+ "count": 72,
  "stories": [
   {
    "id": "b8397bd9fb6c",
@@ -118,7 +118,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 70,
-   "rank": 19.14
+   "rank": 18.35
   },
   {
    "id": "c67c0b871fe7",
@@ -147,7 +147,7 @@
    "social": false,
    "first_seen": "2026-12-31T17:48:16.002393+00:00",
    "importance": 72,
-   "rank": 13.84
+   "rank": 13.27
   },
   {
    "id": "1956234f863c",
@@ -176,7 +176,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 62,
-   "rank": 13.28
+   "rank": 12.74
   },
   {
    "id": "43924aa08b71",
@@ -205,7 +205,7 @@
    "social": false,
    "first_seen": "2026-12-31T17:48:16.002393+00:00",
    "importance": 64,
-   "rank": 12.55
+   "rank": 12.04
   },
   {
    "id": "dd30440c7e7a",
@@ -234,7 +234,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 69,
-   "rank": 11.87
+   "rank": 11.39
   },
   {
    "id": "40fb8e9cbf9b",
@@ -263,7 +263,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 51,
-   "rank": 11.39
+   "rank": 10.92
   },
   {
    "id": "b689fa0817c3",
@@ -292,7 +292,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 50,
-   "rank": 11.14
+   "rank": 10.69
   },
   {
    "id": "da61ba8bfc61",
@@ -321,7 +321,7 @@
    "social": false,
    "first_seen": "2026-12-31T18:49:54.029081+00:00",
    "importance": 49,
-   "rank": 10.98
+   "rank": 10.53
   },
   {
    "id": "dd023d4ba613",
@@ -339,17 +339,24 @@
     "مصراوي"
    ],
    "verified": true,
-   "also": [],
+   "also": [
+    {
+     "source": "المصري اليوم",
+     "link": "https://www.almasryalyoum.com/news/details/4453753"
+    }
+   ],
    "rumor": "Analyst forecast",
    "base": 17.34,
-   "plausibility": 50,
+   "plausibility": 63,
    "why": [
-    "Analyst forecast: base 50"
+    "Analyst forecast: base 50",
+    "Most trusted outlet reporting it (مصراوي): +5",
+    "Reported by 2 independent outlets: +8"
    ],
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 55,
-   "rank": 9.99
+   "rank": 9.57
   },
   {
    "id": "28be21ad6d30",
@@ -380,7 +387,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 43,
-   "rank": 9.31
+   "rank": 8.93
   },
   {
    "id": "20885223efdb",
@@ -411,7 +418,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 69,
-   "rank": 9.31
+   "rank": 8.92
   },
   {
    "id": "ee089a257dc3",
@@ -448,7 +455,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 9.15
+   "rank": 8.77
   },
   {
    "id": "287db23ddfbe",
@@ -477,7 +484,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 59,
-   "rank": 9.03
+   "rank": 8.66
   },
   {
    "id": "dc3fb9e372c7",
@@ -506,7 +513,7 @@
    "social": false,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 64,
-   "rank": 8.59
+   "rank": 8.24
   },
   {
    "id": "70f1ff4646ad",
@@ -534,7 +541,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 43,
-   "rank": 8.54
+   "rank": 8.19
   },
   {
    "id": "c5ac297eb437",
@@ -563,7 +570,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 65,
-   "rank": 8.3
+   "rank": 7.96
   },
   {
    "id": "38a9d0222883",
@@ -597,7 +604,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 78,
-   "rank": 7.61
+   "rank": 7.3
   },
   {
    "id": "9ac96bbc9c4b",
@@ -625,7 +632,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 37,
-   "rank": 7.41
+   "rank": 7.11
   },
   {
    "id": "43708b23718d",
@@ -663,7 +670,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 57,
-   "rank": 7.06
+   "rank": 6.77
   },
   {
    "id": "b3be6730e459",
@@ -691,7 +698,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 77,
-   "rank": 7.01
+   "rank": 6.72
   },
   {
    "id": "9d05a67d366f",
@@ -720,7 +727,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 53,
-   "rank": 6.98
+   "rank": 6.69
   },
   {
    "id": "27ef8df7c314",
@@ -750,7 +757,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 51,
-   "rank": 6.91
+   "rank": 6.63
   },
   {
    "id": "e3c70504f5c7",
@@ -778,7 +785,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 48,
-   "rank": 6.8
+   "rank": 6.52
   },
   {
    "id": "30de598016d6",
@@ -815,7 +822,7 @@
    "social": false,
    "first_seen": "2026-12-30T23:40:04.308941+00:00",
    "importance": 59,
-   "rank": 6.33
+   "rank": 6.07
   },
   {
    "id": "40557567dcc1",
@@ -844,7 +851,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 6.3
+   "rank": 6.04
   },
   {
    "id": "a96d313224a9",
@@ -874,7 +881,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 70,
-   "rank": 6.25
+   "rank": 5.99
   },
   {
    "id": "396074d01ded",
@@ -902,7 +909,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 6.08
+   "rank": 5.83
   },
   {
    "id": "73bd198361a4",
@@ -931,7 +938,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 49,
-   "rank": 5.97
+   "rank": 5.73
   },
   {
    "id": "e51c0358e52f",
@@ -959,7 +966,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 5.95
+   "rank": 5.71
   },
   {
    "id": "cf9d82f94510",
@@ -986,7 +993,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 45,
-   "rank": 5.78
+   "rank": 5.54
   },
   {
    "id": "73821734faa2",
@@ -1016,7 +1023,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 54,
-   "rank": 5.65
+   "rank": 5.42
   },
   {
    "id": "96b1705e6d18",
@@ -1046,7 +1053,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 61,
-   "rank": 5.38
+   "rank": 5.16
   },
   {
    "id": "1b73b6b4eb07",
@@ -1075,7 +1082,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 67,
-   "rank": 5.22
+   "rank": 5.0
   },
   {
    "id": "0d3a29dfee12",
@@ -1104,7 +1111,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 64,
-   "rank": 5.02
+   "rank": 4.81
   },
   {
    "id": "7ffb701d72e8",
@@ -1132,7 +1139,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 29,
-   "rank": 5.01
+   "rank": 4.8
   },
   {
    "id": "73d91e4fb789",
@@ -1161,7 +1168,7 @@
    "social": false,
    "first_seen": "2026-12-31T00:58:18.867307+00:00",
    "importance": 34,
-   "rank": 4.7
+   "rank": 4.5
   },
   {
    "id": "707399affdd7",
@@ -1188,7 +1195,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 49,
-   "rank": 4.58
+   "rank": 4.39
   },
   {
    "id": "3761cd4f698e",
@@ -1218,7 +1225,7 @@
    "social": false,
    "first_seen": "2026-12-31T10:26:12.111680+00:00",
    "importance": 40,
-   "rank": 4.27
+   "rank": 4.09
   },
   {
    "id": "1c2eef58e13c",
@@ -1247,7 +1254,7 @@
    "social": false,
    "first_seen": "2026-12-30T17:46:40.772899+00:00",
    "importance": 56,
-   "rank": 4.22
+   "rank": 4.04
   },
   {
    "id": "3a6a97b23949",
@@ -1276,7 +1283,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 67,
-   "rank": 4.2
+   "rank": 4.03
   },
   {
    "id": "f80d9786b833",
@@ -1304,7 +1311,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 39,
-   "rank": 4.19
+   "rank": 4.02
   },
   {
    "id": "c715bcf914ac",
@@ -1334,7 +1341,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 54,
-   "rank": 4.11
+   "rank": 3.94
   },
   {
    "id": "d4addfae42bd",
@@ -1362,7 +1369,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 42,
-   "rank": 4.06
+   "rank": 3.9
   },
   {
    "id": "decbb7279bf5",
@@ -1390,7 +1397,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 3.96
+   "rank": 3.8
   },
   {
    "id": "98b50d91dd66",
@@ -1420,7 +1427,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 55,
-   "rank": 3.82
+   "rank": 3.67
   },
   {
    "id": "4497921d904d",
@@ -1449,7 +1456,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 51,
-   "rank": 3.75
+   "rank": 3.6
   },
   {
    "id": "53db0f249de8",
@@ -1477,37 +1484,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 64,
-   "rank": 3.73
-  },
-  {
-   "id": "f8fc383e0534",
-   "title": "خاص توقعات الدولار والسياسة النقدية في مصر خلال 2027.. متى يبدأ \"المركزي\" خفض أسعار الفائدة؟",
-   "link": "https://www.alarabiya.net/aswaq/special-stories/2026/12/29/%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D9%81%D8%A7%D8%B1%D9%88%D8%B3-%D9%84%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%AA%D8%A8%D8%AF%D8%A7-%D8%AE%D9%81%D8%B6-%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%85%D9%86-2027",
-   "summary": "قالت أميرة أحمد، محلل أول القطاع المصرفي بشركة \"الأهلي فاروس\" للأوراق المالية، إن سعر صرف الدولار في مصر مرشح للاستقرار خلال عام 2027 عند متوسط يبلغ نحو 54 ...",
-   "source": "العربية",
-   "lang": "ar",
-   "topics": [
-    "Monetary policy",
-    "Currency (EGP)",
-    "Banking sector"
-   ],
-   "published": "2026-12-28T23:56:00+00:00",
-   "sources": [
-    "العربية"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 28.95,
-   "plausibility": 55,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (العربية): +5"
-   ],
-   "social": false,
-   "first_seen": "2026-12-29T21:44:31.308049+00:00",
-   "importance": 73,
-   "rank": 3.65
+   "rank": 3.57
   },
   {
    "id": "44907ba12793",
@@ -1535,7 +1512,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 51,
-   "rank": 3.56
+   "rank": 3.42
   },
   {
    "id": "bd1d60af6784",
@@ -1563,7 +1540,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 3.54
+   "rank": 3.4
   },
   {
    "id": "2d3848a0a4f0",
@@ -1592,7 +1569,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 57,
-   "rank": 3.32
+   "rank": 3.18
   },
   {
    "id": "9f32df5abe08",
@@ -1620,7 +1597,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 40,
-   "rank": 3.31
+   "rank": 3.18
   },
   {
    "id": "6b85d08470b5",
@@ -1648,7 +1625,7 @@
    "social": false,
    "first_seen": "2026-12-29T17:48:00.188618+00:00",
    "importance": 51,
-   "rank": 3.31
+   "rank": 3.18
   },
   {
    "id": "9725b62cce33",
@@ -1677,7 +1654,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 3.18
+   "rank": 3.05
   },
   {
    "id": "f449cc3cda35",
@@ -1705,7 +1682,7 @@
    "social": false,
    "first_seen": "2026-12-30T15:52:26.805285+00:00",
    "importance": 47,
-   "rank": 3.1
+   "rank": 2.98
   },
   {
    "id": "5e2a0e0c4758",
@@ -1734,7 +1711,7 @@
    "social": false,
    "first_seen": "2026-12-29T19:53:29.822200+00:00",
    "importance": 47,
-   "rank": 3.01
+   "rank": 2.88
   },
   {
    "id": "96014d7f96e4",
@@ -1762,7 +1739,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 34,
-   "rank": 3.0
+   "rank": 2.87
   },
   {
    "id": "749f0c710a34",
@@ -1792,7 +1769,7 @@
    "social": false,
    "first_seen": "2026-12-29T21:44:31.308049+00:00",
    "importance": 43,
-   "rank": 2.93
+   "rank": 2.81
   },
   {
    "id": "55947fb90624",
@@ -1820,7 +1797,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 48,
-   "rank": 2.75
+   "rank": 2.64
   },
   {
    "id": "5b212090d027",
@@ -1849,7 +1826,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 37,
-   "rank": 2.72
+   "rank": 2.61
   },
   {
    "id": "33379b2daa73",
@@ -1878,7 +1855,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:00:21.684043+00:00",
    "importance": 48,
-   "rank": 2.68
+   "rank": 2.57
   },
   {
    "id": "0d0c2ac81b6b",
@@ -1906,7 +1883,7 @@
    "social": false,
    "first_seen": "2026-12-30T07:07:29.218789+00:00",
    "importance": 39,
-   "rank": 2.66
+   "rank": 2.55
   },
   {
    "id": "0d1260c3edc9",
@@ -1936,7 +1913,7 @@
    "social": false,
    "first_seen": "2026-12-30T09:24:16.217111+00:00",
    "importance": 53,
-   "rank": 2.65
+   "rank": 2.54
   },
   {
    "id": "5587071d40ba",
@@ -1965,7 +1942,7 @@
    "social": false,
    "first_seen": "2026-12-31T01:59:49.834469+00:00",
    "importance": 20,
-   "rank": 2.6
+   "rank": 2.49
   },
   {
    "id": "be410157cba6",
@@ -1995,7 +1972,7 @@
    "social": false,
    "first_seen": "2026-12-29T22:39:26.000291+00:00",
    "importance": 55,
-   "rank": 2.35
+   "rank": 2.25
   },
   {
    "id": "1c2776586959",
@@ -2023,7 +2000,7 @@
    "social": false,
    "first_seen": "2026-12-29T08:57:42.925757+00:00",
    "importance": 48,
-   "rank": 2.34
+   "rank": 2.24
   },
   {
    "id": "d2f0e4455ff5",
@@ -2051,7 +2028,7 @@
    "social": false,
    "first_seen": "2026-12-29T14:54:07.724112+00:00",
    "importance": 41,
-   "rank": 2.26
+   "rank": 2.17
   },
   {
    "id": "73b645a3a504",
@@ -2079,7 +2056,7 @@
    "social": false,
    "first_seen": "2026-12-30T21:43:04.603242+00:00",
    "importance": 40,
-   "rank": 2.25
+   "rank": 2.15
   },
   {
    "id": "b791f8134f4c",
@@ -2107,7 +2084,7 @@
    "social": false,
    "first_seen": "2026-12-29T20:48:00.973207+00:00",
    "importance": 35,
-   "rank": 2.12
+   "rank": 2.04
   },
   {
    "id": "4c8213ff892f",
@@ -2135,7 +2112,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 1.94
+   "rank": 1.86
   },
   {
    "id": "b19c52ee149d",
@@ -2163,7 +2140,7 @@
    "social": false,
    "first_seen": "2026-12-29T11:48:45.572539+00:00",
    "importance": 39,
-   "rank": 1.93
+   "rank": 1.85
   },
   {
    "id": "a23de00f5fa4",
@@ -2192,7 +2169,7 @@
    "social": false,
    "first_seen": "2026-12-30T10:22:46.547618+00:00",
    "importance": 23,
-   "rank": 1.93
+   "rank": 1.85
   },
   {
    "id": "0fe93f324048",
@@ -2227,35 +2204,7 @@
    "social": false,
    "first_seen": "2026-12-29T09:54:38.535247+00:00",
    "importance": 41,
-   "rank": 1.92
-  },
-  {
-   "id": "4c291d34da2f",
-   "title": "توقعات إيجابية لأداء الاقتصاد في مصر والشرق الأوسط خلال 2027",
-   "link": "https://www.vetogate.com/5801412",
-   "summary": "أصدرت العديد من المنظمات الدولية العديد من التوقعات حول الاقتصاد العالمي والمحلي خلال الفترة المقبلة بالتزامن مع نهاية العام الجاري. وتوقعت الأمم المتحدة تراجع النمو العالمي من 2.9% عام 2025 إلى 2.6% ...",
-   "source": "فيتو",
-   "lang": "ar",
-   "topics": [
-    "Growth & data"
-   ],
-   "published": "2026-12-29T00:25:00+00:00",
-   "sources": [
-    "فيتو"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 12.9,
-   "plausibility": 30,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (فيتو): +-20"
-   ],
-   "social": false,
-   "first_seen": "2026-12-29T23:40:26.374424+00:00",
-   "importance": 44,
-   "rank": 1.65
+   "rank": 1.84
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:50:00.654458+00:00",
+ "updated": "2027-01-01T11:44:47.564665+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 86,
+   "stories": 85,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 85,
+   "stories": 84,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 138,
+   "stories": 139,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 34,
+   "stories": 33,
    "evidence": [
     {
      "title": "UAE-Sierra Leone trade deal comes into force as bilateral trade nears $153m",
@@ -234,6 +234,14 @@
      "lang": "en",
      "published": "2026-12-31T22:50:05+00:00",
      "signal": "good"
+    },
+    {
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+     "source": "New York Times",
+     "lang": "en",
+     "published": "2027-01-01T03:30:00+00:00",
+     "signal": "neutral"
     },
     {
      "title": "بورصات الخليج تختتم 2026 بتصدر مسقط ودبي للمكاسب",
@@ -250,14 +258,6 @@
      "lang": "ar",
      "published": "2026-12-31T07:41:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "Mubadala returns to top of global sovereign investment rankings after spending boost in 2026",
-     "link": "https://www.msn.com/en-ae/news/other/mubadala-returns-to-top-of-global-sovereign-investment-rankings-after-spending-boost-in-2026/ar-AA2kHMVO",
-     "source": "The National",
-     "lang": "en",
-     "published": "2026-12-31T21:59:41+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -268,7 +268,7 @@
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
    "strength": 100,
-   "stories": 18,
+   "stories": 17,
    "evidence": [
     {
      "title": "UAE-Sierra Leone Comprehensive Economic Partnership Agreement enters into force",

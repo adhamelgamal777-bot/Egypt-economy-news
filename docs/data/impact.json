@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:40:21.227211+00:00",
+ "updated": "2027-01-01T23:37:47.991671+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 72,
+   "stories": 67,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 63,
+   "stories": 62,
    "evidence": [
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -139,7 +139,7 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 43,
+   "stories": 44,
    "evidence": [
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -158,19 +158,19 @@
      "signal": "neutral"
     },
     {
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "source": "New York Times",
+     "lang": "en",
+     "published": "2027-01-01T13:29:00+00:00",
+     "signal": "bad"
+    },
+    {
      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
      "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
      "source": "Financial Times",
      "lang": "en",
      "published": "2027-01-01T11:00:09+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "رسوم ترامب ترفع أسعار النحاس وتعزز تراكم المخزونات العالمية",
-     "link": "https://alborsanews.com/2027/01/01/2017410",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2027-01-01T17:16:27+00:00",
      "signal": "neutral"
     }
    ]
@@ -184,6 +184,14 @@
    "strength": 100,
    "stories": 115,
    "evidence": [
+    {
+     "title": "ليبيا: مبيعات النفط سجلت نحو 30 مليار دولار في 2026",
+     "link": "https://www.cnbcarabia.com/162229/2027/02/01/ليبيا:-مبيعات-النفط-سجلت-نحو-30-مليار-دولار-في-2026",
+     "source": "CNBC عربية",
+     "lang": "ar",
+     "published": "2027-01-01T12:29:53+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
      "link": "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video",
@@ -206,14 +214,6 @@
      "source": "Reuters",
      "lang": "en",
      "published": "2026-12-31T22:13:10+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "النفط أكبر الرابحين فى 2026 والمعادن تتكبد خسائر حادة",
-     "link": "https://alborsanews.com/2027/01/01/2017393",
-     "source": "البورصة",
-     "lang": "ar",
-     "published": "2026-12-30T23:14:34+00:00",
      "signal": "neutral"
     }
    ]

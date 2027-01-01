@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:46:24.328767+00:00",
+ "updated": "2027-01-01T20:42:02.078382+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 66,
+   "stories": 65,
    "evidence": [
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 87,
-   "stories": 34,
+   "strength": 86,
+   "stories": 33,
    "evidence": [
     {
      "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
@@ -139,7 +139,7 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 42,
+   "stories": 43,
    "evidence": [
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 113,
+   "stories": 117,
    "evidence": [
     {
      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
@@ -191,6 +191,14 @@
      "lang": "en",
      "published": "2026-12-31T14:43:00+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "كيف كبّد ارتفاع أسعار النفط الذهب والفضة خسائر فادحة في 2026؟",
+     "link": "https://www.almasryalyoum.com/news/details/4454606",
+     "source": "المصري اليوم",
+     "lang": "ar",
+     "published": "2027-01-01T00:13:00+00:00",
+     "signal": "bad"
     },
     {
      "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
@@ -206,14 +214,6 @@
      "source": "البورصة",
      "lang": "ar",
      "published": "2026-12-30T23:14:34+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "UAE-Sierra Leone Comprehensive Economic Partnership Agreement enters into force",
-     "link": "https://www.zawya.com/en/press-release/government-news/uae-sierra-leone-comprehensive-economic-partnership-agreement-enters-into-force-3431692",
-     "source": "Zawya (LSEG)",
-     "lang": "en",
-     "published": "2026-12-31T16:10:00+00:00",
      "signal": "neutral"
     }
    ]

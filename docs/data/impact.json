@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:37:47.991671+00:00",
+ "updated": "2027-01-02T00:57:59.860467+00:00",
  "net": -29,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 62,
+   "stories": 61,
    "evidence": [
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -185,11 +185,19 @@
    "stories": 115,
    "evidence": [
     {
-     "title": "ليبيا: مبيعات النفط سجلت نحو 30 مليار دولار في 2026",
-     "link": "https://www.cnbcarabia.com/162229/2027/02/01/ليبيا:-مبيعات-النفط-سجلت-نحو-30-مليار-دولار-في-2026",
-     "source": "CNBC عربية",
+     "title": "إيرادات ليبيا من النفط والضرائب في 2026 تتجاوز 33 مليار دولار",
+     "link": "https://www.msn.com/ar-ae/money/news/%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D9%81%D9%8A-2026-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-33-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/ar-AA2kL4IF",
+     "source": "Reuters",
      "lang": "ar",
      "published": "2027-01-01T12:29:53+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Explosions rock Tehran and other Iranian cities",
+     "link": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "published": "2027-01-01T23:02:04+00:00",
      "signal": "neutral"
     },
     {
@@ -207,14 +215,6 @@
      "lang": "ar",
      "published": "2027-01-01T00:13:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
-     "link": "https://www.msn.com/en-ca/money/economy/rupee-drifts-lower-in-muted-trading-oil-prices-and-surging-dollar-in-focus/ar-AA2kIYmM",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2026-12-31T22:13:10+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -227,6 +227,14 @@
    "strength": 100,
    "stories": 28,
    "evidence": [
+    {
+     "title": "اتفاق مبدئي وعقبتان أمام استحواذ تركي آل الشيخ على ديربي كاونتي",
+     "link": "https://www.aljazeera.net/sport/2027/1/2/%d8%aa%d8%b1%d9%83%d9%8a-%d8%a2%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%af%d9%8a%d8%b1%d8%a8%d9%8a-%d9%83%d8%a7%d9%88%d9%86%d8%aa%d9%8a",
+     "source": "الجزيرة نت",
+     "lang": "ar",
+     "published": "2027-01-01T16:00:00+00:00",
+     "signal": "good"
+    },
     {
      "title": "UAE-Sierra Leone trade deal comes into force as bilateral trade nears $153m",
      "link": "https://www.msn.com/en-ae/money/news/uae-sierra-leone-trade-deal-comes-into-force-as-bilateral-trade-nears-153m/ar-AA2kIR7u",
@@ -250,14 +258,6 @@
      "lang": "ar",
      "published": "2026-12-31T19:47:00+00:00",
      "signal": "good"
-    },
-    {
-     "title": "بورصات الخليج تختتم 2026 بتصدر مسقط ودبي للمكاسب",
-     "link": "https://www.skynewsarabia.com/business/1914926-%D8%A8%D9%88%D8%B1%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-2026-%D8%A8%D8%AA%D8%B5%D8%AF%D8%B1-%D9%85%D8%B3%D9%82%D8%B7-%D9%88%D8%AF%D8%A8%D9%8A-%D9%84%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8",
-     "source": "سكاي نيوز عربية",
-     "lang": "ar",
-     "published": "2026-12-31T07:34:28+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -267,8 +267,8 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 100,
-   "stories": 16,
+   "strength": 99,
+   "stories": 14,
    "evidence": [
     {
      "title": "UAE-Sierra Leone Comprehensive Economic Partnership Agreement enters into force",

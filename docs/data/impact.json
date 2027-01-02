@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:49:18.037928+00:00",
+ "updated": "2027-01-02T04:49:49.393816+00:00",
  "net": -30,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 61,
+   "stories": 59,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -193,6 +193,14 @@
      "signal": "neutral"
     },
     {
+     "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+     "link": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2027-01-01T16:00:00+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "إيرادات ليبيا من النفط والضرائب في 2026 تتجاوز 33 مليار دولار",
      "link": "https://www.msn.com/ar-ae/money/news/%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D9%81%D9%8A-2026-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-33-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/ar-AA2kL4IF",
      "source": "Reuters",
@@ -201,19 +209,11 @@
      "signal": "neutral"
     },
     {
-     "title": "Explosions rock Tehran and other Iranian cities",
-     "link": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
-     "source": "Financial Times",
+     "title": "Trump escalates Iran attacks, sending oil prices higher",
+     "link": "https://www.msn.com/en-us/news/other/trump-escalates-iran-attacks-sending-oil-prices-higher/ar-AA2kN0mB",
+     "source": "Politico",
      "lang": "en",
-     "published": "2027-01-01T23:02:04+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-31T14:43:00+00:00",
+     "published": "2027-01-01T16:57:06+00:00",
      "signal": "neutral"
     }
    ]

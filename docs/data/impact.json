@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T00:57:59.860467+00:00",
- "net": -29,
+ "updated": "2027-01-02T01:57:05.020782+00:00",
+ "net": -30,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 67,
+   "stories": 66,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 61,
+   "stories": 60,
    "evidence": [
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 84,
-   "stories": 31,
+   "strength": 82,
+   "stories": 30,
    "evidence": [
     {
      "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
@@ -209,12 +209,12 @@
      "signal": "neutral"
     },
     {
-     "title": "كيف كبّد ارتفاع أسعار النفط الذهب والفضة خسائر فادحة في 2026؟",
-     "link": "https://www.almasryalyoum.com/news/details/4454606",
-     "source": "المصري اليوم",
-     "lang": "ar",
-     "published": "2027-01-01T00:13:00+00:00",
-     "signal": "bad"
+     "title": "Trump escalates Iran attacks, sending oil prices higher",
+     "link": "https://www.msn.com/en-us/news/other/trump-escalates-iran-attacks-sending-oil-prices-higher/ar-AA2kN0mB",
+     "source": "Politico",
+     "lang": "en",
+     "published": "2027-01-01T16:57:06+00:00",
+     "signal": "neutral"
     }
    ]
   },
@@ -225,7 +225,7 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 28,
+   "stories": 27,
    "evidence": [
     {
      "title": "اتفاق مبدئي وعقبتان أمام استحواذ تركي آل الشيخ على ديربي كاونتي",

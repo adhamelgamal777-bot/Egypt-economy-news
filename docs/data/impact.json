@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:55:30.595179+00:00",
+ "updated": "2027-01-02T08:46:24.451277+00:00",
  "net": -31,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 54,
+   "stories": 52,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 61,
+   "stories": 59,
    "evidence": [
     {
      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
@@ -150,12 +150,12 @@
      "signal": "neutral"
     },
     {
-     "title": "ترامب يشعل الحرب التجارية مجددا برفع الرسوم الجمركية على السيارات الكندية",
-     "link": "https://www.youm7.com/story/2027/1/1/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B4%D8%B9%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D8%A8%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/7676191",
-     "source": "اليوم السابع",
+     "title": "ترامب يرفع الرسوم على السيارات الكندية إلى 35 بالمئة",
+     "link": "https://www.msn.com/ar-ae/news/featured/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-35-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9/ar-AA2kJn0A",
+     "source": "سكاي نيوز عربية",
      "lang": "ar",
      "published": "2026-12-31T21:55:21+00:00",
-     "signal": "bad"
+     "signal": "neutral"
     },
     {
      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 120,
+   "stories": 121,
    "evidence": [
     {
      "title": "الهند تخفض ضريبة الأرباح الاستثنائية لصادرات الديزل إلى الصفر",
@@ -225,8 +225,16 @@
    "direction": "positive",
    "assessment": "Supportive: Gulf money adds to Egypt's reserves and supports the pound.",
    "strength": 100,
-   "stories": 27,
+   "stories": 28,
    "evidence": [
+    {
+     "title": "ASB Capital تدخل السوق القطرية عبر إصدار صكوك بمليار دولار",
+     "link": "https://www.skynewsarabia.com/business/1915237-asb-capital-%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%B5%D9%83%D9%88%D9%83-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
+     "source": "سكاي نيوز عربية",
+     "lang": "ar",
+     "published": "2027-01-02T08:31:20+00:00",
+     "signal": "good"
+    },
     {
      "title": "Britain advises against travel to Middle Eastern countries",
      "link": "https://www.msn.com/en-us/travel/travel-preparation/britain-advises-against-travel-to-middle-eastern-countries/ar-AA2kMvsf",
@@ -250,14 +258,6 @@
      "lang": "en",
      "published": "2026-12-31T22:50:05+00:00",
      "signal": "good"
-    },
-    {
-     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-     "source": "New York Times",
-     "lang": "en",
-     "published": "2027-01-01T03:30:00+00:00",
-     "signal": "neutral"
     }
    ]
   },

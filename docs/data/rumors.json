@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:41:05.208216+00:00",
+ "updated": "2027-01-02T10:38:36.964495+00:00",
  "sources": [
   "AGBI",
   "African Development Bank",
@@ -85,7 +85,7 @@
   "متصدقش (fact-check)",
   "مصراوي"
  ],
- "count": 43,
+ "count": 40,
  "stories": [
   {
    "id": "c87c93a8c25b",
@@ -114,7 +114,7 @@
    "social": false,
    "first_seen": "2027-01-01T12:55:15.392873+00:00",
    "importance": 73,
-   "rank": 15.77
+   "rank": 15.34
   },
   {
    "id": "0344604ecb92",
@@ -142,7 +142,7 @@
    "social": false,
    "first_seen": "2027-01-02T09:41:05.208216+00:00",
    "importance": 39,
-   "rank": 10.74
+   "rank": 10.45
   },
   {
    "id": "17d4d4f42003",
@@ -171,7 +171,7 @@
    "social": false,
    "first_seen": "2027-01-02T05:44:42.630737+00:00",
    "importance": 61,
-   "rank": 10.21
+   "rank": 9.93
   },
   {
    "id": "0b66042e1315",
@@ -200,7 +200,7 @@
    "social": false,
    "first_seen": "2027-01-01T16:47:57.122382+00:00",
    "importance": 48,
-   "rank": 8.65
+   "rank": 8.41
   },
   {
    "id": "b8397bd9fb6c",
@@ -233,7 +233,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 70,
-   "rank": 7.16
+   "rank": 6.97
   },
   {
    "id": "c67c0b871fe7",
@@ -262,7 +262,7 @@
    "social": false,
    "first_seen": "2026-12-31T17:48:16.002393+00:00",
    "importance": 72,
-   "rank": 5.18
+   "rank": 5.03
   },
   {
    "id": "1956234f863c",
@@ -291,7 +291,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 62,
-   "rank": 4.97
+   "rank": 4.83
   },
   {
    "id": "43924aa08b71",
@@ -320,7 +320,7 @@
    "social": false,
    "first_seen": "2026-12-31T17:48:16.002393+00:00",
    "importance": 64,
-   "rank": 4.7
+   "rank": 4.57
   },
   {
    "id": "e032dca78e9b",
@@ -348,7 +348,36 @@
    "social": false,
    "first_seen": "2027-01-01T17:38:33.669611+00:00",
    "importance": 28,
-   "rank": 4.61
+   "rank": 4.49
+  },
+  {
+   "id": "3d52e74d411c",
+   "title": "آي صاغة تكشف خريطة الذهب في 2026 من يكدّس الذهب ومن يبيع؟ ومصر ترفع احتياطياتها إلى 130 طنًا",
+   "link": "https://www.cairo24.com/2558003",
+   "summary": "كشفت بيانات مجلس الذهب العالمي عن استمرار توجه المؤسسات النقدية حول العالم نحو تعزيز حيازاتها من المعدن النفيس خلال عام 2026، رغم تباين سياسات الشراء والبيع بين الدول ...",
+   "source": "القاهرة 24",
+   "lang": "ar",
+   "topics": [
+    "Energy & commodities"
+   ],
+   "published": "2027-01-01T13:44:00+00:00",
+   "sources": [
+    "القاهرة 24"
+   ],
+   "verified": true,
+   "also": [],
+   "rumor": "Denied by officials",
+   "base": 8.0,
+   "plausibility": 1,
+   "why": [
+    "Denied by officials: base 10",
+    "Most trusted outlet reporting it (القاهرة 24): +-20",
+    "Officially denied: capped at 15"
+   ],
+   "social": false,
+   "first_seen": "2027-01-02T10:38:36.964495+00:00",
+   "importance": 30,
+   "rank": 4.37
   },
   {
    "id": "dd30440c7e7a",
@@ -377,7 +406,7 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 69,
-   "rank": 4.44
+   "rank": 4.32
   },
   {
    "id": "40fb8e9cbf9b",
@@ -406,7 +435,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 51,
-   "rank": 4.26
+   "rank": 4.14
   },
   {
    "id": "b689fa0817c3",
@@ -435,7 +464,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 50,
-   "rank": 4.17
+   "rank": 4.06
   },
   {
    "id": "da61ba8bfc61",
@@ -464,7 +493,7 @@
    "social": false,
    "first_seen": "2026-12-31T18:49:54.029081+00:00",
    "importance": 49,
-   "rank": 4.11
+   "rank": 3.99
   },
   {
    "id": "dd023d4ba613",
@@ -492,7 +521,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 55,
-   "rank": 3.74
+   "rank": 3.63
   },
   {
    "id": "28be21ad6d30",
@@ -523,7 +552,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 43,
-   "rank": 3.48
+   "rank": 3.39
   },
   {
    "id": "20885223efdb",
@@ -554,7 +583,7 @@
    "social": false,
    "first_seen": "2026-12-31T08:30:16.538580+00:00",
    "importance": 69,
-   "rank": 3.48
+   "rank": 3.39
   },
   {
    "id": "ee089a257dc3",
@@ -591,7 +620,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 69,
-   "rank": 3.42
+   "rank": 3.33
   },
   {
    "id": "287db23ddfbe",
@@ -620,7 +649,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 59,
-   "rank": 3.38
+   "rank": 3.29
   },
   {
    "id": "dc3fb9e372c7",
@@ -649,7 +678,7 @@
    "social": false,
    "first_seen": "2026-12-30T22:43:45.599959+00:00",
    "importance": 64,
-   "rank": 3.21
+   "rank": 3.13
   },
   {
    "id": "70f1ff4646ad",
@@ -677,7 +706,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 43,
-   "rank": 3.19
+   "rank": 3.11
   },
   {
    "id": "c5ac297eb437",
@@ -706,7 +735,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 65,
-   "rank": 3.11
+   "rank": 3.02
   },
   {
    "id": "9ac96bbc9c4b",
@@ -734,7 +763,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 37,
-   "rank": 2.77
+   "rank": 2.7
   },
   {
    "id": "43708b23718d",
@@ -763,7 +792,7 @@
    "social": false,
    "first_seen": "2026-12-31T11:22:57.738386+00:00",
    "importance": 57,
-   "rank": 2.64
+   "rank": 2.57
   },
   {
    "id": "9d05a67d366f",
@@ -792,7 +821,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 53,
-   "rank": 2.61
+   "rank": 2.54
   },
   {
    "id": "27ef8df7c314",
@@ -822,7 +851,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 51,
-   "rank": 2.59
+   "rank": 2.51
   },
   {
    "id": "e3c70504f5c7",
@@ -850,7 +879,7 @@
    "social": false,
    "first_seen": "2026-12-31T14:54:57.113162+00:00",
    "importance": 48,
-   "rank": 2.54
+   "rank": 2.47
   },
   {
    "id": "40557567dcc1",
@@ -879,7 +908,7 @@
    "social": false,
    "first_seen": "2026-12-30T12:17:06.392574+00:00",
    "importance": 55,
-   "rank": 2.36
+   "rank": 2.29
   },
   {
    "id": "396074d01ded",
@@ -907,7 +936,7 @@
    "social": false,
    "first_seen": "2026-12-30T19:53:05.285806+00:00",
    "importance": 47,
-   "rank": 2.27
+   "rank": 2.21
   },
   {
    "id": "73bd198361a4",
@@ -936,7 +965,7 @@
    "social": false,
    "first_seen": "2026-12-31T12:20:19.748911+00:00",
    "importance": 49,
-   "rank": 2.24
+   "rank": 2.17
   },
   {
    "id": "e51c0358e52f",
@@ -964,7 +993,7 @@
    "social": false,
    "first_seen": "2026-12-30T14:55:33.174603+00:00",
    "importance": 51,
-   "rank": 2.23
+   "rank": 2.17
   },
   {
    "id": "cf9d82f94510",
@@ -991,37 +1020,7 @@
    "social": false,
    "first_seen": "2026-12-31T13:38:45.673138+00:00",
    "importance": 45,
-   "rank": 2.16
-  },
-  {
-   "id": "73821734faa2",
-   "title": "«ليانكى إيجيبت» تستثمر407.7 مليون دولار لإنشاء مصنع لـ«الكربون» بالسخنة",
-   "link": "https://alborsanews.com/2026/12/30/2017129",
-   "summary": "تعتزم شركة ليانكى إيجيبت، التابعة لمجموعة «شاندونج لينك» الصينية استثمار 407.7 مليون دولار لإنشاء مصنع لإنتاج الكربون الأسود والسيليكا فى العين السخنة بالمنطقة الاقتصادية لقناة السويس، على مساحة إجمالية 580 ألف متر مربع. ووقعت الهيئة العامة للمنطقة الاقتصادية لقناة السويس أمس عقد المشروع، الذى يستهدف إنتاج 100 ألف طن سنوياً من الكربون الأسود، ومثلها من […] المقال «ليانكى إيجيبت» تستثمر407.7 مليون ",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI",
-    "External sector"
-   ],
-   "published": "2026-12-30T09:47:54+00:00",
-   "sources": [
-    "Amwal Al Ghad",
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 16.85,
-   "plausibility": 60,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (البورصة): +15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-30T10:22:46.547618+00:00",
-   "importance": 54,
-   "rank": 2.11
+   "rank": 2.1
   },
   {
    "id": "7ffb701d72e8",
@@ -1049,7 +1048,7 @@
    "social": false,
    "first_seen": "2026-12-31T09:26:12.132159+00:00",
    "importance": 29,
-   "rank": 1.87
+   "rank": 1.82
   },
   {
    "id": "73d91e4fb789",
@@ -1078,7 +1077,7 @@
    "social": false,
    "first_seen": "2026-12-31T00:58:18.867307+00:00",
    "importance": 34,
-   "rank": 1.76
+   "rank": 1.71
   },
   {
    "id": "3761cd4f698e",
@@ -1108,7 +1107,7 @@
    "social": false,
    "first_seen": "2026-12-31T10:26:12.111680+00:00",
    "importance": 40,
-   "rank": 1.6
+   "rank": 1.55
   },
   {
    "id": "f80d9786b833",
@@ -1136,34 +1135,6 @@
    "social": false,
    "first_seen": "2026-12-30T20:46:45.319179+00:00",
    "importance": 39,
-   "rank": 1.57
-  },
-  {
-   "id": "d4addfae42bd",
-   "title": "«الأهلي المصري» يتحمل جزءًا من تكلفة التجوال الدولي لعملائه بالخارج",
-   "link": "https://alborsanews.com/2026/12/30/2017044",
-   "summary": "أعلن البنك الأهلي المصري تحمل جزء من تكلفة التجوال الدولي لعملائه الموجودين خارج مصر، لفترة محدودة، في إطار دراسة يجريها البنك لتخفيف الأعباء المالية المترتبة على الإجراءات الأمنية الجديدة التي تستهدف تعزيز حماية الحسابات المصرفية ومواجهة مخاطر الاحتيال الإلكتروني. وجاء ذلك في سياق إقرار البنك إجراءات أمنية جديدة تقضي بقصر استخدام تطبيقاته المصرفية على العملاء […] المقال «الأهلي المصري» يتحمل جزءً",
-   "source": "البورصة",
-   "lang": "ar",
-   "topics": [
-    "Banking sector"
-   ],
-   "published": "2026-12-30T09:59:39+00:00",
-   "sources": [
-    "البورصة"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Under consideration",
-   "base": 12.05,
-   "plausibility": 60,
-   "why": [
-    "Under consideration: base 45",
-    "Most trusted outlet reporting it (البورصة): +15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-30T10:22:46.547618+00:00",
-   "importance": 42,
    "rank": 1.52
   },
   {
@@ -1192,7 +1163,7 @@
    "social": false,
    "first_seen": "2026-12-30T18:53:31.675607+00:00",
    "importance": 34,
-   "rank": 1.48
+   "rank": 1.44
   },
   {
    "id": "bd1d60af6784",
@@ -1220,7 +1191,7 @@
    "social": false,
    "first_seen": "2026-12-30T13:37:33.889841+00:00",
    "importance": 36,
-   "rank": 1.33
+   "rank": 1.29
   },
   {
    "id": "9725b62cce33",
@@ -1249,7 +1220,7 @@
    "social": false,
    "first_seen": "2026-12-30T11:20:11.454492+00:00",
    "importance": 34,
-   "rank": 1.19
+   "rank": 1.16
   },
   {
    "id": "5587071d40ba",
@@ -1278,64 +1249,7 @@
    "social": false,
    "first_seen": "2026-12-31T01:59:49.834469+00:00",
    "importance": 20,
-   "rank": 0.97
-  },
-  {
-   "id": "4c8213ff892f",
-   "title": "خبيرة: 18.2 مليار دولار استثمارات أجنبية مباشرة في مصر بحلول 2030",
-   "link": "https://www.elbalad.news/7237269",
-   "summary": "كشفت شيماء وجبة، الخبيرة الاقتصادية، عن توقعات بارتفاع حجم الاستثمارات الأجنبية المباشرة في مصر إلى نحو 18 مليارًا و200 مليون دولار بحلول عامي 2030 و2031. صدى البلد : المصدر خبيرة: 18.2 مليار دولار استثمارات أجنبية مباشرة في مصر بحلول 2030",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-30T10:21:31+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Analyst forecast",
-   "base": 5.7,
-   "plausibility": 35,
-   "why": [
-    "Analyst forecast: base 50",
-    "Most trusted outlet reporting it (صدى البلد): +-15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-30T10:22:46.547618+00:00",
-   "importance": 23,
-   "rank": 0.73
-  },
-  {
-   "id": "a23de00f5fa4",
-   "title": "إعلامي الوزراء: تطوير المنظومة الصحية استثمار في بناء الإنسان المصري",
-   "link": "https://www.elbalad.news/7237265",
-   "summary": "نشر المركز الإعلامي لمجلس الوزراء إنفوجرافات عبر منصاته الرسمية على مواقع التواصل الاجتماعي، سلط من خلالها الضوء على جهود الدولة لتعزيز الاستثمار في القطاع الصحي، وتطوير البنية التحتية للمنظومة الصحية صدى البلد : المصدر إعلامي الوزراء: تطوير المنظومة الصحية استثمار في بناء الإنسان المصري",
-   "source": "صدى البلد",
-   "lang": "ar",
-   "topics": [
-    "Investment & FDI"
-   ],
-   "published": "2026-12-30T10:11:33+00:00",
-   "sources": [
-    "صدى البلد"
-   ],
-   "verified": true,
-   "also": [],
-   "rumor": "Denied by officials",
-   "base": 5.7,
-   "plausibility": 1,
-   "why": [
-    "Denied by officials: base 10",
-    "Most trusted outlet reporting it (صدى البلد): +-15",
-    "Officially denied: capped at 15"
-   ],
-   "social": false,
-   "first_seen": "2026-12-30T10:22:46.547618+00:00",
-   "importance": 23,
-   "rank": 0.72
+   "rank": 0.94
   }
  ]
 }

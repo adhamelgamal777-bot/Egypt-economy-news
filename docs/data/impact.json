@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T06:55:43.259694+00:00",
- "net": -30,
+ "updated": "2027-01-02T07:55:30.595179+00:00",
+ "net": -31,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
   {
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 56,
+   "stories": 54,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -53,7 +53,7 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 62,
+   "stories": 61,
    "evidence": [
     {
      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
@@ -139,7 +139,7 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 43,
+   "stories": 42,
    "evidence": [
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -185,6 +185,14 @@
    "stories": 120,
    "evidence": [
     {
+     "title": "الهند تخفض ضريبة الأرباح الاستثنائية لصادرات الديزل إلى الصفر",
+     "link": "https://alborsanews.com/2027/01/02/2017432",
+     "source": "البورصة",
+     "lang": "ar",
+     "published": "2027-01-02T07:53:51+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
      "link": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
      "source": "Bloomberg",
@@ -206,14 +214,6 @@
      "source": "Bloomberg",
      "lang": "en",
      "published": "2027-01-02T05:25:12+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "استئناف الهجمات على إيران يضع ضغوطا جديدة على أسعار النفط",
-     "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D8%B6%D8%B9-%D8%B6%D8%BA%D9%88%D8%B7%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7/ar-AA2kMTeY",
-     "source": "Reuters",
-     "lang": "ar",
-     "published": "2027-01-01T20:44:05+00:00",
      "signal": "neutral"
     }
    ]
@@ -267,8 +267,8 @@
    "why": "Millions of Egyptians work in the Gulf; their remittances are Egypt's largest dollar source. A strong Gulf economy means more jobs and more money sent home. Localisation of jobs (Saudisation etc.) works the other way.",
    "direction": "positive",
    "assessment": "Supportive: a growing Gulf economy should keep remittances strong.",
-   "strength": 97,
-   "stories": 13,
+   "strength": 95,
+   "stories": 12,
    "evidence": [
     {
      "title": "UAE-Sierra Leone Comprehensive Economic Partnership Agreement enters into force",

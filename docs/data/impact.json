@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:44:42.630737+00:00",
+ "updated": "2027-01-02T06:55:43.259694+00:00",
  "net": -30,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 58,
+   "stories": 56,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -95,8 +95,8 @@
    "why": "US inflation decides whether the Fed can cut rates, which in turn drives flows into Egyptian debt.",
    "direction": "mixed",
    "assessment": "Signals are mixed or neutral; watch the headlines below for the direction.",
-   "strength": 79,
-   "stories": 28,
+   "strength": 76,
+   "stories": 26,
    "evidence": [
     {
      "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
@@ -139,7 +139,7 @@
    "direction": "negative",
    "assessment": "Mixed to negative: a trade war slows world demand, though Egypt may win some diverted orders.",
    "strength": 100,
-   "stories": 44,
+   "stories": 43,
    "evidence": [
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
@@ -150,19 +150,11 @@
      "signal": "neutral"
     },
     {
-     "title": "ترامب يرفع الرسوم على السيارات الكندية إلى 35 بالمئة",
-     "link": "https://www.msn.com/ar-ae/news/featured/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-35-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9/ar-AA2kJn0A",
-     "source": "سكاي نيوز عربية",
+     "title": "ترامب يشعل الحرب التجارية مجددا برفع الرسوم الجمركية على السيارات الكندية",
+     "link": "https://www.youm7.com/story/2027/1/1/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B4%D8%B9%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D8%A8%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/7676191",
+     "source": "اليوم السابع",
      "lang": "ar",
      "published": "2026-12-31T21:55:21+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-     "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-     "source": "New York Times",
-     "lang": "en",
-     "published": "2027-01-01T13:29:00+00:00",
      "signal": "bad"
     },
     {
@@ -172,6 +164,14 @@
      "lang": "en",
      "published": "2027-01-01T11:00:09+00:00",
      "signal": "neutral"
+    },
+    {
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "source": "New York Times",
+     "lang": "en",
+     "published": "2027-01-01T11:19:00+00:00",
+     "signal": "bad"
     }
    ]
   },
@@ -182,7 +182,7 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 119,
+   "stories": 120,
    "evidence": [
     {
      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
@@ -193,27 +193,27 @@
      "signal": "neutral"
     },
     {
+     "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2027-01-02T05:25:12+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2027-01-02T05:25:12+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "استئناف الهجمات على إيران يضع ضغوطا جديدة على أسعار النفط",
      "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D8%B6%D8%B9-%D8%B6%D8%BA%D9%88%D8%B7%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7/ar-AA2kMTeY",
      "source": "Reuters",
      "lang": "ar",
      "published": "2027-01-01T20:44:05+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "إنتاج ليبيا النفطي يستقر قرب نصف مليار برميل في 2026 والإيرادات تقفز 51%",
-     "link": "https://asharqbusiness.com/power/162566/%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%86%D9%81%D8%B7%D9%8A-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%82%D8%B1%D8%A8-%D9%86%D8%B5%D9%81-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D9%81%D9%8A-2026/",
-     "source": "الشرق بلومبرغ",
-     "lang": "ar",
-     "published": "2027-01-01T14:23:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-     "link": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
-     "source": "Reuters",
-     "lang": "en",
-     "published": "2027-01-01T16:00:00+00:00",
      "signal": "neutral"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:49:49.393816+00:00",
+ "updated": "2027-01-02T05:44:42.630737+00:00",
  "net": -30,
  "overall": "Overall, outside news is putting pressure on Egypt's economy.",
  "channels": [
@@ -10,7 +10,7 @@
    "direction": "negative",
    "assessment": "Pressure: tighter US policy raises the risk of portfolio outflows and a weaker pound; the CBE may have to keep rates high.",
    "strength": 100,
-   "stories": 59,
+   "stories": 58,
    "evidence": [
     {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
@@ -53,8 +53,16 @@
    "direction": "negative",
    "assessment": "Pressure: costlier dollar funding raises Egypt's external debt service and weighs on the pound.",
    "strength": 100,
-   "stories": 59,
+   "stories": 62,
    "evidence": [
+    {
+     "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2027-01-02T04:07:10+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
      "link": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
@@ -64,28 +72,20 @@
      "signal": "neutral"
     },
     {
+     "title": "Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war",
+     "link": "https://www.ft.com/content/9c535a03-3ae7-450e-8b06-b73bbc6d8f4c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "lang": "en",
+     "published": "2027-01-02T05:00:21+00:00",
+     "signal": "neutral"
+    },
+    {
      "title": "الذهب يستهل ٢٠٢٧ بتراجع عالمى ومحلى وسط صعود الدولار وترقب الفائدة",
      "link": "https://www.almasryalyoum.com/news/details/4454199",
      "source": "المصري اليوم",
      "lang": "ar",
      "published": "2026-12-31T22:34:00+00:00",
      "signal": "bad"
-    },
-    {
-     "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video",
-     "source": "Bloomberg",
-     "lang": "en",
-     "published": "2026-12-31T14:43:00+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "He Cheers as the Dollar Jumps 9% at 66 Because It’s Supposed to Bring Prices Down. Then He Realizes What That Does to His Next Social Security Raise",
-     "link": "https://finance.yahoo.com/economy/policy/articles/cheers-dollar-jumps-9-66-020143398.html",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "published": "2027-01-01T16:00:00+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -182,8 +182,24 @@
    "direction": "negative",
    "assessment": "Mostly pressure: dearer oil widens Egypt's import bill and subsidies (partly offset by stronger Gulf inflows).",
    "strength": 100,
-   "stories": 116,
+   "stories": 119,
    "evidence": [
+    {
+     "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+     "source": "Bloomberg",
+     "lang": "en",
+     "published": "2027-01-02T04:07:10+00:00",
+     "signal": "neutral"
+    },
+    {
+     "title": "استئناف الهجمات على إيران يضع ضغوطا جديدة على أسعار النفط",
+     "link": "https://www.msn.com/ar-ae/money/news/%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D8%B6%D8%B9-%D8%B6%D8%BA%D9%88%D8%B7%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7/ar-AA2kMTeY",
+     "source": "Reuters",
+     "lang": "ar",
+     "published": "2027-01-01T20:44:05+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "إنتاج ليبيا النفطي يستقر قرب نصف مليار برميل في 2026 والإيرادات تقفز 51%",
      "link": "https://asharqbusiness.com/power/162566/%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%86%D9%81%D8%B7%D9%8A-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%82%D8%B1%D8%A8-%D9%86%D8%B5%D9%81-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D9%81%D9%8A-2026/",
@@ -199,22 +215,6 @@
      "lang": "en",
      "published": "2027-01-01T16:00:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "إيرادات ليبيا من النفط والضرائب في 2026 تتجاوز 33 مليار دولار",
-     "link": "https://www.msn.com/ar-ae/money/news/%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D9%81%D9%8A-2026-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-33-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/ar-AA2kL4IF",
-     "source": "Reuters",
-     "lang": "ar",
-     "published": "2027-01-01T12:29:53+00:00",
-     "signal": "neutral"
-    },
-    {
-     "title": "Trump escalates Iran attacks, sending oil prices higher",
-     "link": "https://www.msn.com/en-us/news/other/trump-escalates-iran-attacks-sending-oil-prices-higher/ar-AA2kN0mB",
-     "source": "Politico",
-     "lang": "en",
-     "published": "2027-01-01T16:57:06+00:00",
-     "signal": "neutral"
     }
    ]
   },
@@ -227,6 +227,14 @@
    "strength": 100,
    "stories": 27,
    "evidence": [
+    {
+     "title": "Britain advises against travel to Middle Eastern countries",
+     "link": "https://www.msn.com/en-us/travel/travel-preparation/britain-advises-against-travel-to-middle-eastern-countries/ar-AA2kMvsf",
+     "source": "Reuters",
+     "lang": "en",
+     "published": "2027-01-01T16:33:36+00:00",
+     "signal": "neutral"
+    },
     {
      "title": "اتفاق مبدئي وعقبتان أمام استحواذ تركي آل الشيخ على ديربي كاونتي",
      "link": "https://www.aljazeera.net/sport/2027/1/2/%d8%aa%d8%b1%d9%83%d9%8a-%d8%a2%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%af%d9%8a%d8%b1%d8%a8%d9%8a-%d9%83%d8%a7%d9%88%d9%86%d8%aa%d9%8a",
@@ -250,14 +258,6 @@
      "lang": "en",
      "published": "2027-01-01T03:30:00+00:00",
      "signal": "neutral"
-    },
-    {
-     "title": "«مبادلة» تتربع على عرش الاستثمار السيادي العالمي",
-     "link": "https://www.albayan.ae/economy/1575526",
-     "source": "البيان",
-     "lang": "ar",
-     "published": "2026-12-31T19:47:00+00:00",
-     "signal": "good"
     }
    ]
   },
